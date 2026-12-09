@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states isf, intracellular, anabolites, fu_rna, fu_dna, ts_fdump, dump, nucp … (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="fluorouracil" model-id="Fluorouracil_Ma2022_nlmixr2lib_sw620_biw_mouse_qsp" status="needs_review" stale="false" population="animal models (100 mg/kg dose) and colon xenograft tumors" measured-compound="fluorouracil" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="fluorouracil" model-id="Fluorouracil_Ma2022_nlmixr2lib_sw620_biw_mouse_qsp" status="needs_review" stale="false" population="" measured-compound="fluorouracil" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Ma C, Almasan A, Gurkan-Cavusoglu E. Computational analysis of 5-fluorouracil anti-tumor activity in colon cancer using a mechanistic pharmacokinetic/pharmacodynamic model. PLoS computational biology 18(11):e1010685 (2022).
   ·  DOI: [10.1371/journal.pcbi.1010685](https://doi.org/10.1371/journal.pcbi.1010685)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ma_2022_fluorouracil_sw620_biw_mouse_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ma_2022_fluorouracil_sw620_biw_mouse_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at TUM_VOL = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ma_2022_fluorouracil_sw620_biw_mouse_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ma_2022_fluorouracil_sw620_biw_mouse_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at TUM_VOL = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -23,25 +23,94 @@ Ma C, Almasan A, Gurkan-Cavusoglu E. Computational analysis of 5-fluorouracil an
 
 **Dosing:** iv.
 
-**Dosed compound ≠ measured compound:** dosed 5-fluorouracil, measured fluorouracil.
-
 > **Species: mouse.** This record comes from an animal study (mouse), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM relevance screen, p(non-human) 1.00).
 
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 64 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ma_2022_fluorouracil_sw620_biw_mouse_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `alpha_ts` | 2.021 |  | as estimated | yes |
+| `ec50_damage` | 0.238 |  | as estimated |  |
+| `emax_damage` | 0.1751 |  | as estimated |  |
+| `g0_dump` | 0.155 | pmol/mg/min | as estimated |  |
+| `gamma_dna` | 0.554 |  | as estimated |  |
+| `gamma_dntp` | 0.15 |  | as estimated | yes |
+| `gamma_dsb` | 0.6 |  | as estimated | yes |
+| `gamma_rna` | 0.31 |  | as estimated |  |
+| `gamma_tv` | 0.2 |  | as estimated | yes |
+| `ic50` | 0.003766 | pmol/mg | as estimated |  |
+| `k03` | 136 | 1/min | as estimated |  |
+| `k06` | 0.114 | mg/pmol | as estimated |  |
+| `k07` | 0.808 | mg/pmol | as estimated |  |
+| `k08` | 0.032 | 1/min | as estimated |  |
+| `k09` | 0.152 | 1/min | as estimated |  |
+| `k0_dsb` | 2.803 | 1e3 count/min | as estimated |  |
+| `k10_dntp` | 0.0794 | 1/min | as estimated |  |
+| `k1_dntp` | 0.213 | 1/min | as estimated |  |
+| `k2_dntp` | 32.5 |  | as estimated |  |
+| `k3_dntp` | 3.713 | 1/min | as estimated |  |
+| `k4_dntp` | 73.39 |  | as estimated |  |
+| `k56` | 0.521 | 1/min | as estimated |  |
+| `k59` | 2.882 | 1/min | as estimated |  |
+| `k5_dntp` | 3.695 | 1/min | as estimated |  |
+| `k65` | 0.089 | 1/min | as estimated |  |
+| `k6_dntp` | 0.303 |  | as estimated |  |
+| `k7_dntp` | 3.339 |  | as estimated |  |
+| `k8_dntp` | 1.382 |  | as estimated |  |
+| `k95` | 0.038 | mg/pmol/min | as estimated |  |
+| `k9_dntp` | 0.2767 | 1/min | as estimated |  |
+| `ka_dntp` | 6.038 |  | as estimated |  |
+| `kb_dntp` | 35.65 |  | as estimated |  |
+| `kcat` | 17.43 | 1/min | as estimated |  |
+| `kd_dump` | 21.93 | pmol/mg | as estimated |  |
+| `kd_ts` | 1.034 | 1/min | as estimated | yes |
+| `ki_hr` | 0.121 |  | as estimated |  |
+| `km_anab` | 2325 | pmol/mg | as estimated |  |
+| `km_dna_in` | 0.8398 | pmol/mg | as estimated |  |
+| `km_dna_out` | 0.9591 | pmol/mg | as estimated |  |
+| `km_dntp` | 151.9 |  | as estimated |  |
+| `km_efflux` | 6.704 | pmol/mg | as estimated |  |
+| `km_hr` | 194 | 1e3 count | as estimated |  |
+| `km_influx` | 171.2 | pmol/mg | as estimated |  |
+| `lambda_d` | 3.429e-05 | 1/min | as estimated |  |
+| `lambda_g` | 0.0002837 | 1/min | as estimated |  |
+| `lkm` | 1.733e+04 | ug/mL | log (shown back-transformed) |  |
+| `lq` | 320.1 | mL/mg/min | log (shown back-transformed) |  |
+| `lvc` | 1.682e+04 | mL/mg | log (shown back-transformed) |  |
+| `lvmax` | 329.5 | ug/mL/min | log (shown back-transformed) |  |
+| `lvp` | 3000 | mL/mg | log (shown back-transformed) |  |
+| `pmax` | 11.62 | cm^3 | as estimated |  |
+| `q_isf` | 0.981 | mL/mg/min | as estimated |  |
+| `td_dna` | 4.36 | day | as estimated |  |
+| `td_dsb` | 1.801 | day | as estimated |  |
+| `td_rna` | 0.396 | day | as estimated |  |
+| `td_tv` | 893.5 | min | as estimated |  |
+| `ts0` | 0.0186 | pmol/mg | as estimated | yes |
+| `vmax_anab` | 27.14 | pmol/mg/min | as estimated |  |
+| `vmax_dna_in` | 0.0199 | pmol/mg/min | as estimated |  |
+| `vmax_dna_out` | 5.534 | pmol/mg/min | as estimated |  |
+| `vmax_dntp` | 10.52 |  | as estimated |  |
+| `vmax_efflux` | 536.6 | pmol/mg/min | as estimated |  |
+| `vmax_hr` | 10.08 | 1e3 count/min | as estimated |  |
+| `vmax_influx` | 538.5 | pmol/mg/min | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.143). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,66 +120,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states isf, intracellular, anabolites, fu_rna, fu_dna, ts_fdump, dump, nucp … (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states isf, intracellular, anabolites, fu_rna, fu_dna, ts_fdump, dump, nucp …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates TUM_VOL), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has 5-fluorouracil → 5-fu anabolites (metabolism); 5-fluorouracil → futp (metabolism); 5-fluorouracil → fdutp (metabolism) …, the second reading none; it also differs on 17 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Ma_2022_fluorouracil_sw620_biw_mouse_qsp (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table Ma_2022_table_p16_1: conflicting_units
-- table Ma_2022_table_p16_1: missing_label
-- table pcbi.1010685.t001: representations disagree; selected evidence retained, not merged
-- LLM selected parameter table(s) 1
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.143 (3/21 fields) | 18 |
-
-<details><summary>18 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['5-fluorouracil', '5-fu anabolites', 'metabolism'], ['5-fluorouracil', 'futp', 'metabolism'], ['5-fluorouracil', 'fdutp', 'metabolism'], ['5-fluorouracil', 'fdump', 'metabolism']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[5-fu in interstitial fluid and its anabolism]` | 17.430 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[5-fu in plasma]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[absorption rate]` | 0.13 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[futp incorpoartion into rna]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[intracellular 5-fu]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k03]` | 2 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k07]` | 6.038 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k65]` | 3.713 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[km,54]` | 0.213 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[km,75]` | 1.382 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[km]` | 21.935 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q21]` | 0.038 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v1]` | 2.882 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v2]` | 0.152 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vmax,54]` | 27.138 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vmax,75]` | 3.339 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vmax,influx]` | 2.021 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -150,5 +173,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluorouracil%5D%20Fluorouracil_Ma2022_nlmixr2lib_sw620_biw_mouse_qsp&amp;body=Drug%3A%20fluorouracil%0ARecord%3A%20Fluorouracil_Ma2022_nlmixr2lib_sw620_biw_mouse_qsp%0APaper%3A%20Ma_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fluorouracil%2FFluorouracil_Ma2022_nlmixr2lib_sw620_biw_mouse_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-19 21:53 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluorouracil%5D%20Fluorouracil_Ma2022_nlmixr2lib_sw620_biw_mouse_qsp&amp;body=Drug%3A%20fluorouracil%0ARecord%3A%20Fluorouracil_Ma2022_nlmixr2lib_sw620_biw_mouse_qsp%0APaper%3A%20Ma_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fluorouracil%2FFluorouracil_Ma2022_nlmixr2lib_sw620_biw_mouse_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -5,15 +5,15 @@
 
 # everolimus — `Everolimus_Park2023_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="everolimus" model-id="Everolimus_Park2023_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients with seizures associated with focal cortical dysplasia" measured-compound="everolimus" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="everolimus" model-id="Everolimus_Park2023_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="everolimus" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Park J, Kim SH, Hahn J, Kang HC, Lee SG, Kim HD et al. Population pharmacokinetics of everolimus in patients with seizures associated with focal cortical dysplasia. Frontiers in pharmacology 14:1197549 (2023).
   ·  DOI: [10.3389/fphar.2023.1197549](https://doi.org/10.3389/fphar.2023.1197549)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Park_2023_everolimus`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Park_2023_everolimus.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Park_2023_everolimus`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Park_2023_everolimus.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Park J, Kim SH, Hahn J, Kang HC, Lee SG, Kim HD et al. Population pharmacokineti
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 4 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_everolimus/Everolimus_Park2023_nlmixr2lib/Everolimus_Park2023_nlmixr2lib.svg" alt="Everolimus_Park2023_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -40,6 +40,18 @@ Park J, Kim SH, Hahn J, Kang HC, Lee SG, Kim HD et al. Population pharmacokineti
 | ka | kabs | 0.585 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_everolimus/Everolimus_Park2023_nlmixr2lib/Everolimus_Park2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Park_2023_everolimus` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_bsa_cl` | 9.71 | L/h | as estimated |
+| `lcl` | 12.5 | L/h | log (shown back-transformed) |
+| `lka` | 0.585 | 1/h | log (shown back-transformed) |
+| `lvc` | 293 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -85,26 +97,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Park_2023_everolimus (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell T2:row5:col4 = '5.46, 23.38'
-- unparsed cell T2:row6:col4 = '72.0, 1454'
-- unparsed cell T2:row7:col4 = '0.083, 1.195'
-- unparsed cell T2:row8:col4 = '2.29, 26.54'
-- unparsed cell T2:row11:col1 = '0.2022 (51) [13]'
-- unparsed cell T2:row11:col2 = '0.1652 (47) [15]'
-- unparsed cell T2:row11:col4 = '0.0728, 0.4535'
-- unparsed cell T2:row12:col1 = '0.2454 (72) [38]'
-- unparsed cell T2:row12:col2 = '0.2083 (63) [39]'
-- unparsed cell T2:row12:col4 = '0.0539, 1.2360'
-- unparsed cell T2:row14:col1 = '0.2922 (15) [7]'
-- unparsed cell T2:row14:col2 = '0.2943 (14) [6]'
-- unparsed cell T2:row14:col4 = '0.2249, 0.3303'
-- LLM selected parameter table(s) 2
-- captured model equation TVCL = CL+ θBSA on CL * (BSA/1.5) TVV = VTVKA = KA
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -212,5 +207,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beverolimus%5D%20Everolimus_Park2023_nlmixr2lib&amp;body=Drug%3A%20everolimus%0ARecord%3A%20Everolimus_Park2023_nlmixr2lib%0APaper%3A%20Park_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_everolimus%2FEverolimus_Park2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 00:32 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beverolimus%5D%20Everolimus_Park2023_nlmixr2lib&amp;body=Drug%3A%20everolimus%0ARecord%3A%20Everolimus_Park2023_nlmixr2lib%0APaper%3A%20Park_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_everolimus%2FEverolimus_Park2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

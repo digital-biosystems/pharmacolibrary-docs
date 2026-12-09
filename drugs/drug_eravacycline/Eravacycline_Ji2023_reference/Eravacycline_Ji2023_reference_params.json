@@ -2,11 +2,20 @@
  "dose_source": "WHO ATC DDD 140 mg parenteral (J01AA13)",
  "model_id": "Eravacycline_Ji2023_reference",
  "molar_masses": {
-  "C_central": 0.558563
+  "C_central": 0.558563,
+  "C_peripheral1": 0.558563,
+  "C_peripheral2": 0.558563
  },
  "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment",
+  "C_peripheral2": "second peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1",
+  "C_peripheral2"
  ],
  "parameters": {
   "Cl": 4.527777777777778e-06,

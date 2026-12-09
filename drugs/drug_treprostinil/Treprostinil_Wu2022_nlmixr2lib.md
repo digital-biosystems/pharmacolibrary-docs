@@ -5,7 +5,7 @@
 
 # treprostinil — `Treprostinil_Wu2022_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span>
 
 <div class="pk-model-meta" hidden drug="treprostinil" model-id="Treprostinil_Wu2022_nlmixr2lib" status="curated_candidate" stale="false" population="" measured-compound="treprostinil" parameterization="mechanistic" topology="1C"></div>
 
@@ -13,7 +13,7 @@
 Wu S, Hoang HB, Yang JZ, Papamatheakis DG, Poch DS, Alotaibi M et al. Drug-Drug Interactions in the Management of Patients With Pulmonary Arterial Hypertension. Chest 162(6):1360–1372 (2022).
   ·  DOI: [10.1016/j.chest.2022.06.042](https://doi.org/10.1016/j.chest.2022.06.042)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wu_2022_treprostinil`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wu_2022_treprostinil.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wu_2022_treprostinil`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wu_2022_treprostinil.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Wu S, Hoang HB, Yang JZ, Papamatheakis DG, Poch DS, Alotaibi M et al. Drug-Drug 
 
 **Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 2 mapped to a Modelica template; the nlmixr2lib model has 3 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib.svg" alt="Treprostinil_Wu2022_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -39,6 +39,17 @@ Wu S, Hoang HB, Yang JZ, Papamatheakis DG, Poch DS, Alotaibi M et al. Drug-Drug 
 | vc | V1 | 29.4 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_treprostinil/Treprostinil_Wu2022_nlmixr2lib/Treprostinil_Wu2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wu_2022_treprostinil` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `lcl_nonren` | 42.1 | L/h | log (shown back-transformed) | yes |
+| `lcl_renal` | 0.9 | L/h | log (shown back-transformed) | yes |
+| `lvc` | 29.4 | L | log (shown back-transformed) | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -75,7 +86,7 @@ Wu S, Hoang HB, Yang JZ, Papamatheakis DG, Poch DS, Alotaibi M et al. Drug-Drug 
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -179,5 +190,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btreprostinil%5D%20Treprostinil_Wu2022_nlmixr2lib&amp;body=Drug%3A%20treprostinil%0ARecord%3A%20Treprostinil_Wu2022_nlmixr2lib%0APaper%3A%20Wu_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_treprostinil%2FTreprostinil_Wu2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btreprostinil%5D%20Treprostinil_Wu2022_nlmixr2lib&amp;body=Drug%3A%20treprostinil%0ARecord%3A%20Treprostinil_Wu2022_nlmixr2lib%0APaper%3A%20Wu_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_treprostinil%2FTreprostinil_Wu2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

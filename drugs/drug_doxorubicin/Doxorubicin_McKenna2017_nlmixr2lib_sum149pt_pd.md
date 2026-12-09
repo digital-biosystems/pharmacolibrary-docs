@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states cells_a, cells_b (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="doxorubicin" model-id="Doxorubicin_McKenna2017_nlmixr2lib_sum149pt_pd" status="needs_review" stale="false" population="" measured-compound="doxorubicin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem McKenna_2017)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`McKenna_2017_doxorubicin_sum149pt_pd`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/McKenna_2017_doxorubicin_sum149pt_pd.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONC_DNA_BOUND_MAX_DOXORUBICIN_NM = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`McKenna_2017_doxorubicin_sum149pt_pd`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/McKenna_2017_doxorubicin_sum149pt_pd.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONC_DNA_BOUND_MAX_DOXORUBICIN_NM = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,90 @@ not matched (stem McKenna_2017)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 69 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `McKenna_2017_doxorubicin_sum149pt_pd` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `cbmax_n00` | 1.538 | nM | as estimated | yes |
+| `kda_n00` | -0.00875 | 1/h | as estimated |  |
+| `kda_n01` | -0.00788 | 1/h | as estimated |  |
+| `kda_n02` | -0.005 | 1/h | as estimated |  |
+| `kda_n03` | -0.00142 | 1/h | as estimated |  |
+| `kda_n04` | 0.00579 | 1/h | as estimated |  |
+| `kda_n05` | 0.0158 | 1/h | as estimated |  |
+| `kda_n06` | 0.0227 | 1/h | as estimated |  |
+| `kda_n07` | 0.0259 | 1/h | as estimated |  |
+| `kda_n08` | 0.029 | 1/h | as estimated |  |
+| `kda_n09` | 0.0292 | 1/h | as estimated |  |
+| `kda_n10` | 0.03 | 1/h | as estimated |  |
+| `kdb_n00` | -0.0149 | 1/h | as estimated |  |
+| `kdb_n01` | -0.0141 | 1/h | as estimated |  |
+| `kdb_n02` | -0.0137 | 1/h | as estimated |  |
+| `kdb_n03` | -0.00927 | 1/h | as estimated |  |
+| `kdb_n04` | 0.00204 | 1/h | as estimated |  |
+| `kdb_n05` | 0.0185 | 1/h | as estimated |  |
+| `kdb_n06` | 0.0282 | 1/h | as estimated |  |
+| `kdb_n07` | 0.0322 | 1/h | as estimated |  |
+| `kdb_n08` | 0.0372 | 1/h | as estimated |  |
+| `kdb_n09` | 0.0369 | 1/h | as estimated |  |
+| `kdb_n10` | 0.0399 | 1/h | as estimated |  |
+| `lcellmax` | 3.81e+04 | cells | log (shown back-transformed) |  |
+| `lkgrow` | 0.0269 | 1/h | log (shown back-transformed) |  |
+| `ron_n00` | 0.0144 | 1/h | as estimated |  |
+| `ron_n01` | 0.0166 | 1/h | as estimated |  |
+| `ron_n02` | 0.0155 | 1/h | as estimated |  |
+| `ron_n03` | 0.0163 | 1/h | as estimated |  |
+| `ron_n04` | 0.00991 | 1/h | as estimated |  |
+| `ron_n05` | 0.0116 | 1/h | as estimated |  |
+| `ron_n06` | 0.0107 | 1/h | as estimated |  |
+| `ron_n07` | 0.0071 | 1/h | as estimated |  |
+| `ron_n08` | 0.00486 | 1/h | as estimated |  |
+| `ron_n09` | 0.0029 | 1/h | as estimated |  |
+| `ron_n10` | 0.0043 | 1/h | as estimated |  |
+| `thetaa_n00` | 3.42e+04 | cells | as estimated |  |
+| `thetaa_n01` | 3.38e+04 | cells | as estimated |  |
+| `thetaa_n02` | 3.23e+04 | cells | as estimated |  |
+| `thetaa_n03` | 2.92e+04 | cells | as estimated |  |
+| `thetaa_n04` | 2.69e+04 | cells | as estimated |  |
+| `thetaa_n05` | 2.86e+04 | cells | as estimated |  |
+| `thetaa_n06` | 2.99e+04 | cells | as estimated |  |
+| `thetaa_n07` | 2.9e+04 | cells | as estimated |  |
+| `thetaa_n08` | 2.95e+04 | cells | as estimated |  |
+| `thetaa_n09` | 2.83e+04 | cells | as estimated |  |
+| `thetaa_n10` | 2.75e+04 | cells | as estimated |  |
+| `thetab_n00` | 3.44e+04 | cells | as estimated |  |
+| `thetab_n01` | 3.49e+04 | cells | as estimated |  |
+| `thetab_n02` | 3.24e+04 | cells | as estimated |  |
+| `thetab_n03` | 2.76e+04 | cells | as estimated |  |
+| `thetab_n04` | 2.71e+04 | cells | as estimated |  |
+| `thetab_n05` | 2.72e+04 | cells | as estimated |  |
+| `thetab_n06` | 2.84e+04 | cells | as estimated |  |
+| `thetab_n07` | 2.72e+04 | cells | as estimated |  |
+| `thetab_n08` | 2.66e+04 | cells | as estimated |  |
+| `thetab_n09` | 2.65e+04 | cells | as estimated |  |
+| `thetab_n10` | 2.69e+04 | cells | as estimated |  |
+| `wb_n00` | 1 |  | as estimated |  |
+| `wb_n01` | 1 |  | as estimated |  |
+| `wb_n02` | 1 |  | as estimated |  |
+| `wb_n03` | 1 |  | as estimated |  |
+| `wb_n04` | 1 |  | as estimated |  |
+| `wb_n05` | 0.673 |  | as estimated |  |
+| `wb_n06` | 1 |  | as estimated |  |
+| `wb_n07` | 1 |  | as estimated |  |
+| `wb_n08` | 0.00333 |  | as estimated |  |
+| `wb_n09` | 0.015 |  | as estimated |  |
+| `wb_n10` | 0 |  | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +122,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states cells_a, cells_b (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states cells_a, cells_b), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates CONC_DNA_BOUND_MAX_DOXORUBICIN_NM), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +135,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +175,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdoxorubicin%5D%20Doxorubicin_McKenna2017_nlmixr2lib_sum149pt_pd&amp;body=Drug%3A%20doxorubicin%0ARecord%3A%20Doxorubicin_McKenna2017_nlmixr2lib_sum149pt_pd%0APaper%3A%20McKenna_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_doxorubicin%2FDoxorubicin_McKenna2017_nlmixr2lib_sum149pt_pd%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdoxorubicin%5D%20Doxorubicin_McKenna2017_nlmixr2lib_sum149pt_pd&amp;body=Drug%3A%20doxorubicin%0ARecord%3A%20Doxorubicin_McKenna2017_nlmixr2lib_sum149pt_pd%0APaper%3A%20McKenna_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_doxorubicin%2FDoxorubicin_McKenna2017_nlmixr2lib_sum149pt_pd%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

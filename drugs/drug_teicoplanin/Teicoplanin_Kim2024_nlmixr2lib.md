@@ -5,14 +5,14 @@
 
 # teicoplanin — `Teicoplanin_Kim2024_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="teicoplanin" model-id="Teicoplanin_Kim2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="teicoplanin" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 not matched (stem Kim_2024)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kim_2024_teicoplanin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kim_2024_teicoplanin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 105.27, WT = 67.85, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kim_2024_teicoplanin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kim_2024_teicoplanin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 105.27, WT = 67.85, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Kim_2024)
 
 **Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_teicoplanin/Teicoplanin_Kim2024_nlmixr2lib/Teicoplanin_Kim2024_nlmixr2lib.svg" alt="Teicoplanin_Kim2024_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,6 +42,22 @@ not matched (stem Kim_2024)
 | vp2 | V3 | 69.8 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_teicoplanin/Teicoplanin_Kim2024_nlmixr2lib/Teicoplanin_Kim2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kim_2024_teicoplanin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_crcl_cl` | 0.785 |  | as estimated |
+| `e_wt_vp2` | 1.73 |  | as estimated |
+| `lcl` | 0.693 | L/h | log (shown back-transformed) |
+| `lq` | 4.45 | L/h | log (shown back-transformed) |
+| `lq2` | 1.76 | L/h | log (shown back-transformed) |
+| `lvc` | 3.96 | L | log (shown back-transformed) |
+| `lvp` | 8.24 | L | log (shown back-transformed) |
+| `lvp2` | 69.8 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -88,7 +104,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -200,5 +216,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bteicoplanin%5D%20Teicoplanin_Kim2024_nlmixr2lib&amp;body=Drug%3A%20teicoplanin%0ARecord%3A%20Teicoplanin_Kim2024_nlmixr2lib%0APaper%3A%20Kim_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_teicoplanin%2FTeicoplanin_Kim2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bteicoplanin%5D%20Teicoplanin_Kim2024_nlmixr2lib&amp;body=Drug%3A%20teicoplanin%0ARecord%3A%20Teicoplanin_Kim2024_nlmixr2lib%0APaper%3A%20Kim_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_teicoplanin%2FTeicoplanin_Kim2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

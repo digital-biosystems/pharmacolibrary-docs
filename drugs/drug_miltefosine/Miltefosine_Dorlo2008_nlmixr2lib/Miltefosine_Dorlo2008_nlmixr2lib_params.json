@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 150 mg oral (P01CX04)",
  "model_id": "Miltefosine_Dorlo2008_nlmixr2lib",
  "molar_masses": {
-  "C_central": 0.40757600000000005
+  "C_central": 0.40757600000000005,
+  "C_peripheral1": 0.40757600000000005
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 4.479166666666667e-08,

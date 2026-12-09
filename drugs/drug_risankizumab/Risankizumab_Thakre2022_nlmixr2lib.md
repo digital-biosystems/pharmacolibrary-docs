@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 19.8%, AUC 19.8%).
 
-<div class="pk-model-meta" hidden drug="risankizumab" model-id="Risankizumab_Thakre2022_nlmixr2lib" status="needs_review" stale="false" population="patients with active psoriatic arthritis" measured-compound="risankizumab" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="risankizumab" model-id="Risankizumab_Thakre2022_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="risankizumab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Thakre N, D'Cunha R, Goebel A, Liu W, Pang Y, Suleiman AA. Population Pharmacokinetics and Exposure-Response Analyses for Risankizumab in Patients with Active Psoriatic Arthritis. Rheumatology and therapy 9(6):1587–1603 (2022).
   ·  DOI: [10.1007/s40744-022-00495-0](https://doi.org/10.1007/s40744-022-00495-0)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Thakre_2022_risankizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Thakre_2022_risankizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 40, ALB = 45, CREAT = 70.73, CRP = 5.21, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Thakre_2022_risankizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Thakre_2022_risankizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 40, ALB = 45, CREAT = 70.73, CRP = 5.21, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Thakre N, D'Cunha R, Goebel A, Liu W, Pang Y, Suleiman AA. Population Pharmacoki
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_risankizumab v1_f_risankizumab q_f_risankizumab v2_f_risankizumab kabs_risankizumab"></div>
 
@@ -44,6 +44,26 @@ Thakre N, D'Cunha R, Goebel A, Liu W, Pang Y, Suleiman AA. Population Pharmacoki
 | ka | kabs | 0.00908333 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_risankizumab/Risankizumab_Thakre2022_nlmixr2lib/Risankizumab_Thakre2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Thakre_2022_risankizumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_age_cl` | -0.138 |  | as estimated |
+| `e_alb_cl` | -0.703 |  | as estimated |
+| `e_creat_cl` | -0.201 |  | as estimated |
+| `e_crp_cl` | 0.0471 |  | as estimated |
+| `e_wt_cl` | 0.869 |  | as estimated |
+| `e_wt_vc` | 1.46 |  | as estimated |
+| `lcl` | 0.248 | L/day | log (shown back-transformed) |
+| `lfdepot` | 0.835 |  | log (shown back-transformed) |
+| `lka` | 0.218 | 1/day | log (shown back-transformed) |
+| `lq` | 0.839 | L/day | log (shown back-transformed) |
+| `lvc` | 4.71 | L | log (shown back-transformed) |
+| `lvp` | 4.26 | L | log (shown back-transformed) |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -85,7 +105,7 @@ Extracted — risankizumab: CL/F 0.0107 L/h, V1/F 4.71 L, Q/F 0.035 L/h, V2/F 4.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -135,5 +155,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisankizumab%5D%20Risankizumab_Thakre2022_nlmixr2lib&amp;body=Drug%3A%20risankizumab%0ARecord%3A%20Risankizumab_Thakre2022_nlmixr2lib%0APaper%3A%20Thakre_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_risankizumab%2FRisankizumab_Thakre2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 00:20 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisankizumab%5D%20Risankizumab_Thakre2022_nlmixr2lib&amp;body=Drug%3A%20risankizumab%0ARecord%3A%20Risankizumab_Thakre2022_nlmixr2lib%0APaper%3A%20Thakre_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_risankizumab%2FRisankizumab_Thakre2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

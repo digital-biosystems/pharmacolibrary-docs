@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: Michaelis-Menten elimination.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="tanezumab" model-id="Tanezumab_Jonsson2016_nlmixr2lib" status="needs_review" stale="false" population="adults with osteoarthritis" measured-compound="tanezumab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="tanezumab" model-id="Tanezumab_Jonsson2016_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="tanezumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Jonsson EN, Xie R, Marshall SF, Arends RH. Population pharmacokinetics of tanezumab in phase 3 clinical trials for osteoarthritis pain. British journal of clinical pharmacology 81(4):688–699 (2016).
   ·  DOI: [10.1111/bcp.12850](https://doi.org/10.1111/bcp.12850)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jonsson_2016_tanezumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jonsson_2016_tanezumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, DOSE_HIGH = 0, MIX_LARGE_PROPRUV = 0, SEXF = 0, WT = 84.7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jonsson_2016_tanezumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jonsson_2016_tanezumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, DOSE_HIGH = 0, MIX_LARGE_PROPRUV = 0, SEXF = 0, WT = 84.7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,18 +25,40 @@ Jonsson EN, Xie R, Marshall SF, Arends RH. Population pharmacokinetics of tanezu
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Jonsson_2016_tanezumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_crcl_cl` | 0.108 |  | as estimated |  |
+| `e_dose_high_cl` | 0.0669 |  | as estimated |  |
+| `e_sexf_cl` | 0.143 |  | as estimated |  |
+| `e_sexf_vc` | 0.175 |  | as estimated |  |
+| `e_wt_cl` | 0.77 |  | as estimated |  |
+| `e_wt_vc` | 0.554 |  | as estimated |  |
+| `e_wt_vp` | 0.302 |  | as estimated |  |
+| `expSd_Cc_mix1` | 0.13 |  | as estimated |  |
+| `expSd_Cc_mix2` | 0.54 |  | as estimated |  |
+| `lcl` | 0.135 | L/day | log (shown back-transformed) | 26.45 |
+| `lkm` | 0.0277 | mg/L | log (shown back-transformed) |  |
+| `lq` | 0.371 | L/day | log (shown back-transformed) |  |
+| `lvc` | 2.71 | L | log (shown back-transformed) | 20.2 |
+| `lvmax` | 0.00803 | mg/day | log (shown back-transformed) | 42.78 |
+| `lvp` | 1.98 | L | log (shown back-transformed) | 20.2 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.619). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,74 +68,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: Michaelis-Menten elimination.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of gender_on_cl: this record has 0.143, the second reading none; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Jonsson_2016_tanezumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell bcp12850-tbl-0002:row1:col2 = '0.129, 0.14'
-- unparsed cell bcp12850-tbl-0002:row2:col2 = '2.66, 2.76'
-- unparsed cell bcp12850-tbl-0002:row3:col2 = '0.198, 0.545'
-- unparsed cell bcp12850-tbl-0002:row4:col2 = '1.72, 2.24'
-- unparsed cell bcp12850-tbl-0002:row5:col2 = '0.738, 0.789'
-- unparsed cell bcp12850-tbl-0002:row6:col2 = '7.8, 47.7'
-- unparsed cell bcp12850-tbl-0002:row7:col2 = '5.72, 10.3'
-- unparsed cell bcp12850-tbl-0002:row8:col2 = '0.682, 0.858'
-- unparsed cell bcp12850-tbl-0002:row9:col2 = '0.489, 0.62'
-- unparsed cell bcp12850-tbl-0002:row10:col2 = '0.15, 0.454'
-- unparsed cell bcp12850-tbl-0002:row11:col2 = '0.0738, 0.141'
-- unparsed cell bcp12850-tbl-0002:row12:col2 = '0.0346, 0.0992'
-- unparsed cell bcp12850-tbl-0002:row13:col2 = '0.143, 0.208'
-- unparsed cell bcp12850-tbl-0002:row14:col2 = '0.106, 0.181'
-- unparsed cell bcp12850-tbl-0002:row15:col2 = '25, 27'
-- unparsed cell bcp12850-tbl-0002:row16:col2 = '19, 21'
-- unparsed cell bcp12850-tbl-0002:row17:col2 = '0.03, 0.038'
-- unparsed cell bcp12850-tbl-0002:row18:col2 = '26, 52'
-- unparsed cell bcp12850-tbl-0002:row19:col2 = '15, 24'
-- unparsed cell bcp12850-tbl-0002:row20:col2 = '13, 13'
-- unparsed cell bcp12850-tbl-0002:row21:col2 = '52, 55'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.619 (13/21 fields) | 8 |
-
-<details><summary>8 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[gender_on_cl]` | 0.143 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_gender]` |  | 0.143 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q314_wt]` | 0.302 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q3_wt]` | 0.554 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v1_wt]` |  | 0.554 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v2_wt]` |  | 0.302 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v 1].covariate_forms` | ['linear_fractional'] | ['linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[v 2].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -153,5 +121,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btanezumab%5D%20Tanezumab_Jonsson2016_nlmixr2lib&amp;body=Drug%3A%20tanezumab%0ARecord%3A%20Tanezumab_Jonsson2016_nlmixr2lib%0APaper%3A%20Jonsson_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tanezumab%2FTanezumab_Jonsson2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 06:17 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btanezumab%5D%20Tanezumab_Jonsson2016_nlmixr2lib&amp;body=Drug%3A%20tanezumab%0ARecord%3A%20Tanezumab_Jonsson2016_nlmixr2lib%0APaper%3A%20Jonsson_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tanezumab%2FTanezumab_Jonsson2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

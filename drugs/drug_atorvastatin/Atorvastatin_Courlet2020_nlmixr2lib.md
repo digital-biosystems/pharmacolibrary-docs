@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_oatv.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="atorvastatin" model-id="Atorvastatin_Courlet2020_nlmixr2lib" status="needs_review" stale="false" population="aging people living with HIV" measured-compound="atorvastatin" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="atorvastatin" model-id="Atorvastatin_Courlet2020_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="atorvastatin" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Courlet P, Decosterd LA, Alves Saldanha S, Cavassini M, Stader F, Stoeckle M et al. Influence of Drug-Drug Interactions on the Pharmacokinetics of Atorvastatin and Its Major Active Metabolite ortho-OH-Atorvastatin in Aging People Living with HIV. Clinical pharmacokinetics 59(8):1037–1048 (2020).
   ·  DOI: [10.1007/s40262-020-00876-0](https://doi.org/10.1007/s40262-020-00876-0)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Courlet_2020_atorvastatin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Courlet_2020_atorvastatin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_CYP3A4_IND = 0, CONMED_CYP3A4_INH_STRONG = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Courlet_2020_atorvastatin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Courlet_2020_atorvastatin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_CYP3A4_IND = 0, CONMED_CYP3A4_INH_STRONG = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,36 @@ Courlet P, Decosterd LA, Alves Saldanha S, Cavassini M, Stader F, Stoeckle M et 
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 11 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Courlet_2020_atorvastatin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_conmed_cyp3a4_ind_cl` | 0.78 |  | as estimated |  |  |
+| `e_conmed_cyp3a4_inh_strong_cl` | -0.58 |  | as estimated |  |  |
+| `e_conmed_cyp3a4_inh_strong_logitfm_oatv` | -2.25 |  | as estimated |  |  |
+| `lcl` | 230 | L/h | log (shown back-transformed) |  | 63 |
+| `lcl_oatv` | 116 | L/h | log (shown back-transformed) |  |  |
+| `lk_oatv_form` | 0.0072 | 1/h | log (shown back-transformed) |  |  |
+| `lka` | 2.59 | 1/h | log (shown back-transformed) | yes | 246 |
+| `logitfm_oatv` | -1.56 |  | logit; inverse logit 0.1736 |  | 102.4 |
+| `lq` | 98 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 2910 | L | log (shown back-transformed) |  | 131 |
+| `lvp` | 617 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,78 +65,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_oatv.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_oatv), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[clator].rse_percent`: this record has none, the second reading 12; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Courlet_2020_atorvastatin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row3:col4 = '25 to 2103'
-- unparsed cell Tab2:row4:col1 = '− 1.56'
-- unparsed cell Tab2:row4:col3 = '− 1.52'
-- unparsed cell Tab2:row4:col4 = '− 2.2 to − 1.0'
-- unparsed cell Tab2:row5:col4 = '25 to 92'
-- unparsed cell Tab2:row6:col1 = '− 2.25'
-- unparsed cell Tab2:row6:col3 = '− 2.27'
-- unparsed cell Tab2:row6:col4 = '− 7.9 to − 0.9'
-- unparsed cell Tab2:row7:col4 = '162 to 312'
-- unparsed cell Tab2:row8:col4 = '37 to 84'
-- unparsed cell Tab2:row9:col1 = '− 0.58'
-- unparsed cell Tab2:row9:col3 = '− 0.58'
-- unparsed cell Tab2:row9:col4 = '− 0.7 to − 0.4'
-- unparsed cell Tab2:row10:col4 = '0.05 to 1.30'
-- unparsed cell Tab2:row11:col4 = '1215 to 6023'
-- unparsed cell Tab2:row12:col4 = '87 to 173'
-- unparsed cell Tab2:row13:col4 = '322 to 11,687'
-- unparsed cell Tab2:row14:col4 = '40 to 428'
-- unparsed cell Tab2:row15:col4 = '0.0035 to 0.019'
-- unparsed cell Tab2:row16:col4 = '62 to 196'
-- unparsed cell Tab2:row17:col4 = '30 to 46'
-- unparsed cell Tab2:row18:col4 = '22 to 34'
-- unparsed cell Tab2:row19:col4 = '4 to 60'
-- unparsed cell Tab2:row20:col4 = '47 to 77'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.5 (9/18 fields) | 9 |
-
-<details><summary>9 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[clator].rse_percent` |  | 12 | mismatch |
-| `gpt-oss-120b` | `parameters[clo-oh-ator].rse_percent` |  | 10 | mismatch |
-| `gpt-oss-120b` | `parameters[k23]` | 0.0072 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k23]` |  | 0.0072 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[logit frator-ooh]` | 10 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q].rse_percent` |  | 14 | mismatch |
-| `gpt-oss-120b` | `parameters[vcator=vcmet].parameter_id` | Q61 | Q63 | mismatch |
-| `gpt-oss-120b` | `parameters[vcator=vcmet].rse_percent` |  | 33 | mismatch |
-| `gpt-oss-120b` | `parameters[vpator]` |  | 617 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -159,5 +119,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batorvastatin%5D%20Atorvastatin_Courlet2020_nlmixr2lib&amp;body=Drug%3A%20atorvastatin%0ARecord%3A%20Atorvastatin_Courlet2020_nlmixr2lib%0APaper%3A%20Courlet_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_atorvastatin%2FAtorvastatin_Courlet2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-09-27 12:36 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batorvastatin%5D%20Atorvastatin_Courlet2020_nlmixr2lib&amp;body=Drug%3A%20atorvastatin%0ARecord%3A%20Atorvastatin_Courlet2020_nlmixr2lib%0APaper%3A%20Courlet_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_atorvastatin%2FAtorvastatin_Courlet2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

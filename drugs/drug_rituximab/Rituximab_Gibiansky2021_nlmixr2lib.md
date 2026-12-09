@@ -14,7 +14,7 @@
 ## Citation
 not matched (stem Gibiansky_2021)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gibiansky_2021_rituximab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gibiansky_2021_rituximab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BMI = 27, BSA = 1.9, SEXF = 0, STUDY_REACH = 0, STUDY_SAWYER_PART1 = 0, TUMSZ = 7000, WBC = 7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gibiansky_2021_rituximab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gibiansky_2021_rituximab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BMI = 27, BSA = 1.9, SEXF = 0, STUDY_REACH = 0, STUDY_SAWYER_PART1 = 0, TUMSZ = 7000, WBC = 7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ not matched (stem Gibiansky_2021)
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 20 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_rituximab v1_rituximab q_rituximab v2_rituximab kabs_rituximab fab_rituximab"></div>
 
@@ -44,6 +44,34 @@ not matched (stem Gibiansky_2021)
 | fdepot | Fab | 0.633 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rituximab/Rituximab_Gibiansky2021_nlmixr2lib/Rituximab_Gibiansky2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Gibiansky_2021_rituximab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_bmi_fdepot` | -0.465 |  | as estimated |  |
+| `e_bmi_ka` | -1.01 |  | as estimated |  |
+| `e_bsa_cl_q` | 1.37 |  | as estimated |  |
+| `e_bsa_vc_vp` | 0.8 |  | as estimated |  |
+| `e_sexf_vc` | 0.909 |  | as estimated |  |
+| `e_study_reach_ruv` | 1.42 |  | as estimated |  |
+| `e_study_sawyer1_ruv` | 0.568 |  | as estimated |  |
+| `e_tumsz_cl_exp_component` | 0.261 |  | as estimated |  |
+| `e_wbc_cl_exp_component` | 0.223 |  | as estimated |  |
+| `lcl_exp_component` | 1.55 | L/day | log (shown back-transformed) | 99.79 |
+| `lcl_exp_inf` | 0.207 | L/day | log (shown back-transformed) | 33.44 |
+| `lcl_exp_kdes` | 0.0399 | 1/day | log (shown back-transformed) | 65.5 |
+| `lfdepot` | 0.633 |  | log (shown back-transformed) |  |
+| `lka` | 0.372 | 1/day | log (shown back-transformed) |  |
+| `lq` | 0.42 | L/day | log (shown back-transformed) |  |
+| `lvc` | 4.99 | L | log (shown back-transformed) |  |
+| `lvp` | 3.7 | L | log (shown back-transformed) |  |
+| `sd50` | 6.35 | ug/mL | as estimated |  |
+| `sdH` | 0.134 |  | as estimated |  |
+| `sdL` | 0.81 |  | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -86,7 +114,7 @@ Extracted — rituximab: CL 0.0443 L/h, V1 4.99 L, Q 0.0175 L/h, V2 3.7 L, kabs 
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -136,5 +164,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brituximab%5D%20Rituximab_Gibiansky2021_nlmixr2lib&amp;body=Drug%3A%20rituximab%0ARecord%3A%20Rituximab_Gibiansky2021_nlmixr2lib%0APaper%3A%20Gibiansky_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rituximab%2FRituximab_Gibiansky2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brituximab%5D%20Rituximab_Gibiansky2021_nlmixr2lib&amp;body=Drug%3A%20rituximab%0ARecord%3A%20Rituximab_Gibiansky2021_nlmixr2lib%0APaper%3A%20Gibiansky_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rituximab%2FRituximab_Gibiansky2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

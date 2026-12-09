@@ -5,15 +5,15 @@
 
 # Vilanterol — `Vilanterol_Mehta2020_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="Vilanterol" model-id="Vilanterol_Mehta2020_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients with COPD" measured-compound="vilanterol" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="Vilanterol" model-id="Vilanterol_Mehta2020_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="vilanterol" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Mehta R, Farrell C, Hayes S, Birk R, Okour M, Lipson DA. Population Pharmacokinetic Analysis of Fluticasone Furoate/Umeclidinium Bromide/Vilanterol in Patients with Chronic Obstructive Pulmonary Disease. Clinical pharmacokinetics 59(1):67–79 (2020).
   ·  DOI: [10.1007/s40262-019-00794-w](https://doi.org/10.1007/s40262-019-00794-w)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mehta_2020_vilanterol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Mehta_2020_vilanterol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at SMOKE = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mehta_2020_vilanterol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Mehta_2020_vilanterol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at SMOKE = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Mehta R, Farrell C, Hayes S, Birk R, Okour M, Lipson DA. Population Pharmacokine
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_vilanterol/Vilanterol_Mehta2020_nlmixr2lib/Vilanterol_Mehta2020_nlmixr2lib.svg" alt="Vilanterol_Mehta2020_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,13 +43,28 @@ Mehta R, Farrell C, Hayes S, Birk R, Okour M, Lipson DA. Population Pharmacokine
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vilanterol/Vilanterol_Mehta2020_nlmixr2lib/Vilanterol_Mehta2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Mehta_2020_vilanterol` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_smoke_vc` | 0.3784 |  | as estimated |  |
+| `e_wt_cl` | 0.444 |  | as estimated |  |
+| `lcl` | 73.5 | L/h | log (shown back-transformed) |  |
+| `lka` | 19.6 | 1/h | log (shown back-transformed) | yes |
+| `lq` | 242 | L/h | log (shown back-transformed) |  |
+| `lvc` | 352 | L | log (shown back-transformed) |  |
+| `lvp` | 2250 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,8 +77,6 @@ Mehta R, Farrell C, Hayes S, Birk R, Okour M, Lipson DA. Population Pharmacokine
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has vilanterol, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -91,84 +104,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Mehta_2020_vilanterol (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab9:row1:col1 = '73.5 [69.7, 77.3]'
-- unparsed cell Tab9:row2:col1 = '352 [333, 371]'
-- unparsed cell Tab9:row3:col1 = '242 [230, 254]'
-- unparsed cell Tab9:row4:col1 = '2250 [1670, 2830]'
-- unparsed cell Tab9:row6:col1 = '0.444 [0.281, 0.607]'
-- unparsed cell Tab9:row7:col1 = '1.46 [1.34, 1.59]'
-- unparsed cell Mehta_2020_table_3:row0:col1 = '6.24 [6.20, 6.28]'
-- unparsed cell Mehta_2020_table_3:row0:col2 = '513 [493, 534]'
-- unparsed cell Mehta_2020_table_3:row4:col1 = '− 2.50 [− 2.52, − 2.48]'
-- unparsed cell Mehta_2020_table_3:row4:col2 = '0.0821 [0.0805, 0.0837]'
-- unparsed cell Mehta_2020_table_3:row5:col1 = '− 0.436 [− 0.466, − 0.406]'
-- unparsed cell Mehta_2020_table_3:row5:col2 = '0.647 [0.628, 0.666]'
-- unparsed cell Mehta_2020_table_3:row6:col1 = '0.351 [0.321, 0.381]'
-- unparsed cell Mehta_2020_table_3:row6:col2 = '1.42 [1.38, 1.46]'
-- companion parameter table 3 transcribed (15 record(s), model stage 'final')
-- transposed table Mehta_2020_table_4: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- unparsed cell Mehta_2020_table_4:row1:col2 = '19.5 [17.9, 21.1]'
-- unparsed cell Mehta_2020_table_4:row1:col3 = '13.3 [12.6, 14.0]'
-- unparsed cell Mehta_2020_table_4:row1:col5 = '18.9 [17.2, 20.6]'
-- unparsed cell Mehta_2020_table_4:row1:col6 = '13.2 [12.3, 14.2]'
-- unparsed cell Mehta_2020_table_4:row1:col8 = '24.0 [20.5, 28.0]'
-- unparsed cell Mehta_2020_table_4:row1:col9 = '19.6 [16.6, 23.1]'
-- unparsed cell Mehta_2020_table_4:row1:col11 = '24.0 [20.5, 28.0]'
-- unparsed cell Mehta_2020_table_4:row1:col12 = '13.6 [12.5, 14.8]'
-- companion parameter table 4 transcribed (12 record(s))
-- unparsed cell Mehta_2020_table_6:row0:col1 = '149 [138, 160]'
-- unparsed cell Mehta_2020_table_6:row1:col1 = '1100 [1030, 1170]'
-- unparsed cell Mehta_2020_table_6:row4:col1 = '18.6 [16.2, 21.0]'
-- unparsed cell Mehta_2020_table_6:row5:col1 = '0.580 [0.409, 0.751]'
-- unparsed cell Mehta_2020_table_6:row6:col1 = '− 0.648 [− 0.979, − 0.317]'
-- unparsed cell Mehta_2020_table_6:row7:col1 = '1.28 [1.13, 1.45]'
-- unparsed cell Mehta_2020_table_6:row8:col1 = '0.797 [0.614, 0.980]'
-- companion parameter table 6 transcribed (14 record(s), model stage 'final')
-- unparsed cell Mehta_2020_table_7:row0:col3 = '63.2 [59.5, 67.1]'
-- unparsed cell Mehta_2020_table_7:row0:col4 = '457 [432, 483]'
-- unparsed cell Mehta_2020_table_7:row1:col2 = '54.7 [51.0, 58.8]'
-- unparsed cell Mehta_2020_table_7:row1:col3 = '341 [318, 366]'
-- unparsed cell Mehta_2020_table_7:row2:col3 = '51.9 [45.6, 59.0]'
-- unparsed cell Mehta_2020_table_7:row2:col4 = '403 [351, 462]'
-- unparsed cell Mehta_2020_table_7:row3:col2 = '50.9 [44.4, 58.3]'
-- unparsed cell Mehta_2020_table_7:row3:col3 = '313 [272, 360]'
-- unparsed cell Mehta_2020_table_7:row4:col3 = '71.7 [62.7, 82.0]'
-- unparsed cell Mehta_2020_table_7:row4:col4 = '445 [397, 499]'
-- unparsed cell Mehta_2020_table_7:row5:col2 = '60.2 [49.0, 74.1]'
-- unparsed cell Mehta_2020_table_7:row5:col3 = '344 [282, 420]'
-- companion parameter table 7 transcribed (6 record(s))
-- LLM selected parameter table(s) 3, 4, 6, 7
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.25 (2/8 fields) | 6 |
-
-<details><summary>6 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [] | [['none', 'none', 'none']] | mismatch |
-| `gpt-oss-120b` | `parameters[ff cl/f]` |  | 513 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ff cl/f]` | 513 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[n]` | 413 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | vilanterol | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | vilanterol | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -283,5 +221,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvilanterol%5D%20Vilanterol_Mehta2020_nlmixr2lib&amp;body=Drug%3A%20vilanterol%0ARecord%3A%20Vilanterol_Mehta2020_nlmixr2lib%0APaper%3A%20Mehta_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vilanterol%2FVilanterol_Mehta2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 15:32 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvilanterol%5D%20Vilanterol_Mehta2020_nlmixr2lib&amp;body=Drug%3A%20vilanterol%0ARecord%3A%20Vilanterol_Mehta2020_nlmixr2lib%0APaper%3A%20Mehta_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vilanterol%2FVilanterol_Mehta2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

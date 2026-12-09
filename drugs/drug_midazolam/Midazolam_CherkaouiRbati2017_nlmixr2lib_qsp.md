@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_perpetrator, a_gut, a_gut_perpetrator, a_portal, a_portal_perpetrator, enzyme_gut, sinusoid_slab1, sinusoid_perpetrator_slab1 … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="midazolam" model-id="Midazolam_CherkaouiRbati2017_nlmixr2lib_qsp" status="needs_review" stale="false" population="" measured-compound="midazolam" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem CherkaouiRbati_2017)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`CherkaouiRbati_2017_midazolam_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/CherkaouiRbati_2017_midazolam_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`CherkaouiRbati_2017_midazolam_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/CherkaouiRbati_2017_midazolam_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,82 @@ not matched (stem CherkaouiRbati_2017)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 61 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `CherkaouiRbati_2017_midazolam_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `cli3a4Mdz` | 1373 | 1/h | as estimated | yes |
+| `cli3a4Perp` | 0 | 1/h | as estimated | yes |
+| `clintRMdz` | 0.04218 | L/h | as estimated | yes |
+| `clintRPerp` | 0 | L/h | as estimated | yes |
+| `e0Gut` | 0.3043 | umol/L | as estimated | yes |
+| `e0Liv` | 6.63 | umol/L | as estimated | yes |
+| `faMdz` | 1 |  | as estimated | yes |
+| `faPerp` | 1 |  | as estimated | yes |
+| `fimaxMdz` | 1 |  | as estimated | yes |
+| `fimaxPerp` | 1 |  | as estimated | yes |
+| `fubMdz` | 0.04 |  | as estimated | yes |
+| `fubPerp` | 0.0136 |  | as estimated | yes |
+| `fugMdz` | 0.0189 |  | as estimated | yes |
+| `fugPerp` | 0.0048 |  | as estimated | yes |
+| `fuhMdz` | 0.0202 |  | as estimated | yes |
+| `fuhPerp` | 0.0075 |  | as estimated | yes |
+| `kaMdz` | 1.16 | 1/h | as estimated | yes |
+| `kaPerp` | 1 | 1/h | as estimated | yes |
+| `kdegGut` | 0.0288 | 1/h | as estimated | yes |
+| `kdegLiv` | 0.0192 | 1/h | as estimated | yes |
+| `kinactMdz` | 0 | 1/h | as estimated | yes |
+| `kinactPerp` | 0 | 1/h | as estimated | yes |
+| `km2Mdz` | 2.3 | umol/L | as estimated | yes |
+| `km2Perp` | 1.52 | umol/L | as estimated | yes |
+| `kpKidMdz` | 1.41 |  | as estimated | yes |
+| `kpKidPerp` | 1.01 |  | as estimated | yes |
+| `kpLunMdz` | 1.61 |  | as estimated | yes |
+| `kpLunPerp` | 0.39 |  | as estimated | yes |
+| `kpRemMdz` | 0.84 |  | as estimated | yes |
+| `kpRemPerp` | 1.75 |  | as estimated | yes |
+| `permMdz` | 2.423e+04 | um/h | as estimated | yes |
+| `permPerp` | 3.6e+04 | um/h | as estimated | yes |
+| `qHa` | 21 | L/h | as estimated | yes |
+| `qKid` | 74.4 | L/h | as estimated | yes |
+| `qLiv` | 87 | L/h | as estimated | yes |
+| `qPor` | 66 | L/h | as estimated | yes |
+| `qRem` | 165.1 | L/h | as estimated | yes |
+| `qTot` | 326.5 | L/h | as estimated | yes |
+| `qgMdz` | 15.44 | L/h | as estimated | yes |
+| `qgPerp` | 23.34 | L/h | as estimated | yes |
+| `rbpMdz` | 0.66 |  | as estimated | yes |
+| `rbpPerp` | 0.7 |  | as estimated | yes |
+| `rec50Mdz` | 0 | L/umol | as estimated | yes |
+| `rec50Perp` | 0 | L/umol | as estimated | yes |
+| `rkiMdz` | 0 | L/umol | as estimated | yes |
+| `rkiPerp` | 166.7 | L/umol | as estimated | yes |
+| `rkiiMdz` | 0 | L/umol | as estimated | yes |
+| `rkiiPerp` | 0 | L/umol | as estimated | yes |
+| `rkm1Mdz` | 0.4348 | L/umol | as estimated | yes |
+| `rkm1Perp` | 0 | L/umol | as estimated | yes |
+| `vArt` | 1.73 | L | as estimated | yes |
+| `vGut` | 0.23 | L | as estimated | yes |
+| `vKid` | 0.28 | L | as estimated | yes |
+| `vLun` | 1.17 | L | as estimated | yes |
+| `vPor` | 0.34 | L | as estimated | yes |
+| `vRem` | 63.67 | L | as estimated | yes |
+| `vVen` | 3.47 | L | as estimated | yes |
+| `vmax2Mdz` | 131.6 | umol/L/h | as estimated | yes |
+| `vmax2Perp` | 56.19 | umol/L/h | as estimated | yes |
+| `vmax2gMdz` | 0.04811 | umol/L/h | as estimated | yes |
+| `vmax2gPerp` | 0.02054 | umol/L/h | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +114,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_perpetrator, a_gut, a_gut_perpetrator, a_portal, a_portal_perpetrator, enzyme_gut, sinusoid_slab1, sinusoid_perpetrator_slab1 … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot_perpetrator, a_gut, a_gut_perpetrator, a_portal, a_portal_perpetrator, enzyme_gut, sinusoid_slab1, sinusoid_perpetrator_slab1 …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +127,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +168,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmidazolam%5D%20Midazolam_CherkaouiRbati2017_nlmixr2lib_qsp&amp;body=Drug%3A%20midazolam%0ARecord%3A%20Midazolam_CherkaouiRbati2017_nlmixr2lib_qsp%0APaper%3A%20CherkaouiRbati_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_midazolam%2FMidazolam_CherkaouiRbati2017_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmidazolam%5D%20Midazolam_CherkaouiRbati2017_nlmixr2lib_qsp&amp;body=Drug%3A%20midazolam%0ARecord%3A%20Midazolam_CherkaouiRbati2017_nlmixr2lib_qsp%0APaper%3A%20CherkaouiRbati_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_midazolam%2FMidazolam_CherkaouiRbati2017_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

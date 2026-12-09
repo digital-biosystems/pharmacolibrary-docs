@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states total_target, bcell, bcell_periph.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="ofatumumab" model-id="Ofatumumab_Yu2022_nlmixr2lib" status="needs_review" stale="false" population="adults with relapsing multiple sclerosis" measured-compound="ofatumumab" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="ofatumumab" model-id="Ofatumumab_Yu2022_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="ofatumumab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Yu H, Graham G, David OJ, Kahn JM, Savelieva M, Pigeolet E et al. Population Pharmacokinetic-B Cell Modeling for Ofatumumab in Patients with Relapsing Multiple Sclerosis. CNS drugs 36(3):283–300 (2022).
   ·  DOI: [10.1007/s40263-021-00895-w](https://doi.org/10.1007/s40263-021-00895-w)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yu_2022_ofatumumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yu_2022_ofatumumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 38, BLBCELL = 200, DEVICE_AI = 0, ROUTE_IV = 0, STUDY_APLIOS = 0, STUDY_MIRROR = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yu_2022_ofatumumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yu_2022_ofatumumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 38, BLBCELL = 200, DEVICE_AI = 0, ROUTE_IV = 0, STUDY_APLIOS = 0, STUDY_MIRROR = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,61 @@ Yu H, Graham G, David OJ, Kahn JM, Savelieva M, Pigeolet E et al. Population Pha
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 36 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yu_2022_ofatumumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_age_b0` | -0.282 |  | as estimated |  |  |
+| `e_ai_kep` | 0.713 |  | as estimated |  |  |
+| `e_ai_rbase_target` | -0.544 |  | as estimated |  |  |
+| `e_aplios_emax` | 0.503 |  | as estimated |  |  |
+| `e_blbc_emax` | 0.275 |  | as estimated |  |  |
+| `e_iv_cl` | -1.07 |  | as estimated |  |  |
+| `e_iv_ksyninf` | 2.49 |  | as estimated |  |  |
+| `e_iv_q` | -2.31 |  | as estimated |  |  |
+| `e_iv_rbase_target` | 0.987 |  | as estimated |  |  |
+| `e_mirror_kout` | -0.554 |  | as estimated |  |  |
+| `e_wt_b0` | 0.271 |  | as estimated |  |  |
+| `e_wt_cl` | 1.52 |  | as estimated |  |  |
+| `e_wt_ka` | -0.457 |  | as estimated |  |  |
+| `e_wt_kout` | -0.624 |  | as estimated |  |  |
+| `e_wt_ksyn0` | -1.52 |  | as estimated |  |  |
+| `e_wt_vc` | 1.2 |  | as estimated |  |  |
+| `lb0` | 194 | cells/uL | log (shown back-transformed) |  | 40.98 |
+| `lcl` | 0.34 | L/day | log (shown back-transformed) |  | 51.62 |
+| `lec50` | 0.0057 | mg/L | log (shown back-transformed) |  | 116.7 |
+| `lemax` | 159 |  | log (shown back-transformed) |  | 64.14 |
+| `lhill` | 2.81 |  | log (shown back-transformed) |  | 272.5 |
+| `lka` | 0.157 | 1/day | log (shown back-transformed) |  | 72.78 |
+| `lkd` | 0.02488 | mg/L | log (shown back-transformed) | yes |  |
+| `lkdes` | 2.58 | 1/year | log (shown back-transformed) |  | 73.06 |
+| `lkep` | 1.31 | 1/day | log (shown back-transformed) |  | 163.3 |
+| `lkoff` | 5.53 | 1/day | log (shown back-transformed) | yes |  |
+| `lkout` | 0.0124 | 1/day | log (shown back-transformed) |  | 115.8 |
+| `lksyn0` | 0.1468 | mg/L/day | log (shown back-transformed) |  | 5.594 |
+| `lksyninf` | 0.008255 | mg/L/day | log (shown back-transformed) |  | 1026 |
+| `logitfdepot` | 0.7768 |  | logit; inverse logit 0.685 |  | 57.07 |
+| `lq` | 0.358 | L/day | log (shown back-transformed) |  | 80.24 |
+| `lqb` | 0.78 | L/day | log (shown back-transformed) | yes |  |
+| `lrbase_target` | 4.842 | mg/L | log (shown back-transformed) |  | 113.5 |
+| `lvb` | 3.7 | L | log (shown back-transformed) |  | 235.2 |
+| `lvc` | 2.62 | L | log (shown back-transformed) |  | 11.64 |
+| `lvp` | 2.8 | L | log (shown back-transformed) | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.913). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,74 +90,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states total_target, bcell, bcell_periph.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states total_target, bcell, bcell_periph), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of ofatumumab conc. additive: this record has none, the second reading 0.0316; it also differs on 1 more field. That field does not shape the model.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Yu_2022_ofatumumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row2:col4 = '3.95 [52]'
-- unparsed cell Tab3:row3:col1 = '− 0.457'
-- unparsed cell Tab3:row4:col4 = '9.00 [72]'
-- unparsed cell Tab3:row5:col4 = '19.3 [NA]'
-- unparsed cell Tab3:row7:col4 = '5.10 [65]'
-- unparsed cell Tab3:row9:col4 = '64.1 [99]'
-- unparsed cell Tab3:row10:col1 = '− 1.52'
-- unparsed cell Tab3:row11:col4 = '4.66 [61]'
-- unparsed cell Tab3:row12:col1 = '− 0.544'
-- unparsed cell Tab3:row14:col4 = '4.66 [53]'
-- unparsed cell Tab3:row16:col1 = '− 1.07'
-- unparsed cell Tab3:row17:col4 = '27.3 [81]'
-- unparsed cell Tab3:row22:col4 = '7.01 [58]'
-- unparsed cell Tab3:row23:col4 = '10.3 [64]'
-- unparsed cell Tab3:row25:col4 = '2.63 [26]'
-- unparsed cell Tab3:row26:col1 = '− 0.282'
-- unparsed cell Tab3:row28:col4 = '4.17 [57]'
-- unparsed cell Tab3:row31:col4 = '9.68 [81]'
-- unparsed cell Tab3:row32:col4 = '4.79 [80]'
-- unparsed cell Tab3:row33:col4 = '4.64 [64]'
-- unparsed cell Tab3:row34:col1 = '− 0.624'
-- unparsed cell Tab3:row35:col1 = '− 0.554'
-- unparsed cell Tab3:row37:col4 = '5.16 [51]'
-- unparsed cell Tab3:row39:col1 = '− 0.336'
-- unparsed cell Tab3:row41:col1 = '− 0.294'
-- unparsed cell Tab3:row44:col1 = '− 0.551'
-- unparsed cell Tab3:row46:col1 = '− 0.464'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.913 (21/23 fields) | 2 |
-
-<details><summary>2 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[ofatumumab conc. additive]` |  | 0.0316 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vb]` |  | 3.7 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -155,5 +144,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bofatumumab%5D%20Ofatumumab_Yu2022_nlmixr2lib&amp;body=Drug%3A%20ofatumumab%0ARecord%3A%20Ofatumumab_Yu2022_nlmixr2lib%0APaper%3A%20Yu_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ofatumumab%2FOfatumumab_Yu2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 18:37 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bofatumumab%5D%20Ofatumumab_Yu2022_nlmixr2lib&amp;body=Drug%3A%20ofatumumab%0ARecord%3A%20Ofatumumab_Yu2022_nlmixr2lib%0APaper%3A%20Yu_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ofatumumab%2FOfatumumab_Yu2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

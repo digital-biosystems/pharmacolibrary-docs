@@ -5,7 +5,7 @@
 
 # berzosertib — `Berzosertib_Terranova2021_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="berzosertib" model-id="Berzosertib_Terranova2021_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="berzosertib" parameterization="mechanistic" topology="2C"></div>
 
@@ -13,7 +13,7 @@
 Terranova N, Jansen M, Falk M, Hendriks BS. Population pharmacokinetics of ATR inhibitor berzosertib in phase I studies for different cancer types. Cancer chemotherapy and pharmacology (2021).
   ·  DOI: [10.1007/s00280-020-04184-z](https://doi.org/10.1007/s00280-020-04184-z)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Terranova_2021_berzosertib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Terranova_2021_berzosertib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 60, ALB = 38, ECOG_GE1 = 0, HEPIMP = 0, PLT = 274, RENALIMP = 0, SEXF = 0, TUMSZ = 75, TUMTP_CRC = 0, TUMTP_NSCLC = 0, TUMTP_TNBC = 0, WT = 72.8, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Terranova_2021_berzosertib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Terranova_2021_berzosertib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 60, ALB = 38, ECOG_GE1 = 0, HEPIMP = 0, PLT = 274, RENALIMP = 0, SEXF = 0, TUMSZ = 75, TUMTP_CRC = 0, TUMTP_NSCLC = 0, TUMTP_TNBC = 0, WT = 72.8, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Terranova N, Jansen M, Falk M, Hendriks BS. Population pharmacokinetics of ATR i
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 40 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_berzosertib/Berzosertib_Terranova2021_nlmixr2lib/Berzosertib_Terranova2021_nlmixr2lib.svg" alt="Berzosertib_Terranova2021_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -41,6 +41,54 @@ Terranova N, Jansen M, Falk M, Hendriks BS. Population pharmacokinetics of ATR i
 | vp | V2 | 1030 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_berzosertib/Berzosertib_Terranova2021_nlmixr2lib/Berzosertib_Terranova2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Terranova_2021_berzosertib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_age_cl` | -0.0929 |  | as estimated |
+| `e_age_vc` | 0.0402 |  | as estimated |
+| `e_age_vp` | 0.335 |  | as estimated |
+| `e_alb_cl` | 0.213 |  | as estimated |
+| `e_alb_vc` | 0.881 |  | as estimated |
+| `e_alb_vp` | 0.259 |  | as estimated |
+| `e_ecog0_cl` | 0.02 |  | as estimated |
+| `e_ecog0_vc` | -0.044 |  | as estimated |
+| `e_ecog0_vp` | 0 |  | as estimated |
+| `e_hepimp_cl` | -0.034 |  | as estimated |
+| `e_hepimp_vc` | 0.17 |  | as estimated |
+| `e_hepimp_vp` | -0.039 |  | as estimated |
+| `e_plt_cl` | -0.132 |  | as estimated |
+| `e_plt_vc` | -0.149 |  | as estimated |
+| `e_plt_vp` | -0.0477 |  | as estimated |
+| `e_renalimp_cl` | -0.026 |  | as estimated |
+| `e_renalimp_vc` | 0.12 |  | as estimated |
+| `e_renalimp_vp` | -0.042 |  | as estimated |
+| `e_sexf_cl` | -0.121 |  | as estimated |
+| `e_sexf_vc` | -0.158 |  | as estimated |
+| `e_sexf_vp` | -0.139 |  | as estimated |
+| `e_tumsz_cl` | 0.00122 |  | as estimated |
+| `e_tumsz_vc` | 0.216 |  | as estimated |
+| `e_tumsz_vp` | 0.0081 |  | as estimated |
+| `e_tumtp_crc_cl` | -0.057 |  | as estimated |
+| `e_tumtp_crc_vc` | 0.15 |  | as estimated |
+| `e_tumtp_crc_vp` | -0.052 |  | as estimated |
+| `e_tumtp_nsclc_cl` | -0.12 |  | as estimated |
+| `e_tumtp_nsclc_vc` | -0.11 |  | as estimated |
+| `e_tumtp_nsclc_vp` | -0.109 |  | as estimated |
+| `e_tumtp_tnbc_cl` | 0.42 |  | as estimated |
+| `e_tumtp_tnbc_vc` | 0.29 |  | as estimated |
+| `e_tumtp_tnbc_vp` | -0.307 |  | as estimated |
+| `e_wt_cl` | 0.257 |  | as estimated |
+| `e_wt_vc` | -0.128 |  | as estimated |
+| `e_wt_vp` | 0.111 |  | as estimated |
+| `lcl` | 65 | L/h | log (shown back-transformed) |
+| `lq` | 295 | L/h | log (shown back-transformed) |
+| `lvc` | 118 | L | log (shown back-transformed) |
+| `lvp` | 1030 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -85,7 +133,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -195,5 +243,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bberzosertib%5D%20Berzosertib_Terranova2021_nlmixr2lib&amp;body=Drug%3A%20berzosertib%0ARecord%3A%20Berzosertib_Terranova2021_nlmixr2lib%0APaper%3A%20Terranova_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_berzosertib%2FBerzosertib_Terranova2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bberzosertib%5D%20Berzosertib_Terranova2021_nlmixr2lib&amp;body=Drug%3A%20berzosertib%0ARecord%3A%20Berzosertib_Terranova2021_nlmixr2lib%0APaper%3A%20Terranova_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_berzosertib%2FBerzosertib_Terranova2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

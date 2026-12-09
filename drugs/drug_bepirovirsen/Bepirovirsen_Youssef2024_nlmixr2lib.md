@@ -5,7 +5,7 @@
 
 # Bepirovirsen — `Bepirovirsen_Youssef2024_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="Bepirovirsen" model-id="Bepirovirsen_Youssef2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="bepirovirsen" parameterization="apparent" topology="3C"></div>
 
@@ -13,7 +13,7 @@
 Youssef AS, Ismail M, Han K, Magee M, Nader A. Population Pharmacokinetics of Bepirovirsen in Healthy Participants and Participants with Chronic Hepatitis B Virus Infection: Results from Phase 1, 2a, and 2b Studies. Infectious diseases and therapy (2024).
   ·  DOI: [10.1007/s40121-024-00980-9](https://doi.org/10.1007/s40121-024-00980-9)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Youssef_2024_bepirovirsen`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Youssef_2024_bepirovirsen.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_CHB = 0, WT = 73, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Youssef_2024_bepirovirsen`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Youssef_2024_bepirovirsen.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_CHB = 0, WT = 73, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Youssef AS, Ismail M, Han K, Magee M, Nader A. Population Pharmacokinetics of Be
 
 **Structure:** 3-compartment, oral mammillary model — template `PK_3C_enteral`.  
 **Parameterization:** CL/F, Q/F, Q2/F, V1/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 8 extracted.  
+**Parameters:** 8 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_bepirovirsen/Bepirovirsen_Youssef2024_nlmixr2lib/Bepirovirsen_Youssef2024_nlmixr2lib.svg" alt="Bepirovirsen_Youssef2024_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -45,6 +45,26 @@ Youssef AS, Ismail M, Han K, Magee M, Nader A. Population Pharmacokinetics of Be
 | tlag | tlag | 0.232 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_bepirovirsen/Bepirovirsen_Youssef2024_nlmixr2lib/Bepirovirsen_Youssef2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Youssef_2024_bepirovirsen` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_dis_chb_tlag` | -0.466 |  | as estimated |
+| `e_dis_chb_vp` | -0.337 |  | as estimated |
+| `e_wt_cl` | 0.494 |  | as estimated |
+| `e_wt_vc` | 1.01 |  | as estimated |
+| `lcl` | 3.1 | L/h | log (shown back-transformed) |
+| `lka` | 0.237 | 1/h | log (shown back-transformed) |
+| `lq` | 0.107 | L/h | log (shown back-transformed) |
+| `lq2` | 0.0428 | L/h | log (shown back-transformed) |
+| `ltlag` | 0.232 | h | log (shown back-transformed) |
+| `lvc` | 11.7 | L | log (shown back-transformed) |
+| `lvp` | 33.2 | L | log (shown back-transformed) |
+| `lvp2` | 63.7 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -96,7 +116,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -215,5 +235,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbepirovirsen%5D%20Bepirovirsen_Youssef2024_nlmixr2lib&amp;body=Drug%3A%20bepirovirsen%0ARecord%3A%20Bepirovirsen_Youssef2024_nlmixr2lib%0APaper%3A%20Youssef_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bepirovirsen%2FBepirovirsen_Youssef2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbepirovirsen%5D%20Bepirovirsen_Youssef2024_nlmixr2lib&amp;body=Drug%3A%20bepirovirsen%0ARecord%3A%20Bepirovirsen_Youssef2024_nlmixr2lib%0APaper%3A%20Youssef_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bepirovirsen%2FBepirovirsen_Youssef2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

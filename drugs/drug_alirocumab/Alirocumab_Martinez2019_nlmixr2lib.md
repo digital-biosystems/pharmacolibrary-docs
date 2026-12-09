@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: Michaelis-Menten elimination.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="alirocumab" model-id="Alirocumab_Martinez2019_nlmixr2lib" status="needs_review" stale="false" population="healthy volunteers or hypercholesterolemic subjects" measured-compound="alirocumab" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="alirocumab" model-id="Alirocumab_Martinez2019_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="alirocumab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Martinez JM, Brunet A, Hurbin F, DiCioccio AT, Rauch C, Fabre D. Population Pharmacokinetic Analysis of Alirocumab in Healthy Volunteers or Hypercholesterolemic Subjects Using a Michaelis-Menten Approximation of a Target-Mediated Drug Disposition Model-Support for a Biologics License Application Submission: Part I. Clinical pharmacokinetics 58(1):101–113 (2019).
   ·  DOI: [10.1007/s40262-018-0669-y](https://doi.org/10.1007/s40262-018-0669-y)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Martinez_2019_alirocumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Martinez_2019_alirocumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 60, CONMED_STATIN = 0, FPCSK9 = 72.9, WT = 82.9, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Martinez_2019_alirocumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Martinez_2019_alirocumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 60, CONMED_STATIN = 0, FPCSK9 = 72.9, WT = 82.9, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,38 @@ Martinez JM, Brunet A, Hurbin F, DiCioccio AT, Rauch C, Fabre D. Population Phar
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 13 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Martinez_2019_alirocumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_age_vp` | 0.31 |  | as estimated |  |
+| `e_conmed_statin_cl` | 0.1546 | L/day | as estimated |  |
+| `e_fpcsk9_km` | -0.541 | mg/L | as estimated |  |
+| `e_wt_cl` | 0.007008 | L/day/kg | as estimated |  |
+| `lcl` | 0.2976 | L/day | log (shown back-transformed) | 51.1 |
+| `lka` | 0.1843 | 1/day | log (shown back-transformed) |  |
+| `lkm` | 7.73 | mg/L | log (shown back-transformed) | 58.92 |
+| `logitfdepot` | 1.832 |  | logit; inverse logit 0.862 | 137.3 |
+| `lq` | 0.444 | L/day | log (shown back-transformed) |  |
+| `ltlag` | 0.02671 | day | log (shown back-transformed) |  |
+| `lvc` | 3.19 | L | log (shown back-transformed) | 89.56 |
+| `lvmax` | 4.392 | mg/day | log (shown back-transformed) |  |
+| `lvp` | 2.79 | L | log (shown back-transformed) | 27.62 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.071). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,109 +67,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: Michaelis-Menten elimination.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has alirocumab, the second reading unknown; it also differs on 25 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Martinez_2019_alirocumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row2:col5 = '[0.0116; 0.0131]'
-- unparsed cell Tab2:row3:col3 = '2.92·10−4'
-- unparsed cell Tab2:row3:col5 = '[2.73·10−4; 3.11·10−4]'
-- unparsed cell Tab2:row4:col3 = '6.44·10−3'
-- unparsed cell Tab2:row4:col5 = '[5.66·10−3; 7.22·10−3]'
-- unparsed cell Tab2:row5:col5 = '[2.95; 3.42]'
-- unparsed cell Tab2:row6:col3 = '7.68·10−3'
-- unparsed cell Tab2:row6:col5 = '[7.31·10−3; 8.06·10−3]'
-- unparsed cell Tab2:row7:col5 = '[2.62; 2.95]'
-- unparsed cell Tab2:row8:col5 = '[0.233; 0.386]'
-- unparsed cell Tab2:row9:col5 = '[0.0166; 0.0203]'
-- unparsed cell Tab2:row10:col5 = '[0.165; 0.202]'
-- unparsed cell Tab2:row11:col5 = '[6.74; 8.72]'
-- unparsed cell Tab2:row12:col3 = '− 0.541'
-- unparsed cell Tab2:row12:col5 = '[− 0.638; − 0.444]'
-- unparsed cell Tab2:row13:col5 = '[0.860; 0.865]'
-- unparsed cell Tab2:row14:col5 = '[0.608; 0.674]'
-- unparsed cell Tab2:row16:col1 = '0.402 (63.4%)'
-- unparsed cell Tab2:row16:col3 = '0.232 (48.2%)'
-- unparsed cell Tab2:row16:col5 = '[0.212; 0.252] (18.5)'
-- unparsed cell Tab2:row17:col1 = '0.485 (69.7%)'
-- unparsed cell Tab2:row17:col3 = '0.589 (76.7%)'
-- unparsed cell Tab2:row17:col5 = '[0.537; 0.641] (42.5)'
-- unparsed cell Tab2:row18:col1 = '0.151 (38.9%)'
-- unparsed cell Tab2:row18:col3 = '0.0735 (27.1%)'
-- unparsed cell Tab2:row18:col5 = '[0.0483; 0.0986] (60.4)'
-- unparsed cell Tab2:row19:col1 = '0.337 (58.1%)'
-- unparsed cell Tab2:row19:col3 = '0.298 (54.6%)'
-- unparsed cell Tab2:row19:col5 = '[0.245; 0.351] (55.4)'
-- unparsed cell Tab2:row20:col1 = '− 0.994'
-- unparsed cell Tab2:row20:col3 = '− 0.793'
-- unparsed cell Tab2:row21:col1 = '0.206 (45.3%e)'
-- unparsed cell Tab2:row21:col3 = '1.060 (103%e)'
-- unparsed cell Tab2:row21:col5 = '[0.920; 1.20] (49.5)'
-- unparsed cell Tab2:row23:col1 = '0.261 (26.1%)'
-- unparsed cell Tab2:row23:col3 = '0.259 (25.9%)'
-- unparsed cell Tab2:row23:col5 = '[0.257; 0.262]'
-- unparsed cell Tab2:row24:col5 = '[0.0405; 0.0526]'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.071 (2/28 fields) | 26 |
-
-<details><summary>26 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[effect_of_wt_on_cll_12_a]` | 3.24 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[f]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_wt]` |  | 3.24 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v3_age]` | 0.310 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v3_age]` |  | 0.310 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of cll (θ1, l/h)a]` | 0.0114 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of cll (θ1, l/h)a]` |  | 0.0114 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of f]` | 0.590 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of f]` |  | 0.590 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of ka]` | 0.0129 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of ka]` |  | 0.0129 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of km (θ7, mg/l)c]` | 9.49 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of km (θ7, mg/l)c]` |  | 9.49 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of lag]` | 0.643 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of lag]` |  | 0.643 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of q]` | 0.0156 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of q]` |  | 0.0156 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of v2]` | 2.66 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of v2]` |  | 2.66 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of v3 (θ4, l)b]` | 1.81 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of v3 (θ4, l)b]` |  | 1.81 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of vm]` | 0.172 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value of vm]` |  | 0.172 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v]` | 3.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | alirocumab | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | alirocumab | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -190,5 +121,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balirocumab%5D%20Alirocumab_Martinez2019_nlmixr2lib&amp;body=Drug%3A%20alirocumab%0ARecord%3A%20Alirocumab_Martinez2019_nlmixr2lib%0APaper%3A%20Martinez_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_alirocumab%2FAlirocumab_Martinez2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 09:48 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balirocumab%5D%20Alirocumab_Martinez2019_nlmixr2lib&amp;body=Drug%3A%20alirocumab%0ARecord%3A%20Alirocumab_Martinez2019_nlmixr2lib%0APaper%3A%20Martinez_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_alirocumab%2FAlirocumab_Martinez2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

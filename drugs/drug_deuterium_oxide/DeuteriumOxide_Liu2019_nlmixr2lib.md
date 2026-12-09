@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states infant_central.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Deuterium oxide" model-id="DeuteriumOxide_Liu2019_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="deuterium oxide" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -14,7 +14,7 @@
 Liu Z, Diana A, Slater C, Preston T, Gibson RS, Houghton L et al. Development of a nonlinear hierarchical model to describe the disposition of deuterium in mother-infant pairs to assess exclusive breastfeeding practice. Journal of pharmacokinetics and pharmacodynamics (2019).
   ·  DOI: [10.1007/s10928-018-9613-x](https://doi.org/10.1007/s10928-018-9613-x)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Liu_2019_deuterium`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Liu_2019_deuterium.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, WT_INFANT = 5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Liu_2019_deuterium`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Liu_2019_deuterium.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, WT_INFANT = 5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,27 @@ Liu Z, Diana A, Slater C, Preston T, Gibson RS, Houghton L et al. Development of
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 6 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Liu_2019_deuterium` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_wt_infant_cl_infant` | 0.17 |  | as estimated |  |
+| `e_wt_vc` | 0.62 |  | as estimated |  |
+| `lcl_infant` | 0.8521 | L/day | log (shown back-transformed) | 17.23 |
+| `lcl_milk` | 0.7189 | L/day | log (shown back-transformed) | 20.3 |
+| `lkel` | 0.1078 | 1/day | log (shown back-transformed) | 15.08 |
+| `lvc` | 32.79 | L | log (shown back-transformed) | 7.009 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +59,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states infant_central.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states infant_central), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +72,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +112,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdeuterium_oxide%5D%20DeuteriumOxide_Liu2019_nlmixr2lib&amp;body=Drug%3A%20deuterium_oxide%0ARecord%3A%20DeuteriumOxide_Liu2019_nlmixr2lib%0APaper%3A%20Liu_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_deuterium_oxide%2FDeuteriumOxide_Liu2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdeuterium_oxide%5D%20DeuteriumOxide_Liu2019_nlmixr2lib&amp;body=Drug%3A%20deuterium_oxide%0ARecord%3A%20DeuteriumOxide_Liu2019_nlmixr2lib%0APaper%3A%20Liu_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_deuterium_oxide%2FDeuteriumOxide_Liu2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states precursor1, precursor2, precursor3, precursor4, circ, depot_kpd_corticosteroid, depot_kpd_chemotherapy.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="filgrastim" model-id="Filgrastim_Melhem2018_nlmixr2lib_g" status="needs_review" stale="false" population="healthy adults and chemotherapy patients" measured-compound="filgrastim" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="filgrastim" model-id="Filgrastim_Melhem2018_nlmixr2lib_g" status="needs_review" stale="false" population="" measured-compound="filgrastim" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Melhem M, Delor I, Pérez-Ruixo JJ, Harrold J, Chow A, Wu L et al. Pharmacokinetic-pharmacodynamic modelling of neutrophil response to G-CSF in healthy subjects and patients with chemotherapy-induced neutropenia. British journal of clinical pharmacology 84(5):911–925 (2018).
   ·  DOI: [10.1111/bcp.13504](https://doi.org/10.1111/bcp.13504)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Melhem_2018_g_csf`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Melhem_2018_g_csf.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_HEALTHY = 0, DOSE_PEG_300UGKG = 0, FORM_GCSF_PEG = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Melhem_2018_g_csf`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Melhem_2018_g_csf.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_HEALTHY = 0, DOSE_PEG_300UGKG = 0, FORM_GCSF_PEG = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,50 @@ Melhem M, Delor I, Pérez-Ruixo JJ, Harrold J, Chow A, Wu L et al. Pharmacokinet
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 29 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Melhem_2018_g_csf` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_hv_kint` | 0.5558 |  | as estimated |  |  |
+| `e_hv_stm2` | 0.2922 |  | as estimated |  |  |
+| `e_peg300_cld` | -1.219 |  | as estimated |  |  |
+| `e_peg_cld` | -0.8334 |  | as estimated |  |  |
+| `e_peg_fsc` | -0.437 |  | as estimated |  |  |
+| `e_peg_kd` | 1.398 |  | as estimated |  |  |
+| `e_peg_ksc` | -1.878 |  | as estimated |  |  |
+| `e_peg_vd` | 0.6131 |  | as estimated |  |  |
+| `e_wt_cld` | 0.641 |  | as estimated |  |  |
+| `e_wt_vd` | 0.943 |  | as estimated |  |  |
+| `lbsld` | 0.003 | nM | log (shown back-transformed) |  | 26.45 |
+| `lchmsl` | 668 | 1/mg | log (shown back-transformed) |  | 1342 |
+| `lcld` | 0.833 | L/h | log (shown back-transformed) |  | 38.3 |
+| `lcrt50` | 0.0015 | mg/h | log (shown back-transformed) |  | 173.9 |
+| `lfsc` | 1 |  | log (shown back-transformed) | yes | 46.22 |
+| `lkc` | 0.12 | 1/h | log (shown back-transformed) | yes |  |
+| `lkd` | 0.0237 | nM | log (shown back-transformed) |  | 83.3 |
+| `lkel_chem` | 0.0724 | 1/h | log (shown back-transformed) |  | 26.34 |
+| `lkel_cort` | 0.2 | 1/h | log (shown back-transformed) | yes |  |
+| `lkint` | 0.113 | 1/h | log (shown back-transformed) |  | 61.96 |
+| `lkp` | 0.0276 | nM/h | log (shown back-transformed) |  | 26.97 |
+| `lksc` | 0.123 | 1/h | log (shown back-transformed) |  | 22.79 |
+| `lktr` | 0.03333 | 1/h | log (shown back-transformed) | yes |  |
+| `lsr` | 0.059 |  | log (shown back-transformed) | yes |  |
+| `lstm1` | 7.53 |  | log (shown back-transformed) |  | 32.3 |
+| `lstm2` | 3.89 |  | log (shown back-transformed) |  | 27.82 |
+| `ltlag_chem` | 66.2 | h | log (shown back-transformed) |  | 11.03 |
+| `ltlag_cort` | 16.3 | h | log (shown back-transformed) |  | 79.23 |
+| `lvd` | 3.12 | L | log (shown back-transformed) |  | 28.77 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,11 +83,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states precursor1, precursor2, precursor3, precursor4, circ, depot_kpd_corticosteroid, depot_kpd_chemotherapy.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states precursor1, precursor2, precursor3, precursor4, circ, depot_kpd_corticosteroid, depot_kpd_chemotherapy), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -60,7 +96,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -101,5 +137,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfilgrastim%5D%20Filgrastim_Melhem2018_nlmixr2lib_g&amp;body=Drug%3A%20filgrastim%0ARecord%3A%20Filgrastim_Melhem2018_nlmixr2lib_g%0APaper%3A%20Melhem_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_filgrastim%2FFilgrastim_Melhem2018_nlmixr2lib_g%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 22:48 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfilgrastim%5D%20Filgrastim_Melhem2018_nlmixr2lib_g&amp;body=Drug%3A%20filgrastim%0ARecord%3A%20Filgrastim_Melhem2018_nlmixr2lib_g%0APaper%3A%20Melhem_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_filgrastim%2FFilgrastim_Melhem2018_nlmixr2lib_g%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

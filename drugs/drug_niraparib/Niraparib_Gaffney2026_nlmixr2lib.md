@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="niraparib" model-id="Niraparib_Gaffney2026_nlmixr2lib" status="needs_review" stale="false" population="patients with advanced solid tumors or ovarian cancer" measured-compound="niraparib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="niraparib" model-id="Niraparib_Gaffney2026_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="niraparib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Gaffney A, Franchetti Y, Desrosiers M, Trame MN, Jewell RC. Population Pharmacokinetic Modeling of Niraparib to Assess Different Absorption Models. Journal of clinical pharmacology 66(5):e70210 (2026).
   ·  DOI: [10.1002/jcph.70210](https://doi.org/10.1002/jcph.70210)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gaffney_2026_niraparib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gaffney_2026_niraparib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 40, ALP = 83, CRCL = 82.37, FED = 0, STUDY_HEPATIC = 0, STUDY_NOVA = 0, STUDY_PRIMA = 0, STUDY_QUADRA = 0, STUDY_TABLET = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gaffney_2026_niraparib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gaffney_2026_niraparib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 40, ALP = 83, CRCL = 82.37, FED = 0, STUDY_HEPATIC = 0, STUDY_NOVA = 0, STUDY_PRIMA = 0, STUDY_QUADRA = 0, STUDY_TABLET = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,47 @@ Gaffney A, Franchetti Y, Desrosiers M, Trame MN, Jewell RC. Population Pharmacok
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 22 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Gaffney_2026_niraparib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_alb_cl` | 0.742 |  | as estimated |  |  |
+| `e_alb_vc` | 0.363 |  | as estimated |  |  |
+| `e_alb_vp` | 1.02 |  | as estimated |  |  |
+| `e_alp_cl` | -0.074 |  | as estimated |  |  |
+| `e_crcl_cl` | 0.287 |  | as estimated |  |  |
+| `e_fed_fdepot` | 0.236 |  | as estimated |  |  |
+| `e_fed_mtt` | 1.15 |  | as estimated |  |  |
+| `e_wt_vc` | 0.577 |  | as estimated |  |  |
+| `expSd` | 0.227 |  | as estimated |  |  |
+| `expSdHepatic` | 0.146 |  | as estimated |  |  |
+| `expSdNova` | 0.35 |  | as estimated |  |  |
+| `expSdPrima` | 0.451 |  | as estimated |  |  |
+| `expSdQuadra` | 0.381 |  | as estimated |  |  |
+| `expSdTablet` | 0.324 |  | as estimated |  |  |
+| `lcl` | 15.9 | L/h | log (shown back-transformed) |  | 24 |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 33.8 |
+| `lmtt` | 1.78 | h | log (shown back-transformed) |  | 56.1 |
+| `lq` | 43.8 | L/h | log (shown back-transformed) |  |  |
+| `lq2` | 2.19 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 450 | L | log (shown back-transformed) |  | 23.9 |
+| `lvp` | 395 | L | log (shown back-transformed) |  |  |
+| `lvp2` | 361 | L | log (shown back-transformed) |  | 53.8 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.552). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,73 +76,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, transit2), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has niraparib, the second reading invalid key; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Gaffney_2026_niraparib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell jcph70210-tbl-0003:row1:col3 = '15.9 (15.5‐16.3)'
-- unparsed cell jcph70210-tbl-0003:row2:col3 = '449 (422‐478)'
-- unparsed cell jcph70210-tbl-0003:row3:col3 = '44 (37.9‐51.5)'
-- unparsed cell jcph70210-tbl-0003:row4:col3 = '394 (362‐429)'
-- unparsed cell jcph70210-tbl-0003:row5:col3 = '1.77 (1.66‐1.88)'
-- unparsed cell jcph70210-tbl-0003:row6:col3 = '2.21 (1.79‐2.78)'
-- unparsed cell jcph70210-tbl-0003:row7:col3 = '363 (327‐402)'
-- unparsed cell jcph70210-tbl-0003:row9:col3 = '0.734 (0.567‐0.923)'
-- unparsed cell jcph70210-tbl-0003:row10:col3 = '−0.0756 (−0.118 to −0.0383)'
-- unparsed cell jcph70210-tbl-0003:row11:col3 = '0.286 (0.241‐0.337)'
-- unparsed cell jcph70210-tbl-0003:row12:col3 = '0.369 (0.11‐0.609)'
-- unparsed cell jcph70210-tbl-0003:row13:col3 = '0.58 (0.455‐0.697)'
-- unparsed cell jcph70210-tbl-0003:row14:col3 = '1.01 (0.643‐1.37)'
-- unparsed cell jcph70210-tbl-0003:row15:col3 = '0.231 (0.156‐0.333)'
-- unparsed cell jcph70210-tbl-0003:row16:col3 = '1.2 (0.641‐1.82)'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.552 (16/29 fields) | 13 |
-
-<details><summary>13 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[absorption rate constant]` | 0.85 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f].covariate_forms` | ['power', 'power', 'power', 'power'] | ['power', 'power', 'power'] | mismatch |
-| `gpt-oss-120b` | `parameters[cl_f_crclbl_exponent]` | 0.287 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[f1 ∼ fed fractional change]` |  | 0.236 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q319_weight_power].rse_percent` | 18.4 | 11.7 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q319_weight_power].value` | -0.074 | 0.577 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q82_weight_power]` |  | 1.02 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v1_f_weight_power].rse_percent` | 11.7 | 28.6 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_v1_f_weight_power].value` | 0.577 | 0.363 | mismatch |
-| `gpt-oss-120b` | `parameters[vc_f_albbl_exponent]` | 0.363 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp1_f_albbl_exponent]` | 1.02 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | niraparib | invalid key | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | niraparib | invalid key | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -154,5 +130,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bniraparib%5D%20Niraparib_Gaffney2026_nlmixr2lib&amp;body=Drug%3A%20niraparib%0ARecord%3A%20Niraparib_Gaffney2026_nlmixr2lib%0APaper%3A%20Gaffney_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_niraparib%2FNiraparib_Gaffney2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 21:09 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bniraparib%5D%20Niraparib_Gaffney2026_nlmixr2lib&amp;body=Drug%3A%20niraparib%0ARecord%3A%20Niraparib_Gaffney2026_nlmixr2lib%0APaper%3A%20Gaffney_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_niraparib%2FNiraparib_Gaffney2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

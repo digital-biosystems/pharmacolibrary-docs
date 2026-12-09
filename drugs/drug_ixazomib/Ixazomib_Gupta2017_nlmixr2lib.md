@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's terminal half-life (paper 228, model 50.1); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="ixazomib" model-id="Ixazomib_Gupta2017_nlmixr2lib" status="needs_review" stale="false" population="adults with multiple myeloma" measured-compound="ixazomib" parameterization="mechanistic" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="ixazomib" model-id="Ixazomib_Gupta2017_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="ixazomib" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Gupta N, Diderichsen PM, Hanley MJ, Berg D, van de Velde H, Harvey RD et al. Population Pharmacokinetic Analysis of Ixazomib, an Oral Proteasome Inhibitor, Including Data from the Phase III TOURMALINE-MM1 Study to Inform Labelling. Clinical pharmacokinetics 56(11):1355–1368 (2017).
   ·  DOI: [10.1007/s40262-017-0526-4](https://doi.org/10.1007/s40262-017-0526-4)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gupta_2017_ixazomib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gupta_2017_ixazomib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.87, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gupta_2017_ixazomib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gupta_2017_ixazomib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.87, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Gupta N, Diderichsen PM, Hanley MJ, Berg D, van de Velde H, Harvey RD et al. Pop
 
 **Structure:** 3-compartment, oral mammillary model — template `PK_3C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 9 extracted.  
+**Parameters:** 9 mapped to a Modelica template; the nlmixr2lib model has 13 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_ixazomib/Ixazomib_Gupta2017_nlmixr2lib/Ixazomib_Gupta2017_nlmixr2lib.svg" alt="Ixazomib_Gupta2017_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_ixazomib v1_ixazomib q_ixazomib v2_ixazomib q2_ixazomib v3_ixazomib kabs_ixazomib tlag_ixazomib fab_ixazomib"></div>
 
@@ -51,13 +51,34 @@ Gupta N, Diderichsen PM, Hanley MJ, Berg D, van de Velde H, Harvey RD et al. Pop
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ixazomib/Ixazomib_Gupta2017_nlmixr2lib/Ixazomib_Gupta2017_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Gupta_2017_ixazomib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_bsa_vp2` | 2.06 |  | as estimated |
+| `ksd` | 0.84 | 1/h | as estimated |
+| `lcl` | 1.86 | L/h | log (shown back-transformed) |
+| `lfdepot` | 0.58 |  | log (shown back-transformed) |
+| `lka` | 0.34 | 1/h | log (shown back-transformed) |
+| `lq` | 5.18 | L/h | log (shown back-transformed) |
+| `lq2` | 26.1 | L/h | log (shown back-transformed) |
+| `ltlag` | 0.2167 | h | log (shown back-transformed) |
+| `lvc` | 13.7 | L | log (shown back-transformed) |
+| `lvp` | 309 | L | log (shown back-transformed) |
+| `lvp2` | 205 | L | log (shown back-transformed) |
+| `sd0` | 0.46 |  | as estimated |
+| `sd1` | 1.9 |  | as estimated |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.125). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -70,8 +91,6 @@ Gupta N, Diderichsen PM, Hanley MJ, Berg D, van de Velde H, Harvey RD et al. Pop
 **The model does not reproduce the paper's terminal half-life (paper 228, model 50.1); the covariate scenarios were not simulated.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — ixazomib: CL 1.86 L/h, V1 13.7 L, Q 5.18 L/h, V2 309 L, Q2 26.1 L/h, V3 205 L, kabs 0.34 1/h, tlag 0.217 h, … (+1).
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ixazomib, the second reading unknown; it also differs on 20 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -99,59 +118,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Gupta_2017_ixazomib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row3:col4 = '13.7 L'
-- unparsed cell Tab3:row4:col4 = '58%'
-- unparsed cell Tab3:row6:col4 = '309 L'
-- unparsed cell Tab3:row8:col4 = '205 L'
-- unparsed cell Tab3:row9:col4 = '13 min'
-- unparsed cell Tab3:row10:col4 = '−37 and +46% at the 5th and 95th percentile (1.5 and 2.25 m2) on V 4 relative to median BSA (1.87 m2)'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.125 (3/24 fields) | 21 |
-
-<details><summary>21 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[absolute bioavailability]` | -0.55 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[absolute bioavailability]` |  | -0.55 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[absorption lag time]` | -1.52 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[absorption lag time]` |  | -1.52 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[absorption rate constant]` | -1.09 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[absorption rate constant]` |  | -1.09 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[central volume of distribution]` | 2.62 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[central volume of distribution]` |  | 2.62 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[first inter-compartmental clearance]` | 1.65 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[first inter-compartmental clearance]` |  | 1.65 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[impact of bsa on v 4]` |  | 2.06 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[second inter-compartmental clearance]` | 3.26 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[second inter-compartmental clearance]` |  | 3.26 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[systemic clearance]` | 0.62 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[systemic clearance]` |  | 0.62 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[volume of the first peripheral compartment]` | 5.73 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[volume of the first peripheral compartment]` |  | 5.73 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[volume of the second peripheral compartment]` | 5.32 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[volume of the second peripheral compartment]` |  | 5.32 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | ixazomib | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | ixazomib | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -273,5 +242,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bixazomib%5D%20Ixazomib_Gupta2017_nlmixr2lib&amp;body=Drug%3A%20ixazomib%0ARecord%3A%20Ixazomib_Gupta2017_nlmixr2lib%0APaper%3A%20Gupta_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ixazomib%2FIxazomib_Gupta2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 20:49 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bixazomib%5D%20Ixazomib_Gupta2017_nlmixr2lib&amp;body=Drug%3A%20ixazomib%0ARecord%3A%20Ixazomib_Gupta2017_nlmixr2lib%0APaper%3A%20Gupta_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ixazomib%2FIxazomib_Gupta2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

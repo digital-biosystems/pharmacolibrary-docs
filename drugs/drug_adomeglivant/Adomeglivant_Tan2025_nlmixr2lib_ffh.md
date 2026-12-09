@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states Hba1c (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Adomeglivant" model-id="Adomeglivant_Tan2025_nlmixr2lib_ffh" status="needs_review" stale="false" population="" measured-compound="adomeglivant" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Tan_2025)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tan_2025_adomeglivant_ffh`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tan_2025_adomeglivant_ffh.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FPG = 3.5, INS_BL = None, PLACEBO = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tan_2025_adomeglivant_ffh`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tan_2025_adomeglivant_ffh.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FPG = 3.5, INS_BL = None, PLACEBO = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,35 @@ not matched (stem Tan_2025)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Tan_2025_adomeglivant_ffh` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `dp_bcf` | -0.2 | 1/year | as estimated | yes |  |
+| `dp_bcf_drug` | -0.2 | 1/year | as estimated | yes |  |
+| `dp_is` | 0.1 | 1/year | as estimated | yes |  |
+| `e_fpg_kout_hba1c` | 0.0563 | L/mmol | as estimated |  |  |
+| `e_wt_cl` | 0.0116 | 1/kg | as estimated |  |  |
+| `e_wt_vc` | 0.956 |  | as estimated |  |  |
+| `lcl` | 0.283 | L/h | log (shown back-transformed) |  | 18 |
+| `lic50` | 2210 | ug/L | log (shown back-transformed) |  |  |
+| `limax` | 0.698 |  | log (shown back-transformed) |  |  |
+| `lka` | 0.385 | 1/h | log (shown back-transformed) |  | 26.2 |
+| `lkin_hba1c` | 0.000906 |  | log (shown back-transformed) |  |  |
+| `lkout_hba1c` | 0.000955 | 1/h | log (shown back-transformed) |  | 5.07 |
+| `lvc` | 24.3 | L | log (shown back-transformed) |  | 12.4 |
+| `plac` | 0.0556 |  | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +66,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states Hba1c (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states Hba1c), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates INS_BL), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +79,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +120,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Badomeglivant%5D%20Adomeglivant_Tan2025_nlmixr2lib_ffh&amp;body=Drug%3A%20adomeglivant%0ARecord%3A%20Adomeglivant_Tan2025_nlmixr2lib_ffh%0APaper%3A%20Tan_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_adomeglivant%2FAdomeglivant_Tan2025_nlmixr2lib_ffh%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Badomeglivant%5D%20Adomeglivant_Tan2025_nlmixr2lib_ffh&amp;body=Drug%3A%20adomeglivant%0ARecord%3A%20Adomeglivant_Tan2025_nlmixr2lib_ffh%0APaper%3A%20Tan_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_adomeglivant%2FAdomeglivant_Tan2025_nlmixr2lib_ffh%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

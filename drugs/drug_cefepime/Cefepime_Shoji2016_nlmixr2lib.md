@@ -14,7 +14,7 @@
 ## Citation
 not matched (stem Shoji_2016)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Shoji_2016_cefepime`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Shoji_2016_cefepime.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CREAT = 0.9, GA = 42.29, PAGE = 0.99, WT = 3.1, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Shoji_2016_cefepime`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Shoji_2016_cefepime.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CREAT = 0.9, GA = 42.29, PAGE = 0.99, WT = 3.1, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ not matched (stem Shoji_2016)
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 13 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_cefepime v1_cefepime q_cefepime v2_cefepime"></div>
 
@@ -42,6 +42,27 @@ not matched (stem Shoji_2016)
 | vp | V2 | 0.563074 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefepime/Cefepime_Shoji2016_nlmixr2lib/Cefepime_Shoji2016_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Shoji_2016_cefepime` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `creat_ref` | 0.6 | mg/dL | as estimated |  |  |
+| `e_creat_cl` | -0.392 |  | as estimated |  |  |
+| `e_ga_vc_vp` | -0.548 |  | as estimated |  |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |  |
+| `ga_ref` | 30 | week | as estimated |  |  |
+| `lcl` | 0.395 | L/h/kg^0.75 | log (shown back-transformed) |  |  |
+| `lq` | 0.575 | L/h/kg^0.75 | log (shown back-transformed) |  |  |
+| `lvss` | 0.406 | L/kg | log (shown back-transformed) |  | 22.2 |
+| `mat_amplitude` | 1.09 |  | as estimated |  |  |
+| `mat_intercept` | -0.09 |  | as estimated | yes |  |
+| `mat_rate` | 0.00958 | 1/week | as estimated |  |  |
+| `vc_vss_ratio` | 0.46 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -82,7 +103,7 @@ Extracted — cefepime: CL -0.0362 L/h, V1 0.48 L, Q 1.34 L/h, V2 0.563 L.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -120,5 +141,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcefepime%5D%20Cefepime_Shoji2016_nlmixr2lib&amp;body=Drug%3A%20cefepime%0ARecord%3A%20Cefepime_Shoji2016_nlmixr2lib%0APaper%3A%20Shoji_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cefepime%2FCefepime_Shoji2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcefepime%5D%20Cefepime_Shoji2016_nlmixr2lib&amp;body=Drug%3A%20cefepime%0ARecord%3A%20Cefepime_Shoji2016_nlmixr2lib%0APaper%3A%20Shoji_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cefepime%2FCefepime_Shoji2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

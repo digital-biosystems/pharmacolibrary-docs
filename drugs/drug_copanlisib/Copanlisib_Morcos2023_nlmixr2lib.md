@@ -5,15 +5,15 @@
 
 # copanlisib — `Copanlisib_Morcos2023_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="copanlisib" model-id="Copanlisib_Morcos2023_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients with relapsed indolent non-Hodgkin lymphoma" measured-compound="copanlisib" parameterization="mechanistic" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="copanlisib" model-id="Copanlisib_Morcos2023_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="copanlisib" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Morcos PN, Moss J, Austin R, Hiemeyer F, Zinzani PL, Beckert V et al. Copanlisib population pharmacokinetics from phase I-III studies and exposure-response relationships in combination with rituximab. CPT: pharmacometrics & systems pharmacology 12(11):1666–1686 (2023).
   ·  DOI: [10.1002/psp4.13000](https://doi.org/10.1002/psp4.13000)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Morcos_2023_copanlisib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Morcos_2023_copanlisib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_ITRACONAZOLE = 0, CONMED_RIFAMPICIN = 0, HEPIMP = 0, REGION_JAPAN = 0, SEXF = 0, STUDY_CHRONOS3 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Morcos_2023_copanlisib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Morcos_2023_copanlisib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_ITRACONAZOLE = 0, CONMED_RIFAMPICIN = 0, HEPIMP = 0, REGION_JAPAN = 0, SEXF = 0, STUDY_CHRONOS3 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Morcos PN, Moss J, Austin R, Hiemeyer F, Zinzani PL, Beckert V et al. Copanlisib
 
 **Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 17 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_copanlisib/Copanlisib_Morcos2023_nlmixr2lib/Copanlisib_Morcos2023_nlmixr2lib.svg" alt="Copanlisib_Morcos2023_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +44,38 @@ Morcos PN, Moss J, Austin R, Hiemeyer F, Zinzani PL, Beckert V et al. Copanlisib
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_copanlisib/Copanlisib_Morcos2023_nlmixr2lib/Copanlisib_Morcos2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Morcos_2023_copanlisib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_conmed_itraconazole_cl` | -0.361 |  | as estimated |
+| `e_conmed_rifampicin_cl` | 1.91 |  | as estimated |
+| `e_conmed_rifampicin_vc` | 1.08 |  | as estimated |
+| `e_hepimp_cl` | -0.192 |  | as estimated |
+| `e_region_japan_cl` | -0.204 |  | as estimated |
+| `e_sexf_cl` | -0.167 |  | as estimated |
+| `e_sexf_vc` | -0.429 |  | as estimated |
+| `e_study_chronos3_cl` | -0.184 |  | as estimated |
+| `expSd_Cc_early` | 2.258 |  | as estimated |
+| `expSd_Cc_phase12` | 0.4195 |  | as estimated |
+| `expSd_Cc_phase3` | 0.795 |  | as estimated |
+| `lcl` | 22.2 | L/h | log (shown back-transformed) |
+| `lq` | 79.3 | L/h | log (shown back-transformed) |
+| `lq2` | 7.34 | L/h | log (shown back-transformed) |
+| `lvc` | 92.1 | L | log (shown back-transformed) |
+| `lvp` | 508 | L | log (shown back-transformed) |
+| `lvp2` | 522 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.6). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +88,6 @@ Morcos PN, Moss J, Austin R, Hiemeyer F, Zinzani PL, Beckert V et al. Copanlisib
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on how the model is parameterised: this record has apparent, the second reading mechanistic; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -89,54 +112,9 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on how the 
 **Interpretation flags:**
 - imported from nlmixr2lib model Morcos_2023_copanlisib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp413000-tbl-0002:row3:col6 = 'Volume of distribution for compartment 1 for a patient with reference values of covariates e'
-- unparsed cell psp413000-tbl-0002:row4:col6 = 'Inter‐compartment clearance for compartments 1 and 2'
-- unparsed cell psp413000-tbl-0002:row5:col6 = 'Volume of distribution for compartment 2'
-- unparsed cell psp413000-tbl-0002:row6:col6 = 'Inter‐compartment clearance for compartments 1 and 3'
-- unparsed cell psp413000-tbl-0002:row7:col6 = 'Volume of distribution for compartment 3'
-- unparsed cell psp413000-tbl-0002:row10:col6 = 'Parameter describing influence of study 17067 (CHRONOS‐3) on clearance'
-- unparsed cell psp413000-tbl-0002:row11:col6 = 'Parameter describing influence of sex on V1'
-- unparsed cell psp413000-tbl-0002:row14:col6 = 'Parameter describing influence of rifampin on V1'
-- unparsed cell psp413000-tbl-0002:row20:col6 = 'Variance of exponential inter‐individual variability on V1pop'
-- unparsed cell psp413000-tbl-0002:row24:col6 = 'Variance of additive residual error for log‐transformed observations during first 20 min of an infusion'
-- unparsed cell psp413000-tbl-0002:row26:col6 = 'Variance of additive residual error for log‐transformed observations in phase I and phase II studies after first 20 min of an infusion'
-- unparsed cell psp413000-tbl-0002:row28:col6 = 'Variance of additive residual error for log‐transformed observations in phase III for study 17067 (CHRONOS‐3) after first 20 min of an infusion'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | not confirmed | 0.6 (15/25 fields) | 10 |
-
-<details><summary>10 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `model.parameterization` | apparent | mechanistic | mismatch |
-| `qwen3.8-27b` | `parameters[cl]` |  | 36.3 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[clpop]` | 22.2 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θitracl]` |  | -0.361 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θjapcl].parameter_id` | Q27 | Q900 | mismatch |
-| `qwen3.8-27b` | `parameters[θjapcl].rse_percent` | 29.3 |  | mismatch |
-| `qwen3.8-27b` | `parameters[θncicl]` |  | -0.192 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θrifcl].rse_percent` | 3.56 |  | mismatch |
-| `qwen3.8-27b` | `parameters[θrifv1]` |  | 1.08 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θsexcl]` |  | -0.167 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -251,5 +229,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcopanlisib%5D%20Copanlisib_Morcos2023_nlmixr2lib&amp;body=Drug%3A%20copanlisib%0ARecord%3A%20Copanlisib_Morcos2023_nlmixr2lib%0APaper%3A%20Morcos_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_copanlisib%2FCopanlisib_Morcos2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 11:31 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcopanlisib%5D%20Copanlisib_Morcos2023_nlmixr2lib&amp;body=Drug%3A%20copanlisib%0ARecord%3A%20Copanlisib_Morcos2023_nlmixr2lib%0APaper%3A%20Morcos_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_copanlisib%2FCopanlisib_Morcos2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

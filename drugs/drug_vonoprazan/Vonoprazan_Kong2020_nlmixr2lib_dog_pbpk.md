@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.00).">human + animal</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states stomach, duodenum, jejunum, ileum, cecum, colon, gw_duodenum, gw_jejunum … (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="vonoprazan" model-id="Vonoprazan_Kong2020_nlmixr2lib_dog_pbpk" status="needs_review" stale="false" population="healthy adults" measured-compound="vonoprazan" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="vonoprazan" model-id="Vonoprazan_Kong2020_nlmixr2lib_dog_pbpk" status="needs_review" stale="false" population="" measured-compound="vonoprazan" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Kong WM, Sun BB, Wang ZJ, Zheng XK, Zhao KJ, Chen Y et al. Physiologically based pharmacokinetic-pharmacodynamic modeling for prediction of vonoprazan pharmacokinetics and its inhibition on gastric acid secretion following intravenous/oral administration to rats, dogs and humans. Acta pharmacologica Sinica 41(6):852–865 (2020).
   ·  DOI: [10.1038/s41401-019-0353-2](https://doi.org/10.1038/s41401-019-0353-2)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kong_2020_vonoprazan_dog_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kong_2020_vonoprazan_dog_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kong_2020_vonoprazan_dog_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kong_2020_vonoprazan_dog_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -28,14 +28,89 @@ Kong WM, Sun BB, Wang ZJ, Zheng XK, Zhao KJ, Chen Y et al. Physiologically based
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 68 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kong_2020_vonoprazan_dog_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `bp` | 0.91 |  | as estimated | yes |
+| `cl_other` | 150 | mL/min | as estimated | yes |
+| `fu` | 0.17 |  | as estimated | yes |
+| `imax` | 100 | % | as estimated | yes |
+| `kd` | 0.00246 | 1/min | as estimated | yes |
+| `ki` | 0.035 | uM | as estimated | yes |
+| `km` | 90.97 | uM | as estimated | yes |
+| `kp_adipose` | 0.14 |  | as estimated | yes |
+| `kp_brain` | 0.45 |  | as estimated | yes |
+| `kp_gw` | 2.76 |  | as estimated | yes |
+| `kp_heart` | 3.6 |  | as estimated | yes |
+| `kp_kidney` | 13.09 |  | as estimated | yes |
+| `kp_liver` | 2.89 |  | as estimated | yes |
+| `kp_lung` | 55.12 |  | as estimated | yes |
+| `kp_muscle` | 2.97 |  | as estimated | yes |
+| `kp_other` | 0.01 |  | as estimated | yes |
+| `kp_skin` | 1.21 |  | as estimated | yes |
+| `kp_spleen` | 12.18 |  | as estimated | yes |
+| `kp_stomach` | 68.36 |  | as estimated | yes |
+| `ktr_cecum` | 0 | 1/min | as estimated | yes |
+| `ktr_colon` | 0 | 1/min | as estimated | yes |
+| `ktr_duodenum` | 0.0074 | 1/min | as estimated | yes |
+| `ktr_ileum` | 0.0074 | 1/min | as estimated | yes |
+| `ktr_jejunum` | 0.0074 | 1/min | as estimated | yes |
+| `ktr_stomach` | 0.067 | 1/min | as estimated | yes |
+| `mw` | 345.1 | g/mol | as estimated | yes |
+| `pbsf` | 1.659e+04 | mg | as estimated | yes |
+| `peff` | 0.008 | cm/min | as estimated | yes |
+| `ps_stomach` | 6.37 | mL/min | as estimated | yes |
+| `q_adipose` | 50 | mL/min | as estimated | yes |
+| `q_brain` | 145 | mL/min | as estimated | yes |
+| `q_co` | 968.3 | mL/min | as estimated | yes |
+| `q_gw_cecum` | 90.5 | mL/min | as estimated | yes |
+| `q_gw_colon` | 57 | mL/min | as estimated | yes |
+| `q_gw_duodenum` | 13.5 | mL/min | as estimated | yes |
+| `q_gw_ileum` | 4 | mL/min | as estimated | yes |
+| `q_gw_jejunum` | 90 | mL/min | as estimated | yes |
+| `q_heart` | 43.3 | mL/min | as estimated | yes |
+| `q_kidney` | 170 | mL/min | as estimated | yes |
+| `q_liver` | 323.3 | mL/min | as estimated | yes |
+| `q_muscle` | 170 | mL/min | as estimated | yes |
+| `q_other` | 48.33 | mL/min | as estimated | yes |
+| `q_skin` | 18.33 | mL/min | as estimated | yes |
+| `q_spleen` | 13.33 | mL/min | as estimated | yes |
+| `q_stomach` | 10 | mL/min | as estimated | yes |
+| `r_duodenum` | 0.5 | cm | as estimated | yes |
+| `r_ileum` | 0.5 | cm | as estimated | yes |
+| `r_jejunum` | 0.5 | cm | as estimated | yes |
+| `v_adipose` | 1500 | mL | as estimated | yes |
+| `v_arterial` | 141 | mL | as estimated | yes |
+| `v_brain` | 50 | mL | as estimated | yes |
+| `v_ev_stomach` | 19.4 | mL | as estimated | yes |
+| `v_gw_cecum` | 13 | mL | as estimated | yes |
+| `v_gw_colon` | 46 | mL | as estimated | yes |
+| `v_gw_duodenum` | 18 | mL | as estimated | yes |
+| `v_gw_ileum` | 6 | mL | as estimated | yes |
+| `v_gw_jejunum` | 120 | mL | as estimated | yes |
+| `v_heart` | 43 | mL | as estimated | yes |
+| `v_kidney` | 97 | mL | as estimated | yes |
+| `v_liver` | 213 | mL | as estimated | yes |
+| `v_lung` | 85 | mL | as estimated | yes |
+| `v_muscle` | 4250 | mL | as estimated | yes |
+| `v_other` | 1223 | mL | as estimated | yes |
+| `v_skin` | 364 | mL | as estimated | yes |
+| `v_spleen` | 22 | mL | as estimated | yes |
+| `v_venous` | 284 | mL | as estimated | yes |
+| `v_vp_stomach` | 4.6 | mL | as estimated | yes |
+| `vmax` | 0.16 | nmol/min/mg | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -49,11 +124,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states stomach, duodenum, jejunum, ileum, cecum, colon, gw_duodenum, gw_jejunum … (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states stomach, duodenum, jejunum, ileum, cecum, colon, gw_duodenum, gw_jejunum …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -62,7 +137,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -102,5 +177,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvonoprazan%5D%20Vonoprazan_Kong2020_nlmixr2lib_dog_pbpk&amp;body=Drug%3A%20vonoprazan%0ARecord%3A%20Vonoprazan_Kong2020_nlmixr2lib_dog_pbpk%0APaper%3A%20Kong_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vonoprazan%2FVonoprazan_Kong2020_nlmixr2lib_dog_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 19:30 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvonoprazan%5D%20Vonoprazan_Kong2020_nlmixr2lib_dog_pbpk&amp;body=Drug%3A%20vonoprazan%0ARecord%3A%20Vonoprazan_Kong2020_nlmixr2lib_dog_pbpk%0APaper%3A%20Kong_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vonoprazan%2FVonoprazan_Kong2020_nlmixr2lib_dog_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

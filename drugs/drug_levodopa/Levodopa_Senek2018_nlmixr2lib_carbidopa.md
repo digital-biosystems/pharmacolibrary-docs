@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit_fast1, transit_fast2, transit_fast3, transit_fast4, transit_fast5, depot2, transit_slow1, transit_slow2 … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="levodopa" model-id="Levodopa_Senek2018_nlmixr2lib_carbidopa" status="needs_review" stale="false" population="healthy subjects and Parkinson&#39;s disease patients" measured-compound="levodopa" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="levodopa" model-id="Levodopa_Senek2018_nlmixr2lib_carbidopa" status="needs_review" stale="false" population="" measured-compound="levodopa" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Senek M, Nyholm D, Nielsen EI. Population pharmacokinetics of levodopa/carbidopa microtablets in healthy subjects and Parkinson's disease patients. European journal of clinical pharmacology 74(10):1299–1307 (2018).
   ·  DOI: [10.1007/s00228-018-2497-2](https://doi.org/10.1007/s00228-018-2497-2)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Senek_2018_levodopa_carbidopa`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Senek_2018_levodopa_carbidopa.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 48.7, DIS_HEALTHY = 0, DIS_PD_HY = 1.53, DOSE_CARBIDOPA_MG = None, SEXF = 0.389, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Senek_2018_levodopa_carbidopa`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Senek_2018_levodopa_carbidopa.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 48.7, DIS_HEALTHY = 0, DIS_PD_HY = 1.53, DOSE_CARBIDOPA_MG = None, SEXF = 0.389, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -23,23 +23,62 @@ Senek M, Nyholm D, Nielsen EI. Population pharmacokinetics of levodopa/carbidopa
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed levodopa/carbidopa, measured levodopa.
-
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 34 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Senek_2018_levodopa_carbidopa` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `addSd_Cc_hv` | 0.00406 | ug/mL | as estimated |  |  |
+| `addSd_Cc_patient` | 0 | ug/mL | as estimated | yes |  |
+| `addSd_carbidopa_hv` | 0.00415 | ug/mL | as estimated |  |  |
+| `addSd_carbidopa_patient` | 0.00684 | ug/mL | as estimated |  |  |
+| `e_age_cl_carbidopa` | -0.0119 | 1/year | as estimated | yes |  |
+| `e_age_fdepot` | 0.00172 | 1/year | as estimated | yes |  |
+| `e_dis_pd_hy_cl` | -0.0616 |  | as estimated | yes |  |
+| `e_dis_pd_hy_cl_carbidopa` | 0.0141 |  | as estimated | yes |  |
+| `e_sexf_mtt2_carbidopa` | 0.178 |  | as estimated | yes |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |  |
+| `e_wt_cl_carbidopa` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc` | 1 |  | as estimated | yes |  |
+| `e_wt_vc_carbidopa` | 1 |  | as estimated | yes |  |
+| `lc0` | 0.12 | ug/mL | log (shown back-transformed) |  | 495.3 |
+| `lc0_carbidopa` | 0.0256 | ug/mL | log (shown back-transformed) |  | 111 |
+| `lcl` | 1.31 | L/min | log (shown back-transformed) |  | 15.08 |
+| `lcl_carbidopa` | 1.05 | L/min | log (shown back-transformed) |  | 21.13 |
+| `led50` | 86.7 | mg | log (shown back-transformed) |  |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 28.88 |
+| `lfdepot_carbidopa` | 1 |  | log (shown back-transformed) | yes | 51.02 |
+| `lmtt1` | 16.1 | min | log (shown back-transformed) |  | 35.55 |
+| `lmtt1_carbidopa` | 34.6 | min | log (shown back-transformed) |  | 32.73 |
+| `lmtt2` | 86.2 | min | log (shown back-transformed) |  | 15.29 |
+| `lmtt2_carbidopa` | 121 | min | log (shown back-transformed) |  | 27.71 |
+| `logitffo` | 1.093 |  | logit; inverse logit 0.749 |  | 130.3 |
+| `logitffo_carbidopa` | 0.2819 |  | logit; inverse logit 0.57 |  | 96.62 |
+| `lq` | 0.667 | L/min | log (shown back-transformed) |  |  |
+| `lvc` | 45.4 | L | log (shown back-transformed) |  | 41.09 |
+| `lvc_carbidopa` | 168 | L | log (shown back-transformed) |  |  |
+| `lvp` | 44.9 | L | log (shown back-transformed) |  |  |
+| `propSd_Cc_hv` | 0.15 |  | as estimated |  |  |
+| `propSd_Cc_patient` | 0.0702 |  | as estimated |  |  |
+| `propSd_carbidopa_hv` | 0.077 |  | as estimated |  |  |
+| `propSd_carbidopa_patient` | 0.0386 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.273). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,78 +88,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit_fast1, transit_fast2, transit_fast3, transit_fast4, transit_fast5, depot2, transit_slow1, transit_slow2 … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit_fast1, transit_fast2, transit_fast3, transit_fast4, transit_fast5, depot2, transit_slow1, transit_slow2 …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates DOSE_CARBIDOPA_MG), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has levodopa/carbidopa, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Senek_2018_levodopa_carbidopa (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row1:col3 = '1.31† (10.6) [1.08–1.63]'
-- unparsed cell Tab2:row1:col4 = '1.05 (8.57) [0.881–1.23]'
-- unparsed cell Tab2:row2:col3 = '46.0 (9.17) [38.6–55.2]'
-- unparsed cell Tab2:row2:col4 = '167 (8.13) [142–195]'
-- unparsed cell Tab2:row3:col3 = '0.667 (11.2) [0.548–0.837]'
-- unparsed cell Tab2:row4:col3 = '44.8 (6.01) [40.0–50.3]'
-- unparsed cell Tab2:row5:col3 = '16.1 (6.05) [14.3–18.2]'
-- unparsed cell Tab2:row5:col4 = '34.7 (5.73) [30.9–38.7]'
-- unparsed cell Tab2:row6:col3 = '85.9 (4.69) [78.1–94.4]'
-- unparsed cell Tab2:row6:col4 = '121 (5.27) [109–134]'
-- unparsed cell Tab2:row8:col3 = '0.749 (4.67) [0.678–0.816]'
-- unparsed cell Tab2:row8:col4 = '0.570 (6.61) [0.50–0.65]'
-- unparsed cell Tab2:row9:col3 = '0.129 (45.9) [0.0542–0.268]'
-- unparsed cell Tab2:row9:col4 = '0.0256 (32.5) [0.01–0.04]'
-- unparsed cell Tab2:row10:col3 = '94.6 (32.8) [52.0–161.5]'
-- unparsed cell Tab2:row12:col1 = '− 0.0616 FIX'
-- unparsed cell Tab2:row12:col3 = '− 0.0616 FIX'
-- unparsed cell Tab2:row12:col5 = '− 0.0967 (27.0)'
-- unparsed cell Tab2:row23:col3 = '15.0 (6.14) [13.5–17.1]'
-- unparsed cell Tab2:row23:col4 = '7.70 (11.4) [6.08–9.49]'
-- unparsed cell Tab2:row24:col3 = '7.07 (6.51) [6.22–8.04]'
-- unparsed cell Tab2:row24:col4 = '3.86 (20.2) [2.21–5.27]'
-- unparsed cell Tab2:row26:col3 = '0.00406 (9.15) [0.00343–0.00491]'
-- unparsed cell Tab2:row26:col4 = '0.00418 (5.85) [0.00372–0.00468]'
-- unparsed cell Tab2:row27:col4 = '0.00693 (13.5) [0.00526–0.00880]'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.273 (3/11 fields) | 8 |
-
-<details><summary>8 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['levodopa', 'dopamine', 'metabolism']] | [['levodopa', '3-o-methyldopa', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f]` |  | 63 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 1.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ld cl/f]` | 48.5 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc/f]` | 168 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc/f]` |  | 168 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | levodopa/carbidopa | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | levodopa | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -161,5 +142,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevodopa%5D%20Levodopa_Senek2018_nlmixr2lib_carbidopa&amp;body=Drug%3A%20levodopa%0ARecord%3A%20Levodopa_Senek2018_nlmixr2lib_carbidopa%0APaper%3A%20Senek_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levodopa%2FLevodopa_Senek2018_nlmixr2lib_carbidopa%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 13:32 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevodopa%5D%20Levodopa_Senek2018_nlmixr2lib_carbidopa&amp;body=Drug%3A%20levodopa%0ARecord%3A%20Levodopa_Senek2018_nlmixr2lib_carbidopa%0APaper%3A%20Senek_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levodopa%2FLevodopa_Senek2018_nlmixr2lib_carbidopa%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

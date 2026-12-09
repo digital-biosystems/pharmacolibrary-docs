@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states implant, sc, pbmc_isltp, tcell_uninfected, macro_uninfected, tcell_early, macro_early, tcell_infected ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Islatravir" model-id="Islatravir_Kim2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="islatravir" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Kim_2024)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kim_2024_islatravir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kim_2024_islatravir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_ISLATRAVIR_MG = 0.1, ROUTE_ORAL = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kim_2024_islatravir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kim_2024_islatravir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_ISLATRAVIR_MG = 0.1, ROUTE_ORAL = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,80 @@ not matched (stem Kim_2024)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 59 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kim_2024_islatravir` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `beta_m` | 1e-13 |  | as estimated | yes |
+| `beta_t` | 8e-12 |  | as estimated | yes |
+| `cl_virus` | 23 | 1/day | as estimated | yes |
+| `cl_virus_naive` | 2.3 | 1/day | as estimated | yes |
+| `delta_m` | 0.0069 | 1/day | as estimated | yes |
+| `delta_m1` | 0.0069 | 1/day | as estimated | yes |
+| `delta_m2` | 0.09 | 1/day | as estimated | yes |
+| `delta_pic_m` | 0.0035 | 1/day | as estimated | yes |
+| `delta_pic_t` | 0.35 | 1/day | as estimated | yes |
+| `delta_t` | 0.02 | 1/day | as estimated | yes |
+| `delta_t1` | 0.5 | 1/day | as estimated | yes |
+| `delta_t2` | 1.4 | 1/day | as estimated | yes |
+| `k_m` | 0.07 | 1/day | as estimated | yes |
+| `k_t` | 0.35 | 1/day | as estimated | yes |
+| `kce_s6_exp` | -0.371 |  | as estimated |  |
+| `kce_s6_int` | 81.45 | 1/h | log (shown back-transformed) |  |
+| `lambda_m` | 6.9e+07 | cells/day | as estimated | yes |
+| `lambda_t` | 2e+09 | cells/day | as estimated | yes |
+| `lfsc_gt54` | 0.0583 |  | log (shown back-transformed) |  |
+| `lfsc_le54` | 0.0412 |  | log (shown back-transformed) |  |
+| `lic50` | 429.7 | nM | log (shown back-transformed) |  |
+| `lk12` | 1.849 | 1/h | log (shown back-transformed) |  |
+| `lk13` | 5.273 | 1/h | log (shown back-transformed) |  |
+| `lk21` | 0.0023 | 1/h | log (shown back-transformed) |  |
+| `lk31` | 0.0237 | 1/h | log (shown back-transformed) |  |
+| `lka` | 0.4232 | 1/h | log (shown back-transformed) |  |
+| `lkce_implant_48` | 25.3 | 1/h | log (shown back-transformed) |  |
+| `lkce_implant_52` | 32.55 | 1/h | log (shown back-transformed) |  |
+| `lkce_implant_54` | 19.35 | 1/h | log (shown back-transformed) |  |
+| `lkce_implant_56` | 41.98 | 1/h | log (shown back-transformed) |  |
+| `lkce_implant_62` | 36.87 | 1/h | log (shown back-transformed) |  |
+| `lkce_oral_0p1` | 56.64 | 1/h | log (shown back-transformed) |  |
+| `lkce_oral_0p25` | 40.32 | 1/h | log (shown back-transformed) |  |
+| `lkce_oral_0p5` | 37.69 | 1/h | log (shown back-transformed) |  |
+| `lkce_oral_0p75` | 26.82 | 1/h | log (shown back-transformed) |  |
+| `lkce_oral_1` | 28.17 | 1/h | log (shown back-transformed) |  |
+| `lkce_oral_10` | 17.46 | 1/h | log (shown back-transformed) |  |
+| `lkce_oral_100` | 8.83 | 1/h | log (shown back-transformed) |  |
+| `lkce_oral_15` | 13.81 | 1/h | log (shown back-transformed) |  |
+| `lkce_oral_2` | 16.56 | 1/h | log (shown back-transformed) |  |
+| `lkce_oral_200` | 10.57 | 1/h | log (shown back-transformed) |  |
+| `lkce_oral_30` | 16.95 | 1/h | log (shown back-transformed) |  |
+| `lkce_oral_400` | 9.1 | 1/h | log (shown back-transformed) |  |
+| `lkce_oral_5` | 12.59 | 1/h | log (shown back-transformed) |  |
+| `lkel` | 6.9 | 1/h | log (shown back-transformed) |  |
+| `lkel_pbmc` | 0.0088 | 1/h | log (shown back-transformed) |  |
+| `lkimpl_48` | 0.000192 | 1/h | log (shown back-transformed) |  |
+| `lkimpl_52` | 0.000277 | 1/h | log (shown back-transformed) |  |
+| `lkimpl_54` | 0.000307 | 1/h | log (shown back-transformed) |  |
+| `lkimpl_56` | 0.000345 | 1/h | log (shown back-transformed) |  |
+| `lkimpl_62` | 0.00046 | 1/h | log (shown back-transformed) |  |
+| `lkr` | 0.000218 | 1/h | log (shown back-transformed) |  |
+| `lksc_0` | 0.1521 | 1/h | log (shown back-transformed) |  |
+| `lksc_c` | 0.0151 | 1/h | log (shown back-transformed) |  |
+| `lvc` | 3.5 | L | log (shown back-transformed) | yes |
+| `n_m` | 67 |  | as estimated | yes |
+| `n_m_noninf` | 33 |  | as estimated | yes |
+| `n_t` | 670 |  | as estimated | yes |
+| `n_t_noninf` | 330 |  | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +112,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states implant, sc, pbmc_isltp, tcell_uninfected, macro_uninfected, tcell_early, macro_early, tcell_infected ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states implant, sc, pbmc_isltp, tcell_uninfected, macro_uninfected, tcell_early, macro_early, tcell_infected …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +125,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +166,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bislatravir%5D%20Islatravir_Kim2024_nlmixr2lib&amp;body=Drug%3A%20islatravir%0ARecord%3A%20Islatravir_Kim2024_nlmixr2lib%0APaper%3A%20Kim_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_islatravir%2FIslatravir_Kim2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bislatravir%5D%20Islatravir_Kim2024_nlmixr2lib&amp;body=Drug%3A%20islatravir%0ARecord%3A%20Islatravir_Kim2024_nlmixr2lib%0APaper%3A%20Kim_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_islatravir%2FIslatravir_Kim2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

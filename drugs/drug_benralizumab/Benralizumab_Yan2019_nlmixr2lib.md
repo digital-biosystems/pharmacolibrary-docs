@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's terminal half-life (paper 84, model 351); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="benralizumab" model-id="Benralizumab_Yan2019_nlmixr2lib" status="needs_review" stale="false" population="adult and adolescent patients with asthma" measured-compound="benralizumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="benralizumab" model-id="Benralizumab_Yan2019_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="benralizumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Yan L, Wang B, Chia YL, Roskos LK. Population Pharmacokinetic Modeling of Benralizumab in Adult and Adolescent Patients with Asthma. Clinical pharmacokinetics 58(7):943–958 (2019).
   ·  DOI: [10.1007/s40262-019-00738-4](https://doi.org/10.1007/s40262-019-00738-4)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yan_2019_benralizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yan_2019_benralizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, STUDY_MICP220 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yan_2019_benralizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yan_2019_benralizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, STUDY_MICP220 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Yan L, Wang B, Chia YL, Roskos LK. Population Pharmacokinetic Modeling of Benral
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 11 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_benralizumab/Benralizumab_Yan2019_nlmixr2lib/Benralizumab_Yan2019_nlmixr2lib.svg" alt="Benralizumab_Yan2019_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_benralizumab v1_benralizumab q_benralizumab v2_benralizumab kabs_benralizumab fab_benralizumab"></div>
 
@@ -47,6 +47,25 @@ Yan L, Wang B, Chia YL, Roskos LK. Population Pharmacokinetic Modeling of Benral
 | fdepot | Fab | 0.589 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_benralizumab/Benralizumab_Yan2019_nlmixr2lib/Benralizumab_Yan2019_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yan_2019_benralizumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_ada_cl` | 0.8065 |  | as estimated |  |
+| `e_wt_cl` | 0.807 |  | as estimated |  |
+| `e_wt_vc` | 0.803 |  | as estimated |  |
+| `e_wt_vp` | 0.528 |  | as estimated |  |
+| `lcl` | 0.291 | L/day | log (shown back-transformed) |  |
+| `lfdepot` | 0.589 |  | log (shown back-transformed) |  |
+| `lfdepot_micp220` | 0.49 |  | log (shown back-transformed) | 36.1 |
+| `lka` | 0.1958 | 1/day | log (shown back-transformed) |  |
+| `lq` | 0.738 | L/day | log (shown back-transformed) |  |
+| `lvc` | 3.13 | L | log (shown back-transformed) |  |
+| `lvp` | 2.52 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -94,12 +113,9 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 **Interpretation flags:**
 - imported from nlmixr2lib model Yan_2019_benralizumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 5
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -213,5 +229,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbenralizumab%5D%20Benralizumab_Yan2019_nlmixr2lib&amp;body=Drug%3A%20benralizumab%0ARecord%3A%20Benralizumab_Yan2019_nlmixr2lib%0APaper%3A%20Yan_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_benralizumab%2FBenralizumab_Yan2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-08 00:22 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbenralizumab%5D%20Benralizumab_Yan2019_nlmixr2lib&amp;body=Drug%3A%20benralizumab%0ARecord%3A%20Benralizumab_Yan2019_nlmixr2lib%0APaper%3A%20Yan_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_benralizumab%2FBenralizumab_Yan2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

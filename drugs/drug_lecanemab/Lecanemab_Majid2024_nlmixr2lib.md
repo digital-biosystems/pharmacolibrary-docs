@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: units not convertible (time 'h', dosing 'mg (intravenous infusion into central over 60 +/- 10 minutes in every contributing study; weight-based mg/kg regimens, so a 10 mg/kg dose for a 72 kg subject is 720 mg)', concentration 'ug/mL (equivalently mg/L; dose in mg divided by a volume in L)').
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="lecanemab" model-id="Lecanemab_Majid2024_nlmixr2lib" status="needs_review" stale="false" population="subjects with early Alzheimer&#39;s disease (MCI or mild dementia)" measured-compound="lecanemab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="lecanemab" model-id="Lecanemab_Majid2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="lecanemab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Majid O, Cao Y, Willis BA, Hayato S, Takenaka O, Lalovic B et al. Population pharmacokinetics and exposure-response analyses of safety (ARIA-E and isolated ARIA-H) of lecanemab in subjects with early Alzheimer's disease. CPT: pharmacometrics & systems pharmacology 13(12):2111–2123 (2024).
   ·  DOI: [10.1002/psp4.13224](https://doi.org/10.1002/psp4.13224)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Majid_2024_lecanemab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Majid_2024_lecanemab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, ALB = 43, FORM_LEC_PROCESSB = 0, RACE_JAPANESE = 0, SEXF = 0, WT = 72, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Majid_2024_lecanemab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Majid_2024_lecanemab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, ALB = 43, FORM_LEC_PROCESSB = 0, RACE_JAPANESE = 0, SEXF = 0, WT = 72, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,39 @@ Majid O, Cao Y, Willis BA, Hayato S, Takenaka O, Lalovic B et al. Population pha
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Majid_2024_lecanemab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_ada_cl` | 1.13 |  | as estimated |  |  |
+| `e_alb_cl` | -0.374 |  | as estimated |  |  |
+| `e_female_cl` | 0.791 |  | as estimated |  |  |
+| `e_female_vc` | 0.868 |  | as estimated |  |  |
+| `e_japanese_vc` | 0.92 |  | as estimated |  |  |
+| `e_japanese_vp` | 0.671 |  | as estimated |  |  |
+| `e_processb_f` | 0.904 |  | as estimated |  |  |
+| `e_wt_cl` | 0.353 |  | as estimated |  |  |
+| `e_wt_vc` | 0.513 |  | as estimated |  |  |
+| `lcl` | 0.0154 | L/h | log (shown back-transformed) |  |  |
+| `lfcentral` | 1 |  | log (shown back-transformed) | yes | 8.525 |
+| `lq` | 0.00718 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 3.24 | L | log (shown back-transformed) |  |  |
+| `lvp` | 2 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.233), gpt-oss-120b (not confirmed, agreement 0.267). Primary extraction retained.">cross-check: disputed 0/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,93 +68,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: units not convertible (time 'h', dosing 'mg (intravenous infusion into central over 60 +/- 10 minutes in every contributing study; weight-based mg/kg regimens, so a 10 mg/kg dose for a 72 kg subject is 720 mg)', concentration 'ug/mL (equivalently mg/L; dose in mg divided by a volume in L)').**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (units not convertible (time 'h', dosing 'mg (intravenous infusion into central over 60 +/- 10 minutes in every contributing study; weight-based mg/kg regimens, so a 10 mg/kg dose for a 72 kg subject is 720 mg)', concentration 'ug/mL (equivalently mg/L; dose in mg divided by a volume in L)')), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on `parameters[cl].value`: this record has 1.60, the second reading 0.0154; it also differs on 22 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Majid_2024_lecanemab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp413224-tbl-0001:row10:col4 = '−0.482 to −0.261'
-- unparsed cell psp413224-tbl-0001:row25:col4 = '&lt;0–1.62'
-- LLM selected parameter table(s) 1
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `kimi-k3.1-pro` | not confirmed | 0.233 (7/30 fields) | 23 |
-| `gpt-oss-120b` | not confirmed | 0.267 (8/30 fields) | 22 |
-
-<details><summary>45 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl].rse_percent` |  | 1.60 | mismatch |
-| `gpt-oss-120b` | `parameters[cl].value` | 1.60 | 0.0154 | mismatch |
-| `gpt-oss-120b` | `parameters[f (comparability) for process b].rse_percent` |  | 0.750 | mismatch |
-| `gpt-oss-120b` | `parameters[f (comparability) for process b].value` | 0.750 | 0.904 | mismatch |
-| `gpt-oss-120b` | `parameters[females - cl].rse_percent` |  | 2.17 | mismatch |
-| `gpt-oss-120b` | `parameters[females - cl].value` | 2.17 | 0.791 | mismatch |
-| `gpt-oss-120b` | `parameters[q].rse_percent` |  | 4.23 | mismatch |
-| `gpt-oss-120b` | `parameters[q].value` | 4.23 | 0.00718 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_ratio_ada_power].rse_percent` |  | 0.860 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_ratio_ada_power].value` | 0.860 | 1.13 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q319_albumin_power].rse_percent` |  | 9.71 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q319_albumin_power].value` | 9.71 | -0.374 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q319_weight_power].rse_percent` |  | 10.5 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q319_weight_power].value` | 10.5 | 0.353 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_v1_ethnicity_power].rse_percent` |  | 1.58 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_v1_ethnicity_power].value` | 1.58 | 0.920 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_v2_ethnicity_power].rse_percent` |  | 11.8 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_v2_ethnicity_power].value` | 11.8 | 0.671 | mismatch |
-| `gpt-oss-120b` | `parameters[v 1].rse_percent` |  | 0.799 | mismatch |
-| `gpt-oss-120b` | `parameters[v 1].value` | 0.799 | 3.24 | mismatch |
-| `gpt-oss-120b` | `parameters[v 2].rse_percent` |  | 4.09 | mismatch |
-| `gpt-oss-120b` | `parameters[v 2].value` | 4.09 | 2.00 | mismatch |
-| `kimi-k3.1-pro` | `parameters[cl].rse_percent` |  | 1.60 | mismatch |
-| `kimi-k3.1-pro` | `parameters[cl].value` | 1.60 | 0.0154 | mismatch |
-| `kimi-k3.1-pro` | `parameters[f (comparability) for process b].rse_percent` |  | 0.750 | mismatch |
-| `kimi-k3.1-pro` | `parameters[f (comparability) for process b].value` | 0.750 | 0.904 | mismatch |
-| `kimi-k3.1-pro` | `parameters[females - cl].rse_percent` |  | 2.17 | mismatch |
-| `kimi-k3.1-pro` | `parameters[females - cl].value` | 2.17 | 0.791 | mismatch |
-| `kimi-k3.1-pro` | `parameters[q].rse_percent` |  | 4.23 | mismatch |
-| `kimi-k3.1-pro` | `parameters[q].value` | 4.23 | 0.00718 | mismatch |
-| `kimi-k3.1-pro` | `parameters[theta_cl_ratio_ada_power].rse_percent` |  | 0.860 | mismatch |
-| `kimi-k3.1-pro` | `parameters[theta_cl_ratio_ada_power].value` | 0.860 | 1.13 | mismatch |
-| `kimi-k3.1-pro` | `parameters[theta_q314_ethnicity_power]` |  | 0.920 | only_one_extracted |
-| `kimi-k3.1-pro` | `parameters[theta_q319_albumin_power].rse_percent` |  | 9.71 | mismatch |
-| `kimi-k3.1-pro` | `parameters[theta_q319_albumin_power].value` | 9.71 | -0.374 | mismatch |
-| `kimi-k3.1-pro` | `parameters[theta_q319_weight_power].rse_percent` |  | 10.5 | mismatch |
-| `kimi-k3.1-pro` | `parameters[theta_q319_weight_power].value` | 10.5 | 0.353 | mismatch |
-| `kimi-k3.1-pro` | `parameters[theta_v1_ethnicity_power]` | 1.58 |  | only_one_extracted |
-| `kimi-k3.1-pro` | `parameters[theta_v2_ethnicity_power].rse_percent` |  | 11.8 | mismatch |
-| `kimi-k3.1-pro` | `parameters[theta_v2_ethnicity_power].value` | 11.8 | 0.671 | mismatch |
-| `kimi-k3.1-pro` | `parameters[v 1].covariate_forms` | ['power'] | [] | mismatch |
-| `kimi-k3.1-pro` | `parameters[v 1].rse_percent` |  | 0.799 | mismatch |
-| `kimi-k3.1-pro` | `parameters[v 1].value` | 0.799 | 3.24 | mismatch |
-| `kimi-k3.1-pro` | `parameters[v 2].rse_percent` |  | 4.09 | mismatch |
-| `kimi-k3.1-pro` | `parameters[v 2].value` | 4.09 | 2.00 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -173,5 +121,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blecanemab%5D%20Lecanemab_Majid2024_nlmixr2lib&amp;body=Drug%3A%20lecanemab%0ARecord%3A%20Lecanemab_Majid2024_nlmixr2lib%0APaper%3A%20Majid_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lecanemab%2FLecanemab_Majid2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 02:53 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blecanemab%5D%20Lecanemab_Majid2024_nlmixr2lib&amp;body=Drug%3A%20lecanemab%0ARecord%3A%20Lecanemab_Majid2024_nlmixr2lib%0APaper%3A%20Majid_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lecanemab%2FLecanemab_Majid2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

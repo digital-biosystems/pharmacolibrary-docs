@@ -13,7 +13,7 @@
 ## Citation
 not matched (stem Henthorn_2024)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Henthorn_2024_tetrahydrocannabinol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Henthorn_2024_tetrahydrocannabinol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CANNABIS_DAILY = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Henthorn_2024_tetrahydrocannabinol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Henthorn_2024_tetrahydrocannabinol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CANNABIS_DAILY = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,11 +25,11 @@ not matched (stem Henthorn_2024)
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_dronabinol v1_dronabinol q_dronabinol v2_dronabinol q2_dronabinol v3_dronabinol"></div>
 
@@ -43,6 +43,22 @@ not matched (stem Henthorn_2024)
 | vp2 | V3 | 3327 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dronabinol/Dronabinol_Henthorn2024_nlmixr2lib/Dronabinol_Henthorn2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Henthorn_2024_tetrahydrocannabinol` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_cannabis_daily_fdepot` | 1.79 |  | as estimated |  |
+| `lcl` | 0.72 | L/min | log (shown back-transformed) | yes |
+| `lfdepot` | 0.12 |  | log (shown back-transformed) |  |
+| `lq` | 1.65 | L/min | log (shown back-transformed) |  |
+| `lq2` | 1.75 | L/min | log (shown back-transformed) |  |
+| `lvc` | 17.9 | L | log (shown back-transformed) |  |
+| `lvp` | 51.6 | L | log (shown back-transformed) |  |
+| `lvp2` | 3327 | L | log (shown back-transformed) | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -85,7 +101,7 @@ Extracted — dronabinol: CL 43.2 L/h, V1 17.9 L, Q 99 L/h, V2 51.6 L, Q2 105 L/
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -136,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdronabinol%5D%20Dronabinol_Henthorn2024_nlmixr2lib&amp;body=Drug%3A%20dronabinol%0ARecord%3A%20Dronabinol_Henthorn2024_nlmixr2lib%0APaper%3A%20Henthorn_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dronabinol%2FDronabinol_Henthorn2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdronabinol%5D%20Dronabinol_Henthorn2024_nlmixr2lib&amp;body=Drug%3A%20dronabinol%0ARecord%3A%20Dronabinol_Henthorn2024_nlmixr2lib%0APaper%3A%20Henthorn_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dronabinol%2FDronabinol_Henthorn2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

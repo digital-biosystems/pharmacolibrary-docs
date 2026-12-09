@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: Michaelis-Menten elimination.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="sodium oxybate" model-id="SodiumOxybate_Chen2020_nlmixr2lib" status="needs_review" stale="false" population="children and adults with narcolepsy and healthy adults" measured-compound="sodium oxybate" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="sodium oxybate" model-id="SodiumOxybate_Chen2020_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="sodium oxybate" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Chen C, Rosen CL, Ruoff C, Boyce LH, Parvataneni R, Zomorodi K et al. Population and Noncompartmental Pharmacokinetics of Sodium Oxybate Support Weight-Based Dosing in Children and Adolescents With Narcolepsy With Cataplexy. Clinical and translational science 13(5):932–940 (2020).
   ·  DOI: [10.1111/cts.12780](https://doi.org/10.1111/cts.12780)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chen_2020_sodiumOxybate`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chen_2020_sodiumOxybate.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADOLESCENT = 0, CHILD = 0, DOSETIME_EVENING = 0, FED = 0, OCC = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chen_2020_sodiumOxybate`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chen_2020_sodiumOxybate.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADOLESCENT = 0, CHILD = 0, DOSETIME_EVENING = 0, FED = 0, OCC = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,18 +25,38 @@ Chen C, Rosen CL, Ruoff C, Boyce LH, Parvataneni R, Zomorodi K et al. Population
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 13 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chen_2020_sodiumOxybate` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_child_vc` | -0.328 |  | as estimated |  |  |
+| `e_dosetime_evening_vmax` | -0.177 |  | as estimated |  |  |
+| `e_fed_ka` | -0.681 |  | as estimated |  |  |
+| `e_pediatric_vc` | 0.201 |  | as estimated |  |  |
+| `e_wt_vc` | 0.65 |  | as estimated |  |  |
+| `e_wt_vmax` | 0.633 |  | as estimated |  |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |  |
+| `lk12` | 0.0968 | 1/h | log (shown back-transformed) |  |  |
+| `lk21` | 0.536 | 1/h | log (shown back-transformed) |  |  |
+| `lka` | 4.12 | 1/h | log (shown back-transformed) |  | 47.16 |
+| `lkm` | 22 | ug/mL | log (shown back-transformed) |  | 41.38 |
+| `lvc` | 29.5 | L | log (shown back-transformed) |  | 11.8 |
+| `lvmax` | 1508 | mg/h | log (shown back-transformed) |  | 37.78 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.684). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,70 +66,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: Michaelis-Menten elimination.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has sodium oxybate, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Chen_2020_sodiumOxybate (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Chen_2020_table_S4:row1:col2 = '37.7%'
-- unparsed cell Chen_2020_table_S4:row1:col3 = '10.2%'
-- unparsed cell Chen_2020_table_S4:row1:col5 = '(1357, 1699)'
-- unparsed cell Chen_2020_table_S4:row2:col2 = '41.4%'
-- unparsed cell Chen_2020_table_S4:row2:col3 = '24.5%'
-- unparsed cell Chen_2020_table_S4:row2:col5 = '(17.74, 26.78)'
-- unparsed cell Chen_2020_table_S4:row3:col2 = '11.8%'
-- unparsed cell Chen_2020_table_S4:row3:col5 = '(28.35, 30.51)'
-- unparsed cell Chen_2020_table_S4:row5:col2 = '47.2%'
-- unparsed cell Chen_2020_table_S4:row5:col5 = '(3.57, 4.76)'
-- unparsed cell Chen_2020_table_S4:row7:col5 = '(0.0655, 0.1407)'
-- unparsed cell Chen_2020_table_S4:row8:col5 = '(0.449, 0.633)'
-- unparsed cell Chen_2020_table_S4:row9:col5 = '(−0.741, −0.61)'
-- unparsed cell Chen_2020_table_S4:row10:col5 = '(0.506, 0.812)'
-- unparsed cell Chen_2020_table_S4:row11:col5 = '(0.434, 0.801)'
-- unparsed cell Chen_2020_table_S4:row12:col5 = '(−0.2438, −0.1106)'
-- unparsed cell Chen_2020_table_S4:row13:col5 = '(0.0897, 0.3213)'
-- unparsed cell Chen_2020_table_S4:row14:col5 = '(−0.518, −0.124)'
-- companion parameter table S4 transcribed (28 record(s))
-- LLM selected parameter table(s) 2, S4
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.684 (13/19 fields) | 6 |
-
-<details><summary>6 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[central compartment volume of distribution (vc)].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[ka].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[theta_kabs_food]` |  | -0.681 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v1_age]` |  | 0.201 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | sodium oxybate | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | sodium oxybate | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -150,5 +120,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_oxybate%5D%20SodiumOxybate_Chen2020_nlmixr2lib&amp;body=Drug%3A%20sodium_oxybate%0ARecord%3A%20SodiumOxybate_Chen2020_nlmixr2lib%0APaper%3A%20Chen_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sodium_oxybate%2FSodiumOxybate_Chen2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 04:32 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsodium_oxybate%5D%20SodiumOxybate_Chen2020_nlmixr2lib&amp;body=Drug%3A%20sodium_oxybate%0ARecord%3A%20SodiumOxybate_Chen2020_nlmixr2lib%0APaper%3A%20Chen_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sodium_oxybate%2FSodiumOxybate_Chen2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

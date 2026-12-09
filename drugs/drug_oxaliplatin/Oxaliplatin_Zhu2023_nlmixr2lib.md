@@ -7,13 +7,13 @@
 
 > ## <span class="pk-badge pk-badge--blue">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="oxaliplatin" model-id="Oxaliplatin_Zhu2023_nlmixr2lib" status="simulated" stale="false" population="adults with colorectal cancer" measured-compound="oxaliplatin" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="oxaliplatin" model-id="Oxaliplatin_Zhu2023_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="oxaliplatin" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Zhu J, Zhang Y, Zhao Y, Zhang J, Hao K, He H. Translational Pharmacokinetic/Pharmacodynamic Modeling and Simulation of Oxaliplatin and Irinotecan in Colorectal Cancer. Pharmaceutics 15(9) (2023).
   ·  DOI: [10.3390/pharmaceutics15092274](https://doi.org/10.3390/pharmaceutics15092274)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhu_2023_oxaliplatin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhu_2023_oxaliplatin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhu_2023_oxaliplatin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhu_2023_oxaliplatin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Zhu J, Zhang Y, Zhao Y, Zhang J, Hao K, He H. Translational Pharmacokinetic/Phar
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 4 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_oxaliplatin/Oxaliplatin_Zhu2023_nlmixr2lib/Oxaliplatin_Zhu2023_nlmixr2lib.svg" alt="Oxaliplatin_Zhu2023_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,9 +42,21 @@ Zhu J, Zhang Y, Zhao Y, Zhang J, Hao K, He H. Translational Pharmacokinetic/Phar
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_oxaliplatin/Oxaliplatin_Zhu2023_nlmixr2lib/Oxaliplatin_Zhu2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Zhu_2023_oxaliplatin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `lcl` | 5.96 | L/h | log (shown back-transformed) |
+| `lq` | 49.3 | L/h | log (shown back-transformed) |
+| `lvc` | 49.9 | L | log (shown back-transformed) |
+| `lvp` | 538 | L | log (shown back-transformed) |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.053). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--blue">Simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,8 +67,6 @@ Zhu J, Zhang Y, Zhao Y, Zhang J, Hao K, He H. Translational Pharmacokinetic/Phar
 ### Reviewer guidance
 
 **Simulated: every check that could be run on this record passed; no value reported in the paper was compared with the simulation.**
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of CL: this record has 5.96, the second reading 0.597; it also differs on 17 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -81,45 +91,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.053 (1/19 fields) | 18 |
-
-<details><summary>18 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.parameterization` | mechanistic | apparent | mismatch |
-| `gpt-oss-120b` | `values[Q22]` | 5.96 | 0.597 | mismatch |
-| `gpt-oss-120b` | `values[Q26]` | 0.0527 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q27]` |  | 5.96 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q30]` | 49.3 | 24.6 | mismatch |
-| `gpt-oss-120b` | `values[Q320]` | 0.03 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q321]` | 0.095 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q325]` | 308 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q351]` |  | 0.216 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q3]` |  | 0.0527 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q410]` | 7.32 | 3.43 | mismatch |
-| `gpt-oss-120b` | `values[Q46]` |  | 0.35 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q54]` |  | 0.478 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q61]` | 49.9 | 0.1 | mismatch |
-| `gpt-oss-120b` | `values[Q63]` |  | 49.9 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q64]` |  | 538 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q66]` | 0.00122 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q77]` |  | 2 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -227,5 +199,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxaliplatin%5D%20Oxaliplatin_Zhu2023_nlmixr2lib&amp;body=Drug%3A%20oxaliplatin%0ARecord%3A%20Oxaliplatin_Zhu2023_nlmixr2lib%0APaper%3A%20Zhu_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_oxaliplatin%2FOxaliplatin_Zhu2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 22:32 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boxaliplatin%5D%20Oxaliplatin_Zhu2023_nlmixr2lib&amp;body=Drug%3A%20oxaliplatin%0ARecord%3A%20Oxaliplatin_Zhu2023_nlmixr2lib%0APaper%3A%20Zhu_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_oxaliplatin%2FOxaliplatin_Zhu2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

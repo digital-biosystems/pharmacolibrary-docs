@@ -8,13 +8,13 @@
 
 > The clearance plausibility check could not be computed.
 
-<div class="pk-model-meta" hidden drug="elagolix" model-id="Elagolix_Beck2022_nlmixr2lib" status="needs_review" stale="false" population="healthy premenopausal women and premenopausal women with uterine fibroids or endometriosis" measured-compound="elagolix" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="elagolix" model-id="Elagolix_Beck2022_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="elagolix" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Beck D, Winzenborg I, Liu M, Degner J, Mostafa NM, Noertersheuser P et al. Population Pharmacokinetics of Elagolix in Combination with Low-Dose Estradiol/Norethindrone Acetate in Women with Uterine Fibroids. Clinical pharmacokinetics 61(4):577–587 (2022).
   ·  DOI: [10.1007/s40262-021-01096-w](https://doi.org/10.1007/s40262-021-01096-w)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Beck_2022_elagolix`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Beck_2022_elagolix.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at SNP_SLCO1B1_RS4149056_HET = 0, SNP_SLCO1B1_RS4149056_HOM = 0, SNP_SLCO1B1_RS4149056_MISSING = 0, STUDY_PHASE3 = 0, WT = 76, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Beck_2022_elagolix`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Beck_2022_elagolix.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at SNP_SLCO1B1_RS4149056_HET = 0, SNP_SLCO1B1_RS4149056_HOM = 0, SNP_SLCO1B1_RS4149056_MISSING = 0, STUDY_PHASE3 = 0, WT = 76, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ Beck D, Winzenborg I, Liu M, Degner J, Mostafa NM, Noertersheuser P et al. Popul
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_elagolix v1_elagolix q_elagolix v2_elagolix kabs_elagolix tlag_elagolix fab_elagolix"></div>
 
@@ -46,9 +46,32 @@ Beck D, Winzenborg I, Liu M, Degner J, Mostafa NM, Noertersheuser P et al. Popul
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_elagolix/Elagolix_Beck2022_nlmixr2lib/Elagolix_Beck2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Beck_2022_elagolix` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `addSd_Cc_phase1` | 0.007253 | ng/mL | as estimated |  |
+| `addSd_Cc_phase3` | 0.5158 | ng/mL | as estimated |  |
+| `e_slco1b1_521_het_fdepot` | 0.421 |  | as estimated |  |
+| `e_slco1b1_521_hom_fdepot` | 0.963 |  | as estimated |  |
+| `e_slco1b1_521_missing_fdepot` | 0.101 |  | as estimated |  |
+| `e_wt_vc` | 0.16 |  | as estimated |  |
+| `lcl` | 125 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 2.46 | 1/h | log (shown back-transformed) |  |
+| `lq` | 5.63 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.207 | h | log (shown back-transformed) |  |
+| `lvc` | 279 | L | log (shown back-transformed) |  |
+| `lvp` | 51.7 | L | log (shown back-transformed) |  |
+| `propSd_Cc_phase1` | 0.3808 |  | as estimated |  |
+| `propSd_Cc_phase3` | 0.5329 |  | as estimated |  |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.476). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,8 +84,6 @@ Beck D, Winzenborg I, Liu M, Degner J, Mostafa NM, Noertersheuser P et al. Popul
 **The clearance plausibility check could not be computed.**
 
 The check had no reference to compare the clearance against, so the value is unverified rather than shown to be wrong. Extracted — elagolix: CL 125 L/h, V1 279 L, Q 5.63 L/h, V2 51.7 L, kabs 2.46 1/h, tlag 0.207 h, Fab 1.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of body_weight_on_vc_fc: this record has 0.160, the second reading none; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -88,46 +109,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Beck_2022_elagolix (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row18:col1 = '5.26 × 10–05 (7.05 × 10–06)'
-- unparsed cell Tab3:row18:col3 = '5.07 × 10–05'
-- unparsed cell Tab3:row18:col4 = '1.99 × 10–05, 9.76 × 10–05'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.476 (10/21 fields) | 11 |
-
-<details><summary>11 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[body_weight_on_vc_fc]` | 0.160 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f].covariate_forms` | ['linear_fractional'] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f].rse_percent` |  | 1.76 | mismatch |
-| `gpt-oss-120b` | `parameters[f1d]` |  | 1.00 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka].rse_percent` |  | 0.0592 | mismatch |
-| `gpt-oss-120b` | `parameters[lag time].rse_percent` |  | 0.00105 | mismatch |
-| `gpt-oss-120b` | `parameters[q/f].rse_percent` |  | 0.209 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_v1_f_body_weight]` |  | 0.160 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc/f].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[vc/f].rse_percent` |  | 4.75 | mismatch |
-| `gpt-oss-120b` | `parameters[vp/f].rse_percent` |  | 1.37 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -178,5 +162,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Belagolix%5D%20Elagolix_Beck2022_nlmixr2lib&amp;body=Drug%3A%20elagolix%0ARecord%3A%20Elagolix_Beck2022_nlmixr2lib%0APaper%3A%20Beck_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_elagolix%2FElagolix_Beck2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 09:18 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Belagolix%5D%20Elagolix_Beck2022_nlmixr2lib&amp;body=Drug%3A%20elagolix%0ARecord%3A%20Elagolix_Beck2022_nlmixr2lib%0APaper%3A%20Beck_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_elagolix%2FElagolix_Beck2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's terminal half-life (paper 1.1, model 2.89); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.000258, model 9.73e-05) (+1 more).
 
-<div class="pk-model-meta" hidden drug="sildenafil" model-id="Sildenafil_Yata2026_nlmixr2lib_dog" status="needs_review" stale="false" population="dogs with pulmonary hypertension" measured-compound="sildenafil" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="sildenafil" model-id="Sildenafil_Yata2026_nlmixr2lib_dog" status="needs_review" stale="false" population="" measured-compound="sildenafil" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Yata M, DeFrancesco TC, Bonagura JD, Papich MG. Population Pharmacokinetics of Sildenafil in Dogs With Naturally Occurring Pulmonary Hypertension. Journal of veterinary pharmacology and therapeutics 49(3):267–273 (2026).
   ·  DOI: [10.1111/jvp.70057](https://doi.org/10.1111/jvp.70057)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yata_2026_sildenafil_dog`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yata_2026_sildenafil_dog.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yata_2026_sildenafil_dog`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yata_2026_sildenafil_dog.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -29,13 +29,13 @@ Yata M, DeFrancesco TC, Bonagura JD, Papich MG. Population Pharmacokinetics of S
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 3 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_sildenafil/Sildenafil_Yata2026_nlmixr2lib_dog/Sildenafil_Yata2026_nlmixr2lib_dog.svg" alt="Sildenafil_Yata2026_nlmixr2lib_dog diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_sildenafil v1_f_sildenafil kabs_sildenafil"></div>
 
@@ -47,13 +47,24 @@ Yata M, DeFrancesco TC, Bonagura JD, Papich MG. Population Pharmacokinetics of S
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sildenafil/Sildenafil_Yata2026_nlmixr2lib_dog/Sildenafil_Yata2026_nlmixr2lib_dog_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yata_2026_sildenafil_dog` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `lka` | 0.62 | 1/h | log (shown back-transformed) |  |
+| `lkel` | 0.24 | 1/h | log (shown back-transformed) | 20.67 |
+| `lvc` | 4.03 | L/kg | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.812). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (dog), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">dog</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,8 +77,6 @@ Yata M, DeFrancesco TC, Bonagura JD, Papich MG. Population Pharmacokinetics of S
 **The model does not reproduce the paper's terminal half-life (paper 1.1, model 2.89); the model does not reproduce the paper's peak concentration (Cmax) (paper 0.000258, model 9.73e-05) (+1 more).**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — sildenafil: CL/F 67.7 L/h, V1/F 282 L, kabs 0.62 1/h.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has sildenafil, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -93,35 +102,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Yata_2026_sildenafil_dog (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 1
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.812 (13/16 fields) | 3 |
-
-<details><summary>3 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[ke t 1⁄2]` |  | 2.89 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | sildenafil | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | sildenafil | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -232,5 +215,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsildenafil%5D%20Sildenafil_Yata2026_nlmixr2lib_dog&amp;body=Drug%3A%20sildenafil%0ARecord%3A%20Sildenafil_Yata2026_nlmixr2lib_dog%0APaper%3A%20Yata_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sildenafil%2FSildenafil_Yata2026_nlmixr2lib_dog%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 09:04 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsildenafil%5D%20Sildenafil_Yata2026_nlmixr2lib_dog&amp;body=Drug%3A%20sildenafil%0ARecord%3A%20Sildenafil_Yata2026_nlmixr2lib_dog%0APaper%3A%20Yata_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sildenafil%2FSildenafil_Yata2026_nlmixr2lib_dog%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4, transit5.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="primaquine" model-id="Primaquine_Chotsiri2024v2_nlmixr2lib" status="needs_review" stale="false" population="healthy African males (G6PD-normal and G6PD-deficient) without malaria" measured-compound="primaquine" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="primaquine" model-id="Primaquine_Chotsiri2024v2_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="primaquine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Chotsiri P, Mahamar A, Diawara H, Fasinu PS, Diarra K, Sanogo K et al. Population pharmacokinetics of primaquine and its metabolites in African males. Malaria journal 23(1):159 (2024).
   ·  DOI: [10.1186/s12936-024-04979-y](https://doi.org/10.1186/s12936-024-04979-y)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chotsiri_2024_primaquine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chotsiri_2024_primaquine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 62.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chotsiri_2024_primaquine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chotsiri_2024_primaquine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 62.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,32 @@ Chotsiri P, Mahamar A, Diawara H, Fasinu PS, Diarra K, Sanogo K et al. Populatio
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chotsiri_2024_primaquine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `cfcap` | 0.329 |  | as estimated |  |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc` | 1 |  | as estimated | yes |  |
+| `lcl` | 15.4 | L/h | log (shown back-transformed) |  | 12 |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 52.9 |
+| `lmtt` | 0.563 | h | log (shown back-transformed) |  | 63.3 |
+| `lvc` | 163 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.417). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,86 +61,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4, transit5.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, transit2, transit3, transit4, transit5), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has none, the second reading primaquine → carboxy-primaquine (metabolism); primaquine → primaquine carbamoyl-glucuronide (metabolism); it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Chotsiri_2024_primaquine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row2:col3 = '52.9% (15.4%)'
-- unparsed cell Tab2:row2:col4 = '39.7%–74.6%'
-- unparsed cell Tab2:row3:col1 = '0.563 (18.7%)'
-- unparsed cell Tab2:row3:col3 = '63.3% (23.5%)'
-- unparsed cell Tab2:row3:col4 = '36.8%–100%'
-- unparsed cell Tab2:row4:col1 = '15.4 (9.57%)'
-- unparsed cell Tab2:row4:col3 = '12% (12.4%)'
-- unparsed cell Tab2:row4:col4 = '7.99%–14.3%'
-- unparsed cell Tab2:row5:col1 = '163 (10.3%)'
-- unparsed cell Tab2:row6:col1 = '32.9 (6.89%)'
-- unparsed cell Tab2:row7:col1 = '0.173 (9.37%)'
-- unparsed cell Tab2:row8:col1 = '0.226 (9.33%)'
-- unparsed cell Tab2:row10:col1 = '1.24 (11.7%)'
-- unparsed cell Tab2:row10:col3 = '65.3% (13.2%)'
-- unparsed cell Tab2:row10:col4 = '50.6%–89.2%'
-- unparsed cell Tab2:row11:col1 = '0.129 (28.5%)'
-- unparsed cell Tab2:row12:col1 = '93.3 (7.00%)'
-- unparsed cell Tab2:row12:col3 = '37.4% (15.7%)'
-- unparsed cell Tab2:row12:col4 = '29.5%–52.9%'
-- unparsed cell Tab2:row13:col1 = '69.1 (3.83%)'
-- unparsed cell Tab2:row14:col1 = '0.0328 (8.96%)'
-- unparsed cell Tab2:row15:col1 = '0.101 (8.84%)'
-- unparsed cell Tab2:row17:col3 = '63.5% (12.1%)'
-- unparsed cell Tab2:row17:col4 = '48.7%–81.9%'
-- unparsed cell Tab2:row18:col1 = '1.13 (8.84%)'
-- unparsed cell Tab2:row18:col3 = '34.4% (25.1%)'
-- unparsed cell Tab2:row18:col4 = '24.2%–58.5%'
-- unparsed cell Tab2:row19:col1 = '2.83 (15.8%)'
-- unparsed cell Tab2:row19:col3 = '57.8% (12.1%)'
-- unparsed cell Tab2:row19:col4 = '42.8%–75.1%'
-- unparsed cell Tab2:row20:col1 = '55.4 (12.4%)'
-- unparsed cell Tab2:row21:col1 = '40.1 (6.97%)'
-- unparsed cell Tab2:row22:col1 = '0.108 (12.3%)'
-- unparsed cell Tab2:row23:col1 = '0.242 (8.00%)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.417 (5/12 fields) | 7 |
-
-<details><summary>7 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [] | [['primaquine', 'carboxy-primaquine', 'metabolism'], ['primaquine', 'primaquine carbamoyl-glucuronide', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[carboxy-primaquine σvp]` | 0.0328 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f (l/h) - primaquine]` |  | 15.4 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f]` | 15.4 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[lag time]` | 0.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc/f (l) - primaquine]` |  | 163 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc/f]` | 163 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -167,5 +115,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bprimaquine%5D%20Primaquine_Chotsiri2024v2_nlmixr2lib&amp;body=Drug%3A%20primaquine%0ARecord%3A%20Primaquine_Chotsiri2024v2_nlmixr2lib%0APaper%3A%20Chotsiri_2024_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_primaquine%2FPrimaquine_Chotsiri2024v2_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 07:50 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bprimaquine%5D%20Primaquine_Chotsiri2024v2_nlmixr2lib&amp;body=Drug%3A%20primaquine%0ARecord%3A%20Primaquine_Chotsiri2024v2_nlmixr2lib%0APaper%3A%20Chotsiri_2024_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_primaquine%2FPrimaquine_Chotsiri2024v2_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

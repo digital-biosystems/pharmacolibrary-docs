@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 7.5 mg oral (B01AA03)",
  "model_id": "Warfarin_Kwack2026_reference",
  "molar_masses": {
-  "central.C": 0.308333
+  "central.C": 0.308333,
+  "peripheral.C": 0.308333
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 3.6944444444444447e-08,

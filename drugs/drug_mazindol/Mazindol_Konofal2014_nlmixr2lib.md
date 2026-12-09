@@ -5,15 +5,15 @@
 
 # mazindol — `Mazindol_Konofal2014_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="mazindol" model-id="Mazindol_Konofal2014_nlmixr2lib" status="accepted_with_caveats" stale="false" population="children with ADHD" measured-compound="mazindol" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="mazindol" model-id="Mazindol_Konofal2014_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="mazindol" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Konofal E, Zhao W, Laouénan C, Lecendreux M, Kaguelidou F, Benadjaoud L et al. Pilot Phase II study of mazindol in children with attention deficit/hyperactivity disorder. Drug design, development and therapy 8:2321–2332 (2014).
   ·  DOI: [10.2147/DDDT.S65495](https://doi.org/10.2147/DDDT.S65495)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Konofal_2014_mazindol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Konofal_2014_mazindol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 10, FFM = 28, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Konofal_2014_mazindol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Konofal_2014_mazindol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 10, FFM = 28, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Konofal E, Zhao W, Laouénan C, Lecendreux M, Kaguelidou F, Benadjaoud L et al. 
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 6 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_mazindol/Mazindol_Konofal2014_nlmixr2lib/Mazindol_Konofal2014_nlmixr2lib.svg" alt="Mazindol_Konofal2014_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -41,6 +41,20 @@ Konofal E, Zhao W, Laouénan C, Lecendreux M, Kaguelidou F, Benadjaoud L et al. 
 | tlag | tlag | 0.3 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mazindol/Mazindol_Konofal2014_nlmixr2lib/Mazindol_Konofal2014_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Konofal_2014_mazindol` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_vc` | 2.28 |  | as estimated |  |
+| `e_ffm_cl` | 1.24 |  | as estimated |  |
+| `lcl` | 27.9 | L/h | log (shown back-transformed) |  |
+| `lka` | 1.02 | 1/h | log (shown back-transformed) |  |
+| `ltlag` | 0.3 | h | log (shown back-transformed) | yes |
+| `lvc` | 234 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -86,14 +100,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Konofal_2014_mazindol (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 3
-- captured model equation CL/F = CLref* (FFMi/28)^θ1
-- captured model equation V/F = V/Fref* (Agei/10)^θ2
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -205,5 +214,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmazindol%5D%20Mazindol_Konofal2014_nlmixr2lib&amp;body=Drug%3A%20mazindol%0ARecord%3A%20Mazindol_Konofal2014_nlmixr2lib%0APaper%3A%20Konofal_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mazindol%2FMazindol_Konofal2014_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-04 20:30 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmazindol%5D%20Mazindol_Konofal2014_nlmixr2lib&amp;body=Drug%3A%20mazindol%0ARecord%3A%20Mazindol_Konofal2014_nlmixr2lib%0APaper%3A%20Konofal_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mazindol%2FMazindol_Konofal2014_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

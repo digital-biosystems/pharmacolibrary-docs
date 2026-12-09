@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's terminal half-life (paper 1.7, model 4.54); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="nicotine" model-id="Nicotine_Olsson2021_nlmixr2lib_iv" status="needs_review" stale="false" population="healthy smokers" measured-compound="nicotine" parameterization="mechanistic" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="nicotine" model-id="Nicotine_Olsson2021_nlmixr2lib_iv" status="needs_review" stale="false" population="" measured-compound="nicotine" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine Population Pharmacokinetics in Healthy Smokers After Intravenous, Oral, Buccal and Transdermal Administration. Clinical pharmacokinetics 60(4):541–561 (2021).
   ·  DOI: [10.1007/s40262-020-00960-5](https://doi.org/10.1007/s40262-020-00960-5)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`OlssonGisleskog_2021_nicotine_iv`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/OlssonGisleskog_2021_nicotine_iv.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at VIRTUAL_DOSE = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`OlssonGisleskog_2021_nicotine_iv`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/OlssonGisleskog_2021_nicotine_iv.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at VIRTUAL_DOSE = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 
 **Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_nicotine/Nicotine_Olsson2021_nlmixr2lib_iv/Nicotine_Olsson2021_nlmixr2lib_iv.svg" alt="Nicotine_Olsson2021_nlmixr2lib_iv diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_nicotine v1_nicotine q_nicotine v2_nicotine q2_nicotine v3_nicotine"></div>
 
@@ -47,6 +47,23 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 | vp2 | V3 | 53.4189 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nicotine/Nicotine_Olsson2021_nlmixr2lib_iv/Nicotine_Olsson2021_nlmixr2lib_iv_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `OlssonGisleskog_2021_nicotine_iv` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |  |
+| `lcl` | 67.41 | L/h | log (shown back-transformed) |  |  |
+| `lfcentral` | 4.9 | mg | log (shown back-transformed) |  | 82.48 |
+| `lq` | 38.62 | L/h | log (shown back-transformed) |  |  |
+| `lq2` | 216.3 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 117.4 | L | log (shown back-transformed) |  |  |
+| `lvp` | 130.4 | L | log (shown back-transformed) |  |  |
+| `lvp2` | 53.42 | L | log (shown back-transformed) |  |  |
+
 
 ## Caveats
 
@@ -91,50 +108,9 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 **Interpretation flags:**
 - imported from nlmixr2lib model OlssonGisleskog_2021_nicotine_iv (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab5:row5:col2 = '3.4, 17'
-- unparsed cell Tab5:row5:col5 = '1.0, 0.4'
-- unparsed cell Tab5:row8:col4 = '− 75.2'
-- unparsed cell Olsson_2021_table_3:row1:col3 = '62.1 to 72.7'
-- unparsed cell Olsson_2021_table_3:row2:col3 = '91.8 to 143'
-- unparsed cell Olsson_2021_table_3:row3:col3 = '34.8 to 42.4'
-- unparsed cell Olsson_2021_table_3:row4:col3 = '76.8 to 184'
-- unparsed cell Olsson_2021_table_3:row5:col3 = '197 to 236'
-- unparsed cell Olsson_2021_table_3:row6:col3 = '42.6 to 64.2'
-- unparsed cell Olsson_2021_table_3:row7:col3 = '3.94 to 5.86'
-- unparsed cell Olsson_2021_table_3:row9:col3 = '22.2 to 31.2'
-- unparsed cell Olsson_2021_table_3:row10:col3 = '46.4 to 87.3'
-- unparsed cell Olsson_2021_table_3:row11:col1 = '− 0.231'
-- unparsed cell Olsson_2021_table_3:row11:col3 = '− 0.431 to − 0.0303'
-- unparsed cell Olsson_2021_table_3:row12:col3 = '50.6 to 98'
-- unparsed cell Olsson_2021_table_3:row13:col3 = '0.317 to 0.789'
-- unparsed cell Olsson_2021_table_3:row14:col3 = '142 to 346'
-- unparsed cell Olsson_2021_table_3:row15:col3 = '56.5 to 107'
-- unparsed cell Olsson_2021_table_3:row17:col3 = '0.0896 to 0.0957'
-- unparsed cell Olsson_2021_table_3:row18:col3 = '0.204 to 0.221'
-- companion parameter table 3 transcribed (37 record(s), model stage 'final')
-- unparsed cell Olsson_2021_table_4:row1:col3 = '0.978 to 2.12'
-- unparsed cell Olsson_2021_table_4:row2:col3 = '32.8 to 46.1'
-- unparsed cell Olsson_2021_table_4:row3:col3 = '14.4 to 30.1'
-- unparsed cell Olsson_2021_table_4:row4:col3 = '0.771 to 6.42'
-- unparsed cell Olsson_2021_table_4:row5:col3 = '4.83 to 5.75'
-- unparsed cell Olsson_2021_table_4:row6:col3 = '0.646 to 3.19'
-- unparsed cell Olsson_2021_table_4:row7:col3 = '35.6 to 119'
-- unparsed cell Olsson_2021_table_4:row8:col3 = '4.74 to 19.9'
-- unparsed cell Olsson_2021_table_4:row9:col3 = '2.92 to 6.93'
-- unparsed cell Olsson_2021_table_4:row11:col3 = '0 to 36.7'
-- unparsed cell Olsson_2021_table_4:row12:col3 = '0 to 94'
-- unparsed cell Olsson_2021_table_4:row13:col3 = '27 to 147'
-- unparsed cell Olsson_2021_table_4:row14:col3 = '0 to 106'
-- unparsed cell Olsson_2021_table_4:row16:col3 = '8.38 to 11.4'
-- unparsed cell Olsson_2021_table_4:row17:col3 = '− 0.0103 to 0.335'
-- companion parameter table 4 transcribed (35 record(s), model stage 'final')
-- companion parameter table 6 transcribed (68 record(s), model stage 'final')
-- LLM selected parameter table(s) 3, 4, 5, 6
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -253,5 +229,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnicotine%5D%20Nicotine_Olsson2021_nlmixr2lib_iv&amp;body=Drug%3A%20nicotine%0ARecord%3A%20Nicotine_Olsson2021_nlmixr2lib_iv%0APaper%3A%20Olsson_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nicotine%2FNicotine_Olsson2021_nlmixr2lib_iv%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 03:40 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnicotine%5D%20Nicotine_Olsson2021_nlmixr2lib_iv&amp;body=Drug%3A%20nicotine%0ARecord%3A%20Nicotine_Olsson2021_nlmixr2lib_iv%0APaper%3A%20Olsson_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nicotine%2FNicotine_Olsson2021_nlmixr2lib_iv%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_rif, central_rif, depot_inh, central_inh, depot_emb, central_emb, peripheral1_emb, depot_pza … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="rifampicin" model-id="Rifampicin_Chen2017_nlmixr2lib_tb_mtp_gpdi_mouse" status="needs_review" stale="false" population="" measured-compound="rifampicin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Chen_2017)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chen_2017_TB_MTP_GPDI_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/therapeuticArea/Chen_2017_TB_MTP_GPDI_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_INH_DOSE = 12.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chen_2017_TB_MTP_GPDI_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/therapeuticArea/Chen_2017_TB_MTP_GPDI_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_INH_DOSE = 12.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,54 @@ not matched (stem Chen_2017)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 33 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chen_2017_TB_MTP_GPDI_mouse` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `f0_init` | 2.01e+04 | CFU | log (shown back-transformed) |  |
+| `int_n_re` | -0.15 |  | as estimated |  |
+| `int_n_rh` | 0.32 |  | as estimated |  |
+| `int_s_rh` | 4.49 |  | as estimated |  |
+| `lcl_emb` | 3400 | mL/h/kg | log (shown back-transformed) |  |
+| `lcl_inh_lowdose` | 612 | mL/h/kg | log (shown back-transformed) |  |
+| `lcl_pza` | 273.7 | mL/h/kg | log (shown back-transformed) |  |
+| `lcl_rif` | 234 | mL/h/kg | log (shown back-transformed) |  |
+| `lka_emb` | 0.87 | 1/h | log (shown back-transformed) | yes |
+| `lka_inh` | 12.6 | 1/h | log (shown back-transformed) | yes |
+| `lka_pza` | 2.84 | 1/h | log (shown back-transformed) | yes |
+| `lka_rif` | 6.23 | 1/h | log (shown back-transformed) |  |
+| `lkf_h` | 0.055 |  | log (shown back-transformed) |  |
+| `lkfn` | 3.74e-08 | 1/h | log (shown back-transformed) | yes |
+| `lkfs_lin` | 6.65e-05 | 1/h^2 | log (shown back-transformed) |  |
+| `lkg` | 0.034 | 1/h | log (shown back-transformed) |  |
+| `lkg_r` | 0.0022 |  | log (shown back-transformed) |  |
+| `lkn_h` | 0.0012 |  | log (shown back-transformed) |  |
+| `lkn_r` | 0.0033 |  | log (shown back-transformed) |  |
+| `lkns` | 5.11e-05 | 1/h | log (shown back-transformed) | yes |
+| `lks_h` | 0.00047 |  | log (shown back-transformed) |  |
+| `lks_r` | 0.0137 |  | log (shown back-transformed) |  |
+| `lksf` | 0.000603 | 1/h | log (shown back-transformed) | yes |
+| `lksn` | 0.00773 | 1/h | log (shown back-transformed) | yes |
+| `loo_f_r` | 0.019 | 1/h | log (shown back-transformed) |  |
+| `lq_emb` | 2530 | mL/h/kg | log (shown back-transformed) |  |
+| `lvc_emb` | 1500 | mL/kg | log (shown back-transformed) |  |
+| `lvc_inh` | 811 | mL/kg | log (shown back-transformed) |  |
+| `lvc_pza` | 525.1 | mL/kg | log (shown back-transformed) |  |
+| `lvc_rif` | 706 | mL/kg | log (shown back-transformed) |  |
+| `lvp_emb` | 4690 | mL/kg | log (shown back-transformed) |  |
+| `s0_init` | 1.19e+05 | CFU | log (shown back-transformed) |  |
+| `slope_inh` | 0.0075 |  | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +86,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_rif, central_rif, depot_inh, central_inh, depot_emb, central_emb, peripheral1_emb, depot_pza … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot_rif, central_rif, depot_inh, central_inh, depot_emb, central_emb, peripheral1_emb, depot_pza …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +99,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +139,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brifampicin%5D%20Rifampicin_Chen2017_nlmixr2lib_tb_mtp_gpdi_mouse&amp;body=Drug%3A%20rifampicin%0ARecord%3A%20Rifampicin_Chen2017_nlmixr2lib_tb_mtp_gpdi_mouse%0APaper%3A%20Chen_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rifampicin%2FRifampicin_Chen2017_nlmixr2lib_tb_mtp_gpdi_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brifampicin%5D%20Rifampicin_Chen2017_nlmixr2lib_tb_mtp_gpdi_mouse&amp;body=Drug%3A%20rifampicin%0ARecord%3A%20Rifampicin_Chen2017_nlmixr2lib_tb_mtp_gpdi_mouse%0APaper%3A%20Chen_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rifampicin%2FRifampicin_Chen2017_nlmixr2lib_tb_mtp_gpdi_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

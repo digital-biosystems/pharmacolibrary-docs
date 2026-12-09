@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states bact_s1, bact_r1, bact_nc1, bact_s2, bact_r2, bact_nc2, bact_s3, bact_r3 … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="ciprofloxacin" model-id="Ciprofloxacin_Zhao2024_nlmixr2lib_colistin_invitro" status="needs_review" stale="false" population="" measured-compound="ciprofloxacin" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -15,7 +15,7 @@
 Zhao C, Kristoffersson AN, Khan DD, Lagerbäck P, Lustig U, Cao S et al. Quantifying combined effects of colistin and ciprofloxacin against Escherichia coli in an in silico pharmacokinetic-pharmacodynamic model. Scientific reports 14(1):11706 (2024).
   ·  DOI: [10.1038/s41598-024-61518-0](https://doi.org/10.1038/s41598-024-61518-0)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhao_2024_ciprofloxacin_colistin_invitro`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhao_2024_ciprofloxacin_colistin_invitro.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BACT = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhao_2024_ciprofloxacin_colistin_invitro`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhao_2024_ciprofloxacin_colistin_invitro.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BACT = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -28,14 +28,63 @@ Zhao C, Kristoffersson AN, Khan DD, Lagerbäck P, Lustig U, Cao S et al. Quantif
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 42 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Zhao_2024_ciprofloxacin_colistin_invitro` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `b50` | 0.0347 | mg/L | as estimated | yes |
+| `cipNominal` | 0.047 | mg/L | as estimated | yes |
+| `cstNominal` | 0.75 | mg/L | as estimated | yes |
+| `ec50CipPwr` | 0.996 |  | as estimated | yes |
+| `ec50CipR` | 1.53 | mg/L | as estimated | yes |
+| `ec50CipSlp` | 1.38 | mg/L | as estimated | yes |
+| `ec50Cst` | 0.11 | mg/L | as estimated |  |
+| `ec50CstPrFrac` | 1.281 |  | as estimated |  |
+| `emaxCip` | 6.75 | 1/h | as estimated | yes |
+| `emaxCstPr` | 2.44 | 1/h | as estimated |  |
+| `emaxCstRC47` | 1.44 | 1/h | as estimated |  |
+| `emaxCstRLab` | 2.44 | 1/h | as estimated |  |
+| `emaxCstS` | 50 | 1/h | as estimated | yes |
+| `fmutCip` | 1.23e-06 |  | as estimated | yes |
+| `fmutCst` | 3.8e-06 |  | as estimated |  |
+| `fmutPrC47` | 0.00391 |  | as estimated | yes |
+| `fuC50` | 0.522 | mg/L | as estimated | yes |
+| `fuMax` | 1 |  | as estimated | yes |
+| `fuMin` | 0.328 |  | as estimated | yes |
+| `hillBin` | 1 |  | as estimated | yes |
+| `hillCip` | 1.6 |  | as estimated | yes |
+| `hillCstRLab` | 0.27 |  | as estimated |  |
+| `hillCstS347` | 3.55 |  | as estimated |  |
+| `hillCstSC47` | 5.26 |  | as estimated |  |
+| `hillCstSLm` | 20 |  | as estimated | yes |
+| `hillFu` | 1 |  | as estimated | yes |
+| `hillSnc` | 20 |  | as estimated | yes |
+| `inoc` | 1e+06 | CFU/mL | as estimated | yes |
+| `intCip` | 1.6 |  | as estimated |  |
+| `intCst347` | 1.19 |  | as estimated |  |
+| `intCstC47` | 0.541 |  | as estimated |  |
+| `kbinMax` | 0.189 | 1/h | as estimated | yes |
+| `kd` | 0.179 | 1/h | as estimated | yes |
+| `kgr` | 0.316 | 1/h | as estimated | yes |
+| `kgs` | 1.69 | 1/h | as estimated | yes |
+| `kncs` | 0.449 | 1/h | as estimated | yes |
+| `ksnc50` | 0.183 |  | as estimated | yes |
+| `ksncMax` | 4.69 | 1/h | as estimated | yes |
+| `kunb` | 0.122 | 1/h | as estimated | yes |
+| `lbmax` | 1.56e+09 | CFU/mL | log (shown back-transformed) |  |
+| `micCip` | 0.047 | mg/L | as estimated | yes |
+| `tnc` | 3.2 | h | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -49,11 +98,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states bact_s1, bact_r1, bact_nc1, bact_s2, bact_r2, bact_nc2, bact_s3, bact_r3 … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states bact_s1, bact_r1, bact_nc1, bact_s2, bact_r2, bact_nc2, bact_s3, bact_r3 …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -62,7 +111,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -102,5 +151,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bciprofloxacin%5D%20Ciprofloxacin_Zhao2024_nlmixr2lib_colistin_invitro&amp;body=Drug%3A%20ciprofloxacin%0ARecord%3A%20Ciprofloxacin_Zhao2024_nlmixr2lib_colistin_invitro%0APaper%3A%20Zhao_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ciprofloxacin%2FCiprofloxacin_Zhao2024_nlmixr2lib_colistin_invitro%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-20 04:23 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bciprofloxacin%5D%20Ciprofloxacin_Zhao2024_nlmixr2lib_colistin_invitro&amp;body=Drug%3A%20ciprofloxacin%0ARecord%3A%20Ciprofloxacin_Zhao2024_nlmixr2lib_colistin_invitro%0APaper%3A%20Zhao_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ciprofloxacin%2FCiprofloxacin_Zhao2024_nlmixr2lib_colistin_invitro%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

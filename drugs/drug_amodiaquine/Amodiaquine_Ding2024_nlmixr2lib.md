@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, central_deaq, peripheral1_deaq.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="amodiaquine" model-id="Amodiaquine_Ding2024_nlmixr2lib" status="needs_review" stale="false" population="pregnant women with uncomplicated Plasmodium falciparum malaria" measured-compound="amodiaquine" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="amodiaquine" model-id="Amodiaquine_Ding2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="amodiaquine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Ding J, Hoglund RM, Tagbor H, Tinto H, Valéa I, Mwapasa V et al. Population pharmacokinetics of amodiaquine and piperaquine in African pregnant women with uncomplicated Plasmodium falciparum infections. CPT: pharmacometrics & systems pharmacology 13(11):1893–1903 (2024).
   ·  DOI: [10.1002/psp4.13211](https://doi.org/10.1002/psp4.13211)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ding_2024_amodiaquine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ding_2024_amodiaquine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at EGA = 24, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ding_2024_amodiaquine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ding_2024_amodiaquine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at EGA = 24, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,33 @@ Ding J, Hoglund RM, Tagbor H, Tinto H, Valéa I, Mwapasa V et al. Population pha
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ding_2024_amodiaquine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_ega_f` | 0.0128 | 1/week | as estimated |  |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc` | 1 |  | as estimated | yes |  |
+| `lcl` | 6780 | L/h | log (shown back-transformed) |  |  |
+| `lcl_deaq` | 38.3 | L/h | log (shown back-transformed) |  | 19.7 |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 30.6 |
+| `lka` | 0.589 | 1/h | log (shown back-transformed) | yes |  |
+| `lmtt` | 0.236 | h | log (shown back-transformed) | yes |  |
+| `lq_deaq` | 81.7 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 2.72e+05 | L | log (shown back-transformed) |  |  |
+| `lvc_deaq` | 861 | L | log (shown back-transformed) |  | 205 |
+| `lvp_deaq` | 1.32e+04 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,46 +66,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, central_deaq, peripheral1_deaq.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, transit2, central_deaq, peripheral1_deaq), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Ding_2024_amodiaquine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp413211-tbl-0002:row2:col4 = '30.4 (24.9–35.4)'
-- unparsed cell psp413211-tbl-0002:row6:col2 = '6770 (6130–7440)'
-- unparsed cell psp413211-tbl-0002:row7:col2 = '270,000 (228,000–322,000)'
-- unparsed cell psp413211-tbl-0002:row8:col2 = '0.262 (0.200–0.338)'
-- unparsed cell psp413211-tbl-0002:row10:col2 = '38.0 (30.4–43.6)'
-- unparsed cell psp413211-tbl-0002:row10:col4 = '19.2 (6.2–36.2)'
-- unparsed cell psp413211-tbl-0002:row11:col2 = '897 (656–1240)'
-- unparsed cell psp413211-tbl-0002:row11:col4 = '191 (103–318)'
-- unparsed cell psp413211-tbl-0002:row12:col2 = '82.2 (72.1–94.5)'
-- unparsed cell psp413211-tbl-0002:row13:col2 = '13,400 (11,200–17,100)'
-- unparsed cell psp413211-tbl-0002:row14:col2 = '0.122 (0.096–0.148)'
-- unparsed cell psp413211-tbl-0002:row16:col2 = '1.29 (0.65–1.92)'
-- unparsed cell Ding_2024_table_3:row0:col4 = '33.6 (27.2–40.2)'
-- unparsed cell Ding_2024_table_3:row3:col2 = '69.3 (62.5–76.1)'
-- unparsed cell Ding_2024_table_3:row4:col2 = '4010 (1600‐7600)'
-- unparsed cell Ding_2024_table_3:row4:col4 = '125 (37–308)'
-- unparsed cell Ding_2024_table_3:row5:col2 = '243 (63–472)'
-- unparsed cell Ding_2024_table_3:row6:col2 = '3860 (1240–5730)'
-- unparsed cell Ding_2024_table_3:row7:col2 = '100 (76–127)'
-- unparsed cell Ding_2024_table_3:row8:col2 = '22,800 (19,900–26,700)'
-- unparsed cell Ding_2024_table_3:row9:col2 = '0.215 (0.177–0.256)'
-- unparsed cell Ding_2024_table_3:row11:col2 = '−12.1 (−16.2 to −7.3)'
-- companion parameter table 3 transcribed (17 record(s), model stage 'final')
-- LLM selected parameter table(s) 2, 3
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -127,5 +120,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamodiaquine%5D%20Amodiaquine_Ding2024_nlmixr2lib&amp;body=Drug%3A%20amodiaquine%0ARecord%3A%20Amodiaquine_Ding2024_nlmixr2lib%0APaper%3A%20Ding_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_amodiaquine%2FAmodiaquine_Ding2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 05:41 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamodiaquine%5D%20Amodiaquine_Ding2024_nlmixr2lib&amp;body=Drug%3A%20amodiaquine%0ARecord%3A%20Amodiaquine_Ding2024_nlmixr2lib%0APaper%3A%20Ding_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_amodiaquine%2FAmodiaquine_Ding2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

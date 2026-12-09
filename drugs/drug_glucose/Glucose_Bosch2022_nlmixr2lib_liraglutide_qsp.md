@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states glc_dose, glc_buffer, glc_gut1, glc_gut2, glc_gut3, glc_central, glc_peripheral, ins_central … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="glucose" model-id="Glucose_Bosch2022_nlmixr2lib_liraglutide_qsp" status="needs_review" stale="false" population="" measured-compound="glucose" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Bosch_2022)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Bosch_2022_liraglutide_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Bosch_2022_liraglutide_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_DIAB = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Bosch_2022_liraglutide_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Bosch_2022_liraglutide_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_DIAB = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,75 @@ not matched (stem Bosch_2022)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 54 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Bosch_2022_liraglutide_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_dis_diab0_lclglc` | -1.137 |  | as estimated | yes |
+| `e_dis_diab0_lclglci` | -1.034 |  | as estimated | yes |
+| `ec50_1` | 26.6 | pmol/L | as estimated |  |
+| `ec50_2` | 144 | pmol/L | as estimated |  |
+| `ec50_3` | 99.5 | pmol/L | as estimated |  |
+| `ec50_4` | 98.5 | pmol/L | as estimated | yes |
+| `ec50_endo_glp_in_vitro` | 1.919 | pmol/L | as estimated | yes |
+| `ec50_lira_in_vitro` | 6 | pmol/L | as estimated | yes |
+| `emax_1` | 10.7 |  | as estimated |  |
+| `emax_2` | 1 |  | as estimated | yes |
+| `emax_3` | 1 |  | as estimated | yes |
+| `emax_4` | 6.73 |  | as estimated |  |
+| `fdgip` | 0.0343 | 1/mmol | as estimated |  |
+| `fdglg` | 0.00329 | 1/mmol | as estimated |  |
+| `fdglp` | 0.0102 | 1/mmol | as estimated |  |
+| `fdglp_2` | 3.88 | 1/mmol | as estimated | yes |
+| `fu_lira` | 0.005 |  | as estimated | yes |
+| `glcins_s` | 2.46 |  | as estimated |  |
+| `hill_1` | 1.79 |  | as estimated |  |
+| `hill_2` | 1 |  | as estimated | yes |
+| `hill_3` | 1 |  | as estimated | yes |
+| `hill_4` | 1 |  | as estimated | yes |
+| `lbslgip` | 5 | pmol/L | log (shown back-transformed) |  |
+| `lbslglc` | 4.65 | mmol/L | log (shown back-transformed) |  |
+| `lbslglg` | 8.85 | pmol/L | log (shown back-transformed) |  |
+| `lbslglp` | 4.61 | pmol/L | log (shown back-transformed) |  |
+| `lbslins` | 49.1 | pmol/L | log (shown back-transformed) |  |
+| `lcldrug_kg` | 0.013 | L/h/kg | log (shown back-transformed) | yes |
+| `lclgip` | 86.8 | L/h | log (shown back-transformed) | yes |
+| `lclglc_t2dm` | 1.72 | L/h | log (shown back-transformed) | yes |
+| `lclglci_t2dm` | 0.0256 |  | log (shown back-transformed) | yes |
+| `lclglg` | 453 | L/h | log (shown back-transformed) |  |
+| `lclins` | 73.2 | L/h | log (shown back-transformed) | yes |
+| `lkadrug` | 0.154 | 1/h | log (shown back-transformed) | yes |
+| `lkaglc` | 0.853 | 1/h | log (shown back-transformed) |  |
+| `lke0ins` | 0.85 | 1/h | log (shown back-transformed) |  |
+| `lkeglc` | 0.281 | 1/h | log (shown back-transformed) |  |
+| `lkelglc` | 1.93 | 1/h | log (shown back-transformed) |  |
+| `lkmglp` | 136 | pmol/L | log (shown back-transformed) |  |
+| `lqgip` | 49.4 | L/h | log (shown back-transformed) | yes |
+| `lqglc` | 26.5 | L/h | log (shown back-transformed) | yes |
+| `lvcdrug_kg` | 0.16 | L/kg | log (shown back-transformed) | yes |
+| `lvcgip` | 9.21 | L | log (shown back-transformed) | yes |
+| `lvcglc` | 9.33 | L | log (shown back-transformed) | yes |
+| `lvcglg` | 64.6 | L | log (shown back-transformed) |  |
+| `lvcglp` | 16 | L | log (shown back-transformed) |  |
+| `lvcins` | 6.09 | L | log (shown back-transformed) | yes |
+| `lvmglp` | 2893 | pmol/L*h | log (shown back-transformed) |  |
+| `lvpgip` | 22.8 | L | log (shown back-transformed) | yes |
+| `lvpglc` | 8.56 | L | log (shown back-transformed) | yes |
+| `pow_2h` | 0.925 |  | as estimated |  |
+| `pow_2l` | 0.327 |  | as estimated | yes |
+| `pow_3` | 0.286 |  | as estimated | yes |
+| `pow_4` | 0.109 |  | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +106,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states glc_dose, glc_buffer, glc_gut1, glc_gut2, glc_gut3, glc_central, glc_peripheral, ins_central … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states glc_dose, glc_buffer, glc_gut1, glc_gut2, glc_gut3, glc_central, glc_peripheral, ins_central …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +119,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +159,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglucose%5D%20Glucose_Bosch2022_nlmixr2lib_liraglutide_qsp&amp;body=Drug%3A%20glucose%0ARecord%3A%20Glucose_Bosch2022_nlmixr2lib_liraglutide_qsp%0APaper%3A%20Bosch_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glucose%2FGlucose_Bosch2022_nlmixr2lib_liraglutide_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglucose%5D%20Glucose_Bosch2022_nlmixr2lib_liraglutide_qsp&amp;body=Drug%3A%20glucose%0ARecord%3A%20Glucose_Bosch2022_nlmixr2lib_liraglutide_qsp%0APaper%3A%20Bosch_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glucose%2FGlucose_Bosch2022_nlmixr2lib_liraglutide_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -5,15 +5,15 @@
 
 # axitinib — `Axitinib_Garrett2014_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="axitinib" model-id="Axitinib_Garrett2014_nlmixr2lib" status="accepted_with_caveats" stale="false" population="healthy volunteers" measured-compound="axitinib" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="axitinib" model-id="Axitinib_Garrett2014_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="axitinib" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Garrett M, Poland B, Brennan M, Hee B, Pithavala YK, Amantea MA. Population pharmacokinetic analysis of axitinib in healthy volunteers. British journal of clinical pharmacology 77(3):480–492 (2014).
   ·  DOI: [10.1111/bcp.12206](https://doi.org/10.1111/bcp.12206)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Garrett_2014_axitinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Garrett_2014_axitinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FED = 0, FORM_AXI_XLI = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Garrett_2014_axitinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Garrett_2014_axitinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FED = 0, FORM_AXI_XLI = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Garrett M, Poland B, Brennan M, Hee B, Pithavala YK, Amantea MA. Population phar
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 11 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_axitinib/Axitinib_Garrett2014_nlmixr2lib/Axitinib_Garrett2014_nlmixr2lib.svg" alt="Axitinib_Garrett2014_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,6 +44,25 @@ Garrett M, Poland B, Brennan M, Hee B, Pithavala YK, Amantea MA. Population phar
 | fdepot | Fab | 0.62217 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_axitinib/Axitinib_Garrett2014_nlmixr2lib/Axitinib_Garrett2014_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Garrett_2014_axitinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_fast_f` | 0.338 |  | as estimated |  |
+| `e_fast_ka` | 2.07 |  | as estimated |  |
+| `e_wt_vc` | 0.758 |  | as estimated |  |
+| `e_xli_f` | -0.15 |  | as estimated |  |
+| `lcl` | 17 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 0.465 |  | log (shown back-transformed) |  |
+| `lka` | 0.523 | 1/h | log (shown back-transformed) |  |
+| `lq` | 1.74 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.457 | h | log (shown back-transformed) | yes |
+| `lvc` | 45.3 | L | log (shown back-transformed) |  |
+| `lvp` | 45.9 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -89,14 +108,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Garrett_2014_axitinib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table tab_0: unbound_uncertainty
-- table tab_0: unparsed_numeric_cell
-- table tab_0: representations disagree; selected evidence retained, not merged
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -210,5 +224,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baxitinib%5D%20Axitinib_Garrett2014_nlmixr2lib&amp;body=Drug%3A%20axitinib%0ARecord%3A%20Axitinib_Garrett2014_nlmixr2lib%0APaper%3A%20Garrett_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_axitinib%2FAxitinib_Garrett2014_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 10:55 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baxitinib%5D%20Axitinib_Garrett2014_nlmixr2lib&amp;body=Drug%3A%20axitinib%0ARecord%3A%20Axitinib_Garrett2014_nlmixr2lib%0APaper%3A%20Garrett_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_axitinib%2FAxitinib_Garrett2014_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

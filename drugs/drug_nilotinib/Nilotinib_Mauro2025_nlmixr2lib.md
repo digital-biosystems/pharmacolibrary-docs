@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot2 (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="nilotinib" model-id="Nilotinib_Mauro2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="nilotinib" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -14,7 +14,7 @@
 Mauro M, Radich J, Jain P, Sequeira D, Bellanti F, Douer D. Pharmacokinetic profile of novel reduced-dose Danziten. Cancer chemotherapy and pharmacology 95(1):56 (2025).
   ·  DOI: [10.1007/s00280-025-04777-6](https://doi.org/10.1007/s00280-025-04777-6)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mauro_2025_nilotinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Mauro_2025_nilotinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE = 400, FED = 0, FED_HIGHFAT = 0, FORM_TABLET = 0, MEAL_PREDOSE_2H = 0, OCC = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mauro_2025_nilotinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Mauro_2025_nilotinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE = 400, FED = 0, FED_HIGHFAT = 0, FORM_TABLET = 0, MEAL_PREDOSE_2H = 0, OCC = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,51 @@ Mauro M, Radich J, Jain P, Sequeira D, Bellanti F, Douer D. Pharmacokinetic prof
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 30 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Mauro_2025_nilotinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_dose_fdepot` | -0.701 |  | as estimated |  |  |
+| `e_fed_cap_d1` | 0.746 |  | as estimated |  |  |
+| `e_fed_cap_tlag` | 7.79 |  | as estimated |  |  |
+| `e_fed_q` | 2.07 |  | as estimated |  |  |
+| `e_fed_tab_d1` | 2.91 |  | as estimated |  |  |
+| `e_fed_tab_tlag` | 2.98 |  | as estimated |  |  |
+| `e_fed_vc` | -0.248 |  | as estimated |  |  |
+| `e_form_tablet_d1` | -0.423 |  | as estimated |  |  |
+| `e_form_tablet_fdepot` | 0.988 |  | as estimated |  |  |
+| `e_hfmeal05h_tab142_fdepot` | 0.484 |  | as estimated |  |  |
+| `e_hfmeal05h_tab190_fdepot` | 0.617 |  | as estimated |  |  |
+| `e_hfmeal05h_tab240_fdepot` | 0.748 |  | as estimated |  |  |
+| `e_hfmeal05h_tab300_fdepot` | 0.614 |  | as estimated |  |  |
+| `e_hfmeal05h_tab50_fdepot` | 0.166 |  | as estimated |  |  |
+| `e_hfmeal2h_tab142_fdepot` | 0.585 |  | as estimated |  |  |
+| `e_hfmeal2h_tab190_fdepot` | 0.603 |  | as estimated |  |  |
+| `e_hfmeal_cap_fdepot` | 1.81 |  | as estimated |  |  |
+| `e_sexf_cl` | -0.227 |  | as estimated |  |  |
+| `e_sexf_fdepot` | 0.116 |  | as estimated |  |  |
+| `e_wt_cl` | -0.727 |  | as estimated |  |  |
+| `lcl` | 34.5 | L/h | log (shown back-transformed) |  | 33.77 |
+| `ld1` | 2.32 | h | log (shown back-transformed) |  |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |  |
+| `lfdepot2` | 0.112 |  | log (shown back-transformed) |  |  |
+| `lka2` | 0.14 | 1/h | log (shown back-transformed) |  |  |
+| `lq` | 4.54 | L/h | log (shown back-transformed) |  |  |
+| `ltlag` | 0.0988 | h | log (shown back-transformed) |  |  |
+| `ltlag2` | 5.35 | h | log (shown back-transformed) |  |  |
+| `lvc` | 557 | L | log (shown back-transformed) |  | 39.36 |
+| `lvp` | 223 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +83,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot2 (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot2), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +96,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +136,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnilotinib%5D%20Nilotinib_Mauro2025_nlmixr2lib&amp;body=Drug%3A%20nilotinib%0ARecord%3A%20Nilotinib_Mauro2025_nlmixr2lib%0APaper%3A%20Mauro_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nilotinib%2FNilotinib_Mauro2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 14:59 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnilotinib%5D%20Nilotinib_Mauro2025_nlmixr2lib&amp;body=Drug%3A%20nilotinib%0ARecord%3A%20Nilotinib_Mauro2025_nlmixr2lib%0APaper%3A%20Mauro_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nilotinib%2FNilotinib_Mauro2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

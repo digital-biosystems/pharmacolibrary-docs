@@ -5,15 +5,15 @@
 
 # glycopyrronium — `Glycopyrronium_Bartels2021_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="glycopyrronium" model-id="Glycopyrronium_Bartels2021_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients with asthma" measured-compound="glycopyrronium" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="glycopyrronium" model-id="Glycopyrronium_Bartels2021_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="glycopyrronium" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Bartels C, Jain M, Yu J, Tillmann HC, Vaidya S. Population Pharmacokinetic Analysis of Indacaterol/Glycopyrronium/Mometasone Furoate After Administration of Combination Therapies Using the Breezhaler. European journal of drug metabolism and pharmacokinetics 46(4):487–504 (2021).
   ·  DOI: [10.1007/s13318-021-00689-x](https://doi.org/10.1007/s13318-021-00689-x)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Bartels_2021_glycopyrronium`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Bartels_2021_glycopyrronium.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at RACE_JAPANESE = 0, RACE_OTHER = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Bartels_2021_glycopyrronium`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Bartels_2021_glycopyrronium.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at RACE_JAPANESE = 0, RACE_OTHER = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -21,13 +21,11 @@ Bartels C, Jain M, Yu J, Tillmann HC, Vaidya S. Population Pharmacokinetic Analy
 
 **Dosing:** iv.
 
-**Dosed compound ≠ measured compound:** dosed indacaterol/glycopyrronium/mometasone furoate, measured glycopyrronium.
-
 ## Model
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_glycopyrronium/Glycopyrronium_Bartels2021_nlmixr2lib/Glycopyrronium_Bartels2021_nlmixr2lib.svg" alt="Glycopyrronium_Bartels2021_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +42,31 @@ Bartels C, Jain M, Yu J, Tillmann HC, Vaidya S. Population Pharmacokinetic Analy
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glycopyrronium/Glycopyrronium_Bartels2021_nlmixr2lib/Glycopyrronium_Bartels2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Bartels_2021_glycopyrronium` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_race_japanese_vc` | -0.65 |  | as estimated |  |
+| `e_race_other_vc` | -0.063 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `e_wt_vp` | 1 |  | as estimated | yes |
+| `lcl` | 89 | L/h | log (shown back-transformed) |  |
+| `lq` | 350 | L/h | log (shown back-transformed) |  |
+| `lvc` | 440 | L | log (shown back-transformed) |  |
+| `lvp` | 1300 | L | log (shown back-transformed) | yes |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +79,6 @@ Bartels C, Jain M, Yu J, Tillmann HC, Vaidya S. Population Pharmacokinetic Analy
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has indacaterol/glycopyrronium/mometasone furoate, the second reading glycopyrronium; it also differs on 15 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -87,56 +101,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Bartels_2021_glycopyrronium (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab5:row6:col1 = '5700 (15%)'
-- unparsed cell Tab5:row6:col5 = '3700 (21%)'
-- unparsed cell Tab5:row7:col5 = '2.4 (9.8%)'
-- unparsed cell Tab5:row8:col1 = '0.055 (8.2%)'
-- unparsed cell Tab5:row22:col1 = '0.28 (46%)'
-- unparsed cell Tab5:row22:col5 = '0.34 (28%)'
-- unparsed cell Tab5:row23:col1 = '0.43 (29%)'
-- unparsed cell Tab5:row23:col5 = '0.33 (27%)'
-- LLM selected parameter table(s) 5
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.2 (4/20 fields) | 16 |
-
-<details><summary>16 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[body_weight_on_cl_f]` | 0.75 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[body_weight_on_q_f]` | 0.75 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[body_weight_on_vp_f]` | 1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f]` |  | 89 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[duration of zero-order absorption]` | 0.01 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 50 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q/f]` |  | 350 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_f_body_weight]` |  | 0.75 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q319_body_weight]` | 1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q_f_body_weight]` |  | 0.75 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v1_f_body_weight]` |  | 1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v1_f_ethnicity]` |  | -0.65 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v2_f_body_weight]` |  | 1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc/f]` |  | 440 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp/f].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `screen.dose_compound` | indacaterol/glycopyrronium/mometasone furoate | glycopyrronium | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -246,5 +213,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglycopyrronium%5D%20Glycopyrronium_Bartels2021_nlmixr2lib&amp;body=Drug%3A%20glycopyrronium%0ARecord%3A%20Glycopyrronium_Bartels2021_nlmixr2lib%0APaper%3A%20Bartels_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glycopyrronium%2FGlycopyrronium_Bartels2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 19:32 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglycopyrronium%5D%20Glycopyrronium_Bartels2021_nlmixr2lib&amp;body=Drug%3A%20glycopyrronium%0ARecord%3A%20Glycopyrronium_Bartels2021_nlmixr2lib%0APaper%3A%20Bartels_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glycopyrronium%2FGlycopyrronium_Bartels2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

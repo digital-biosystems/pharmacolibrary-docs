@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states a_p, t_p, atc_p, a_e, t_e, atc_e, fcrn_e, fcrna_e … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="mab" model-id="Mab_Patidar2024_nlmixr2lib_mouse" status="needs_review" stale="false" population="" measured-compound="mab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Patidar_2024)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Patidar_2024_mAb_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Patidar_2024_mAb_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Patidar_2024_mAb_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Patidar_2024_mAb_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,65 @@ not matched (stem Patidar_2024)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 44 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Patidar_2024_mAb_mouse` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `alpha_l` | 0.042 |  | as estimated | yes |
+| `bw` | 0.028 | kg | as estimated | yes |
+| `charge` | 0 |  | as estimated | yes |
+| `clcat` | 5.396e-05 | L/h | as estimated | yes |
+| `clrec_p` | 7.27e-06 | L/h | as estimated | yes |
+| `fcrn_b` | 4e+04 | nM | as estimated | yes |
+| `fr` | 0.715 |  | as estimated | yes |
+| `gfr` | 0.0167 | L/h | as estimated | yes |
+| `icc_t` | 0 | nM | as estimated | yes |
+| `icc_tm` | 0 | nM | as estimated | yes |
+| `k1off_per_h` | 1.8 | 1/h | as estimated | yes |
+| `k1on_per_nm_h` | 0.12 |  | as estimated | yes |
+| `kdeg_per_h` | 42.9 | 1/h | as estimated | yes |
+| `keoff_per_h` | 0.0508 | 1/h | as estimated | yes |
+| `keon_per_nm_h` | 5.904 |  | as estimated | yes |
+| `kint_per_h` | 0.015 | 1/h | as estimated | yes |
+| `koff_per_h` | 0.0508 | 1/h | as estimated | yes |
+| `kon_per_nm_h` | 5.9 |  | as estimated | yes |
+| `kpt_per_h` | 0.3465 | 1/h | as estimated | yes |
+| `kptm_per_h` | 0.0192 | 1/h | as estimated | yes |
+| `kup_p_per_h` | 0.05 | 1/h | as estimated | yes |
+| `kup_per_h` | 0.0276 | 1/h | as estimated | yes |
+| `l1` | 0.0002782 | L/h | as estimated | yes |
+| `l2` | 0.0004679 | L/h | as estimated | yes |
+| `ltot` | 0.000738 | L/h | as estimated | yes |
+| `lvp` | 0.00085 | L | log (shown back-transformed) | yes |
+| `mw` | 1.5e+05 | Da | as estimated | yes |
+| `r_large` | 22.85 | nm | as estimated | yes |
+| `r_small` | 4.44 | nm | as estimated | yes |
+| `rm_total` | 71.86 | nM | as estimated | yes |
+| `sigma_leaky` | 0.86 |  | as estimated | yes |
+| `sigma_tight` | 0.9 |  | as estimated | yes |
+| `spino1` | 1 |  | as estimated | yes |
+| `spino2` | 1 |  | as estimated | yes |
+| `spino_p` | 1 |  | as estimated | yes |
+| `ve1` | 9.404e-05 | L | as estimated | yes |
+| `ve2` | 3.685e-05 | L | as estimated | yes |
+| `vis1` | 0.003554 | L | as estimated | yes |
+| `vis2` | 0.001354 | L | as estimated | yes |
+| `vlymph` | 0.001717 | L | as estimated | yes |
+| `vv1` | 0.0004695 | L | as estimated | yes |
+| `vv2` | 0.0003477 | L | as estimated | yes |
+| `x_j` | 0.38 |  | as estimated | yes |
+| `xp_nm3` | 1.32e+04 | nm^3 | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +96,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states a_p, t_p, atc_p, a_e, t_e, atc_e, fcrn_e, fcrna_e … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states a_p, t_p, atc_p, a_e, t_e, atc_e, fcrn_e, fcrna_e …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +109,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +149,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmab%5D%20Mab_Patidar2024_nlmixr2lib_mouse&amp;body=Drug%3A%20mab%0ARecord%3A%20Mab_Patidar2024_nlmixr2lib_mouse%0APaper%3A%20Patidar_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mab%2FMab_Patidar2024_nlmixr2lib_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmab%5D%20Mab_Patidar2024_nlmixr2lib_mouse&amp;body=Drug%3A%20mab%0ARecord%3A%20Mab_Patidar2024_nlmixr2lib_mouse%0APaper%3A%20Patidar_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mab%2FMab_Patidar2024_nlmixr2lib_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: Michaelis-Menten elimination.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="ethanol" model-id="Ethanol_Nemoto2017_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="ethanol" parameterization="apparent" topology="manual_model_class"></div>
 
@@ -14,7 +14,7 @@
 Nemoto A, Masaaki M, Yamaoka K. A Bayesian Approach for Population Pharmacokinetic Modeling of Alcohol in Japanese Individuals. Current therapeutic research, clinical and experimental 84:42–49 (2017).
   ·  DOI: [10.1016/j.curtheres.2017.04.001](https://doi.org/10.1016/j.curtheres.2017.04.001)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Nemoto_2017_ethanol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Nemoto_2017_ethanol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADH1B_S2_HOM = 0, AGE = 29.4, ALDH2_S2_CARRIER = 0, SEXF = 0, WT = 61.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Nemoto_2017_ethanol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Nemoto_2017_ethanol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADH1B_S2_HOM = 0, AGE = 29.4, ALDH2_S2_CARRIER = 0, SEXF = 0, WT = 61.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,33 @@ Nemoto A, Masaaki M, Yamaoka K. A Bayesian Approach for Population Pharmacokinet
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Nemoto_2017_ethanol` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_adh1b_s2_hom_vmax` | 176 | mg/h | as estimated |  |
+| `e_age_ka` | 2.7 |  | as estimated |  |
+| `e_age_vc` | 0.52 |  | as estimated |  |
+| `e_aldh2_s2_carrier_vc` | -20.4 | L | as estimated |  |
+| `e_sexf_ka` | -1.3 | 1/h | as estimated |  |
+| `e_sexf_vc` | -12.2 | L | as estimated |  |
+| `e_wt_vc` | 0.78 |  | as estimated |  |
+| `e_wt_vmax` | 0.78 |  | as estimated |  |
+| `lka` | 3 | 1/h | log (shown back-transformed) | 66.91 |
+| `lkm` | 0.074 | mg/L | log (shown back-transformed) | 144.8 |
+| `lvc` | 49.3 | L | log (shown back-transformed) | 17.15 |
+| `lvmax` | 7790 | mg/h | log (shown back-transformed) | 16.54 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +65,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: Michaelis-Menten elimination.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +78,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +119,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bethanol%5D%20Ethanol_Nemoto2017_nlmixr2lib&amp;body=Drug%3A%20ethanol%0ARecord%3A%20Ethanol_Nemoto2017_nlmixr2lib%0APaper%3A%20Nemoto_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ethanol%2FEthanol_Nemoto2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bethanol%5D%20Ethanol_Nemoto2017_nlmixr2lib&amp;body=Drug%3A%20ethanol%0ARecord%3A%20Ethanol_Nemoto2017_nlmixr2lib%0APaper%3A%20Nemoto_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ethanol%2FEthanol_Nemoto2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

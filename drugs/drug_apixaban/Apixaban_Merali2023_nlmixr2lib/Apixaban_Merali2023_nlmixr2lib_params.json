@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 10 mg oral (B01AF02)",
  "model_id": "Apixaban_Merali2023_nlmixr2lib",
  "molar_masses": {
-  "C_central": 0.4594971
+  "C_central": 0.4594971,
+  "C_peripheral1": 0.4594971
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 1.2795222222222222e-06,

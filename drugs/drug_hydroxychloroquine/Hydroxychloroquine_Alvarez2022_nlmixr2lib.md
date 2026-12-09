@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_dhcq, central_dcq, central_bdcq.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="hydroxychloroquine" model-id="Hydroxychloroquine_Alvarez2022_nlmixr2lib" status="needs_review" stale="false" population="hospitalized COVID-19 patients" measured-compound="hydroxychloroquine" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="hydroxychloroquine" model-id="Hydroxychloroquine_Alvarez2022_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="hydroxychloroquine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Alvarez JC, Davido B, Moine P, Etting I, Annane D, Larabi IA et al. Population Pharmacokinetics of Hydroxychloroquine and 3 Metabolites in COVID-19 Patients and Pharmacokinetic/Pharmacodynamic Application. Pharmaceuticals (Basel, Switzerland) 15(2) (2022).
   ·  DOI: [10.3390/ph15020256](https://doi.org/10.3390/ph15020256)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Alvarez_2022_hydroxychloroquine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Alvarez_2022_hydroxychloroquine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Alvarez_2022_hydroxychloroquine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Alvarez_2022_hydroxychloroquine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,35 @@ Alvarez JC, Davido B, Moine P, Etting I, Annane D, Larabi IA et al. Population P
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Alvarez_2022_hydroxychloroquine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `lcl` | 5.6 | L/h | log (shown back-transformed) |  | 166.4 |
+| `lcl_bdcq` | 11.6 | L/h | log (shown back-transformed) |  | 126.2 |
+| `lcl_dcq` | 49.8 | L/h | log (shown back-transformed) |  | 66.05 |
+| `lcl_dhcq` | 8.89 | L/h | log (shown back-transformed) |  | 116.8 |
+| `lcl_form_bdcq` | 1.84 | L/h | log (shown back-transformed) |  |  |
+| `lcl_form_dcq` | 4.99 | L/h | log (shown back-transformed) |  |  |
+| `lcl_form_dhcq` | 9.63 | L/h | log (shown back-transformed) |  |  |
+| `lka` | 1.15 | 1/h | log (shown back-transformed) | yes |  |
+| `ltlag` | 0.389 | h | log (shown back-transformed) | yes |  |
+| `lvc` | 1850 | L | log (shown back-transformed) |  | 119.7 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,61 +64,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_dhcq, central_dcq, central_bdcq.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_dhcq, central_dcq, central_bdcq), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has hydroxychloroquine, the second reading unknown; it also differs on 15 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Alvarez_2022_hydroxychloroquine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.333 (8/24 fields) | 16 |
-
-<details><summary>16 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl descq].value` | 49.8 | 85.8 | mismatch |
-| `gpt-oss-120b` | `parameters[cl deshcq].value` | 8.89 | 15.2 | mismatch |
-| `gpt-oss-120b` | `parameters[cl didescq].value` | 11.6 | 20.5 | mismatch |
-| `gpt-oss-120b` | `parameters[cl hcq_descq].value` | 4.99 | 7.57 | mismatch |
-| `gpt-oss-120b` | `parameters[cl hcq_deshcq].value` | 9.63 | 11.5 | mismatch |
-| `gpt-oss-120b` | `parameters[cl hcq_didescq].value` | 1.84 | 2.17 | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f hcq]` | 5.60 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f hcq]` |  | 9.16 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 1.15 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` |  | 1.15 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[lag]` | 0.389 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[lag]` |  | 0.389 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp/f hcq]` | 1850 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp/f hcq]` |  | 2190 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | hydroxychloroquine | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | hydroxychloroquine | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -142,5 +118,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhydroxychloroquine%5D%20Hydroxychloroquine_Alvarez2022_nlmixr2lib&amp;body=Drug%3A%20hydroxychloroquine%0ARecord%3A%20Hydroxychloroquine_Alvarez2022_nlmixr2lib%0APaper%3A%20Alvarez_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_hydroxychloroquine%2FHydroxychloroquine_Alvarez2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 07:02 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhydroxychloroquine%5D%20Hydroxychloroquine_Alvarez2022_nlmixr2lib&amp;body=Drug%3A%20hydroxychloroquine%0ARecord%3A%20Hydroxychloroquine_Alvarez2022_nlmixr2lib%0APaper%3A%20Alvarez_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_hydroxychloroquine%2FHydroxychloroquine_Alvarez2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

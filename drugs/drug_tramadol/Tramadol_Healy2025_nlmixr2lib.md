@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_m1, peripheral1_m1 (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="tramadol" model-id="Tramadol_Healy2025_nlmixr2lib" status="needs_review" stale="false" population="neonatal patients" measured-compound="tramadol" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="tramadol" model-id="Tramadol_Healy2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="tramadol" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Healy P, Allegaert K, Della Pasqua O. Evaluation of the effect of CYP2D6 and OCT1 polymorphisms on the pharmacokinetics of tramadol: Implications for clinical safety and dose rationale in paediatric chronic pain. British journal of clinical pharmacology 91(2):283-296 (2025).
   ·  DOI: [10.1111/bcp.16201](https://doi.org/10.1111/bcp.16201)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Healy_2025_tramadol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Healy_2025_tramadol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2D6_ASG2 = 0, CYP2D6_ASG3 = 0, OCT1_ASG1 = 0, OCT1_ASG2 = 0, PAGE = None, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Healy_2025_tramadol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Healy_2025_tramadol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2D6_ASG2 = 0, CYP2D6_ASG3 = 0, OCT1_ASG1 = 0, OCT1_ASG2 = 0, PAGE = None, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,47 @@ Healy P, Allegaert K, Della Pasqua O. Evaluation of the effect of CYP2D6 and OCT
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 22 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Healy_2025_tramadol` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_wt_cl` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc` | 1 |  | as estimated | yes |  |
+| `lcl` | 25.6 | L/h | log (shown back-transformed) |  | 41.8 |
+| `lcl_form_m1_asg1` | 5.08 | L/h | log (shown back-transformed) |  | 93.48 |
+| `lcl_form_m1_asg2` | 11.4 | L/h | log (shown back-transformed) |  | 30.95 |
+| `lcl_form_m1_asg3` | 14.7 | L/h | log (shown back-transformed) |  | 9.391 |
+| `lcl_m1_asg0` | 57.7 | L/h | log (shown back-transformed) |  |  |
+| `lcl_m1_asg1` | 78.7 | L/h | log (shown back-transformed) |  |  |
+| `lcl_m1_asg2` | 62.2 | L/h | log (shown back-transformed) |  |  |
+| `lhill_cl` | 6.76 |  | log (shown back-transformed) | yes |  |
+| `lhill_cl_form_m1` | 9 |  | log (shown back-transformed) | yes |  |
+| `lhill_cl_m1` | 3.4 |  | log (shown back-transformed) | yes |  |
+| `lka` | 1.28 | 1/h | log (shown back-transformed) | yes |  |
+| `lq` | 111 | L/h | log (shown back-transformed) | yes |  |
+| `lq_m1` | 635 | L/h | log (shown back-transformed) | yes | 249.9 |
+| `ltm50_cl` | 39.1 | week | log (shown back-transformed) | yes |  |
+| `ltm50_cl_form_m1` | 39.8 | week | log (shown back-transformed) | yes |  |
+| `ltm50_cl_m1` | 47.7 | week | log (shown back-transformed) | yes |  |
+| `lvc` | 141 | L | log (shown back-transformed) | yes | 48.47 |
+| `lvc_m1` | 78.9 | L | log (shown back-transformed) | yes | 180.6 |
+| `lvp` | 102 | L | log (shown back-transformed) | yes |  |
+| `lvp_m1` | 101 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,62 +76,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_m1, peripheral1_m1 (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_m1, peripheral1_m1), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates PAGE), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has tramadol → o-desmethyltramadol (metabolism), the second reading none; it also differs on 14 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Healy_2025_tramadol (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table bcp16201-tbl-0005: missing_unit_binding
-- table bcp16201-tbl-0005: representations disagree; selected evidence retained, not merged
-- LLM selected parameter table(s) 5
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.4 (10/25 fields) | 15 |
-
-<details><summary>15 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['tramadol', 'o-desmethyltramadol', 'metabolism']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[clmo]` |  | 57.7 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clmo]` | 78.7 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clpm]` |  | 0.628 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[qm]` | 1.98 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_cyp2d6]` |  | 28.7 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_clfm_cyp2d6]` |  | 5.08 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q22_cyp2d6]` | 36.3 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q370_cyp2d6]` | 11.4 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tm50 clpm]` | 39.8 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vm1]` |  | 1.45 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vm1]` | 1.45 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vm2]` | 101 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp1].parameter_id` | Q63 | Q64 | mismatch |
-| `gpt-oss-120b` | `parameters[vp2].parameter_id` | Q64 | Q77 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -143,5 +130,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btramadol%5D%20Tramadol_Healy2025_nlmixr2lib&amp;body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_Healy2025_nlmixr2lib%0APaper%3A%20Healy_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tramadol%2FTramadol_Healy2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-22 11:13 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btramadol%5D%20Tramadol_Healy2025_nlmixr2lib&amp;body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_Healy2025_nlmixr2lib%0APaper%3A%20Healy_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tramadol%2FTramadol_Healy2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

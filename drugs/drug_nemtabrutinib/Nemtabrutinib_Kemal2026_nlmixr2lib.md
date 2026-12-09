@@ -5,14 +5,14 @@
 
 # Nemtabrutinib — `Nemtabrutinib_Kemal2026_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="Nemtabrutinib" model-id="Nemtabrutinib_Kemal2026_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="nemtabrutinib" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 not matched (stem Kemal_2026)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kemal_2026_nemtabrutinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kemal_2026_nemtabrutinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 68, ALB = 41.2, CONMED_ANTACID = 0, CONMED_CYP3A4_IND_MOD = 0, CONMED_CYP3A4_INH_STRONG = 0, CONMED_H2RA = 0, CONMED_PPI = 0, DIS_BCELLNHL = 0, DIS_OTHER_HEME = 0, DIS_WM = 0, DOSE = 1, HEPIMP_MILD = 0, RACE_ASIAN = 0, RACE_BLACK = 0, RENALIMP_MILD = 0, RENALIMP_MOD = 0, SEXF = 0, WT = 73.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kemal_2026_nemtabrutinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kemal_2026_nemtabrutinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 68, ALB = 41.2, CONMED_ANTACID = 0, CONMED_CYP3A4_IND_MOD = 0, CONMED_CYP3A4_INH_STRONG = 0, CONMED_H2RA = 0, CONMED_PPI = 0, DIS_BCELLNHL = 0, DIS_OTHER_HEME = 0, DIS_WM = 0, DOSE = 1, HEPIMP_MILD = 0, RACE_ASIAN = 0, RACE_BLACK = 0, RENALIMP_MILD = 0, RENALIMP_MOD = 0, SEXF = 0, WT = 73.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Kemal_2026)
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 31 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_nemtabrutinib/Nemtabrutinib_Kemal2026_nlmixr2lib/Nemtabrutinib_Kemal2026_nlmixr2lib.svg" alt="Nemtabrutinib_Kemal2026_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,6 +42,45 @@ not matched (stem Kemal_2026)
 | fdepot | Fab | 0.849 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nemtabrutinib/Nemtabrutinib_Kemal2026_nlmixr2lib/Nemtabrutinib_Kemal2026_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kemal_2026_nemtabrutinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_cl` | -0.503 |  | as estimated |  |
+| `e_alb_cl` | -0.395 |  | as estimated |  |
+| `e_antacid_f` | -0.036 |  | as estimated |  |
+| `e_cyp3a4indmod_cl` | 0.022 |  | as estimated |  |
+| `e_cyp3a4inhstr_cl` | -0.0119 |  | as estimated |  |
+| `e_dis_bcellnhl_cl` | -0.166 |  | as estimated |  |
+| `e_dis_bcellnhl_vc` | 0.00224 |  | as estimated |  |
+| `e_dis_other_cl` | -0.0244 |  | as estimated |  |
+| `e_dis_other_vc` | -0.02 |  | as estimated |  |
+| `e_dis_wm_cl` | 0.0718 |  | as estimated |  |
+| `e_dis_wm_vc` | 0.152 |  | as estimated |  |
+| `e_dose_lt30_f` | -0.151 |  | as estimated |  |
+| `e_h2ra_f` | 0.0264 |  | as estimated |  |
+| `e_hepmild_cl` | 0.00401 |  | as estimated |  |
+| `e_ppi_f` | 0.00232 |  | as estimated |  |
+| `e_race_asian_cl` | -0.117 |  | as estimated |  |
+| `e_race_asian_vc` | -0.116 |  | as estimated |  |
+| `e_race_black_cl` | 0.0533 |  | as estimated |  |
+| `e_race_black_vc` | 0.102 |  | as estimated |  |
+| `e_renmild_cl` | 0.0537 |  | as estimated |  |
+| `e_renmod_cl` | -0.00186 |  | as estimated |  |
+| `e_sexf_cl` | -0.133 |  | as estimated |  |
+| `e_sexf_vc` | -0.0901 |  | as estimated |  |
+| `e_wt_cl` | 0.331 |  | as estimated | yes |
+| `e_wt_vc` | 0.807 |  | as estimated | yes |
+| `lalag` | 0.494 | h | log (shown back-transformed) |  |
+| `lcl` | 3.33 | L/h | log (shown back-transformed) |  |
+| `lka` | 2.83 | 1/h | log (shown back-transformed) |  |
+| `lq` | 0.681 | L/h | log (shown back-transformed) |  |
+| `lvc` | 120 | L | log (shown back-transformed) |  |
+| `lvp` | 66.9 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -91,7 +130,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -201,5 +240,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnemtabrutinib%5D%20Nemtabrutinib_Kemal2026_nlmixr2lib&amp;body=Drug%3A%20nemtabrutinib%0ARecord%3A%20Nemtabrutinib_Kemal2026_nlmixr2lib%0APaper%3A%20Kemal_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nemtabrutinib%2FNemtabrutinib_Kemal2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnemtabrutinib%5D%20Nemtabrutinib_Kemal2026_nlmixr2lib&amp;body=Drug%3A%20nemtabrutinib%0ARecord%3A%20Nemtabrutinib_Kemal2026_nlmixr2lib%0APaper%3A%20Kemal_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nemtabrutinib%2FNemtabrutinib_Kemal2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

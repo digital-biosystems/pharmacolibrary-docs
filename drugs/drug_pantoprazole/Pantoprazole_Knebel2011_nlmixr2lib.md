@@ -7,13 +7,13 @@
 
 > ## <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
 
-<div class="pk-model-meta" hidden drug="pantoprazole" model-id="Pantoprazole_Knebel2011_nlmixr2lib" status="not_modelled" stale="false" population="pediatric patients from birth to 16 years" measured-compound="pantoprazole" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="pantoprazole" model-id="Pantoprazole_Knebel2011_nlmixr2lib" status="not_modelled" stale="false" population="" measured-compound="pantoprazole" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Knebel W, Tammara B, Udata C, Comer G, Gastonguay MR, Meng X. Population pharmacokinetic modeling of pantoprazole in pediatric patients from birth to 16 years. Journal of clinical pharmacology 51(3):333–345 (2011).
   ·  DOI: [10.1177/0091270010366146](https://doi.org/10.1177/0091270010366146)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Knebel_2011_pantoprazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Knebel_2011_pantoprazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 0.65, CYP2C19_PM = 0, FORM_GRANULE = 0, FORM_TABLET = 0, OCC = 0, RACE_BLACK = 0, SEXF = 0, TERM_BIRTH = 0, WT = 10, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Knebel_2011_pantoprazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Knebel_2011_pantoprazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 0.65, CYP2C19_PM = 0, FORM_GRANULE = 0, FORM_TABLET = 0, OCC = 0, RACE_BLACK = 0, SEXF = 0, TERM_BIRTH = 0, WT = 10, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,13 +25,13 @@ Knebel W, Tammara B, Udata C, Comer G, Gastonguay MR, Meng X. Population pharmac
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 23 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_pantoprazole/Pantoprazole_Knebel2011_nlmixr2lib/Pantoprazole_Knebel2011_nlmixr2lib.svg" alt="Pantoprazole_Knebel2011_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Not simulated": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_pantoprazole v1_f_pantoprazole q_f_pantoprazole v2_f_pantoprazole kabs_pantoprazole tlag_pantoprazole"></div>
 
@@ -46,13 +46,44 @@ Knebel W, Tammara B, Udata C, Comer G, Gastonguay MR, Meng X. Population pharmac
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pantoprazole/Pantoprazole_Knebel2011_nlmixr2lib/Pantoprazole_Knebel2011_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Knebel_2011_pantoprazole` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `addSd_oral` | 6.08 | ng/mL | as estimated |  |
+| `e_cyp2c19_pm_cl` | 0.0716 |  | as estimated |  |
+| `e_race_black_cl` | 1.29 |  | as estimated |  |
+| `e_sexf_cl` | 1.06 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `e_wt_vp` | 1 |  | as estimated | yes |
+| `lcl` | 1.93 | L/h | log (shown back-transformed) |  |
+| `lfdepot_granule` | -1.221 |  | as estimated |  |
+| `lfdepot_tablet` | 0 |  | as estimated | yes |
+| `lka_granule` | -0.4894 | 1/h | as estimated |  |
+| `lka_tablet` | 0.2776 | 1/h | as estimated |  |
+| `lq` | 0.23 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.444 | h | log (shown back-transformed) |  |
+| `lvc` | 1.3 | L | log (shown back-transformed) |  |
+| `lvp` | 0.596 | L | log (shown back-transformed) |  |
+| `mat_age50` | 0.153 | year | as estimated |  |
+| `mat_age50_preterm_ratio` | 1.38 |  | as estimated |  |
+| `mat_hill` | 1.48 |  | as estimated |  |
+| `propSd_granule` | 0.56 |  | as estimated |  |
+| `propSd_iv` | 0.26 |  | as estimated |  |
+| `propSd_tablet` | 0.586 |  | as estimated |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,8 +96,6 @@ Knebel W, Tammara B, Udata C, Comer G, Gastonguay MR, Meng X. Population pharmac
 **No model has been built from this record yet; the covariate scenarios were not simulated.**
 
 The base model was simulated, not the covariate effects the record defines.
-
-Independently confirmed by `gpt-oss-120b`.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -94,27 +123,9 @@ Independently confirmed by `gpt-oss-120b`.
 **Interpretation flags:**
 - imported from nlmixr2lib model Knebel_2011_pantoprazole (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- no GROBID TEI available — transcribed from abstract in Knebel_2011_metadata.yaml (1 record(s)); values are summary statistics, not a fitted model
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (4/4 fields) | none |
-
-_All readers agree on the compared fields of this record._
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -180,5 +191,5 @@ _All readers agree on the compared fields of this record._
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpantoprazole%5D%20Pantoprazole_Knebel2011_nlmixr2lib&amp;body=Drug%3A%20pantoprazole%0ARecord%3A%20Pantoprazole_Knebel2011_nlmixr2lib%0APaper%3A%20Knebel_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pantoprazole%2FPantoprazole_Knebel2011_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-04 11:01 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpantoprazole%5D%20Pantoprazole_Knebel2011_nlmixr2lib&amp;body=Drug%3A%20pantoprazole%0ARecord%3A%20Pantoprazole_Knebel2011_nlmixr2lib%0APaper%3A%20Knebel_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pantoprazole%2FPantoprazole_Knebel2011_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

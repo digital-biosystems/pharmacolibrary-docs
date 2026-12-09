@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 2000 mg parenteral (J01XA01)",
  "model_id": "Vancomycin_Gao2026_final_model_estimate_rse_estimate_rse_med",
  "molar_masses": {
-  "central.C": 1.449265
+  "central.C": 1.449265,
+  "peripheral.C": 1.449265
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 2.5333333333333334e-06,

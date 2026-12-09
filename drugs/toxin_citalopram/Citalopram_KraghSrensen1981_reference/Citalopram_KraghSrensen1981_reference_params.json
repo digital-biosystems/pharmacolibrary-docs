@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 20 mg oral (N06AB04)",
  "model_id": "Citalopram_KraghSrensen1981_reference",
  "molar_masses": {
-  "central.C": 0.324399
+  "central.C": 0.324399,
+  "peripheral.C": 0.324399
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 1.1666666666666667e-07,

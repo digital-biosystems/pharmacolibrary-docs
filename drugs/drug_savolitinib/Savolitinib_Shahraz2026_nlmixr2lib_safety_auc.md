@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="savolitinib" model-id="Savolitinib_Shahraz2026_nlmixr2lib_safety_auc" status="needs_review" stale="false" population="" measured-compound="savolitinib" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Shahraz_2026)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Shahraz_2026_savolitinib_safety_auc`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Shahraz_2026_savolitinib_safety_auc.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AUC_SAVOLITINIB = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Shahraz_2026_savolitinib_safety_auc`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Shahraz_2026_savolitinib_safety_auc.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AUC_SAVOLITINIB = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,67 @@ not matched (stem Shahraz_2026)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 46 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Shahraz_2026_savolitinib_safety_auc` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_auc_alp` | 1.15e-05 |  | as estimated |
+| `e_auc_alt` | 1.14e-05 |  | as estimated |
+| `e_auc_alt_g3` | -6.51e-08 |  | as estimated |
+| `e_auc_ast` | 1.11e-05 |  | as estimated |
+| `e_auc_ast_g3` | 1.3e-05 |  | as estimated |
+| `e_auc_bili` | 1.75e-05 |  | as estimated |
+| `e_auc_diarrhea` | -1.5e-06 |  | as estimated |
+| `e_auc_discont` | 1.98e-05 |  | as estimated |
+| `e_auc_dose_int` | 4.2e-07 |  | as estimated |
+| `e_auc_dose_red` | -3.51e-05 |  | as estimated |
+| `e_auc_dosemod` | -1.24e-05 |  | as estimated |
+| `e_auc_edema` | -1.92e-05 |  | as estimated |
+| `e_auc_heptox` | 2.57e-05 |  | as estimated |
+| `e_auc_heptox_g3` | 2.49e-05 |  | as estimated |
+| `e_auc_hypoalb` | 5.54e-06 |  | as estimated |
+| `e_auc_hypsen` | -1.04e-05 |  | as estimated |
+| `e_auc_hypsen_g3` | -2.83e-06 |  | as estimated |
+| `e_auc_pyrexia` | 6.07e-06 |  | as estimated |
+| `e_auc_pyrexia_g3` | 1.65e-05 |  | as estimated |
+| `e_auc_teae_rel` | 1.063e-05 |  | as estimated |
+| `e_auc_teae_rel_g3` | 1.675e-05 |  | as estimated |
+| `e_auc_vte` | 2.21e-05 |  | as estimated |
+| `e_logauc_edema_g3` | -0.5231 |  | as estimated |
+| `logit_ref_alp` | 0.02043 |  | logit (shown back-transformed) |
+| `logit_ref_alt` | 0.07799 |  | logit (shown back-transformed) |
+| `logit_ref_alt_g3` | 0.03697 |  | logit (shown back-transformed) |
+| `logit_ref_ast` | 0.07243 |  | logit (shown back-transformed) |
+| `logit_ref_ast_g3` | 0.02298 |  | logit (shown back-transformed) |
+| `logit_ref_bili` | 0.01015 |  | logit (shown back-transformed) |
+| `logit_ref_diarrhea` | 0.1182 |  | logit (shown back-transformed) |
+| `logit_ref_discont` | 0.1007 |  | logit (shown back-transformed) |
+| `logit_ref_dose_int` | 0.1824 |  | logit (shown back-transformed) |
+| `logit_ref_dose_red` | 0.2279 |  | logit (shown back-transformed) |
+| `logit_ref_dosemod` | 0.3007 |  | logit (shown back-transformed) |
+| `logit_ref_edema` | 0.3633 |  | logit (shown back-transformed) |
+| `logit_ref_edema_g3` | 0.8141 |  | logit (shown back-transformed) |
+| `logit_ref_heptox` | 0.2369 |  | logit (shown back-transformed) |
+| `logit_ref_heptox_g3` | 0.08017 |  | logit (shown back-transformed) |
+| `logit_ref_hypoalb` | 0.04653 |  | logit (shown back-transformed) |
+| `logit_ref_hypsen` | 0.05069 |  | logit (shown back-transformed) |
+| `logit_ref_hypsen_g3` | 0.02847 |  | logit (shown back-transformed) |
+| `logit_ref_pyrexia` | 0.1506 |  | logit (shown back-transformed) |
+| `logit_ref_pyrexia_g3` | 0.006693 |  | logit (shown back-transformed) |
+| `logit_ref_teae_rel` | 0.727 |  | logit (shown back-transformed) |
+| `logit_ref_teae_rel_g3` | 0.1932 |  | logit (shown back-transformed) |
+| `logit_ref_vte` | 0.009285 |  | logit (shown back-transformed) |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +99,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates AUC_SAVOLITINIB), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +112,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsavolitinib%5D%20Savolitinib_Shahraz2026_nlmixr2lib_safety_auc&amp;body=Drug%3A%20savolitinib%0ARecord%3A%20Savolitinib_Shahraz2026_nlmixr2lib_safety_auc%0APaper%3A%20Shahraz_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_savolitinib%2FSavolitinib_Shahraz2026_nlmixr2lib_safety_auc%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsavolitinib%5D%20Savolitinib_Shahraz2026_nlmixr2lib_safety_auc&amp;body=Drug%3A%20savolitinib%0ARecord%3A%20Savolitinib_Shahraz2026_nlmixr2lib_safety_auc%0APaper%3A%20Shahraz_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_savolitinib%2FSavolitinib_Shahraz2026_nlmixr2lib_safety_auc%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

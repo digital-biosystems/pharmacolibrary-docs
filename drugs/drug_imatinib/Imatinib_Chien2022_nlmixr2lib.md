@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00353, model 0.00187).
 
-<div class="pk-model-meta" hidden drug="imatinib" model-id="Imatinib_Chien2022_nlmixr2lib" status="needs_review" stale="false" population="healthy volunteers" measured-compound="imatinib" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="imatinib" model-id="Imatinib_Chien2022_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="imatinib" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Chien YH, Würthwein G, Zubiaur P, Posocco B, Pena MÁ, Borobia AM et al. Population pharmacokinetic modelling of imatinib in healthy subjects receiving a single dose of 400 mg. Cancer chemotherapy and pharmacology 90(2):125–136 (2022).
   ·  DOI: [10.1007/s00280-022-04454-y](https://doi.org/10.1007/s00280-022-04454-y)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chien_2022_imatinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chien_2022_imatinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chien_2022_imatinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chien_2022_imatinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Chien YH, Würthwein G, Zubiaur P, Posocco B, Pena MÁ, Borobia AM et al. Popula
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_imatinib/Imatinib_Chien2022_nlmixr2lib/Imatinib_Chien2022_nlmixr2lib.svg" alt="Imatinib_Chien2022_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_imatinib v1_f_imatinib q_f_imatinib v2_f_imatinib kabs_imatinib"></div>
 
@@ -47,9 +47,24 @@ Chien YH, Würthwein G, Zubiaur P, Posocco B, Pena MÁ, Borobia AM et al. Popula
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_imatinib/Imatinib_Chien2022_nlmixr2lib/Imatinib_Chien2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chien_2022_imatinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `lcl` | 13.2 | L/h | log (shown back-transformed) |  |
+| `lka` | 1.22 | 1/h | log (shown back-transformed) |  |
+| `lmtt` | 0.537 | h | log (shown back-transformed) | 80.5 |
+| `lnn` | 3.62 |  | log (shown back-transformed) |  |
+| `lq` | 3.75 | L/h | log (shown back-transformed) |  |
+| `lvc` | 172 | L | log (shown back-transformed) |  |
+| `lvp` | 43.6 | L | log (shown back-transformed) |  |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.947). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,8 +77,6 @@ Chien YH, Würthwein G, Zubiaur P, Posocco B, Pena MÁ, Borobia AM et al. Popula
 **The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00353, model 0.00187).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Extracted — imatinib: CL/F 13.2 L/h, V1/F 172 L, Q/F 3.75 L/h, V2/F 43.6 L, kabs 1.22 1/h.
-
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on `parameters[n].parameter_id`: this record has Q311, the second reading Q900. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -91,53 +104,9 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on `paramet
 **Interpretation flags:**
 - imported from nlmixr2lib model Chien_2022_imatinib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row1:col4 = '13.1 (11.9–14.5)'
-- unparsed cell Tab2:row2:col4 = '3.81 (2.78–5.62)'
-- unparsed cell Tab2:row3:col4 = '170 (154–189)'
-- unparsed cell Tab2:row4:col4 = '44.0 (37.4–54.1)'
-- unparsed cell Tab2:row5:col4 = '1.20 (0.829–1.84)'
-- unparsed cell Tab2:row6:col4 = '0.530 (0.376–0.735)'
-- unparsed cell Tab2:row7:col4 = '3.60 (2.51–18.3)'
-- unparsed cell Tab2:row8:col4 = '24.2 (18.3–30.3)'
-- unparsed cell Tab2:row9:col1 = 'Interindividual variability of V1'
-- unparsed cell Tab2:row9:col4 = '27.3 (19.9–33.7)'
-- unparsed cell Tab2:row10:col4 = '85.1 (52.6–128.6)'
-- unparsed cell Tab2:row11:col4 = '77.4 (40.2–122.2)'
-- unparsed cell Tab2:row12:col4 = '13.2 (10.6–15.8)'
-- unparsed cell Chien_2022_table_3:row0:col1 = 'AUC0-72'
-- unparsed cell Chien_2022_table_3:row0:col2 = 'AUC0-72'
-- unparsed cell Chien_2022_table_3:row0:col3 = '31.2 (29.0%)'
-- unparsed cell Chien_2022_table_3:row0:col4 = '30.2 (24.5%)'
-- unparsed cell Chien_2022_table_3:row4:col3 = '3.04 (2.54–4.38)'
-- unparsed cell Chien_2022_table_3:row4:col4 = '2.97 (2.50–4.13)'
-- companion parameter table 3 transcribed (2 record(s))
-- LLM selected parameter table(s) 2, 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | not confirmed | 0.947 (18/19 fields) | 1 |
-
-<details><summary>1 field discrepancy</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[n].parameter_id` | Q311 | Q900 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -254,5 +223,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bimatinib%5D%20Imatinib_Chien2022_nlmixr2lib&amp;body=Drug%3A%20imatinib%0ARecord%3A%20Imatinib_Chien2022_nlmixr2lib%0APaper%3A%20Chien_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_imatinib%2FImatinib_Chien2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 01:33 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bimatinib%5D%20Imatinib_Chien2022_nlmixr2lib&amp;body=Drug%3A%20imatinib%0ARecord%3A%20Imatinib_Chien2022_nlmixr2lib%0APaper%3A%20Chien_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_imatinib%2FImatinib_Chien2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

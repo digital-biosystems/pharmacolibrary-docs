@@ -1,18 +1,18 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;J04A&quot;,&quot;href&quot;:&quot;atc/J04A.md&quot;},{&quot;label&quot;:&quot;isoniazid&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/&quot;},{&quot;label&quot;:&quot;Wilkins_2011 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Isoniazid_Horita2018_nlmixr2lib&quot;,&quot;label&quot;:&quot;Horita_2018_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Horita2018_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Kloprogge2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kloprogge_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Kloprogge2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Li2026_nlmixr2lib_3h2p2&quot;,&quot;label&quot;:&quot;Li_2026_nlmixr2lib_3h2p2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Li2026_nlmixr2lib_3h2p2.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Li2026_nlmixr2lib_3hr&quot;,&quot;label&quot;:&quot;Li_2026_nlmixr2lib_3hr&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Li2026_nlmixr2lib_3hr.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Li2026_nlmixr2lib_6h&quot;,&quot;label&quot;:&quot;Li_2026_nlmixr2lib_6h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Li2026_nlmixr2lib_6h.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Vinnard2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Vinnard_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Vinnard2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Wilkins2011_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wilkins_2011_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Wilkins2011_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Isoniazid_Calderin2025_reference&quot;,&quot;label&quot;:&quot;Calderin_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Calderin2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Chirehwa2016_reference&quot;,&quot;label&quot;:&quot;Chirehwa_2016_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Chirehwa2016_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Isoniazid_Horita2018_nlmixr2lib&quot;,&quot;label&quot;:&quot;Horita_2018_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Horita2018_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Kloprogge2020_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kloprogge_2020_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Kloprogge2020_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Li2026_nlmixr2lib_3h2p2&quot;,&quot;label&quot;:&quot;Li_2026_nlmixr2lib_3h2p2&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Li2026_nlmixr2lib_3h2p2.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Li2026_nlmixr2lib_3hr&quot;,&quot;label&quot;:&quot;Li_2026_nlmixr2lib_3hr&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Li2026_nlmixr2lib_3hr.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Li2026_nlmixr2lib_6h&quot;,&quot;label&quot;:&quot;Li_2026_nlmixr2lib_6h&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Li2026_nlmixr2lib_6h.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Vinnard2017_nlmixr2lib&quot;,&quot;label&quot;:&quot;Vinnard_2017_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Vinnard2017_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Wilkins2011_nlmixr2lib&quot;,&quot;label&quot;:&quot;Wilkins_2011_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Wilkins2011_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Isoniazid_Aruldhas2019_nlmixr2lib&quot;,&quot;label&quot;:&quot;Aruldhas_2019_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Aruldhas2019_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Calderin2025_reference&quot;,&quot;label&quot;:&quot;Calderin_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Calderin2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Isoniazid_Chirehwa2016_reference&quot;,&quot;label&quot;:&quot;Chirehwa_2016_PAGE_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_isoniazid/Isoniazid_Chirehwa2016_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # isoniazid — `Isoniazid_Wilkins2011_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="isoniazid" model-id="Isoniazid_Wilkins2011_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="isoniazid" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 not matched (stem Wilkins_2011)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wilkins_2011_isoniazid`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wilkins_2011_isoniazid.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at HIV_POS = 0, MIX_FAST_ELIM = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wilkins_2011_isoniazid`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wilkins_2011_isoniazid.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at HIV_POS = 0, MIX_FAST_ELIM = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Wilkins_2011)
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_isoniazid/Isoniazid_Wilkins2011_nlmixr2lib/Isoniazid_Wilkins2011_nlmixr2lib.svg" alt="Isoniazid_Wilkins2011_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,6 +42,26 @@ not matched (stem Wilkins_2011)
 | tlag | tlag | 0.18 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_isoniazid/Isoniazid_Wilkins2011_nlmixr2lib/Isoniazid_Wilkins2011_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wilkins_2011_isoniazid` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_hiv_pos_cl` | -0.174 |  | as estimated |  |  |
+| `e_mix_fast_elim_cl` | 0.8006 |  | as estimated |  |  |
+| `e_sexf_vc` | -0.103 |  | as estimated |  |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |  |
+| `lcl` | 9.7 | L/h | log (shown back-transformed) |  |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 26.2 |
+| `lka` | 1.85 | 1/h | log (shown back-transformed) |  |  |
+| `lq` | 3.34 | L/h | log (shown back-transformed) |  |  |
+| `ltlag` | 0.18 | h | log (shown back-transformed) |  |  |
+| `lvc` | 57.7 | L | log (shown back-transformed) |  |  |
+| `lvp` | 1730 | L | log (shown back-transformed) |  |  |
+
 
 ## Caveats
 
@@ -91,7 +111,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -203,5 +223,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisoniazid%5D%20Isoniazid_Wilkins2011_nlmixr2lib&amp;body=Drug%3A%20isoniazid%0ARecord%3A%20Isoniazid_Wilkins2011_nlmixr2lib%0APaper%3A%20Wilkins_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_isoniazid%2FIsoniazid_Wilkins2011_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisoniazid%5D%20Isoniazid_Wilkins2011_nlmixr2lib&amp;body=Drug%3A%20isoniazid%0ARecord%3A%20Isoniazid_Wilkins2011_nlmixr2lib%0APaper%3A%20Wilkins_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_isoniazid%2FIsoniazid_Wilkins2011_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

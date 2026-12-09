@@ -12,7 +12,7 @@
 ## Citation
 not matched (stem Arshad_2021)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Arshad_2021_methotrexate`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Arshad_2021_methotrexate.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 58, BSA = 1.73, CREAT = 0.74, OCC = 0, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Arshad_2021_methotrexate`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Arshad_2021_methotrexate.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 58, BSA = 1.73, CREAT = 0.74, OCC = 0, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Arshad_2021)
 
 **Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_methotrexate/Methotrexate_Arshad2021_nlmixr2lib/Methotrexate_Arshad2021_nlmixr2lib.svg" alt="Methotrexate_Arshad2021_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,6 +42,24 @@ not matched (stem Arshad_2021)
 | vp2 | V3 | 2.36 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methotrexate/Methotrexate_Arshad2021_nlmixr2lib/Methotrexate_Arshad2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Arshad_2021_methotrexate` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_age_cl` | -0.18 |  | as estimated |
+| `e_bsa_cl` | 0.23 |  | as estimated |
+| `e_creat_cl` | -0.49 |  | as estimated |
+| `e_sexf_cl` | -0.16 |  | as estimated |
+| `lcl` | 4.52 | L/h | log (shown back-transformed) |
+| `lq` | 0.37 | L/h | log (shown back-transformed) |
+| `lq2` | 0.02 | L/h | log (shown back-transformed) |
+| `lvc` | 4.29 | L | log (shown back-transformed) |
+| `lvp` | 2.51 | L | log (shown back-transformed) |
+| `lvp2` | 2.36 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -88,7 +106,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -199,5 +217,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethotrexate%5D%20Methotrexate_Arshad2021_nlmixr2lib&amp;body=Drug%3A%20methotrexate%0ARecord%3A%20Methotrexate_Arshad2021_nlmixr2lib%0APaper%3A%20Arshad_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_methotrexate%2FMethotrexate_Arshad2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethotrexate%5D%20Methotrexate_Arshad2021_nlmixr2lib&amp;body=Drug%3A%20methotrexate%0ARecord%3A%20Methotrexate_Arshad2021_nlmixr2lib%0APaper%3A%20Arshad_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_methotrexate%2FMethotrexate_Arshad2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

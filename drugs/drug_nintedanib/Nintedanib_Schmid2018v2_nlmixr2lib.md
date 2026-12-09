@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_bibf, central_bibf (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="nintedanib" model-id="Nintedanib_Schmid2018v2_nlmixr2lib" status="needs_review" stale="false" population="patients with NSCLC or IPF" measured-compound="nintedanib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="nintedanib" model-id="Nintedanib_Schmid2018v2_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="nintedanib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Schmid U, Liesenfeld KH, Fleury A, Dallinger C, Freiwald M. Population pharmacokinetics of nintedanib, an inhibitor of tyrosine kinases, in patients with non-small cell lung cancer or idiopathic pulmonary fibrosis. Cancer chemotherapy and pharmacology 81(1):89–101 (2018).
   ·  DOI: [10.1007/s00280-017-3452-0](https://doi.org/10.1007/s00280-017-3452-0)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Schmid_2017_nintedanib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Schmid_2017_nintedanib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 62, ECOG_GE1 = 0, LDH = None, RACE_ASIAN = 0, RACE_INDIAN = 0, RACE_IND_CHI_TWN = 0, RACE_KOREAN = 0, SMOKE = 0, STUDY_LUMELUNG2 = 0, STUDY_NSCLC_NIN_PH2 = 0, STUDY_TOMORROW = 0, TUMTP_NSCLC_NONADENO = 0, WT = 71.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Schmid_2017_nintedanib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Schmid_2017_nintedanib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 62, ECOG_GE1 = 0, LDH = None, RACE_ASIAN = 0, RACE_INDIAN = 0, RACE_IND_CHI_TWN = 0, RACE_KOREAN = 0, SMOKE = 0, STUDY_LUMELUNG2 = 0, STUDY_NSCLC_NIN_PH2 = 0, STUDY_TOMORROW = 0, TUMTP_NSCLC_NONADENO = 0, WT = 71.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,51 @@ Schmid U, Liesenfeld KH, Fleury A, Dallinger C, Freiwald M. Population pharmacok
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 26 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Schmid_2017_nintedanib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_age_fdepot` | 0.00959 | 1/year | as estimated |  |  |
+| `e_asiannonind_fdepot_bibf` | 1.2 |  | as estimated |  |  |
+| `e_ecog_fdepot_bibf` | 1.16 |  | as estimated |  |  |
+| `e_indchitwn_fdepot` | 1.33 |  | as estimated |  |  |
+| `e_indian_fdepot_bibf` | 1.9 |  | as estimated |  |  |
+| `e_korean_fdepot` | 0.781 |  | as estimated |  |  |
+| `e_ldh_bp_fdepot_bibf` | 688 | U/L | as estimated |  |  |
+| `e_ldh_coef_fdepot_bibf` | 0.000656 |  | as estimated |  |  |
+| `e_nonaden_ka_bibf` | 1.36 |  | as estimated |  |  |
+| `e_smoke_fdepot` | 0.794 |  | as estimated |  |  |
+| `e_studyhi_fdepot` | 1.3 |  | as estimated |  |  |
+| `e_studyphii_ka` | 2.2 |  | as estimated |  |  |
+| `e_studyphii_ka_bibf` | 0.756 |  | as estimated |  |  |
+| `e_wt_cl` | 0.619 |  | as estimated |  |  |
+| `e_wt_fdepot_bibf` | -0.848 |  | as estimated |  |  |
+| `lcl` | 897 | L/h | log (shown back-transformed) |  |  |
+| `lcl_bibf` | 7.05 | L/h | log (shown back-transformed) |  |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 49.1 |
+| `lfdepot_bibf` | 0.011 |  | log (shown back-transformed) |  | 56.7 |
+| `lffm` | 0.000931 |  | log (shown back-transformed) | yes |  |
+| `lka` | 0.0376 | 1/h | log (shown back-transformed) |  | 32.4 |
+| `lka_bibf` | -2.895 | 1/h | as estimated |  |  |
+| `ltlag` | 0.417 | h | log (shown back-transformed) |  |  |
+| `ltlag_bibf` | 0.417 | h | log (shown back-transformed) | yes |  |
+| `lvc` | 465 | L | log (shown back-transformed) |  | 119 |
+| `lvc_bibf` | 8.603 | L | log (shown back-transformed) | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.824). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,64 +80,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_bibf, central_bibf (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot_bibf, central_bibf), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates LDH), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of percentage change in aucτ,ss: this record has none, the second reading none; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Schmid_2017_nintedanib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row26:col1 = '49.1 (6.64c)'
-- unparsed cell Tab3:row27:col1 = '32.4 (19.2c)'
-- unparsed cell Tab3:row29:col1 = '119 (15.7c)'
-- unparsed cell Tab3:row31:col1 = '0.526 (4.58c)'
-- transposed table Schmid_2018_2_table_4: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- unparsed cell Schmid_2018_2_table_4:row0:col1 = 'BIBF 1202'
-- unparsed cell Schmid_2018_2_table_4:row0:col2 = '62 yearsa'
-- unparsed cell Schmid_2018_2_table_4:row0:col4 = '71.5 kga'
-- unparsed cell Schmid_2018_2_table_4:row0:col6 = 'ECOG ≥ 1'
-- unparsed cell Schmid_2018_2_table_4:row1:col2 = '45 yearsb: ↓16%76 yearsc: ↑13%'
-- unparsed cell Schmid_2018_2_table_4:row1:col3 = 'Current smoker: ↓21%'
-- unparsed cell Schmid_2018_2_table_4:row1:col4 = '50 kgb: ↑25%100 kgc: ↓19%'
-- unparsed cell Schmid_2018_2_table_4:row2:col2 = '45 yearsb: ↓16%76 yearsc: ↑13%'
-- unparsed cell Schmid_2018_2_table_4:row2:col3 = 'Current smoker: ↓21%'
-- unparsed cell Schmid_2018_2_table_4:row2:col4 = '50 kgb: ↑32%100 kgc: ↓22%'
-- companion parameter table 4 transcribed (5 record(s), model stage 'final')
-- LLM selected parameter table(s) 3, 4
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | not confirmed | 0.824 (14/17 fields) | 3 |
-
-<details><summary>3 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[percentage change in aucτ,ss]` |  |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ age]` | 0.00959 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ wt].parameter_id` | Q319 | Q900 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -145,5 +134,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnintedanib%5D%20Nintedanib_Schmid2018v2_nlmixr2lib&amp;body=Drug%3A%20nintedanib%0ARecord%3A%20Nintedanib_Schmid2018v2_nlmixr2lib%0APaper%3A%20Schmid_2018_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nintedanib%2FNintedanib_Schmid2018v2_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 03:19 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnintedanib%5D%20Nintedanib_Schmid2018v2_nlmixr2lib&amp;body=Drug%3A%20nintedanib%0ARecord%3A%20Nintedanib_Schmid2018v2_nlmixr2lib%0APaper%3A%20Schmid_2018_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nintedanib%2FNintedanib_Schmid2018v2_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -5,15 +5,15 @@
 
 # mavacamten — `Mavacamten_Chang2024_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="mavacamten" model-id="Mavacamten_Chang2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="adults with hypertrophic cardiomyopathy and healthy adults" measured-compound="mavacamten" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="mavacamten" model-id="Mavacamten_Chang2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="mavacamten" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Chang P, Perera V, Salinger DH, Merali S, Thanneer N, Back H et al. Characterization of mavacamten pharmacokinetics in patients with hypertrophic cardiomyopathy to inform dose titration. CPT: pharmacometrics & systems pharmacology 13(9):1462–1475 (2024).
   ·  DOI: [10.1002/psp4.13197](https://doi.org/10.1002/psp4.13197)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chang_2024_mavacamten`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chang_2024_mavacamten.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_ESOMEPRAZOLE = 0, CONMED_OMEPRAZOLE = 0, CRCL = 95, CYP2C19_IM = 0, CYP2C19_MISSING = 0, CYP2C19_PM = 0, CYP2C19_RM = 0, CYP2C19_UM = 0, DIS_HEALTHY = 0, DOSE_MAVACAMTEN_MG = 5, FED = 0, FORM_SOLUTION = 0, SEXF = 0, STUDY_MYK461014 = 0, WT = 84, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chang_2024_mavacamten`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chang_2024_mavacamten.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_ESOMEPRAZOLE = 0, CONMED_OMEPRAZOLE = 0, CRCL = 95, CYP2C19_IM = 0, CYP2C19_MISSING = 0, CYP2C19_PM = 0, CYP2C19_RM = 0, CYP2C19_UM = 0, DIS_HEALTHY = 0, DOSE_MAVACAMTEN_MG = 5, FED = 0, FORM_SOLUTION = 0, SEXF = 0, STUDY_MYK461014 = 0, WT = 84, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Chang P, Perera V, Salinger DH, Merali S, Thanneer N, Back H et al. Characteriza
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 30 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_mavacamten/Mavacamten_Chang2024_nlmixr2lib/Mavacamten_Chang2024_nlmixr2lib.svg" alt="Mavacamten_Chang2024_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -45,13 +45,51 @@ Chang P, Perera V, Salinger DH, Merali S, Thanneer N, Back H et al. Characteriza
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mavacamten/Mavacamten_Chang2024_nlmixr2lib/Mavacamten_Chang2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chang_2024_mavacamten` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_crcl_cl` | 0.205 |  | as estimated |  |
+| `e_cyp2c19_im_cl` | -0.331 |  | as estimated |  |
+| `e_cyp2c19_missing_cl` | -0.14 |  | as estimated |  |
+| `e_cyp2c19_pm_cl` | -0.722 |  | as estimated |  |
+| `e_cyp2c19_rm_cl` | -0.00218 |  | as estimated |  |
+| `e_cyp2c19_um_cl` | 0.253 |  | as estimated |  |
+| `e_dose_f` | 0.0777 |  | as estimated |  |
+| `e_dose_ka` | -0.135 |  | as estimated |  |
+| `e_dose_tlag` | -0.087 |  | as estimated |  |
+| `e_esomeprazole_cl` | -0.421 |  | as estimated |  |
+| `e_form_solution_f` | -0.194 |  | as estimated |  |
+| `e_form_solution_ka` | 0.681 |  | as estimated |  |
+| `e_healthy_cl` | 0.272 |  | as estimated |  |
+| `e_healthy_fast_f` | -0.314 |  | as estimated |  |
+| `e_healthy_fast_ka` | 0.873 |  | as estimated |  |
+| `e_healthy_fed_f` | -0.433 |  | as estimated |  |
+| `e_omeprazole_cl` | -0.332 |  | as estimated |  |
+| `e_sexf_cl` | 0.273 |  | as estimated |  |
+| `e_sexf_f` | 0.0945 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc_vp` | 0.813 |  | as estimated |  |
+| `expSd` | 0.1709 |  | as estimated |  |
+| `expSdMyk461014` | 0.6914 |  | as estimated |  |
+| `lcl` | 0.914 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 0.301 | 1/h | log (shown back-transformed) |  |
+| `lq` | 16.3 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.192 | h | log (shown back-transformed) |  |
+| `lvc` | 6.63 | L | log (shown back-transformed) |  |
+| `lvp` | 252 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.909). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,8 +102,6 @@ Chang P, Perera V, Salinger DH, Merali S, Thanneer N, Back H et al. Characteriza
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of alag1: this record has none, the second reading 0.192. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -91,36 +127,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Chang_2024_mavacamten (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp413197-tbl-0003:row2:col1 = '6.63 L'
-- unparsed cell psp413197-tbl-0003:row3:col1 = '252 L'
-- unparsed cell psp413197-tbl-0003:row5:col1 = '0.301 h−1'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.909 (10/11 fields) | 1 |
-
-<details><summary>1 field discrepancy</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[alag1]` |  | 0.192 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -234,5 +243,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmavacamten%5D%20Mavacamten_Chang2024_nlmixr2lib&amp;body=Drug%3A%20mavacamten%0ARecord%3A%20Mavacamten_Chang2024_nlmixr2lib%0APaper%3A%20Chang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mavacamten%2FMavacamten_Chang2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 11:29 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmavacamten%5D%20Mavacamten_Chang2024_nlmixr2lib&amp;body=Drug%3A%20mavacamten%0ARecord%3A%20Mavacamten_Chang2024_nlmixr2lib%0APaper%3A%20Chang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mavacamten%2FMavacamten_Chang2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

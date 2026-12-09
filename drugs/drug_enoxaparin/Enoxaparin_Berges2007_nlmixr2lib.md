@@ -12,7 +12,7 @@
 ## Citation
 not matched (stem Berges_2007)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Berges_2007_enoxaparin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Berges_2007_enoxaparin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 69, WT = 65, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Berges_2007_enoxaparin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Berges_2007_enoxaparin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 69, WT = 65, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Berges_2007)
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_enoxaparin/Enoxaparin_Berges2007_nlmixr2lib/Enoxaparin_Berges2007_nlmixr2lib.svg" alt="Enoxaparin_Berges2007_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -41,6 +41,22 @@ not matched (stem Berges_2007)
 | ka | kabs | 0.63 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_enoxaparin/Enoxaparin_Berges2007_nlmixr2lib/Enoxaparin_Berges2007_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Berges_2007_enoxaparin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_crcl_cl` | 0.25 |  | as estimated |
+| `e_wt_cl` | 0.78 |  | as estimated |
+| `e_wt_vc` | 1.25 |  | as estimated |
+| `lcl` | 0.7 | L/h | log (shown back-transformed) |
+| `lka` | 0.63 | 1/h | log (shown back-transformed) |
+| `lq` | 0.34 | L/h | log (shown back-transformed) |
+| `lvc` | 6.43 | L | log (shown back-transformed) |
+| `lvp` | 8.18 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -90,7 +106,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -198,5 +214,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Benoxaparin%5D%20Enoxaparin_Berges2007_nlmixr2lib&amp;body=Drug%3A%20enoxaparin%0ARecord%3A%20Enoxaparin_Berges2007_nlmixr2lib%0APaper%3A%20Berges_2007%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_enoxaparin%2FEnoxaparin_Berges2007_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Benoxaparin%5D%20Enoxaparin_Berges2007_nlmixr2lib&amp;body=Drug%3A%20enoxaparin%0ARecord%3A%20Enoxaparin_Berges2007_nlmixr2lib%0APaper%3A%20Berges_2007%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_enoxaparin%2FEnoxaparin_Berges2007_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

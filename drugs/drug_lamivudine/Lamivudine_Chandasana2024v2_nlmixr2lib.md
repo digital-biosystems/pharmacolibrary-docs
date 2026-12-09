@@ -5,15 +5,15 @@
 
 # lamivudine — `Lamivudine_Chandasana2024v2_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="lamivudine" model-id="Lamivudine_Chandasana2024v2_nlmixr2lib" status="accepted_with_caveats" stale="false" population="virologically suppressed adults living with HIV-1" measured-compound="lamivudine" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="lamivudine" model-id="Lamivudine_Chandasana2024v2_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="lamivudine" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Chandasana H, Singh R, Adkison K, Ait-Khaled M, Pene Dumitrescu T. Population pharmacokinetic modeling of dolutegravir/lamivudine to support a once-daily fixed-dose combination regimen in virologically suppressed adults living with HIV-1. Antimicrobial agents and chemotherapy 68(5):e0150423 (2024).
   ·  DOI: [10.1128/aac.01504-23](https://doi.org/10.1128/aac.01504-23)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chandasana_2024_lamivudine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chandasana_2024_lamivudine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 99, RACE_BLACK = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chandasana_2024_lamivudine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chandasana_2024_lamivudine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 99, RACE_BLACK = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -21,13 +21,11 @@ Chandasana H, Singh R, Adkison K, Ait-Khaled M, Pene Dumitrescu T. Population ph
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed dolutegravir/lamivudine, measured lamivudine.
-
 ## Model
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_lamivudine/Lamivudine_Chandasana2024v2_nlmixr2lib/Lamivudine_Chandasana2024v2_nlmixr2lib.svg" alt="Lamivudine_Chandasana2024v2_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -45,13 +43,30 @@ Chandasana H, Singh R, Adkison K, Ait-Khaled M, Pene Dumitrescu T. Population ph
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lamivudine/Lamivudine_Chandasana2024v2_nlmixr2lib/Lamivudine_Chandasana2024v2_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chandasana_2024_lamivudine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_crcl_cl` | 0.533 |  | as estimated |  |
+| `e_race_black_cl` | -0.237 |  | as estimated |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `lcl` | 19.6 | L/h | log (shown back-transformed) |  |
+| `lka` | 2.3 | 1/h | log (shown back-transformed) |  |
+| `lq` | 2.97 | L/h | log (shown back-transformed) |  |
+| `lvc` | 105 | L | log (shown back-transformed) |  |
+| `propSd` | 0.5992 |  | as estimated |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.941). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,8 +79,6 @@ Chandasana H, Singh R, Adkison K, Ait-Khaled M, Pene Dumitrescu T. Population ph
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has dolutegravir/lamivudine, the second reading dolutegravir/lamivudine fixed‑dose combination (50 mg dolutegravir, 300 mg lamivudine). That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -93,71 +106,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Chandasana_2024_lamivudine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell T2:row3:col2 = '1.9%'
-- unparsed cell T2:row3:col3 = '0.826, 0.890'
-- unparsed cell T2:row3:col5 = '0.826, 0.892'
-- unparsed cell T2:row4:col2 = '2.73%'
-- unparsed cell T2:row4:col3 = '15.8, 17.6'
-- unparsed cell T2:row4:col5 = '15.8, 17.6'
-- unparsed cell T2:row5:col3 = '1.72, 2.59'
-- unparsed cell T2:row5:col5 = '1.783, 2.753'
-- unparsed cell T2:row6:col3 = '0.293, 0.562'
-- unparsed cell T2:row6:col5 = '0.263, 0.593'
-- unparsed cell T2:row7:col3 = '0.711, 1.12'
-- unparsed cell T2:row7:col5 = '0.713, 1.147'
-- unparsed cell T2:row8:col3 = '−0.223, –0.0827'
-- unparsed cell T2:row8:col5 = '−0.227, –0.8'
-- unparsed cell T2:row9:col3 = '0.777, 0.911'
-- unparsed cell T2:row9:col5 = '0.776, 0.913'
-- unparsed cell T2:row11:col5 = '0.056, 0.079'
-- unparsed cell T2:row12:col5 = '0.033, 0.084'
-- unparsed cell T2:row14:col5 = '0.322, 0.360'
-- unparsed cell T2:row16:col3 = '18.8, 20.5'
-- unparsed cell T2:row16:col5 = '18.7, 20.5'
-- unparsed cell T2:row17:col3 = '96.9, 113'
-- unparsed cell T2:row17:col5 = '97.9, 112.7'
-- unparsed cell T2:row18:col3 = '2.59, 3.34'
-- unparsed cell T2:row18:col5 = '2.55, 3.35'
-- unparsed cell T2:row19:col3 = '1.6, 2.99'
-- unparsed cell T2:row19:col5 = '1.84, 3.85'
-- unparsed cell T2:row20:col3 = '0.336, 0.731'
-- unparsed cell T2:row20:col5 = '0.330, 0.732'
-- unparsed cell T2:row21:col3 = '0.691, 0.887'
-- unparsed cell T2:row21:col5 = '0.695, 0.889'
-- unparsed cell T2:row23:col5 = '0.0565, 0.124'
-- unparsed cell T2:row24:col5 = '−0.091, –0.0180'
-- unparsed cell T2:row25:col5 = '0.099, 0.238'
-- unparsed cell T2:row26:col5 = '0.169, 0.344'
-- unparsed cell T2:row28:col5 = '0.333, 0.390'
-- companion parameter table 3 transcribed (0 record(s))
-- LLM selected parameter table(s) 3
-- dropped sensitivity-analysis table(s) 2 from the LLM selection — perturbations of a model, not a model
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.941 (16/17 fields) | 1 |
-
-<details><summary>1 field discrepancy</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `screen.dose_compound` | dolutegravir/lamivudine | dolutegravir/lamivudine fixed‑dose combination (50 mg dolutegravir, 300 mg lamivudine) | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -274,5 +225,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blamivudine%5D%20Lamivudine_Chandasana2024v2_nlmixr2lib&amp;body=Drug%3A%20lamivudine%0ARecord%3A%20Lamivudine_Chandasana2024v2_nlmixr2lib%0APaper%3A%20Chandasana_2024_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lamivudine%2FLamivudine_Chandasana2024v2_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 13:08 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blamivudine%5D%20Lamivudine_Chandasana2024v2_nlmixr2lib&amp;body=Drug%3A%20lamivudine%0ARecord%3A%20Lamivudine_Chandasana2024v2_nlmixr2lib%0APaper%3A%20Chandasana_2024_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lamivudine%2FLamivudine_Chandasana2024v2_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

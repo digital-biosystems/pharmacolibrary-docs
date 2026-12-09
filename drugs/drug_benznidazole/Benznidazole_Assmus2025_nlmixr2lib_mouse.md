@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states auc_total, t_above_mic.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="benznidazole" model-id="Benznidazole_Assmus2025_nlmixr2lib_mouse" status="needs_review" stale="false" population="uninfected BALB/c mice" measured-compound="benznidazole" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="benznidazole" model-id="Benznidazole_Assmus2025_nlmixr2lib_mouse" status="needs_review" stale="false" population="" measured-compound="benznidazole" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Assmus F, Adehin A, Hoglund RM, Fortes Francisco A, Lewis MD, Kelly JM et al. Pharmacokinetic-pharmacodynamic modeling of benznidazole and its antitrypanosomal activity in a murine model of chronic Chagas disease. PLoS neglected tropical diseases 19(5):e0012968 (2025).
   ·  DOI: [10.1371/journal.pntd.0012968](https://doi.org/10.1371/journal.pntd.0012968)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Assmus_2025_benznidazole_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Assmus_2025_benznidazole_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_BZN_MGKG = 30, WT = 0.0194, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Assmus_2025_benznidazole_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Assmus_2025_benznidazole_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_BZN_MGKG = 30, WT = 0.0194, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -28,18 +28,37 @@ Assmus F, Adehin A, Hoglund RM, Fortes Francisco A, Lewis MD, Kelly JM et al. Ph
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Assmus_2025_benznidazole_mouse` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_auc_cure` | 0.0033 |  | as estimated |  |  |
+| `e_dose_ka` | -0.775 |  | as estimated |  |  |
+| `e_tmic_cure` | 1.497 | 1/day | as estimated |  |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc` | 1 |  | as estimated | yes |  |
+| `lcl` | 0.0106 | L/h | log (shown back-transformed) |  | 17.39 |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |  |
+| `lka` | 2.18 | 1/h | log (shown back-transformed) |  |  |
+| `logite0_cure_auc` | 0.1025 |  | logit (shown back-transformed) |  |  |
+| `logite0_cure_tmic` | 0.1348 |  | logit (shown back-transformed) |  |  |
+| `lvc` | 0.0197 | L | log (shown back-transformed) |  | 16.57 |
+| `mic` | 6.427 | ug/mL | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,56 +68,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states auc_total, t_above_mic.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states auc_total, t_above_mic), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has benznidazole, the second reading unknown; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Assmus_2025_benznidazole_mouse (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell pntd.0012968.t002:row2:col1 = '2.18 (15.9%)'
-- unparsed cell pntd.0012968.t002:row3:col1 = '10.6 (5.6%)'
-- unparsed cell pntd.0012968.t002:row3:col3 = '17.4 (17.0%)'
-- unparsed cell pntd.0012968.t002:row4:col1 = '19.7 (8.2%)'
-- unparsed cell pntd.0012968.t002:row4:col3 = '16.6 (29.7%)'
-- unparsed cell pntd.0012968.t002:row5:col1 = '0.122 (10.9%)'
-- unparsed cell pntd.0012968.t002:row7:col1 = '-0.775 (13.3%)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.333 (2/6 fields) | 4 |
-
-<details><summary>4 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[vc/f]` | 19.7 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc/f]` |  | 19.7 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | benznidazole | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | benznidazole | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -139,5 +122,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbenznidazole%5D%20Benznidazole_Assmus2025_nlmixr2lib_mouse&amp;body=Drug%3A%20benznidazole%0ARecord%3A%20Benznidazole_Assmus2025_nlmixr2lib_mouse%0APaper%3A%20Assmus_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_benznidazole%2FBenznidazole_Assmus2025_nlmixr2lib_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 07:36 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbenznidazole%5D%20Benznidazole_Assmus2025_nlmixr2lib_mouse&amp;body=Drug%3A%20benznidazole%0ARecord%3A%20Benznidazole_Assmus2025_nlmixr2lib_mouse%0APaper%3A%20Assmus_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_benznidazole%2FBenznidazole_Assmus2025_nlmixr2lib_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

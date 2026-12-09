@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_gluc, central_sulf, central_cysmer.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="paracetamol" model-id="Paracetamol_Wu2025_nlmixr2lib" status="needs_review" stale="false" population="preterm and term neonates to adults" measured-compound="paracetamol" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="paracetamol" model-id="Paracetamol_Wu2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="paracetamol" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Wu Y, Völler S, Goulooze SC, Allegaert K, Sherwin CMT, van Rongen A et al. A Novel Maturation Equation for Hepatic Clearance Across Preterm, Term Neonates, Children, and Adults: Application to Paracetamol and Its Metabolite. Journal of clinical pharmacology 65(12):1829–1843 (2025).
   ·  DOI: [10.1002/jcph.70080](https://doi.org/10.1002/jcph.70080)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wu_2025_paracetamol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wu_2025_paracetamol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at GA = 34, PNA = 0.1643, WT = 1.75, WT_BIRTH = 1.75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wu_2025_paracetamol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wu_2025_paracetamol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at GA = 34, PNA = 0.1643, WT = 1.75, WT_BIRTH = 1.75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,76 @@ Wu Y, Völler S, Goulooze SC, Allegaert K, Sherwin CMT, van Rongen A et al. A No
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 51 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wu_2025_paracetamol` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_bwbirth_cl_cysmer` | 0.978 |  | as estimated |  |  |
+| `e_bwbirth_cl_gluc` | 1.515 |  | as estimated |  |  |
+| `e_bwbirth_cl_sulf` | 1.173 |  | as estimated |  |  |
+| `e_ga_pna50_cysmer` | 0 |  | as estimated | yes |  |
+| `e_ga_pna50_gfr` | -3.61 |  | as estimated | yes |  |
+| `e_ga_pna50_gluc` | -4.625 |  | as estimated |  |  |
+| `e_ga_pna50_secr_sulf` | -5.849 |  | as estimated |  |  |
+| `e_ga_pna50_sulf` | 0 |  | as estimated | yes |  |
+| `e_wt_cl_cysmer` | 0.738 |  | as estimated | yes |  |
+| `e_wt_cl_gluc` | 0.738 |  | as estimated | yes |  |
+| `e_wt_cl_secr_sulf` | 0.738 |  | as estimated | yes |  |
+| `e_wt_cl_sulf` | 0.738 |  | as estimated | yes |  |
+| `e_wt_gfr` | 0.738 |  | as estimated | yes |  |
+| `e_wt_q` | 2.212 |  | as estimated |  |  |
+| `e_wt_vp` | 0.9781 |  | as estimated |  |  |
+| `e_wt_vpp` | 0 |  | as estimated | yes |  |
+| `lcl_cysmer` | 1 |  | log (shown back-transformed) | yes | 70.49 |
+| `lcl_gluc` | 1 |  | log (shown back-transformed) | yes | 55.99 |
+| `lcl_sulf` | 1 |  | log (shown back-transformed) | yes | 36.1 |
+| `lclbirth_cysmer` | 0.02047 | L/h | log (shown back-transformed) |  |  |
+| `lclbirth_gfr` | 0.0756 | L/h | log (shown back-transformed) | yes |  |
+| `lclbirth_gluc` | 0.007961 | L/h | log (shown back-transformed) |  |  |
+| `lclbirth_sulf` | 0.1854 | L/h | log (shown back-transformed) |  |  |
+| `lclmax_cysmer` | 0.06377 | L/h | log (shown back-transformed) |  |  |
+| `lclmax_gfr` | 0.5388 | L/h | log (shown back-transformed) | yes |  |
+| `lclmax_gluc` | 0.3378 | L/h | log (shown back-transformed) |  |  |
+| `lclmax_secr_sulf` | 0.7152 | L/h | log (shown back-transformed) |  |  |
+| `lclmax_sulf` | 0.3787 | L/h | log (shown back-transformed) |  |  |
+| `lf_gluc_adult` | 1.663 |  | log (shown back-transformed) |  |  |
+| `lf_vol_cysmer` | 0.7048 |  | log (shown back-transformed) |  |  |
+| `lf_vol_gluc` | 0.3299 |  | log (shown back-transformed) |  |  |
+| `lf_vol_sulf` | 0.3476 |  | log (shown back-transformed) |  |  |
+| `lfdepot` | 0.96 |  | log (shown back-transformed) | yes |  |
+| `lfrn_cysmer` | 0.7393 |  | log (shown back-transformed) |  | 42.38 |
+| `lfrn_gluc` | 0.4475 |  | log (shown back-transformed) |  | 40.89 |
+| `lfrn_pcm` | 0.08486 |  | log (shown back-transformed) |  | 78.2 |
+| `lfrn_sulf` | 0.3059 |  | log (shown back-transformed) |  | 41.5 |
+| `lhill_cysmer` | 2.972 |  | log (shown back-transformed) |  |  |
+| `lhill_gfr` | 1.03 |  | log (shown back-transformed) | yes |  |
+| `lhill_gluc` | 1.553 |  | log (shown back-transformed) |  |  |
+| `lhill_sulf` | 1.955 |  | log (shown back-transformed) |  |  |
+| `lka` | 0.275 | 1/h | log (shown back-transformed) | yes | 64.43 |
+| `lpna50_cysmer` | 10.47 | day | log (shown back-transformed) |  |  |
+| `lpna50_gfr` | 34 | day | log (shown back-transformed) | yes |  |
+| `lpna50_gluc` | 62.67 | day | log (shown back-transformed) |  |  |
+| `lpna50_secr_sulf` | 80.03 | day | log (shown back-transformed) |  |  |
+| `lpna50_sulf` | 25.92 | day | log (shown back-transformed) |  |  |
+| `lq` | 0.08921 | L/h | log (shown back-transformed) |  |  |
+| `ltlag` | 0.0103 | h | log (shown back-transformed) | yes |  |
+| `lvp` | 1.01 | L | log (shown back-transformed) |  | 27.38 |
+| `lvpp` | 0.2707 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.552). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,60 +105,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_gluc, central_sulf, central_cysmer.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_gluc, central_sulf, central_cysmer), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has paracetamol, the second reading propacetamol; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Wu_2025_paracetamol (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table jcph70080-tbl-0003: representations disagree; selected evidence retained, not merged
-- LLM selected parameter table(s) 3, 4
-- captured model equation Q = TVQ * BW/70
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.552 (16/29 fields) | 13 |
-
-<details><summary>13 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[correction_factor_for_urine_volume]` | 3.068 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fglu].covariate_forms` | ['additive_shift'] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[fglu].parameter_id` | Q370 | Q45 | mismatch |
-| `gpt-oss-120b` | `parameters[foxi].covariate_forms` | ['additive_shift'] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[foxi].parameter_id` | Q370 | Q45 | mismatch |
-| `gpt-oss-120b` | `parameters[fsulf].covariate_forms` | ['additive_shift'] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[fsulf].parameter_id` | Q370 | Q45 | mismatch |
-| `gpt-oss-120b` | `parameters[ka]` | 9.76 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q30_category]` |  | 3.068 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tlag]` | 4.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tvclmax]` | 0 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tvvnaso]` |  | 80.03 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | paracetamol | propacetamol | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -141,5 +159,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bparacetamol%5D%20Paracetamol_Wu2025_nlmixr2lib&amp;body=Drug%3A%20paracetamol%0ARecord%3A%20Paracetamol_Wu2025_nlmixr2lib%0APaper%3A%20Wu_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paracetamol%2FParacetamol_Wu2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-20 03:00 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bparacetamol%5D%20Paracetamol_Wu2025_nlmixr2lib&amp;body=Drug%3A%20paracetamol%0ARecord%3A%20Paracetamol_Wu2025_nlmixr2lib%0APaper%3A%20Wu_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paracetamol%2FParacetamol_Wu2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

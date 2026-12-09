@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).
 
-<div class="pk-model-meta" hidden drug="nivolumab" model-id="Nivolumab_Hu2024_nlmixr2lib" status="needs_review" stale="false" population="pediatric oncology patients" measured-compound="nivolumab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="nivolumab" model-id="Nivolumab_Hu2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="nivolumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Hu Z, Liu S, Zhao Y, Du S, Hamuro L, Shen J et al. Nivolumab and ipilimumab population pharmacokinetics in support of pediatric dose recommendations-Going beyond the body-size effect. CPT: pharmacometrics & systems pharmacology 13(3):476–493 (2024).
   ·  DOI: [10.1002/psp4.13098](https://doi.org/10.1002/psp4.13098)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hu_2024_nivolumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hu_2024_nivolumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 55, CONMED_BRENTUXIMAB = 0, CONMED_IPI_1Q3W = 0, CONMED_IPI_3Q3W = 0, CONMED_IPI_ANY = 0, CRCL = 90, ECOG_GE1 = 0, LBM = 55, RACE_ASIAN = 0, RACE_BLACK = 0, SEXF = 0, TUMTP_CNS_PRIM = 0, TUMTP_LYMPH = 0, TUMTP_OTHER = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hu_2024_nivolumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hu_2024_nivolumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 55, CONMED_BRENTUXIMAB = 0, CONMED_IPI_1Q3W = 0, CONMED_IPI_3Q3W = 0, CONMED_IPI_ANY = 0, CRCL = 90, ECOG_GE1 = 0, LBM = 55, RACE_ASIAN = 0, RACE_BLACK = 0, SEXF = 0, TUMTP_CNS_PRIM = 0, TUMTP_LYMPH = 0, TUMTP_OTHER = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Hu Z, Liu S, Zhao Y, Du S, Hamuro L, Shen J et al. Nivolumab and ipilimumab popu
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 32 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_nivolumab v1_nivolumab q_nivolumab v2_nivolumab"></div>
 
@@ -44,9 +44,49 @@ Hu Z, Liu S, Zhao Y, Du S, Hamuro L, Shen J et al. Nivolumab and ipilimumab popu
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nivolumab/Nivolumab_Hu2024_nlmixr2lib/Nivolumab_Hu2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Hu_2024_nivolumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `cl_time_hill` | 2.32 |  | as estimated |
+| `cl_time_max` | -0.298 |  | as estimated |
+| `e_ado_vc` | -0.273 |  | as estimated |
+| `e_adost_cl` | -0.223 |  | as estimated |
+| `e_asian_cl` | 0.00333 |  | as estimated |
+| `e_black_cl` | 0.0693 |  | as estimated |
+| `e_bv_cl` | 0.132 |  | as estimated |
+| `e_ecog_cl` | 0.166 |  | as estimated |
+| `e_ecog_cl_time_max` | -0.157 |  | as estimated |
+| `e_egfr_cl` | 0.0982 |  | as estimated |
+| `e_gbm_cl` | -0.578 |  | as estimated |
+| `e_hl_cl` | -0.382 |  | as estimated |
+| `e_hl_cl_time_max` | 0.132 |  | as estimated |
+| `e_ipi1q3w_cl` | 0.0973 |  | as estimated |
+| `e_ipi3q3w_cl` | 0.349 |  | as estimated |
+| `e_ipico_cl_time_max` | -0.124 |  | as estimated |
+| `e_lbm_vc` | 0.932 |  | as estimated |
+| `e_oth_cl` | 0.00699 |  | as estimated |
+| `e_oth_cl_time_max` | 0.118 |  | as estimated |
+| `e_ped_vc` | -0.277 |  | as estimated |
+| `e_pedcnst_cl` | -0.801 |  | as estimated |
+| `e_pedcnst_cl_time_max` | 0.696 |  | as estimated |
+| `e_pedhl_cl` | -0.411 |  | as estimated |
+| `e_pedst_cl` | -0.58 |  | as estimated |
+| `e_sexf_cl` | -0.0998 |  | as estimated |
+| `e_sexf_vc` | 0.0195 |  | as estimated |
+| `e_wt_cl` | 0.63 |  | as estimated |
+| `lcl` | 0.2318 | L/day | log (shown back-transformed) |
+| `lcl_t50` | 111.3 | day | log (shown back-transformed) |
+| `lq` | 0.8616 | L/day | log (shown back-transformed) |
+| `lvc` | 4.01 | L | log (shown back-transformed) |
+| `lvp` | 2.77 | L | log (shown back-transformed) |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.65). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,8 +99,6 @@ Hu Z, Liu S, Zhao Y, Du S, Hamuro L, Shen J et al. Nivolumab and ipilimumab popu
 **nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).**
 
 Extracted — nivolumab: CL 0.00966 L/h, V1 4.01 L, Q 0.0359 L/h, V2 2.77 L.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cl pedst: this record has -0.580, the second reading none; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -83,109 +121,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Hu_2024_nivolumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp413098-tbl-0004:row2:col4 = '8.98 to 10.3'
-- unparsed cell psp413098-tbl-0004:row3:col4 = '3.93 to 4.10'
-- unparsed cell psp413098-tbl-0004:row4:col4 = '32.8 to 39.2'
-- unparsed cell psp413098-tbl-0004:row5:col4 = '2.62 to 2.93'
-- unparsed cell psp413098-tbl-0004:row6:col4 = '0.566 to 0.693'
-- unparsed cell psp413098-tbl-0004:row7:col4 = '0.0206 to 0.174'
-- unparsed cell psp413098-tbl-0004:row8:col4 = '−0.135 to −0.0630'
-- unparsed cell psp413098-tbl-0004:row9:col4 = '0.128 to 0.207'
-- unparsed cell psp413098-tbl-0004:row10:col4 = '−0.0237 to 0.159'
-- unparsed cell psp413098-tbl-0004:row11:col4 = '−0.0693 to 0.0786'
-- unparsed cell psp413098-tbl-0004:row12:col4 = '0.872 to 1.00'
-- unparsed cell psp413098-tbl-0004:row13:col4 = '−0.0168 to 0.0578'
-- unparsed cell psp413098-tbl-0004:row14:col4 = '−0.385 to −0.184'
-- unparsed cell psp413098-tbl-0004:row15:col4 = '1890 to 3750'
-- unparsed cell psp413098-tbl-0004:row16:col4 = '1.69 to 3.71'
-- unparsed cell psp413098-tbl-0004:row17:col4 = '−0.447 to −0.321'
-- unparsed cell psp413098-tbl-0004:row18:col4 = '−0.643 to −0.493'
-- unparsed cell psp413098-tbl-0004:row19:col4 = '−0.0679 to 0.0789'
-- unparsed cell psp413098-tbl-0004:row20:col1 = 'Pediatric (&lt;12 years) solid tumors on CL'
-- unparsed cell psp413098-tbl-0004:row20:col4 = '−0.761 to −0.406'
-- unparsed cell psp413098-tbl-0004:row21:col1 = 'Pediatric (&lt;18 years) lymphoma on CL'
-- unparsed cell psp413098-tbl-0004:row21:col4 = '−0.554 to −0.227'
-- unparsed cell psp413098-tbl-0004:row22:col1 = 'Pediatric (&lt;18 years) CNS tumors on CL'
-- unparsed cell psp413098-tbl-0004:row22:col4 = '−0.930 to −0.654'
-- unparsed cell psp413098-tbl-0004:row23:col4 = '−0.00235 to 0.208'
-- unparsed cell psp413098-tbl-0004:row24:col4 = '0.278 to 0.416'
-- unparsed cell psp413098-tbl-0004:row25:col4 = '−0.0572 to 0.282'
-- unparsed cell psp413098-tbl-0004:row26:col4 = '−0.263 to −0.0708'
-- unparsed cell psp413098-tbl-0004:row27:col4 = '−0.361 to 0.0274'
-- unparsed cell psp413098-tbl-0004:row28:col4 = '0.0391 to 0.233'
-- unparsed cell psp413098-tbl-0004:row29:col4 = '−0.0210 to 0.263'
-- unparsed cell psp413098-tbl-0004:row30:col1 = 'Pediatric (&lt;18 years) CNS tumors on E max'
-- unparsed cell psp413098-tbl-0004:row30:col4 = '0.439 to 1.03'
-- unparsed cell psp413098-tbl-0004:row31:col1 = 'Adolescent (12–17 years) solid tumors on CL'
-- unparsed cell psp413098-tbl-0004:row31:col4 = '−0.393 to −0.0655'
-- unparsed cell psp413098-tbl-0004:row32:col1 = 'Pediatric (&lt;12 years) on VC'
-- unparsed cell psp413098-tbl-0004:row32:col4 = '−0.364 to −0.181'
-- unparsed cell psp413098-tbl-0004:row33:col1 = 'Adolescents (12–17 years) on VC'
-- unparsed cell psp413098-tbl-0004:row33:col4 = '−0.322 to −0.222'
-- unparsed cell psp413098-tbl-0004:row35:col4 = '0.0957 to 0.120'
-- unparsed cell psp413098-tbl-0004:row36:col4 = '0.0607 to 0.0904'
-- unparsed cell psp413098-tbl-0004:row37:col4 = '0.0816 to 0.262'
-- unparsed cell psp413098-tbl-0004:row38:col4 = '0.0163 to 0.0281'
-- unparsed cell psp413098-tbl-0004:row40:col4 = '0.191 to 0.206'
-- unparsed cell Hu_2024_table_5:row1:col4 = '13.1 to 13.9'
-- unparsed cell Hu_2024_table_5:row2:col4 = '3.84 to 3.96'
-- unparsed cell Hu_2024_table_5:row3:col4 = '31.2 to 40.4'
-- unparsed cell Hu_2024_table_5:row4:col4 = '3.31 to 3.63'
-- unparsed cell Hu_2024_table_5:row5:col4 = '0.684 to 0.894'
-- unparsed cell Hu_2024_table_5:row6:col4 = '0.805 to 0.943'
-- unparsed cell Hu_2024_table_5:row7:col4 = '−1.12 to −0.199'
-- unparsed cell Hu_2024_table_5:row8:col4 = '−1.24 to −0.154'
-- unparsed cell Hu_2024_table_5:row9:col1 = 'Pediatric (&lt;18 years) other solid tumors on CL'
-- unparsed cell Hu_2024_table_5:row9:col4 = '−0.677 to −0.248'
-- unparsed cell Hu_2024_table_5:row10:col1 = 'Pediatric (&lt;18 years) CNS tumors on CL'
-- unparsed cell Hu_2024_table_5:row10:col4 = '−1.04 to −0.294'
-- unparsed cell Hu_2024_table_5:row11:col1 = 'Pediatric (&lt;18 years) melanoma on CL'
-- unparsed cell Hu_2024_table_5:row11:col4 = '−0.557 to −0.138'
-- unparsed cell Hu_2024_table_5:row12:col4 = '−0.00318 to 0.0866'
-- unparsed cell Hu_2024_table_5:row13:col4 = '−0.0390 to 0.670'
-- unparsed cell Hu_2024_table_5:row14:col1 = 'Pediatric (&lt;12 years) on VC'
-- unparsed cell Hu_2024_table_5:row14:col4 = '−0.404 to −0.188'
-- unparsed cell Hu_2024_table_5:row15:col1 = 'Adolescents (12–17) years on VC'
-- unparsed cell Hu_2024_table_5:row15:col4 = '−0.283 to −0.150'
-- unparsed cell Hu_2024_table_5:row17:col4 = '0.130 to 0.163'
-- unparsed cell Hu_2024_table_5:row18:col4 = '0.0390 to 0.0672'
-- unparsed cell Hu_2024_table_5:row19:col4 = '0.0178 to 0.0339'
-- unparsed cell Hu_2024_table_5:row21:col4 = '0.171 to 0.199'
-- unparsed cell Hu_2024_table_5:row22:col4 = '0.805 to 1.48'
-- companion parameter table 5 transcribed (42 record(s), model stage 'full')
-- LLM selected parameter table(s) 4, 5
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.65 (13/20 fields) | 7 |
-
-<details><summary>7 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl pedst]` | -0.580 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl_egfr]` | 0.0982 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q ref]` | 35.8 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t50]` |  | 2670 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_egfr_power]` |  | 0.0982 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc ref].parameter_id` | Q61 | Q63 | mismatch |
-| `gpt-oss-120b` | `parameters[vp ref]` |  | 3.47 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -234,5 +172,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnivolumab%5D%20Nivolumab_Hu2024_nlmixr2lib&amp;body=Drug%3A%20nivolumab%0ARecord%3A%20Nivolumab_Hu2024_nlmixr2lib%0APaper%3A%20Hu_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nivolumab%2FNivolumab_Hu2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 17:35 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnivolumab%5D%20Nivolumab_Hu2024_nlmixr2lib&amp;body=Drug%3A%20nivolumab%0ARecord%3A%20Nivolumab_Hu2024_nlmixr2lib%0APaper%3A%20Hu_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nivolumab%2FNivolumab_Hu2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -5,15 +5,15 @@
 
 # caspofungin — `Caspofungin_BorsukDe2020_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="caspofungin" model-id="Caspofungin_BorsukDe2020_nlmixr2lib" status="accepted_with_caveats" stale="false" population="intensive care unit patients" measured-compound="caspofungin" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="caspofungin" model-id="Caspofungin_BorsukDe2020_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="caspofungin" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Borsuk-De Moor A, Sysiak-Sławecka J, Rypulak E, Borys M, Piwowarczyk P, Raszewski G et al. Nonstationary Pharmacokinetics of Caspofungin in ICU Patients. Antimicrobial agents and chemotherapy 64(9) (2020).
   ·  DOI: [10.1128/AAC.00345-20](https://doi.org/10.1128/AAC.00345-20)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`BorsukDeMoor_2020_caspofungin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/BorsukDeMoor_2020_caspofungin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`BorsukDeMoor_2020_caspofungin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/BorsukDeMoor_2020_caspofungin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Borsuk-De Moor A, Sysiak-Sławecka J, Rypulak E, Borys M, Piwowarczyk P, Raszews
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_caspofungin/Caspofungin_BorsukDe2020_nlmixr2lib/Caspofungin_BorsukDe2020_nlmixr2lib.svg" alt="Caspofungin_BorsukDe2020_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,13 +42,29 @@ Borsuk-De Moor A, Sysiak-Sławecka J, Rypulak E, Borys M, Piwowarczyk P, Raszews
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_caspofungin/Caspofungin_BorsukDe2020_nlmixr2lib/Caspofungin_BorsukDe2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `BorsukDeMoor_2020_caspofungin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_occ2_cl` | 1.309 |  | as estimated |
+| `e_occ2_vc` | 1.212 |  | as estimated |
+| `e_occ3_cl` | 1.794 |  | as estimated |
+| `e_occ3_vc` | 1.275 |  | as estimated |
+| `lcl` | 0.563 | L/h | log (shown back-transformed) |
+| `lq` | 1.31 | L/h | log (shown back-transformed) |
+| `lvc` | 6.04 | L | log (shown back-transformed) |
+| `lvp` | 5.13 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.909). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,8 +77,6 @@ Borsuk-De Moor A, Sysiak-Sławecka J, Rypulak E, Borys M, Piwowarczyk P, Raszews
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of θq: this record has 1.31, the second reading none. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -85,46 +99,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model BorsukDeMoor_2020_caspofungin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell T2:row1:col3 = '0.558 (0.495–0.618)'
-- unparsed cell T2:row2:col3 = '0.734 (0.668–0.817)'
-- unparsed cell T2:row3:col3 = '1.00 (0.854–1.17)'
-- unparsed cell T2:row4:col3 = '6.02 (5.39–6.75)'
-- unparsed cell T2:row5:col3 = '7.28 (6.56–8.09)'
-- unparsed cell T2:row6:col3 = '7.64 (6.83–8.62)'
-- unparsed cell T2:row7:col3 = '1.31 (1.03–1.76)'
-- unparsed cell T2:row8:col3 = '5.18 (4.04–6.49)'
-- unparsed cell T2:row11:col3 = '0.243 (0.184–0.296)'
-- unparsed cell T2:row12:col3 = '0.274 (0.182–0.356)'
-- unparsed cell T2:row14:col3 = '0.502 (0.327–0.690)'
-- unparsed cell T2:row15:col3 = '0.886 (0.611–1.00)'
-- unparsed cell T2:row18:col3 = '0.195 (0.181–0.209)'
-- LLM region Borsuk-De_2020:discussion_prose: Error code: 429 - {'error': {'message': 'Rate limit exceeded for api_key: 8d79104cac3d0b5a8019d9c3dd60ff02e7a84591fb3552ddb3bbcabd52b31d23. Limit type: max_parallel_requests. Current limit: 4, Remaining: 0. Limit resets at: 2026-10-07 12:53:46 UTC', 'type': 'throttling_error', 'param': None, 'code': '429'}}
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.909 (10/11 fields) | 1 |
-
-<details><summary>1 field discrepancy</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[θq]` | 1.31 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -234,5 +211,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcaspofungin%5D%20Caspofungin_BorsukDe2020_nlmixr2lib&amp;body=Drug%3A%20caspofungin%0ARecord%3A%20Caspofungin_BorsukDe2020_nlmixr2lib%0APaper%3A%20Borsuk-De_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_caspofungin%2FCaspofungin_BorsukDe2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 12:23 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcaspofungin%5D%20Caspofungin_BorsukDe2020_nlmixr2lib&amp;body=Drug%3A%20caspofungin%0ARecord%3A%20Caspofungin_BorsukDe2020_nlmixr2lib%0APaper%3A%20Borsuk-De_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_caspofungin%2FCaspofungin_BorsukDe2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

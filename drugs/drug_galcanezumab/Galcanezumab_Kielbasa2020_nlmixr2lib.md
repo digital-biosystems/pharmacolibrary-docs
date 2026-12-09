@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's nlmixr2lib auc (paper 1.34e+04, model 1.24e+04); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="galcanezumab" model-id="Galcanezumab_Kielbasa2020_nlmixr2lib" status="needs_review" stale="false" population="healthy individuals and patients with migraine" measured-compound="galcanezumab" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="galcanezumab" model-id="Galcanezumab_Kielbasa2020_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="galcanezumab" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Kielbasa W, Quinlan T. Population Pharmacokinetics of Galcanezumab, an Anti-CGRP Antibody, Following Subcutaneous Dosing to Healthy Individuals and Patients With Migraine. Journal of clinical pharmacology 60(2):229–239 (2020).
   ·  DOI: [10.1002/jcph.1511](https://doi.org/10.1002/jcph.1511)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kielbasa_2020_galcanezumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kielbasa_2020_galcanezumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 73.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kielbasa_2020_galcanezumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kielbasa_2020_galcanezumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 73.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Kielbasa W, Quinlan T. Population Pharmacokinetics of Galcanezumab, an Anti-CGRP
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 4 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_galcanezumab/Galcanezumab_Kielbasa2020_nlmixr2lib/Galcanezumab_Kielbasa2020_nlmixr2lib.svg" alt="Galcanezumab_Kielbasa2020_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_galcanezumab v1_f_galcanezumab kabs_galcanezumab"></div>
 
@@ -44,6 +44,18 @@ Kielbasa W, Quinlan T. Population Pharmacokinetics of Galcanezumab, an Anti-CGRP
 | ka | kabs | 0.0199 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_galcanezumab/Galcanezumab_Kielbasa2020_nlmixr2lib/Galcanezumab_Kielbasa2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kielbasa_2020_galcanezumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_wt_cl` | 0.601 |  | as estimated |
+| `lcl` | 0.1884 | L/day | log (shown back-transformed) |
+| `lka` | 0.4776 | 1/day | log (shown back-transformed) |
+| `lvc` | 7.33 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -89,26 +101,9 @@ Simulated as the paper dosed it, the model's nlmixr2lib auc differs from the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Kielbasa_2020_galcanezumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell jcph1511-tbl-0003:row3:col2 = '86% (23)'
-- unparsed cell jcph1511-tbl-0003:row3:col4 = '92% (5)'
-- unparsed cell jcph1511-tbl-0003:row3:col5 = '(0.0181‐0.0217)'
-- unparsed cell jcph1511-tbl-0003:row5:col1 = '0.00790 (&lt;1)'
-- unparsed cell jcph1511-tbl-0003:row5:col2 = '40% (5)'
-- unparsed cell jcph1511-tbl-0003:row5:col4 = '34% (6)'
-- unparsed cell jcph1511-tbl-0003:row5:col5 = '(0.00770‐0.00799)'
-- unparsed cell jcph1511-tbl-0003:row6:col5 = '(0.522‐0.698)'
-- unparsed cell jcph1511-tbl-0003:row8:col1 = '7.32 (&lt;1)'
-- unparsed cell jcph1511-tbl-0003:row8:col2 = '34% (6)'
-- unparsed cell jcph1511-tbl-0003:row8:col4 = '34% (7)'
-- unparsed cell jcph1511-tbl-0003:row8:col5 = '(7.20‐7.47)'
-- unparsed cell jcph1511-tbl-0003:row10:col5 = '(0.0115‐0.102)'
-- unparsed cell jcph1511-tbl-0003:row11:col5 = '(0.0615‐0.0848)'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -215,5 +210,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgalcanezumab%5D%20Galcanezumab_Kielbasa2020_nlmixr2lib&amp;body=Drug%3A%20galcanezumab%0ARecord%3A%20Galcanezumab_Kielbasa2020_nlmixr2lib%0APaper%3A%20Kielbasa_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_galcanezumab%2FGalcanezumab_Kielbasa2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 06:25 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgalcanezumab%5D%20Galcanezumab_Kielbasa2020_nlmixr2lib&amp;body=Drug%3A%20galcanezumab%0ARecord%3A%20Galcanezumab_Kielbasa2020_nlmixr2lib%0APaper%3A%20Kielbasa_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_galcanezumab%2FGalcanezumab_Kielbasa2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

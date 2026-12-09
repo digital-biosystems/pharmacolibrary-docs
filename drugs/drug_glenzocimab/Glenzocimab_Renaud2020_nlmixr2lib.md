@@ -5,14 +5,14 @@
 
 # Glenzocimab — `Glenzocimab_Renaud2020_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="Glenzocimab" model-id="Glenzocimab_Renaud2020_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="glenzocimab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 not matched (stem Renaud_2020)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Renaud_2020_glenzocimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Renaud_2020_glenzocimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 50, CREAT = 0.79, DOSE = 500, PLT = 220, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Renaud_2020_glenzocimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Renaud_2020_glenzocimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 50, CREAT = 0.79, DOSE = 500, PLT = 220, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Renaud_2020)
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_glenzocimab/Glenzocimab_Renaud2020_nlmixr2lib/Glenzocimab_Renaud2020_nlmixr2lib.svg" alt="Glenzocimab_Renaud2020_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -40,6 +40,29 @@ not matched (stem Renaud_2020)
 | vp | V2 | 6.89 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glenzocimab/Glenzocimab_Renaud2020_nlmixr2lib/Glenzocimab_Renaud2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Renaud_2020_glenzocimab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_age_cl` | -0.304 |  | as estimated |  |
+| `e_age_q` | -0.318 |  | as estimated |  |
+| `e_creat_cl` | -0.566 |  | as estimated |  |
+| `e_dose_ic50` | -0.989 |  | as estimated |  |
+| `e_plt_imax` | 0.17 |  | as estimated |  |
+| `e_wt_cl` | 1.09 |  | as estimated |  |
+| `e_wt_q` | 0.812 |  | as estimated |  |
+| `e_wt_vc` | 0.694 |  | as estimated |  |
+| `lcl` | 2.67 | L/h | log (shown back-transformed) |  |
+| `lic50` | 0.924 | ug/mL | log (shown back-transformed) | 227.8 |
+| `limax` | 72.9 | % | log (shown back-transformed) |  |
+| `lq` | 0.626 | L/h | log (shown back-transformed) |  |
+| `lrbase` | 79.8 | % | log (shown back-transformed) |  |
+| `lvc` | 4.1 | L | log (shown back-transformed) |  |
+| `lvp` | 6.89 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -84,7 +107,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -190,5 +213,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglenzocimab%5D%20Glenzocimab_Renaud2020_nlmixr2lib&amp;body=Drug%3A%20glenzocimab%0ARecord%3A%20Glenzocimab_Renaud2020_nlmixr2lib%0APaper%3A%20Renaud_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glenzocimab%2FGlenzocimab_Renaud2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglenzocimab%5D%20Glenzocimab_Renaud2020_nlmixr2lib&amp;body=Drug%3A%20glenzocimab%0ARecord%3A%20Glenzocimab_Renaud2020_nlmixr2lib%0APaper%3A%20Renaud_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glenzocimab%2FGlenzocimab_Renaud2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

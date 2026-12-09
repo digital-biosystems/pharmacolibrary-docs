@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 3.6%, AUC 0.0%).
 
-<div class="pk-model-meta" hidden drug="Lumefantrine" model-id="Lumefantrine_Francis2020_nlmixr2lib" status="needs_review" stale="false" population="nonpregnant adults with uncomplicated malaria, HIV infection, or both" measured-compound="lumefantrine" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="Lumefantrine" model-id="Lumefantrine_Francis2020_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="lumefantrine" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Francis J, Barnes KI, Workman L, Kredo T, Vestergaard LS, Hoglund RM et al. An Individual Participant Data Population Pharmacokinetic Meta-analysis of Drug-Drug Interactions between Lumefantrine and Commonly Used Antiretroviral Treatment. Antimicrobial agents and chemotherapy 64(5) (2020).
   ·  DOI: [10.1128/AAC.02394-19](https://doi.org/10.1128/AAC.02394-19)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Francis_2020_lumefantrine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Francis_2020_lumefantrine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_EFV = 0, CONMED_LPV = 0, CONMED_RIF = 0, OCC = 0, SAMPLE_DBS = 0, STUDY_NIGERIA1 = 0, STUDY_SEACAT = 0, STUDY_UGANDA = 0, STUDY_USHV = 0, WT = 57, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Francis_2020_lumefantrine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Francis_2020_lumefantrine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_EFV = 0, CONMED_LPV = 0, CONMED_RIF = 0, OCC = 0, SAMPLE_DBS = 0, STUDY_NIGERIA1 = 0, STUDY_SEACAT = 0, STUDY_UGANDA = 0, STUDY_USHV = 0, WT = 57, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Francis J, Barnes KI, Workman L, Kredo T, Vestergaard LS, Hoglund RM et al. An I
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 8 extracted.  
+**Parameters:** 8 mapped to a Modelica template; the nlmixr2lib model has 23 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_lumefantrine v1_lumefantrine q_lumefantrine v2_lumefantrine q2_lumefantrine v3_lumefantrine kabs_lumefantrine fab_lumefantrine"></div>
 
@@ -48,9 +48,40 @@ Francis J, Barnes KI, Workman L, Kredo T, Vestergaard LS, Hoglund RM et al. An I
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lumefantrine/Lumefantrine_Francis2020_nlmixr2lib/Lumefantrine_Francis2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Francis_2020_lumefantrine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_conmed_efv_cl` | 0.899 |  | as estimated |  |
+| `e_conmed_lpv_cl` | -0.501 |  | as estimated |  |
+| `e_conmed_lpv_fdepot` | 0.672 |  | as estimated |  |
+| `e_conmed_lpv_ka` | -0.476 |  | as estimated |  |
+| `e_conmed_rif_cl` | 1.42 |  | as estimated |  |
+| `e_sample_dbs_cc` | 2.28 |  | as estimated |  |
+| `e_study_nigeria1_fdepot` | -0.608 |  | as estimated |  |
+| `e_study_seacat_am_fdepot` | -0.772 |  | as estimated |  |
+| `e_study_seacat_first_fdepot` | -0.486 |  | as estimated |  |
+| `e_study_uganda_fdepot` | -0.269 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `lcl` | 3.28 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 0.727 | 1/h | log (shown back-transformed) |  |
+| `lmtt` | 2.86 | h | log (shown back-transformed) |  |
+| `lnn` | 7.58 |  | log (shown back-transformed) |  |
+| `lq` | 0.63 | L/h | log (shown back-transformed) |  |
+| `lq2` | 1.55 | L/h | log (shown back-transformed) |  |
+| `lvc` | 60 | L | log (shown back-transformed) |  |
+| `lvp` | 182 | L | log (shown back-transformed) |  |
+| `lvp2` | 39.1 | L | log (shown back-transformed) |  |
+| `tlag_unobs` | 4.3 | h | as estimated |  |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +94,6 @@ Francis J, Barnes KI, Workman L, Kredo T, Vestergaard LS, Hoglund RM et al. An I
 **nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 3.6%, AUC 0.0%).**
 
 Extracted — lumefantrine: CL 3.28 L/h, V1 60 L, Q 0.63 L/h, V2 182 L, Q2 1.55 L/h, V3 39.1 L, kabs 0.727 1/h, Fab 1.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of intercompartmental clearance between central and second peripheral compartment (liters/h)c: this record has 1.55, the second reading none; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -91,71 +120,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Francis_2020_lumefantrine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell T3:row1:col2 = '3.14 to 3.46'
-- unparsed cell T3:row1:col3 = '20.8+, 15.4++'
-- unparsed cell T3:row1:col4 = '18.1 to 23.1, 13.3 to 17.5'
-- unparsed cell T3:row2:col2 = '56.3 to 63.9'
-- unparsed cell T3:row3:col3 = '30.2+, 56.5+++'
-- unparsed cell T3:row3:col4 = '25.4 to 35.6, 53.8 to 58.9'
-- unparsed cell T3:row4:col2 = '2.74 to 2.94'
-- unparsed cell T3:row4:col3 = '31.9+++'
-- unparsed cell T3:row4:col4 = '28.8 to 35.1'
-- unparsed cell T3:row5:col2 = '7.06 to 8.10'
-- unparsed cell T3:row6:col2 = '0.62 to 0.83'
-- unparsed cell T3:row6:col3 = '73.8+++'
-- unparsed cell T3:row6:col4 = '67.5 to 80.8'
-- unparsed cell T3:row7:col2 = '0.60 to 0.67'
-- unparsed cell T3:row7:col3 = '29.1+'
-- unparsed cell T3:row7:col4 = '26.1 to 32.4'
-- unparsed cell T3:row8:col2 = '171 to 195'
-- unparsed cell T3:row9:col2 = '1.43 to 1.72'
-- unparsed cell T3:row10:col2 = '37.1 to 41.2'
-- unparsed cell T3:row11:col2 = '32.2 to 33.5'
-- unparsed cell T3:row12:col2 = '13.9 to 14.4'
-- unparsed cell T3:row13:col2 = '81.1 to 99.7'
-- unparsed cell T3:row14:col2 = '−53.0 to −46.4'
-- unparsed cell T3:row15:col2 = '49.1 to 88.9'
-- unparsed cell T3:row16:col2 = '−56.5 to −37.4'
-- unparsed cell T3:row17:col2 = '111 to 180'
-- unparsed cell T3:row18:col2 = '−54.9 to −41.7'
-- unparsed cell T3:row19:col2 = '−80.7 to −73.8'
-- unparsed cell T3:row20:col2 = '−32.3 to −20.7'
-- unparsed cell T3:row21:col2 = '−73.2 to −47.3'
-- unparsed cell T3:row22:col2 = '2.84 to 5.73'
-- unparsed cell T3:row23:col2 = '2.05 to 2.55'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.667 (14/21 fields) | 7 |
-
-<details><summary>7 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[intercompartmental clearance between central and second peripheral compartment (liters/h)c]` | 1.55 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[lopinavir-ritonavir on f]` | 67.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[mean absorption transit time].parameter_id` | Q81 | Q73 | mismatch |
-| `gpt-oss-120b` | `parameters[relative oral bioavailability].covariate_forms` | [] | ['additive_shift'] | mismatch |
-| `gpt-oss-120b` | `parameters[theta_frel_category]` |  | 2.28 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q900_category]` | 2.28 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vol. of distribution of the second peripheral compartment (liters)c]` | 39.1 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -207,5 +174,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blumefantrine%5D%20Lumefantrine_Francis2020_nlmixr2lib&amp;body=Drug%3A%20lumefantrine%0ARecord%3A%20Lumefantrine_Francis2020_nlmixr2lib%0APaper%3A%20Francis_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lumefantrine%2FLumefantrine_Francis2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 07:11 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blumefantrine%5D%20Lumefantrine_Francis2020_nlmixr2lib&amp;body=Drug%3A%20lumefantrine%0ARecord%3A%20Lumefantrine_Francis2020_nlmixr2lib%0APaper%3A%20Francis_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lumefantrine%2FLumefantrine_Francis2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

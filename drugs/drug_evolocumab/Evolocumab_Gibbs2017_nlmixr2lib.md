@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states total_target, ldl.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="evolocumab" model-id="Evolocumab_Gibbs2017_nlmixr2lib" status="needs_review" stale="false" population="healthy subjects and statin-treated hypercholesterolemic patients" measured-compound="evolocumab" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="evolocumab" model-id="Evolocumab_Gibbs2017_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="evolocumab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Gibbs JP, Doshi S, Kuchimanchi M, Grover A, Emery MG, Dodds MG et al. Impact of Target-Mediated Elimination on the Dose and Regimen of Evolocumab, a Human Monoclonal Antibody Against Proprotein Convertase Subtilisin/Kexin Type 9 (PCSK9). Journal of clinical pharmacology 57(5):616–626 (2017).
   ·  DOI: [10.1002/jcph.840](https://doi.org/10.1002/jcph.840)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gibbs_2017_evolocumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gibbs_2017_evolocumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_HEALTHY = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gibbs_2017_evolocumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gibbs_2017_evolocumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_HEALTHY = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,34 @@ Gibbs JP, Doshi S, Kuchimanchi M, Grover A, Emery MG, Dodds MG et al. Impact of 
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 13 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Gibbs_2017_evolocumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_dis_healthy_rbase_target` | 0.637 |  | as estimated |  |  |
+| `lcl` | 0.256 | L/day | log (shown back-transformed) |  | 123.3 |
+| `lfdepot` | 0.72 |  | log (shown back-transformed) | yes |  |
+| `lic50` | 1.46 | nM | log (shown back-transformed) |  | 78.59 |
+| `limax` | 1 |  | log (shown back-transformed) | yes |  |
+| `lka` | 0.245 | 1/day | log (shown back-transformed) |  | 111.4 |
+| `lkdeg` | 2.12 | 1/day | log (shown back-transformed) |  |  |
+| `lkint` | 0.0529 | 1/day | log (shown back-transformed) |  |  |
+| `lkout` | 0.305 | 1/day | log (shown back-transformed) |  |  |
+| `lkss` | 0.253 | nM | log (shown back-transformed) |  | 149.1 |
+| `lrbase_ldl` | 116 | mg/dL | log (shown back-transformed) |  | 21.82 |
+| `lrbase_target` | 5.27 | nM | log (shown back-transformed) |  | 18.82 |
+| `lvc` | 2.66 | L | log (shown back-transformed) |  | 41.37 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,28 +67,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states total_target, ldl.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states total_target, ldl), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Gibbs_2017_evolocumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell jcph840-tbl-0002:row5:col4 = '0.00a'
-- unparsed cell jcph840-tbl-0002:row8:col4 = '0.00a'
-- unparsed cell jcph840-tbl-0002:row9:col4 = '0.00a'
-- unparsed cell jcph840-tbl-0002:row11:col4 = '−0.671 (–78)'
-- unparsed cell jcph840-tbl-0002:row12:col4 = '−0.183 (–48)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -109,5 +121,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bevolocumab%5D%20Evolocumab_Gibbs2017_nlmixr2lib&amp;body=Drug%3A%20evolocumab%0ARecord%3A%20Evolocumab_Gibbs2017_nlmixr2lib%0APaper%3A%20Gibbs_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_evolocumab%2FEvolocumab_Gibbs2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 10:09 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bevolocumab%5D%20Evolocumab_Gibbs2017_nlmixr2lib&amp;body=Drug%3A%20evolocumab%0ARecord%3A%20Evolocumab_Gibbs2017_nlmixr2lib%0APaper%3A%20Gibbs_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_evolocumab%2FEvolocumab_Gibbs2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

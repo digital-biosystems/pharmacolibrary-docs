@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 8.4%, AUC 0.0%).
 
-<div class="pk-model-meta" hidden drug="dasatinib" model-id="Dasatinib_Hassouneh2024_nlmixr2lib" status="needs_review" stale="false" population="healthy Middle Eastern males" measured-compound="dasatinib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="dasatinib" model-id="Dasatinib_Hassouneh2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="dasatinib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Hassouneh WB, Al-Ghazawi MA, Saleh MI, Najib N. Population Pharmacokinetics of Dasatinib in Healthy Subjects. Pharmaceuticals (Basel, Switzerland) 17(6) (2024).
   ·  DOI: [10.3390/ph17060671](https://doi.org/10.3390/ph17060671)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hassouneh_2024_dasatinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hassouneh_2024_dasatinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BMI = 22.9, OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hassouneh_2024_dasatinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hassouneh_2024_dasatinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BMI = 22.9, OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -23,17 +23,15 @@ Hassouneh WB, Al-Ghazawi MA, Saleh MI, Najib N. Population Pharmacokinetics of D
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed dasatinib (SPRYCEL), measured dasatinib.
-
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_dasatinib v1_f_dasatinib q_f_dasatinib v2_f_dasatinib kabs_dasatinib"></div>
 
@@ -47,9 +45,25 @@ Hassouneh WB, Al-Ghazawi MA, Saleh MI, Najib N. Population Pharmacokinetics of D
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dasatinib/Dasatinib_Hassouneh2024_nlmixr2lib/Dasatinib_Hassouneh2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Hassouneh_2024_dasatinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_bmi_ka` | -0.85 |  | as estimated |  |
+| `lcl` | 273.1 | L/h | log (shown back-transformed) |  |
+| `lka` | 0.37 | 1/h | log (shown back-transformed) |  |
+| `lktr` | 18.8 | 1/h | log (shown back-transformed) | 52.09 |
+| `lmtt` | 0.48 | h | log (shown back-transformed) | 30.69 |
+| `lq` | 64.62 | L/h | log (shown back-transformed) |  |
+| `lvc` | 18.98 | L | log (shown back-transformed) |  |
+| `lvp` | 487.9 | L | log (shown back-transformed) |  |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.75). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,8 +76,6 @@ Hassouneh WB, Al-Ghazawi MA, Saleh MI, Najib N. Population Pharmacokinetics of D
 **nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 8.4%, AUC 0.0%).**
 
 Extracted — dasatinib: CL/F 273 L/h, V1/F 19 L, Q/F 64.6 L/h, V2/F 488 L, kabs 0.37 1/h.
-
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which compound was dosed: this record has dasatinib (SPRYCEL), the second reading dasatinib. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -87,33 +99,9 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which co
 **Interpretation flags:**
 - imported from nlmixr2lib model Hassouneh_2024_dasatinib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | not confirmed | 0.75 (3/4 fields) | 1 |
-
-<details><summary>1 field discrepancy</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `screen.dose_compound` | dasatinib (SPRYCEL) | dasatinib | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -163,5 +151,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdasatinib%5D%20Dasatinib_Hassouneh2024_nlmixr2lib&amp;body=Drug%3A%20dasatinib%0ARecord%3A%20Dasatinib_Hassouneh2024_nlmixr2lib%0APaper%3A%20Hassouneh_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dasatinib%2FDasatinib_Hassouneh2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 23:23 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdasatinib%5D%20Dasatinib_Hassouneh2024_nlmixr2lib&amp;body=Drug%3A%20dasatinib%0ARecord%3A%20Dasatinib_Hassouneh2024_nlmixr2lib%0APaper%3A%20Hassouneh_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dasatinib%2FDasatinib_Hassouneh2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

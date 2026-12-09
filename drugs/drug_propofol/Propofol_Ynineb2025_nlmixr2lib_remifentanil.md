@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states peripheral2_deep, central_remifentanil, peripheral1_remifentanil, peripheral2_remifentanil, effect, effect_remifentanil.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="propofol" model-id="Propofol_Ynineb2025_nlmixr2lib_remifentanil" status="needs_review" stale="false" population="" measured-compound="propofol" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Ynineb_2025)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ynineb_2025_propofol_remifentanil`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ynineb_2025_propofol_remifentanil.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 53, HT = 177, SEXF = 0, WT = 148, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ynineb_2025_propofol_remifentanil`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ynineb_2025_propofol_remifentanil.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 53, HT = 177, SEXF = 0, WT = 148, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,55 @@ not matched (stem Ynineb_2025)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 34 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ynineb_2025_propofol_remifentanil` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_q` | -0.024 | L/min/year | as estimated | yes |
+| `e_age_vp` | -0.391 | L/year | as estimated | yes |
+| `e_ht_cl` | 0.0264 | L/min/cm | as estimated | yes |
+| `e_lbm_cl` | -0.0681 | L/min/kg | as estimated | yes |
+| `e_wt_cl` | 0.0456 | L/min/kg | as estimated | yes |
+| `greco_int` | 0 |  | as estimated | yes |
+| `lcl` | 1.89 | L/min | log (shown back-transformed) | yes |
+| `lcl_remifentanil` | 2.329 | L/min | log (shown back-transformed) | yes |
+| `le0` | 90.72 |  | log (shown back-transformed) | yes |
+| `lec50` | 4.805 | ug/mL | log (shown back-transformed) | yes |
+| `lec50_remifentanil` | 6 | ng/mL | log (shown back-transformed) | yes |
+| `lemax` | 90.72 |  | log (shown back-transformed) | yes |
+| `lhill` | 1.631 |  | log (shown back-transformed) | yes |
+| `lke0` | 1.2 | 1/min | log (shown back-transformed) | yes |
+| `lke0_remifentanil` | 0.448 | 1/min | log (shown back-transformed) | yes |
+| `lq` | 1.29 | L/min | log (shown back-transformed) | yes |
+| `lq2` | 0.836 | L/min | log (shown back-transformed) | yes |
+| `lq2_remifentanil` | 0.0523 | L/min | log (shown back-transformed) | yes |
+| `lq_remifentanil` | 1.418 | L/min | log (shown back-transformed) | yes |
+| `lvc` | 4.27 | L | log (shown back-transformed) | yes |
+| `lvc_remifentanil` | 4.939 | L | log (shown back-transformed) | yes |
+| `lvp` | 18.9 | L | log (shown back-transformed) | yes |
+| `lvp2` | 238 | L | log (shown back-transformed) | yes |
+| `lvp2_remifentanil` | 5.42 | L | log (shown back-transformed) | yes |
+| `lvp_remifentanil` | 8.508 | L | log (shown back-transformed) | yes |
+| `risk_a1` | 27.45 |  | as estimated | yes |
+| `risk_a2` | 0.8002 |  | as estimated | yes |
+| `risk_a3` | 0.4815 |  | as estimated | yes |
+| `risk_b1` | 0.0033 |  | as estimated | yes |
+| `risk_b2` | 0.539 |  | as estimated | yes |
+| `risk_b3` | 0.7595 |  | as estimated | yes |
+| `risk_c1` | -0.057 |  | as estimated | yes |
+| `risk_c2` | -4.218 |  | as estimated | yes |
+| `risk_c3` | -6.221 |  | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +87,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states peripheral2_deep, central_remifentanil, peripheral1_remifentanil, peripheral2_remifentanil, effect, effect_remifentanil.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states peripheral2_deep, central_remifentanil, peripheral1_remifentanil, peripheral2_remifentanil, effect, effect_remifentanil), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +100,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +140,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpropofol%5D%20Propofol_Ynineb2025_nlmixr2lib_remifentanil&amp;body=Drug%3A%20propofol%0ARecord%3A%20Propofol_Ynineb2025_nlmixr2lib_remifentanil%0APaper%3A%20Ynineb_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_propofol%2FPropofol_Ynineb2025_nlmixr2lib_remifentanil%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpropofol%5D%20Propofol_Ynineb2025_nlmixr2lib_remifentanil&amp;body=Drug%3A%20propofol%0ARecord%3A%20Propofol_Ynineb2025_nlmixr2lib_remifentanil%0APaper%3A%20Ynineb_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_propofol%2FPropofol_Ynineb2025_nlmixr2lib_remifentanil%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).
 
-<div class="pk-model-meta" hidden drug="tremelimumab" model-id="Tremelimumab_Hwang2023_nlmixr2lib" status="needs_review" stale="false" population="patients with advanced solid tumours" measured-compound="tremelimumab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="tremelimumab" model-id="Tremelimumab_Hwang2023_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="tremelimumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Hwang M, Chia YL, Zheng Y, Chen CC, He J, Song X et al. Population pharmacokinetic modelling of tremelimumab in patients with advanced solid tumours and the impact of disease status on time-varying clearance. British journal of clinical pharmacology 89(5):1601–1616 (2023).
   ·  DOI: [10.1111/bcp.15622](https://doi.org/10.1111/bcp.15622)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hwang_2022_tremelimumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hwang_2022_tremelimumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 39, COMBO_DURVA = 0, WT = 71, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hwang_2022_tremelimumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hwang_2022_tremelimumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 39, COMBO_DURVA = 0, WT = 71, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Hwang M, Chia YL, Zheng Y, Chen CC, He J, Song X et al. Population pharmacokinet
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_tremelimumab v1_tremelimumab q_tremelimumab v2_tremelimumab"></div>
 
@@ -44,9 +44,29 @@ Hwang M, Chia YL, Zheng Y, Chen CC, He J, Song X et al. Population pharmacokinet
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tremelimumab/Tremelimumab_Hwang2023_nlmixr2lib/Tremelimumab_Hwang2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Hwang_2022_tremelimumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `cl_t50` | 95.1 | day | as estimated |
+| `cl_time_hill_combo` | 3.2 |  | as estimated |
+| `cl_time_hill_mono` | 14.5 |  | as estimated |
+| `cl_time_max_combo` | -0.187 |  | as estimated |
+| `cl_time_max_mono` | 0.151 |  | as estimated |
+| `e_alb_cl` | -0.996 |  | as estimated |
+| `e_wt_cl` | 0.638 |  | as estimated |
+| `e_wt_vc` | 0.606 |  | as estimated |
+| `lcl` | 0.276 | L/day | log (shown back-transformed) |
+| `lq` | 0.357 | L/day | log (shown back-transformed) |
+| `lvc` | 3.64 | L | log (shown back-transformed) |
+| `lvp` | 2.4 | L | log (shown back-transformed) |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.833). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,8 +79,6 @@ Hwang M, Chia YL, Zheng Y, Chen CC, He J, Song X et al. Population pharmacokinet
 **nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).**
 
 Extracted — tremelimumab: CL 0.0115 L/h, V1 3.64 L, Q 0.0149 L/h, V2 2.4 L.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of flat dose: this record has none, the second reading 75. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -83,33 +101,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Hwang_2022_tremelimumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- no GROBID TEI available — transcribed from abstract in Hwang_2023_metadata.yaml (5 record(s)); values are summary statistics, not a fitted model
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.833 (5/6 fields) | 1 |
-
-<details><summary>1 field discrepancy</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[flat dose]` |  | 75 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -158,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btremelimumab%5D%20Tremelimumab_Hwang2023_nlmixr2lib&amp;body=Drug%3A%20tremelimumab%0ARecord%3A%20Tremelimumab_Hwang2023_nlmixr2lib%0APaper%3A%20Hwang_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tremelimumab%2FTremelimumab_Hwang2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 22:16 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btremelimumab%5D%20Tremelimumab_Hwang2023_nlmixr2lib&amp;body=Drug%3A%20tremelimumab%0ARecord%3A%20Tremelimumab_Hwang2023_nlmixr2lib%0APaper%3A%20Hwang_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tremelimumab%2FTremelimumab_Hwang2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states gallbladder.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="sorafenib" model-id="Sorafenib_Huh2021_nlmixr2lib" status="needs_review" stale="false" population="healthy volunteers" measured-compound="sorafenib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="sorafenib" model-id="Sorafenib_Huh2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="sorafenib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Huh KY, Hwang S, Park SY, Lim HJ, Jin M, Oh J et al. Population Pharmacokinetic Modelling and Simulation to Determine the Optimal Dose of Nanoparticulated Sorafenib to the Reference Sorafenib. Pharmaceutics 13(5) (2021).
   ·  DOI: [10.3390/pharmaceutics13050629](https://doi.org/10.3390/pharmaceutics13050629)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Huh_2021_sorafenib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Huh_2021_sorafenib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FORM_SORAFENIB_SYO1644 = 0, OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Huh_2021_sorafenib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Huh_2021_sorafenib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FORM_SORAFENIB_SYO1644 = 0, OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,33 @@ Huh KY, Hwang S, Park SY, Lim HJ, Jin M, Oh J et al. Population Pharmacokinetic 
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Huh_2021_sorafenib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_form_syo1644_fdepot` | 0.4824 |  | as estimated |  |  |
+| `fent` | 0.215 |  | as estimated |  |  |
+| `hill` | 40 |  | as estimated | yes |  |
+| `lcl` | 3.33 | L/h | log (shown back-transformed) |  | 26.1 |
+| `lka` | 1.6 | 1/h | log (shown back-transformed) |  | 87.3 |
+| `lkbm` | 7.7 | 1/h | log (shown back-transformed) |  |  |
+| `lkehc` | 0.212 | 1/h | log (shown back-transformed) |  |  |
+| `lmtt` | 3.24 | h | log (shown back-transformed) |  |  |
+| `lnn` | 1.72 |  | log (shown back-transformed) |  |  |
+| `ltgb1` | 8.14 | h | log (shown back-transformed) |  |  |
+| `ltgb2` | 12.2 | h | log (shown back-transformed) |  |  |
+| `lvc` | 8.17 | L | log (shown back-transformed) |  | 21.5 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,40 +66,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states gallbladder.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states gallbladder), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Huh_2021_sorafenib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell pharmaceutics-13-00629-t002:row1:col2 = '1.62 (1.34–1.91)'
-- unparsed cell pharmaceutics-13-00629-t002:row2:col2 = '3.24 (2.89–3.59)'
-- unparsed cell pharmaceutics-13-00629-t002:row3:col2 = '1.75 (1.46–1.98)'
-- unparsed cell pharmaceutics-13-00629-t002:row4:col2 = '1.68 (0.79–2.41)'
-- unparsed cell pharmaceutics-13-00629-t002:row5:col2 = '3.23 (2.6–4.06)'
-- unparsed cell pharmaceutics-13-00629-t002:row6:col2 = '8.35 (3.16–13.19)'
-- unparsed cell pharmaceutics-13-00629-t002:row7:col2 = '0.19 (0.13–0.3)'
-- unparsed cell pharmaceutics-13-00629-t002:row8:col2 = '0.21 (0.18–0.24)'
-- unparsed cell pharmaceutics-13-00629-t002:row9:col2 = '8.14 (8.1–8.19)'
-- unparsed cell pharmaceutics-13-00629-t002:row10:col2 = '12.16 (12.04–12.29)'
-- unparsed cell pharmaceutics-13-00629-t002:row11:col2 = '90.5 (55.4–138.9)'
-- unparsed cell pharmaceutics-13-00629-t002:row12:col2 = '25.0 (17.7–31.8)'
-- unparsed cell pharmaceutics-13-00629-t002:row13:col2 = '21.0 (13.2–28.2)'
-- unparsed cell pharmaceutics-13-00629-t002:row14:col2 = '9.0 (5.9–11.8)'
-- unparsed cell pharmaceutics-13-00629-t002:row15:col2 = '36.1 (33.3–39.5)'
-- companion parameter table 1 transcribed (20 record(s))
-- LLM selected parameter table(s) 1
-- dropped sensitivity-analysis table(s) 2 from the LLM selection — perturbations of a model, not a model
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -121,5 +120,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsorafenib%5D%20Sorafenib_Huh2021_nlmixr2lib&amp;body=Drug%3A%20sorafenib%0ARecord%3A%20Sorafenib_Huh2021_nlmixr2lib%0APaper%3A%20Huh_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sorafenib%2FSorafenib_Huh2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 07:09 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsorafenib%5D%20Sorafenib_Huh2021_nlmixr2lib&amp;body=Drug%3A%20sorafenib%0ARecord%3A%20Sorafenib_Huh2021_nlmixr2lib%0APaper%3A%20Huh_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sorafenib%2FSorafenib_Huh2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

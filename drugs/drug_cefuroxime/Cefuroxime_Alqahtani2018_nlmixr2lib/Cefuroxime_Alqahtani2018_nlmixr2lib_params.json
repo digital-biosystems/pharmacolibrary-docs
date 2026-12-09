@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 3000 mg parenteral (J01DC02)",
  "model_id": "Cefuroxime_Alqahtani2018_nlmixr2lib",
  "molar_masses": {
-  "C_central": 0.424385
+  "C_central": 0.424385,
+  "C_peripheral1": 0.424385
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 9.527777777777779e-07,

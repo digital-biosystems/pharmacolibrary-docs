@@ -7,13 +7,13 @@
 
 > ## <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
 
-<div class="pk-model-meta" hidden drug="fesoterodine" model-id="Fesoterodine_Sano2023_nlmixr2lib" status="not_modelled" stale="false" population="pediatric patients with neurogenic detrusor overactivity or overactive bladder" measured-compound="fesoterodine" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="fesoterodine" model-id="Fesoterodine_Sano2023_nlmixr2lib" status="not_modelled" stale="false" population="" measured-compound="fesoterodine" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Sano Y, Shoji S, Shahin M, Sweeney K, Darekar A, Malhotra BK. Population Pharmacokinetic and Pharmacodynamic Modeling of Fesoterodine in Pediatric Patients with Neurogenic Detrusor Overactivity. European journal of drug metabolism and pharmacokinetics 48(3):257–269 (2023).
   ·  DOI: [10.1007/s13318-023-00818-8](https://doi.org/10.1007/s13318-023-00818-8)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sano_2023_fesoterodine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sano_2023_fesoterodine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2D6_PM = 0, FORM_CAPSULE = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sano_2023_fesoterodine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sano_2023_fesoterodine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2D6_PM = 0, FORM_CAPSULE = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,13 +25,13 @@ Sano Y, Shoji S, Shahin M, Sweeney K, Darekar A, Malhotra BK. Population Pharmac
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib.svg" alt="Fesoterodine_Sano2023_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Not simulated": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_fesoterodine v1_f_fesoterodine kabs_fesoterodine tlag_fesoterodine"></div>
 
@@ -44,13 +44,31 @@ Sano Y, Shoji S, Shahin M, Sweeney K, Darekar A, Malhotra BK. Population Pharmac
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fesoterodine/Fesoterodine_Sano2023_nlmixr2lib/Fesoterodine_Sano2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Sano_2023_fesoterodine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_cyp2d6_pm_cl` | -0.6051 |  | as estimated |  |
+| `e_sexf_cl` | -0.1485 |  | as estimated |  |
+| `e_sexf_vc` | -0.4557 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `lcl` | 71.6 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 0.648 |  | log (shown back-transformed) |  |
+| `lka` | 0.0897 | 1/h | log (shown back-transformed) |  |
+| `ltlag` | 0.285 | h | log (shown back-transformed) |  |
+| `lvc` | 68.1 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.125). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +81,6 @@ Sano Y, Shoji S, Shahin M, Sweeney K, Darekar A, Malhotra BK. Population Pharmac
 **No model has been built from this record yet; the covariate scenarios were not simulated.**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has 5-hydroxymethyl tolterodine, the second reading 5-HMT; it also differs on 20 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -90,65 +106,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 **Interpretation flags:**
 - imported from nlmixr2lib model Sano_2023_fesoterodine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row4:col4 = '63.0, 81.1'
-- unparsed cell Tab2:row5:col4 = '10.8, 127'
-- unparsed cell Tab2:row6:col4 = '0.0804, 0.105'
-- unparsed cell Tab2:row7:col4 = '0.00263, 0.479'
-- unparsed cell Tab2:row11:col4 = '0.343, 0.721'
-- unparsed cell Tab2:row12:col4 = '0.716, 1.02'
-- unparsed cell Tab2:row13:col4 = '0.161, 1.26'
-- unparsed cell Tab2:row15:col4 = '37.4, 53'
-- unparsed cell Tab2:row16:col4 = '− 0.095, 0.793'
-- unparsed cell Tab2:row17:col4 = '72, 211'
-- unparsed cell Tab2:row18:col4 = '0.00161, 0.131'
-- unparsed cell Tab2:row22:col4 = '31.6, 42.7'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.125 (3/24 fields) | 21 |
-
-<details><summary>21 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[alag]` |  | 0.279 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[alag]` | 0.279 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f]` |  | 71.4 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f]` | 71.4 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[effect of fesoterodine formulations on f]` |  | 0.65 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[effect_of_cyp2d6_metabolizer_on_cl_fa]` | 0.534 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[f]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` |  | 0.0902 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 0.0902 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_f_cyp2d6]` |  | 0.534 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_f_sex]` |  | 0.862 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_f_sex]` | 0.862 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_f_weight]` |  | 0.75 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_f_weight]` | 0.75 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q76_sex]` |  | 0.635 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q76_sex]` | 0.635 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q76_weight]` |  | 1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q76_weight]` | 1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vd/f]` |  | 73.7 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vd/f]` | 73.7 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.primary_analyte` | 5-hydroxymethyl tolterodine | 5-HMT | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -255,5 +215,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfesoterodine%5D%20Fesoterodine_Sano2023_nlmixr2lib&amp;body=Drug%3A%20fesoterodine%0ARecord%3A%20Fesoterodine_Sano2023_nlmixr2lib%0APaper%3A%20Sano_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fesoterodine%2FFesoterodine_Sano2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 09:28 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfesoterodine%5D%20Fesoterodine_Sano2023_nlmixr2lib&amp;body=Drug%3A%20fesoterodine%0ARecord%3A%20Fesoterodine_Sano2023_nlmixr2lib%0APaper%3A%20Sano_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fesoterodine%2FFesoterodine_Sano2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

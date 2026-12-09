@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: modelled infusion duration or rate.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="dorzagliatin" model-id="Dorzagliatin_Wang2023_nlmixr2lib" status="needs_review" stale="false" population="healthy subjects and patients with type 2 diabetes mellitus" measured-compound="dorzagliatin" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="dorzagliatin" model-id="Dorzagliatin_Wang2023_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="dorzagliatin" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Wang K, Feng L, Zhang J, Zou Q, Xu F, Sun Z et al. Population Pharmacokinetic Analysis of Dorzagliatin in Healthy Subjects and Patients with Type 2 Diabetes Mellitus. Clinical pharmacokinetics 62(10):1413–1425 (2023).
   ·  DOI: [10.1007/s40262-023-01286-8](https://doi.org/10.1007/s40262-023-01286-8)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2023_dorzagliatin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2023_dorzagliatin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 55, AST = 25, MEAL_DELAY_1H = 0, SEXF = 0, STUDY_DORZA_EARLY = 0, WT = 69, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2023_dorzagliatin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2023_dorzagliatin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 55, AST = 25, MEAL_DELAY_1H = 0, SEXF = 0, STUDY_DORZA_EARLY = 0, WT = 69, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,18 +25,38 @@ Wang K, Feng L, Zhang J, Zou Q, Xu F, Sun Z et al. Population Pharmacokinetic An
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 13 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wang_2023_dorzagliatin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_age_cl` | -0.135 |  | as estimated |  |
+| `e_ast_cl` | -0.103 |  | as estimated |  |
+| `e_meal_delay_1h_d1` | 0.816 |  | as estimated |  |
+| `e_sexf_vc` | -0.17 |  | as estimated |  |
+| `e_study_dorza_early_cl` | 0.203 |  | as estimated |  |
+| `e_wt_cl` | 0.255 |  | as estimated |  |
+| `e_wt_vc` | 0.553 |  | as estimated |  |
+| `lcl` | 10.4 | L/h | log (shown back-transformed) | 22.79 |
+| `ld1` | 0.418 | h | log (shown back-transformed) | 99.24 |
+| `lka` | 3.29 | 1/h | log (shown back-transformed) |  |
+| `lq` | 3.02 | L/h | log (shown back-transformed) |  |
+| `lvc` | 80.6 | L | log (shown back-transformed) | 14.98 |
+| `lvp` | 26.5 | L | log (shown back-transformed) | 51.85 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.833). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,74 +66,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: modelled infusion duration or rate.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of clbw: this record has 0.255, the second reading none; it also differs on 1 more field. That field does not shape the model.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Wang_2023_dorzagliatin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row2:col4 = '10.4 (10.2−10.6)'
-- unparsed cell Tab3:row3:col4 = '80.6 (77.7−83.1)'
-- unparsed cell Tab3:row4:col4 = '3.01 (2.29−4.14)'
-- unparsed cell Tab3:row5:col4 = '26.7 (22.8−31.0)'
-- unparsed cell Tab3:row6:col4 = '3.29 (2.94−3.64)'
-- unparsed cell Tab3:row7:col4 = '0.415 (0.322−0.485)'
-- unparsed cell Tab3:row8:col4 = '1.22 (1.17−1.28)'
-- unparsed cell Tab3:row9:col4 = '2.28 (1.85−3.10)'
-- unparsed cell Tab3:row10:col4 = '0.254 (0.161−0.351)'
-- unparsed cell Tab3:row11:col4 = '0.553 (0.446−0.667)'
-- unparsed cell Tab3:row14:col3 = '0.815−0.873'
-- unparsed cell Tab3:row14:col4 = '0.843 (0.813−0.870)'
-- unparsed cell Tab3:row15:col3 = '21.3−23.6'
-- unparsed cell Tab3:row15:col4 = '22.4 (21.0−24.0)'
-- unparsed cell Tab3:row16:col3 = '13.1−16.4'
-- unparsed cell Tab3:row16:col4 = '14.8 (13.0−16.5)'
-- unparsed cell Tab3:row17:col3 = '38.9−57.0'
-- unparsed cell Tab3:row17:col4 = '48.5 (40.6−57.1)'
-- unparsed cell Tab3:row18:col1 = 'IIV on D1'
-- unparsed cell Tab3:row18:col3 = '68.3−95.2'
-- unparsed cell Tab3:row18:col4 = '81.8 (65.8−98.4)'
-- unparsed cell Tab3:row19:col3 = '0.0142−0.022'
-- unparsed cell Tab3:row19:col4 = '0.0181 (0.0136−0.023)'
-- unparsed cell Tab3:row20:col3 = '32.0−33.7'
-- unparsed cell Tab3:row20:col4 = '32.8 (31.2−34.5)'
-- unparsed cell Tab3:row21:col3 = '106−112'
-- unparsed cell Tab3:row21:col4 = '109 (103−115)'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.833 (10/12 fields) | 2 |
-
-<details><summary>2 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[clbw]` | 0.255 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[d1]` | 0.418 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -154,5 +120,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdorzagliatin%5D%20Dorzagliatin_Wang2023_nlmixr2lib&amp;body=Drug%3A%20dorzagliatin%0ARecord%3A%20Dorzagliatin_Wang2023_nlmixr2lib%0APaper%3A%20Wang_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dorzagliatin%2FDorzagliatin_Wang2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-04 22:51 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdorzagliatin%5D%20Dorzagliatin_Wang2023_nlmixr2lib&amp;body=Drug%3A%20dorzagliatin%0ARecord%3A%20Dorzagliatin_Wang2023_nlmixr2lib%0APaper%3A%20Wang_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dorzagliatin%2FDorzagliatin_Wang2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

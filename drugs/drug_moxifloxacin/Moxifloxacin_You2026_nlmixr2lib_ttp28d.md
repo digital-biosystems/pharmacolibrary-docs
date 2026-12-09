@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="moxifloxacin" model-id="Moxifloxacin_You2026_nlmixr2lib_ttp28d" status="needs_review" stale="false" population="" measured-compound="moxifloxacin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem You_2026)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`You_2026_moxifloxacin_ttp28d`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/You_2026_moxifloxacin_ttp28d.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 31.3, LUNG_CAVITY = 0, RACE_ASIAN = 0, RACE_BLACK = 0, SEXF = 0, SMOKE = 0, TRT_MOXIFLOXACIN_FOR_ETHAMBUTOL = 0, TRT_MOXIFLOXACIN_FOR_ISONIAZID = 0, TTP_MGIT_BASE = None, WT = 51, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`You_2026_moxifloxacin_ttp28d`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/You_2026_moxifloxacin_ttp28d.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 31.3, LUNG_CAVITY = 0, RACE_ASIAN = 0, RACE_BLACK = 0, SEXF = 0, SMOKE = 0, TRT_MOXIFLOXACIN_FOR_ETHAMBUTOL = 0, TRT_MOXIFLOXACIN_FOR_ISONIAZID = 0, TTP_MGIT_BASE = None, WT = 51, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,39 @@ not matched (stem You_2026)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 18 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `You_2026_moxifloxacin_ttp28d` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_age_bexp` | -0.00662 | 1/year | as estimated |  |
+| `e_asian_bexp` | -0.121 |  | as estimated |  |
+| `e_black_alphaexp` | -0.184 |  | as estimated |  |
+| `e_black_bexp` | 0.1 |  | as estimated |  |
+| `e_nocavity_aexp` | 0.154 |  | as estimated |  |
+| `e_nocavity_bexp` | 0.129 |  | as estimated |  |
+| `e_sexf_alphaexp` | -0.336 |  | as estimated |  |
+| `e_sexf_bexp` | 0.401 |  | as estimated |  |
+| `e_smoke_aexp` | 0.0559 |  | as estimated |  |
+| `e_ttpbase_alphaexp` | 0.00388 | 1/h | as estimated |  |
+| `e_wt_bexp` | 0.00793 | 1/kg | as estimated |  |
+| `la_exp` | 117 | h | log (shown back-transformed) | 28.63 |
+| `lalpha_exp` | 0.0472 | 1/day | log (shown back-transformed) | 63.64 |
+| `lalpha_exp_moxi_e` | 0.0441 | 1/day | log (shown back-transformed) |  |
+| `lalpha_exp_moxi_h` | 0.0599 | 1/day | log (shown back-transformed) |  |
+| `lb_exp` | 341 | h | log (shown back-transformed) | 50.48 |
+| `lb_exp_moxi_e` | 425 | h | log (shown back-transformed) |  |
+| `lb_exp_moxi_h` | 341 | h | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +71,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates TTP_MGIT_BASE), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +84,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +124,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmoxifloxacin%5D%20Moxifloxacin_You2026_nlmixr2lib_ttp28d&amp;body=Drug%3A%20moxifloxacin%0ARecord%3A%20Moxifloxacin_You2026_nlmixr2lib_ttp28d%0APaper%3A%20You_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_moxifloxacin%2FMoxifloxacin_You2026_nlmixr2lib_ttp28d%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmoxifloxacin%5D%20Moxifloxacin_You2026_nlmixr2lib_ttp28d&amp;body=Drug%3A%20moxifloxacin%0ARecord%3A%20Moxifloxacin_You2026_nlmixr2lib_ttp28d%0APaper%3A%20You_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_moxifloxacin%2FMoxifloxacin_You2026_nlmixr2lib_ttp28d%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -2,11 +2,17 @@
  "dose_source": "library default",
  "model_id": "Benzocaine_Stehly1998_reference",
  "molar_masses": {
-  "central.C": 0.165192
+  "central.C": 0.165192,
+  "peripheral.C": 0.165192
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 0.0006778333333333335,

@@ -5,15 +5,15 @@
 
 # lecanemab — `Lecanemab_Hayato2022_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="lecanemab" model-id="Lecanemab_Hayato2022_nlmixr2lib" status="accepted_with_caveats" stale="false" population="adults with early Alzheimer&#39;s disease" measured-compound="lecanemab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="lecanemab" model-id="Lecanemab_Hayato2022_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="lecanemab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Hayato S, Takenaka O, Sreerama Reddy SH, Landry I, Reyderman L, Koyama A et al. Population pharmacokinetic-pharmacodynamic analyses of amyloid positron emission tomography and plasma biomarkers for lecanemab in subjects with early Alzheimer's disease. CPT: pharmacometrics & systems pharmacology 11(12):1578–1591 (2022).
   ·  DOI: [10.1002/psp4.12862](https://doi.org/10.1002/psp4.12862)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hayato_2022_lecanemab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hayato_2022_lecanemab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, ALB = 42.9, FORM_LEC_PROCESSB = 0, RACE_JAPANESE = 0, SEXF = 0, STUDY_LEC101 = 0, STUDY_LEC104 = 0, WT = 73.7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hayato_2022_lecanemab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hayato_2022_lecanemab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, ALB = 42.9, FORM_LEC_PROCESSB = 0, RACE_JAPANESE = 0, SEXF = 0, STUDY_LEC101 = 0, STUDY_LEC104 = 0, WT = 73.7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Hayato S, Takenaka O, Sreerama Reddy SH, Landry I, Reyderman L, Koyama A et al. 
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 16 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_lecanemab/Lecanemab_Hayato2022_nlmixr2lib/Lecanemab_Hayato2022_nlmixr2lib.svg" alt="Lecanemab_Hayato2022_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,13 +42,37 @@ Hayato S, Takenaka O, Sreerama Reddy SH, Landry I, Reyderman L, Koyama A et al. 
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lecanemab/Lecanemab_Hayato2022_nlmixr2lib/Lecanemab_Hayato2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Hayato_2022_lecanemab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_ada_cl` | 1.09 |  | as estimated |  |  |
+| `e_alb_cl` | -0.243 |  | as estimated |  |  |
+| `e_female_cl` | 0.792 |  | as estimated |  |  |
+| `e_female_vc` | 0.893 |  | as estimated |  |  |
+| `e_japanese_vp` | 0.455 |  | as estimated |  |  |
+| `e_processb_f` | 0.998 |  | as estimated |  |  |
+| `e_wt_cl` | 0.403 |  | as estimated |  |  |
+| `e_wt_vc` | 0.606 |  | as estimated |  |  |
+| `lcl` | 0.0181 | L/h | log (shown back-transformed) |  |  |
+| `lfcentral` | 1 |  | log (shown back-transformed) | yes | 35.22 |
+| `lq` | 0.0349 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 3.22 | L | log (shown back-transformed) |  |  |
+| `lvp` | 2.19 | L | log (shown back-transformed) |  |  |
+| `propSd` | 0.303 |  | as estimated |  |  |
+| `propSd_Cc_study101` | 0.14 |  | as estimated |  |  |
+| `propSd_Cc_study104` | 0.197 |  | as estimated |  |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.63). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,8 +85,6 @@ Hayato S, Takenaka O, Sreerama Reddy SH, Landry I, Reyderman L, Koyama A et al. 
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].rse_percent`: this record has none, the second reading 2.55; it also differs on 9 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -85,61 +107,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 **Interpretation flags:**
 - imported from nlmixr2lib model Hayato_2022_lecanemab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp412862-tbl-0001:row3:col3 = '0.0181 (0.0175–0.0188)'
-- unparsed cell psp412862-tbl-0001:row4:col3 = '3.22 (3.15–3.28)'
-- unparsed cell psp412862-tbl-0001:row5:col3 = '0.0349 (0.0294–0.0396)'
-- unparsed cell psp412862-tbl-0001:row6:col3 = '2.20 (2.00–2.40)'
-- unparsed cell psp412862-tbl-0001:row7:col3 = '0.999 (0.950–1.06)'
-- unparsed cell psp412862-tbl-0001:row9:col3 = '0.393 (0.217–0.495)'
-- unparsed cell psp412862-tbl-0001:row10:col3 = '−0.237 (−0.405 to −0.0771)'
-- unparsed cell psp412862-tbl-0001:row11:col3 = '0.790 (0.735–0.825)'
-- unparsed cell psp412862-tbl-0001:row12:col3 = '1.09 (1.05–1.12)'
-- unparsed cell psp412862-tbl-0001:row13:col3 = '0.603 (0.548–0.663)'
-- unparsed cell psp412862-tbl-0001:row14:col3 = '0.893 (0.870–0.919)'
-- unparsed cell psp412862-tbl-0001:row15:col3 = '0.450 (0.338–0.583)'
-- unparsed cell psp412862-tbl-0001:row17:col3 = '38.9 (36.7–40.4)'
-- unparsed cell psp412862-tbl-0001:row18:col3 = '14.0 (12.7–15.1)'
-- unparsed cell psp412862-tbl-0001:row19:col3 = '99.8 (84.4–109)'
-- unparsed cell psp412862-tbl-0001:row20:col3 = '34.1 (28.7–37.4)'
-- unparsed cell psp412862-tbl-0001:row22:col3 = '14.0 (12.6–15.1)'
-- unparsed cell psp412862-tbl-0001:row23:col3 = '19.6 (16.9–22.1)'
-- unparsed cell psp412862-tbl-0001:row24:col3 = '30.2 (28.7–31.2)'
-- LLM selected parameter table(s) 1
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.63 (17/27 fields) | 10 |
-
-<details><summary>10 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl].rse_percent` |  | 2.55 | mismatch |
-| `gpt-oss-120b` | `parameters[females - cl].rse_percent` |  | 3.43 | mismatch |
-| `gpt-oss-120b` | `parameters[q].rse_percent` |  | 8.02 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_ratio_ada_power].rse_percent` |  | 0.586 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q319_albumin_power].rse_percent` |  | 17.2 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q319_weight_power].rse_percent` |  | 9.73 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q87_category].rse_percent` |  | 4.07 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_v2_race_power].rse_percent` |  | 24.4 | mismatch |
-| `gpt-oss-120b` | `parameters[v 1].rse_percent` |  | 1.18 | mismatch |
-| `gpt-oss-120b` | `parameters[v 2].rse_percent` |  | 7.21 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -251,5 +221,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blecanemab%5D%20Lecanemab_Hayato2022_nlmixr2lib&amp;body=Drug%3A%20lecanemab%0ARecord%3A%20Lecanemab_Hayato2022_nlmixr2lib%0APaper%3A%20Hayato_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lecanemab%2FLecanemab_Hayato2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 02:53 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blecanemab%5D%20Lecanemab_Hayato2022_nlmixr2lib&amp;body=Drug%3A%20lecanemab%0ARecord%3A%20Lecanemab_Hayato2022_nlmixr2lib%0APaper%3A%20Hayato_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lecanemab%2FLecanemab_Hayato2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

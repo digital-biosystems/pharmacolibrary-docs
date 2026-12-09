@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_harmaline, central_harmaline, peripheral1_harmaline, depot_meodmt, central_meodmt, peripheral1_meodmt, stress, transit1 … (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Harmaline" model-id="Harmaline_Jiang2016_nlmixr2lib_meodmt_mouse" status="needs_review" stale="false" population="" measured-compound="harmaline" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Jiang_2016)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jiang_2016_harmaline_meodmt_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jiang_2016_harmaline_meodmt_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_HARMALINE = 0, CYP2D6_TG = 0, DOSE_HARMALINE_MGKG = None, INJ_REPEAT = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jiang_2016_harmaline_meodmt_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jiang_2016_harmaline_meodmt_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_HARMALINE = 0, CYP2D6_TG = 0, DOSE_HARMALINE_MGKG = None, INJ_REPEAT = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,58 @@ not matched (stem Jiang_2016)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 37 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Jiang_2016_harmaline_meodmt_mouse` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `drift_rbase` | 0.00322 | degC/min | as estimated |  |
+| `fcyp2d6_odm_meodmt` | 0.301 |  | as estimated | yes |
+| `fdepot_harmaline_tg_d15` | 0.801 |  | as estimated | yes |
+| `fdepot_harmaline_tg_d2` | 0.368 |  | as estimated | yes |
+| `fdepot_harmaline_tg_d5` | 0.688 |  | as estimated | yes |
+| `fdepot_harmaline_wt_d15` | 0.903 |  | as estimated | yes |
+| `fdepot_harmaline_wt_d2` | 0.346 |  | as estimated | yes |
+| `fdepot_harmaline_wt_d5` | 0.742 |  | as estimated | yes |
+| `fdepot_meodmt` | 0.748 |  | as estimated | yes |
+| `lcl_cyp2d6_harmaline` | 0.0608 | L/min/kg | log (shown back-transformed) | yes |
+| `lcl_other_harmaline` | 0.0962 | L/min/kg | log (shown back-transformed) | yes |
+| `lec50_meodmt_ddi` | 0.496 | umol/L | log (shown back-transformed) |  |
+| `lec50_meodmt_nonddi` | 1.88 | umol/L | log (shown back-transformed) |  |
+| `lemax_meodmt` | 0.134 |  | log (shown back-transformed) |  |
+| `lka_harmaline` | 0.307 | 1/min | log (shown back-transformed) | yes |
+| `lka_meodmt` | 0.0748 | 1/min | log (shown back-transformed) | yes |
+| `lkel_stress` | 0.103 | 1/min | log (shown back-transformed) |  |
+| `lki_mao_harmaline` | 0.048 | umol/L | log (shown back-transformed) | yes |
+| `lki_odm_harmaline` | 7.13 | umol/L | log (shown back-transformed) | yes |
+| `lkm_mao_meodmt` | 16.7 | umol/L | log (shown back-transformed) | yes |
+| `lkm_odm_meodmt` | 1.27 | umol/L | log (shown back-transformed) | yes |
+| `lkm_other_meodmt` | 0.446 | umol/L | log (shown back-transformed) | yes |
+| `lkout` | 0.0291 | 1/min | log (shown back-transformed) |  |
+| `lks_harmaline_ddi` | 0.0136 | L/umol | log (shown back-transformed) |  |
+| `lks_harmaline_single` | 0.0347 | L/umol | log (shown back-transformed) |  |
+| `lq_harmaline` | 0.879 | L/min/kg | log (shown back-transformed) | yes |
+| `lq_meodmt` | 0.301 | L/min/kg | log (shown back-transformed) | yes |
+| `lrbase` | 35.8 | degC | log (shown back-transformed) |  |
+| `ltau` | 6.2 | min | log (shown back-transformed) |  |
+| `lvc_harmaline` | 2.43 | L/kg | log (shown back-transformed) | yes |
+| `lvc_meodmt` | 0.46 | L/kg | log (shown back-transformed) | yes |
+| `lvmax_mao_meodmt` | 2.69 | umol/min/kg | log (shown back-transformed) | yes |
+| `lvmax_odm_meodmt` | 0.0334 | umol/min/kg | log (shown back-transformed) | yes |
+| `lvmax_other_meodmt` | 0.061 | umol/min/kg | log (shown back-transformed) | yes |
+| `lvp_harmaline` | 2.86 | L/kg | log (shown back-transformed) | yes |
+| `lvp_meodmt` | 2.29 | L/kg | log (shown back-transformed) | yes |
+| `s0_stress` | 0.265 |  | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +89,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_harmaline, central_harmaline, peripheral1_harmaline, depot_meodmt, central_meodmt, peripheral1_meodmt, stress, transit1 … (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot_harmaline, central_harmaline, peripheral1_harmaline, depot_meodmt, central_meodmt, peripheral1_meodmt, stress, transit1 …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates DOSE_HARMALINE_MGKG), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +102,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +142,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bharmaline%5D%20Harmaline_Jiang2016_nlmixr2lib_meodmt_mouse&amp;body=Drug%3A%20harmaline%0ARecord%3A%20Harmaline_Jiang2016_nlmixr2lib_meodmt_mouse%0APaper%3A%20Jiang_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_harmaline%2FHarmaline_Jiang2016_nlmixr2lib_meodmt_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bharmaline%5D%20Harmaline_Jiang2016_nlmixr2lib_meodmt_mouse&amp;body=Drug%3A%20harmaline%0ARecord%3A%20Harmaline_Jiang2016_nlmixr2lib_meodmt_mouse%0APaper%3A%20Jiang_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_harmaline%2FHarmaline_Jiang2016_nlmixr2lib_meodmt_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

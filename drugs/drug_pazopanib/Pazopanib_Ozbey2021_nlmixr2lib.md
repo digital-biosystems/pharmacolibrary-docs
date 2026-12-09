@@ -5,15 +5,15 @@
 
 # pazopanib — `Pazopanib_Ozbey2021_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="pazopanib" model-id="Pazopanib_Ozbey2021_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients with cancer" measured-compound="pazopanib" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="pazopanib" model-id="Pazopanib_Ozbey2021_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="pazopanib" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Ozbey AC, Combarel D, Poinsignon V, Lovera C, Saada E, Mir O et al. Population Pharmacokinetic Analysis of Pazopanib in Patients and Determination of Target AUC. Pharmaceuticals (Basel, Switzerland) 14(9) (2021).
   ·  DOI: [10.3390/ph14090927](https://doi.org/10.3390/ph14090927)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ozbey_2021_pazopanib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ozbey_2021_pazopanib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AST = 36.5, OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ozbey_2021_pazopanib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ozbey_2021_pazopanib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AST = 36.5, OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Ozbey AC, Combarel D, Poinsignon V, Lovera C, Saada E, Mir O et al. Population P
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 4 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_pazopanib/Pazopanib_Ozbey2021_nlmixr2lib/Pazopanib_Ozbey2021_nlmixr2lib.svg" alt="Pazopanib_Ozbey2021_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -41,13 +41,25 @@ Ozbey AC, Combarel D, Poinsignon V, Lovera C, Saada E, Mir O et al. Population P
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pazopanib/Pazopanib_Ozbey2021_nlmixr2lib/Pazopanib_Ozbey2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ozbey_2021_pazopanib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_ast_vc` | -0.838 |  | as estimated |
+| `lcl` | 0.458 | L/h | log (shown back-transformed) |
+| `lka` | 0.976 | 1/h | log (shown back-transformed) |
+| `lvc` | 22.3 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--green" title="re-read by qwen3.8-27b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,8 +72,6 @@ Ozbey AC, Combarel D, Poinsignon V, Lovera C, Saada E, Mir O et al. Population P
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-Independently confirmed by `qwen3.8-27b`.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -87,28 +97,9 @@ Independently confirmed by `qwen3.8-27b`.
 **Interpretation flags:**
 - imported from nlmixr2lib model Ozbey_2021_pazopanib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell pharmaceuticals-14-00927-t001:row2:col4 = 'ASAT: −0.838 (29)'
-- LLM selected parameter table(s) 1
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | confirmed | 1.0 (10/10 fields) | none |
-
-_All readers agree on the compared fields of this record._
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -218,5 +209,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpazopanib%5D%20Pazopanib_Ozbey2021_nlmixr2lib&amp;body=Drug%3A%20pazopanib%0ARecord%3A%20Pazopanib_Ozbey2021_nlmixr2lib%0APaper%3A%20Ozbey_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pazopanib%2FPazopanib_Ozbey2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 04:38 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpazopanib%5D%20Pazopanib_Ozbey2021_nlmixr2lib&amp;body=Drug%3A%20pazopanib%0ARecord%3A%20Pazopanib_Ozbey2021_nlmixr2lib%0APaper%3A%20Ozbey_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pazopanib%2FPazopanib_Ozbey2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

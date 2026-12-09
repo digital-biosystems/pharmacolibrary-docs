@@ -2,11 +2,17 @@
  "dose_source": "library default",
  "model_id": "Capecitabine_Panoilia2015_reference",
  "molar_masses": {
-  "central.C": 0.359354
+  "central.C": 0.359354,
+  "peripheral.C": 0.359354
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 1.967592592592593e-09,

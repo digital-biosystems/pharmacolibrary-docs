@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states stomach_vascular, stomach_precursor, stomach_deep, ach.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="acotiamide" model-id="Acotiamide_Yoshii2016_nlmixr2lib_rat_pbpk" status="needs_review" stale="false" population="" measured-compound="acotiamide" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -14,7 +14,7 @@
 Yoshii K, Iikura M, Hirayama M, Toda R, Kawabata Y. Physiologically-Based Pharmacokinetic and Pharmacodynamic Modeling for the Inhibition of Acetylcholinesterase by Acotiamide, A Novel Gastroprokinetic Agent for the Treatment of Functional Dyspepsia, in Rat Stomach. Pharmaceutical research 33(2):292–300 (2016).
   ·  DOI: [10.1007/s11095-015-1787-y](https://doi.org/10.1007/s11095-015-1787-y)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yoshii_2016_acotiamide_rat_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yoshii_2016_acotiamide_rat_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yoshii_2016_acotiamide_rat_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yoshii_2016_acotiamide_rat_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,14 +27,35 @@ Yoshii K, Iikura M, Hirayama M, Toda R, Kawabata Y. Physiologically-Based Pharma
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yoshii_2016_acotiamide_rat_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `lcl` | 56.9 | mL/min/kg | log (shown back-transformed) |  |
+| `lclef_stomach` | 0.006 | mL/min | log (shown back-transformed) |  |
+| `lclin_stomach` | 0.174 | mL/min | log (shown back-transformed) | yes |
+| `lic50` | 1.79 | uM | log (shown back-transformed) | yes |
+| `lk12` | 0.126 | 1/min | log (shown back-transformed) |  |
+| `lk21` | 0.0313 | 1/min | log (shown back-transformed) |  |
+| `lkin` | 0.00314 | nmol/g/min | log (shown back-transformed) |  |
+| `lkin_stomach_deep` | 3.2e-05 | 1/min | log (shown back-transformed) |  |
+| `lkout` | 0.00415 | 1/min | log (shown back-transformed) |  |
+| `lkout_stomach_deep` | 4.85e-06 | 1/min | log (shown back-transformed) |  |
+| `lq_stomach` | 1.1 | mL/min | log (shown back-transformed) | yes |
+| `lv_stomach_precursor` | 0.133 | mL | log (shown back-transformed) |  |
+| `lv_stomach_vascular` | 0.441 | mL | log (shown back-transformed) | yes |
+| `lvc` | 302 | mL/kg | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -48,11 +69,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states stomach_vascular, stomach_precursor, stomach_deep, ach.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states stomach_vascular, stomach_precursor, stomach_deep, ach), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -61,7 +82,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -101,5 +122,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bacotiamide%5D%20Acotiamide_Yoshii2016_nlmixr2lib_rat_pbpk&amp;body=Drug%3A%20acotiamide%0ARecord%3A%20Acotiamide_Yoshii2016_nlmixr2lib_rat_pbpk%0APaper%3A%20Yoshii_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_acotiamide%2FAcotiamide_Yoshii2016_nlmixr2lib_rat_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-04 13:33 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bacotiamide%5D%20Acotiamide_Yoshii2016_nlmixr2lib_rat_pbpk&amp;body=Drug%3A%20acotiamide%0ARecord%3A%20Acotiamide_Yoshii2016_nlmixr2lib_rat_pbpk%0APaper%3A%20Yoshii_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_acotiamide%2FAcotiamide_Yoshii2016_nlmixr2lib_rat_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, central_desbutlum.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="Lumefantrine" model-id="Lumefantrine_Hoglund2015_nlmixr2lib" status="needs_review" stale="false" population="HIV-infected patients treated with antiretrovirals" measured-compound="lumefantrine" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="Lumefantrine" model-id="Lumefantrine_Hoglund2015_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="lumefantrine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Hoglund RM, Byakika-Kibwika P, Lamorde M, Merry C, Ashton M, Hanpithakpong W et al. Artemether-lumefantrine co-administration with antiretrovirals: population pharmacokinetics and dosing implications. British journal of clinical pharmacology 79(4):636–649 (2015).
   ·  DOI: [10.1111/bcp.12529](https://doi.org/10.1111/bcp.12529)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hoglund_2015_lumefantrine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hoglund_2015_lumefantrine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_EFV = 0, CONMED_LPV = 0, CONMED_NVP = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hoglund_2015_lumefantrine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hoglund_2015_lumefantrine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_EFV = 0, CONMED_LPV = 0, CONMED_NVP = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -23,23 +23,40 @@ Hoglund RM, Byakika-Kibwika P, Lamorde M, Merry C, Ashton M, Hanpithakpong W et 
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed artemether-lumefantrine, measured lumefantrine.
-
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Hoglund_2015_lumefantrine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_efv_cl` | 0.726 |  | as estimated |  |  |
+| `e_lpv_cl` | -0.621 |  | as estimated |  |  |
+| `e_lpv_cl_desbutlum` | 3.92 |  | as estimated |  |  |
+| `e_nvp_fdepot` | -0.248 |  | as estimated |  |  |
+| `lcl` | 4.77 | L/h | log (shown back-transformed) |  | 14.8 |
+| `lcl_desbutlum` | 489 | L/h | log (shown back-transformed) |  |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 47.4 |
+| `lmtt` | 6.27 | h | log (shown back-transformed) |  | 31.4 |
+| `lq` | 2.86 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 68.9 | L | log (shown back-transformed) |  |  |
+| `lvc_desbutlum` | 2.28e+04 | L | log (shown back-transformed) |  |  |
+| `lvp` | 111 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.333). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,86 +66,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, central_desbutlum.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, central_desbutlum), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has artemether-lumefantrine, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Hoglund_2015_lumefantrine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell tbl2:row2:col1 = '4.77 [5.30]'
-- unparsed cell tbl2:row2:col2 = '4.31, 5.30'
-- unparsed cell tbl2:row2:col3 = '14.8 [50.7]'
-- unparsed cell tbl2:row2:col4 = '5.68, 22.7'
-- unparsed cell tbl2:row7:col1 = '6.27 [21.2]'
-- unparsed cell tbl2:row7:col2 = '3.75, 8.35'
-- unparsed cell tbl2:row7:col3 = '31.4 [106]'
-- unparsed cell tbl2:row7:col4 = '15.1, 94.6'
-- unparsed cell tbl2:row8:col3 = '47.4 [18.3]'
-- unparsed cell tbl2:row8:col4 = '38.2, 57.4'
-- unparsed cell tbl2:row9:col1 = '0.566 [7.83]'
-- unparsed cell tbl2:row9:col2 = '0.479, 0.643'
-- unparsed cell tbl2:row16:col1 = '0.465 [13.3]'
-- unparsed cell tbl2:row16:col2 = '0.357, 0.591'
-- unparsed cell Hoglund_2015_table_3:row1:col1 = '317 [8.25]'
-- unparsed cell Hoglund_2015_table_3:row1:col2 = '270, 374'
-- unparsed cell Hoglund_2015_table_3:row1:col3 = '9.8 [60.6]'
-- unparsed cell Hoglund_2015_table_3:row1:col4 = '2.75, 16.1'
-- unparsed cell Hoglund_2015_table_3:row4:col1 = '0.970 [6.58]'
-- unparsed cell Hoglund_2015_table_3:row4:col2 = '0.853, 1.10'
-- unparsed cell Hoglund_2015_table_3:row4:col3 = '51.6 [18.6]'
-- unparsed cell Hoglund_2015_table_3:row4:col4 = '41.1, 61.6'
-- unparsed cell Hoglund_2015_table_3:row5:col3 = '58.6 [27.6]'
-- unparsed cell Hoglund_2015_table_3:row5:col4 = '39.9, 76.6'
-- unparsed cell Hoglund_2015_table_3:row6:col1 = '0.724 [5.60]'
-- unparsed cell Hoglund_2015_table_3:row6:col2 = '0.644, 0.803'
-- unparsed cell Hoglund_2015_table_3:row14:col1 = '160 [4.93]'
-- unparsed cell Hoglund_2015_table_3:row14:col2 = '145, 174'
-- unparsed cell Hoglund_2015_table_3:row14:col3 = '53.9 [31.5]'
-- unparsed cell Hoglund_2015_table_3:row14:col4 = '33.4, 70.4'
-- unparsed cell Hoglund_2015_table_3:row16:col1 = '0.707 [4.40]'
-- unparsed cell Hoglund_2015_table_3:row16:col2 = '0.645, 0.764'
-- companion parameter table 3 transcribed (10 record(s))
-- LLM selected parameter table(s) 2, 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.333 (4/12 fields) | 8 |
-
-<details><summary>8 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[calculated η-shrinkages were high for lumefantrine elimination clearance]` |  | 40 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[mf50]` | 62 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[mmax]` |  | 1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[mmax]` | 1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[number of trans comp].value` | 1 | 3 | mismatch |
-| `gpt-oss-120b` | `parameters[rse of between subject variability of the elimination clearance of dihydroartemisinin]` | 168 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | artemether-lumefantrine | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | lumefantrine | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -169,5 +120,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blumefantrine%5D%20Lumefantrine_Hoglund2015_nlmixr2lib&amp;body=Drug%3A%20lumefantrine%0ARecord%3A%20Lumefantrine_Hoglund2015_nlmixr2lib%0APaper%3A%20Hoglund_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lumefantrine%2FLumefantrine_Hoglund2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 07:11 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blumefantrine%5D%20Lumefantrine_Hoglund2015_nlmixr2lib&amp;body=Drug%3A%20lumefantrine%0ARecord%3A%20Lumefantrine_Hoglund2015_nlmixr2lib%0APaper%3A%20Hoglund_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lumefantrine%2FLumefantrine_Hoglund2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 3000 mg oral (A07AA06)",
  "model_id": "Paromomycin_Verrest2022_reference",
  "molar_masses": {
-  "C_central": 0.6156285
+  "C_central": 0.6156285,
+  "C_peripheral1": 0.6156285
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 8.694444444444444e-07,

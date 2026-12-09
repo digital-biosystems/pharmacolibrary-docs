@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: modelled infusion duration or rate.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="elafibranor" model-id="Elafibranor_Ooi2026_nlmixr2lib_gft1007" status="needs_review" stale="false" population="" measured-compound="elafibranor" parameterization="apparent" topology="manual_model_class"></div>
 
@@ -14,7 +14,7 @@
 Ooi QX, Brendel K, van Beek S, Zdovc JA, Bardol M, Dehez M. Population Pharmacokinetics and Pharmacokinetics-Pharmacodynamics Analyses of Elafibranor to Support Dose Selection in Primary Biliary Cholangitis. CPT: pharmacometrics & systems pharmacology 15(5):e70247 (2026).
   ·  DOI: [10.1002/psp4.70247](https://doi.org/10.1002/psp4.70247)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ooi_2026_elafibranor_gft1007`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ooi_2026_elafibranor_gft1007.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 44, ALT = 27, BMI = 26.44, CRCL = 97.49, DIS_PBC = 0, FED = 0, FORM_ELA_F1 = 0, FORM_ELA_F2 = 0, FORM_ELA_F3 = 0, FORM_ELA_F4 = 0, FORM_ELA_F6 = 0, SEXF = 0, STUDY_GFT505B_319_1 = 0, STUDY_PHASE2 = 0, STUDY_PHASE3 = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ooi_2026_elafibranor_gft1007`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ooi_2026_elafibranor_gft1007.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 44, ALT = 27, BMI = 26.44, CRCL = 97.49, DIS_PBC = 0, FED = 0, FORM_ELA_F1 = 0, FORM_ELA_F2 = 0, FORM_ELA_F3 = 0, FORM_ELA_F4 = 0, FORM_ELA_F6 = 0, SEXF = 0, STUDY_GFT505B_319_1 = 0, STUDY_PHASE2 = 0, STUDY_PHASE3 = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,67 @@ Ooi QX, Brendel K, van Beek S, Zdovc JA, Bardol M, Dehez M. Population Pharmacok
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 46 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ooi_2026_elafibranor_gft1007` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_age_vc` | 0.00487 | 1/year | as estimated |  |  |
+| `e_alt_cl` | -0.0489 |  | as estimated |  |  |
+| `e_alt_vp` | -0.123 |  | as estimated |  |  |
+| `e_bmi_cl` | -0.00982 |  | as estimated |  |  |
+| `e_bmi_vp` | -0.0227 |  | as estimated |  |  |
+| `e_crcl_cl` | 0.00313 |  | as estimated |  |  |
+| `e_fed_d1` | 11.6 |  | as estimated |  |  |
+| `e_fed_fdepot` | 0.252 |  | as estimated |  |  |
+| `e_pbc_q` | 0.214 |  | as estimated |  |  |
+| `e_sexf_q` | 0.0923 |  | as estimated |  |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |  |
+| `expSdP1Early` | 0.421 |  | as estimated |  |  |
+| `expSdP1Late` | 0.251 |  | as estimated |  |  |
+| `expSdP2Early` | 0.448 |  | as estimated |  |  |
+| `expSdP2Late` | 0.429 |  | as estimated |  |  |
+| `expSdP3Early` | 0.525 |  | as estimated |  |  |
+| `expSdP3Late` | 0.496 |  | as estimated |  |  |
+| `lcl` | 11.2 | L/h | log (shown back-transformed) |  | 14.27 |
+| `ld1_f1` | -1.532 | h | as estimated |  |  |
+| `ld1_f2` | -0.6714 | h | as estimated |  |  |
+| `ld1_f3` | -0.2497 | h | as estimated |  |  |
+| `ld1_f4` | -0.3341 | h | as estimated |  |  |
+| `ld1_f5` | -1.224 | h | as estimated |  | 370.5 |
+| `ld1_f6` | -0.8675 | h | as estimated |  | 197.3 |
+| `lfdepot_f1` | 0.2469 |  | as estimated |  | 13.16 |
+| `lfdepot_f2` | 0.1655 |  | as estimated |  |  |
+| `lfdepot_f3` | 0 |  | as estimated | yes | 21.65 |
+| `lfdepot_f4` | 0.131 |  | as estimated |  |  |
+| `lfdepot_f5` | 0 |  | as estimated | yes | 28.56 |
+| `lfdepot_f6` | -0.1791 |  | as estimated |  | 16 |
+| `lmat_f1` | 0.157 | h | as estimated |  |  |
+| `lmat_f2` | 0.1398 | h | as estimated |  |  |
+| `lmat_f3` | 0.1484 | h | as estimated |  |  |
+| `lmat_f4` | 0.1398 | h | as estimated |  |  |
+| `lmat_f5` | 0.2231 | h | as estimated |  |  |
+| `lmat_f6` | 0.3784 | h | as estimated |  | 54.62 |
+| `lq` | 6.83 | L/h | log (shown back-transformed) |  | 18.04 |
+| `ltlag_f1` | -1.772 | h | as estimated | yes |  |
+| `ltlag_f2` | -1.772 | h | as estimated | yes |  |
+| `ltlag_f3` | -2.017 | h | as estimated |  |  |
+| `ltlag_f4` | -1.864 | h | as estimated |  |  |
+| `ltlag_f5` | -1.988 | h | as estimated |  |  |
+| `ltlag_f6` | -2.104 | h | as estimated |  |  |
+| `lvc` | 13.6 | L | log (shown back-transformed) |  | 58.44 |
+| `lvp` | 77.8 | L | log (shown back-transformed) |  | 43.24 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +99,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: modelled infusion duration or rate.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +112,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +153,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Belafibranor%5D%20Elafibranor_Ooi2026_nlmixr2lib_gft1007&amp;body=Drug%3A%20elafibranor%0ARecord%3A%20Elafibranor_Ooi2026_nlmixr2lib_gft1007%0APaper%3A%20Ooi_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_elafibranor%2FElafibranor_Ooi2026_nlmixr2lib_gft1007%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-04 14:22 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Belafibranor%5D%20Elafibranor_Ooi2026_nlmixr2lib_gft1007&amp;body=Drug%3A%20elafibranor%0ARecord%3A%20Elafibranor_Ooi2026_nlmixr2lib_gft1007%0APaper%3A%20Ooi_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_elafibranor%2FElafibranor_Ooi2026_nlmixr2lib_gft1007%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -5,15 +5,15 @@
 
 # garenoxacin — `Garenoxacin_Van2004_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="garenoxacin" model-id="Garenoxacin_Van2004_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients with community-acquired respiratory tract infections" measured-compound="garenoxacin" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="garenoxacin" model-id="Garenoxacin_Van2004_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="garenoxacin" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Van Wart S, Phillips L, Ludwig EA, Russo R, Gajjar DA, Bello A et al. Population pharmacokinetics and pharmacodynamics of garenoxacin in patients with community-acquired respiratory tract infections. Antimicrobial agents and chemotherapy 48(12):4766–4777 (2004).
   ·  DOI: [10.1128/AAC.48.12.4766-4777.2004](https://doi.org/10.1128/AAC.48.12.4766-4777.2004)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`VanWart_2004_garenoxacin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/VanWart_2004_garenoxacin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 49.5, CONMED_PSEUDOEPHEDRINE = 0, CRCL = 86.9, IBW = 64.2, SEXF = 0, WT = 79.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`VanWart_2004_garenoxacin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/VanWart_2004_garenoxacin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 49.5, CONMED_PSEUDOEPHEDRINE = 0, CRCL = 86.9, IBW = 64.2, SEXF = 0, WT = 79.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Van Wart S, Phillips L, Ludwig EA, Russo R, Gajjar DA, Bello A et al. Population
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_garenoxacin/Garenoxacin_Van2004_nlmixr2lib/Garenoxacin_Van2004_nlmixr2lib.svg" alt="Garenoxacin_Van2004_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -41,13 +41,31 @@ Van Wart S, Phillips L, Ludwig EA, Russo R, Gajjar DA, Bello A et al. Population
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_garenoxacin/Garenoxacin_Van2004_nlmixr2lib/Garenoxacin_Van2004_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `VanWart_2004_garenoxacin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_age_cl` | 0.301 | mL/min/year | as estimated |
+| `e_crcl_cl` | 0.436 |  | as estimated |
+| `e_ibw_cl` | 0.764 | mL/min/kg | as estimated |
+| `e_obese_cl` | 10.9 | mL/min | as estimated |
+| `e_pseu_cl` | -0.144 |  | as estimated |
+| `e_sexm_vc` | 17.7 | L | as estimated |
+| `e_wt_vc` | 0.635 |  | as estimated |
+| `lcl` | 83.4 | mL/min | log (shown back-transformed) |
+| `lka` | 2.41 | 1/h | log (shown back-transformed) |
+| `lvc` | 67.1 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.214). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,8 +78,6 @@ Van Wart S, Phillips L, Ludwig EA, Russo R, Gajjar DA, Bello A et al. Population
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has apparent, the second reading mechanistic; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -87,46 +103,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the
 **Interpretation flags:**
 - imported from nlmixr2lib model VanWart_2004_garenoxacin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell tab_3:row5:col1 = '2.41 83.4'
-- unparsed cell tab_3:row5:col2 = '27.3 1.9'
-- companion parameter table 2 transcribed (12 record(s))
-- LLM selected parameter table(s) 2, 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.214 (3/14 fields) | 11 |
-
-<details><summary>11 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
-| `gpt-oss-120b` | `parameters[k a (l/h) cl/f a coefficient]` | 25.5 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k a]` | 3.15 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[pe%]` |  | -1.59 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q22_category]` | 10.9 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q22_crcl_power]` | 0.436 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q61_category]` | 17.7 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value estimate of clearance]` |  | 99 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical value estimate of volume]` |  | 84.1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v/f b coefficient]` | 18.8 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[wtkg_v_power]` | 0.635 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -236,5 +215,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgarenoxacin%5D%20Garenoxacin_Van2004_nlmixr2lib&amp;body=Drug%3A%20garenoxacin%0ARecord%3A%20Garenoxacin_Van2004_nlmixr2lib%0APaper%3A%20Van_2004%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_garenoxacin%2FGarenoxacin_Van2004_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-13 11:44 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgarenoxacin%5D%20Garenoxacin_Van2004_nlmixr2lib&amp;body=Drug%3A%20garenoxacin%0ARecord%3A%20Garenoxacin_Van2004_nlmixr2lib%0APaper%3A%20Van_2004%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_garenoxacin%2FGarenoxacin_Van2004_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

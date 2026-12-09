@@ -5,7 +5,7 @@
 
 # Enrofloxacin — `Enrofloxacin_Foster2023_nlmixr2lib_totalfluoroquinolone_cat`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="Enrofloxacin" model-id="Enrofloxacin_Foster2023_nlmixr2lib_totalfluoroquinolone_cat" status="accepted_with_caveats" stale="false" population="" measured-compound="enrofloxacin" parameterization="mechanistic" topology="2C"></div>
 
@@ -13,7 +13,7 @@
 Foster JD, Abouraya M, Papich MG, Muma NA. Population pharmacokinetic analysis of enrofloxacin and its active metabolite ciprofloxacin after intravenous injection to cats with reduced kidney function. Journal of veterinary internal medicine (2023).
   ·  DOI: [10.1111/jvim.16866](https://doi.org/10.1111/jvim.16866)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Foster_2023_enrofloxacin_totalFluoroquinolone_cat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Foster_2023_enrofloxacin_totalFluoroquinolone_cat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 3.8, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Foster_2023_enrofloxacin_totalFluoroquinolone_cat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Foster_2023_enrofloxacin_totalFluoroquinolone_cat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 3.8, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Foster JD, Abouraya M, Papich MG, Muma NA. Population pharmacokinetic analysis o
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 6 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_enrofloxacin/Enrofloxacin_Foster2023_nlmixr2lib_totalfluoroquinolone_cat/Enrofloxacin_Foster2023_nlmixr2lib_totalfluoroquinolone_cat.svg" alt="Enrofloxacin_Foster2023_nlmixr2lib_totalfluoroquinolone_cat diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -41,6 +41,20 @@ Foster JD, Abouraya M, Papich MG, Muma NA. Population pharmacokinetic analysis o
 | vp | V2 | 29 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_enrofloxacin/Enrofloxacin_Foster2023_nlmixr2lib_totalfluoroquinolone_cat/Enrofloxacin_Foster2023_nlmixr2lib_totalfluoroquinolone_cat_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Foster_2023_enrofloxacin_totalFluoroquinolone_cat` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_wt_cl` | 1.63 |  | as estimated |
+| `e_wt_vc` | 1.63 |  | as estimated |
+| `lcl` | 254.3 | mL/h | log (shown back-transformed) |
+| `lq` | 132.1 | mL/h | log (shown back-transformed) |
+| `lvc` | 4795 | mL | log (shown back-transformed) |
+| `lvp` | 2.9e+04 | mL | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -85,7 +99,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -195,5 +209,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Benrofloxacin%5D%20Enrofloxacin_Foster2023_nlmixr2lib_totalfluoroquinolone_cat&amp;body=Drug%3A%20enrofloxacin%0ARecord%3A%20Enrofloxacin_Foster2023_nlmixr2lib_totalfluoroquinolone_cat%0APaper%3A%20Foster_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_enrofloxacin%2FEnrofloxacin_Foster2023_nlmixr2lib_totalfluoroquinolone_cat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Benrofloxacin%5D%20Enrofloxacin_Foster2023_nlmixr2lib_totalfluoroquinolone_cat&amp;body=Drug%3A%20enrofloxacin%0ARecord%3A%20Enrofloxacin_Foster2023_nlmixr2lib_totalfluoroquinolone_cat%0APaper%3A%20Foster_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_enrofloxacin%2FEnrofloxacin_Foster2023_nlmixr2lib_totalfluoroquinolone_cat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

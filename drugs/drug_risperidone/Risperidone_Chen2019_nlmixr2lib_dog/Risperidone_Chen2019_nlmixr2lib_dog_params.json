@@ -2,11 +2,20 @@
  "dose_source": "WHO ATC DDD 2.7 mg parenteral (N05AX08)",
  "model_id": "Risperidone_Chen2019_nlmixr2lib_dog",
  "molar_masses": {
-  "C_central": 0.41048450000000003
+  "C_central": 0.41048450000000003,
+  "C_peripheral1": 0.41048450000000003,
+  "C_peripheral2": 0.41048450000000003
  },
  "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment",
+  "C_peripheral2": "second peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1",
+  "C_peripheral2"
  ],
  "parameters": {
   "Cl": 1.1478055555555555e-05,

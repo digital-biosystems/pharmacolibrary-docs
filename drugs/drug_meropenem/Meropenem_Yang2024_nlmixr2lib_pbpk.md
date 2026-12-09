@@ -5,15 +5,15 @@
 
 # meropenem — `Meropenem_Yang2024_nlmixr2lib_pbpk`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span>
 
-<div class="pk-model-meta" hidden drug="meropenem" model-id="Meropenem_Yang2024_nlmixr2lib_pbpk" status="curated_candidate" stale="false" population="critically ill patients" measured-compound="meropenem" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="meropenem" model-id="Meropenem_Yang2024_nlmixr2lib_pbpk" status="curated_candidate" stale="false" population="" measured-compound="meropenem" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Yang Y, Wang Y, Zeng W, Zhou J, Xu M, Lan Y et al. Physiologically-based pharmacokinetic/pharmacodynamic modeling of meropenem in critically ill patients. Scientific reports 14(1):19269 (2024).
   ·  DOI: [10.1038/s41598-024-64223-0](https://doi.org/10.1038/s41598-024-64223-0)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yang_2024_meropenem_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yang_2024_meropenem_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yang_2024_meropenem_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yang_2024_meropenem_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Yang Y, Wang Y, Zeng W, Zhou J, Xu M, Lan Y et al. Physiologically-based pharmac
 
 **Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 2 mapped to a Modelica template; the nlmixr2lib model has 3 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_meropenem/Meropenem_Yang2024_nlmixr2lib_pbpk/Meropenem_Yang2024_nlmixr2lib_pbpk.svg" alt="Meropenem_Yang2024_nlmixr2lib_pbpk diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -39,6 +39,17 @@ Yang Y, Wang Y, Zeng W, Zhou J, Xu M, Lan Y et al. Physiologically-based pharmac
 | vc | V1 | 23.21 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_meropenem/Meropenem_Yang2024_nlmixr2lib_pbpk/Meropenem_Yang2024_nlmixr2lib_pbpk_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yang_2024_meropenem_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `fu` | 0.98 |  | as estimated | yes |
+| `lcl` | 12.07 | L/h | log (shown back-transformed) | yes |
+| `lvc` | 23.21 | L | log (shown back-transformed) | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -75,7 +86,7 @@ Yang Y, Wang Y, Zeng W, Zhou J, Xu M, Lan Y et al. Physiologically-based pharmac
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -179,5 +190,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmeropenem%5D%20Meropenem_Yang2024_nlmixr2lib_pbpk&amp;body=Drug%3A%20meropenem%0ARecord%3A%20Meropenem_Yang2024_nlmixr2lib_pbpk%0APaper%3A%20Yang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_meropenem%2FMeropenem_Yang2024_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 11:34 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmeropenem%5D%20Meropenem_Yang2024_nlmixr2lib_pbpk&amp;body=Drug%3A%20meropenem%0ARecord%3A%20Meropenem_Yang2024_nlmixr2lib_pbpk%0APaper%3A%20Yang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_meropenem%2FMeropenem_Yang2024_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

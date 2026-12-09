@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_sn38, peripheral1_sn38, central_sn38g, peripheral1_sn38g, precursor1, precursor2, precursor3, precursor4 ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="irinotecan" model-id="Irinotecan_Minichmayr2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="irinotecan" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Minichmayr_2021)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Minichmayr_2021_irinotecan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Minichmayr_2021_irinotecan.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.87, SNP_UGT1A1_RS8175347_HET = 0, SNP_UGT1A1_RS8175347_HOM = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Minichmayr_2021_irinotecan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Minichmayr_2021_irinotecan.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.87, SNP_UGT1A1_RS8175347_HET = 0, SNP_UGT1A1_RS8175347_HOM = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,46 @@ not matched (stem Minichmayr_2021)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 25 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Minichmayr_2021_irinotecan` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_ugt1a1pm_cl_sn38` | -0.357 |  | as estimated | yes |  |
+| `lcirc0` | 5.58 | 10^9/L | log (shown back-transformed) |  | 29.2 |
+| `lcl` | 31.6 | L/h | log (shown back-transformed) |  | 32.6 |
+| `lcl_sn38` | 1040 | L/h | log (shown back-transformed) |  | 71.5 |
+| `lcl_sn38g` | 77 | L/h | log (shown back-transformed) |  | 94.6 |
+| `lgamma` | 0.165 |  | log (shown back-transformed) |  |  |
+| `lmtt` | 92.8 | h | log (shown back-transformed) |  | 21.9 |
+| `lq` | 114 | L/h | log (shown back-transformed) |  | 86.1 |
+| `lq2` | 9.89 | L/h | log (shown back-transformed) |  | 49.5 |
+| `lq_sn38` | 1690 | L/h | log (shown back-transformed) |  |  |
+| `lq_sn38_pm` | 1290 | L/h | log (shown back-transformed) |  |  |
+| `lq_sn38g` | 18 | L/h | log (shown back-transformed) |  | 93 |
+| `lslope` | 26.8 | L/umol | log (shown back-transformed) |  | 37.4 |
+| `lvc` | 68.6 | L | log (shown back-transformed) |  |  |
+| `lvc_sn38` | 411 | L | log (shown back-transformed) |  | 105.2 |
+| `lvc_sn38g` | 52.1 | L | log (shown back-transformed) |  | 90.2 |
+| `lvp` | 67.2 | L | log (shown back-transformed) |  |  |
+| `lvp2` | 127 | L | log (shown back-transformed) |  |  |
+| `lvp_sn38` | 6e+04 | L | log (shown back-transformed) |  | 64 |
+| `lvp_sn38g` | 60.2 | L | log (shown back-transformed) |  | 71.1 |
+| `q_sn38_eta_scale` | 0.469 |  | as estimated |  |  |
+| `q_sn38_pm_eta_scale` | 1.62 |  | as estimated |  |  |
+| `vc_eta_scale` | 0.471 |  | as estimated |  |  |
+| `vp2_eta_scale` | 0.893 |  | as estimated |  |  |
+| `vp_eta_scale` | 0.496 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +78,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_sn38, peripheral1_sn38, central_sn38g, peripheral1_sn38g, precursor1, precursor2, precursor3, precursor4 ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_sn38, peripheral1_sn38, central_sn38g, peripheral1_sn38g, precursor1, precursor2, precursor3, precursor4 …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +91,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +131,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Birinotecan%5D%20Irinotecan_Minichmayr2021_nlmixr2lib&amp;body=Drug%3A%20irinotecan%0ARecord%3A%20Irinotecan_Minichmayr2021_nlmixr2lib%0APaper%3A%20Minichmayr_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_irinotecan%2FIrinotecan_Minichmayr2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Birinotecan%5D%20Irinotecan_Minichmayr2021_nlmixr2lib&amp;body=Drug%3A%20irinotecan%0ARecord%3A%20Irinotecan_Minichmayr2021_nlmixr2lib%0APaper%3A%20Minichmayr_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_irinotecan%2FIrinotecan_Minichmayr2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

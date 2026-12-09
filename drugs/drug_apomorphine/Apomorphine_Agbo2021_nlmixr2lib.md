@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, depot2, transit3, transit4, depot_sulf, central_sulf.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="apomorphine" model-id="Apomorphine_Agbo2021_nlmixr2lib" status="needs_review" stale="false" population="healthy subjects and patients with Parkinson&#39;s disease" measured-compound="apomorphine" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="apomorphine" model-id="Apomorphine_Agbo2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="apomorphine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Agbo F, Crass RL, Chiu YY, Chapel S, Galluppi G, Blum D et al. Population pharmacokinetic analysis of apomorphine sublingual film or subcutaneous apomorphine in healthy subjects and patients with Parkinson's disease. Clinical and translational science 14(4):1464–1475 (2021).
   ·  DOI: [10.1111/cts.13008](https://doi.org/10.1111/cts.13008)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Agbo_2021_apomorphine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Agbo_2021_apomorphine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_APOMORPHINE_SL_MG = 20, DUR_SL_CONTACT = 2, SEXF = 0, STUDY_CTH103 = 0, WT = 69.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Agbo_2021_apomorphine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Agbo_2021_apomorphine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_APOMORPHINE_SL_MG = 20, DUR_SL_CONTACT = 2, SEXF = 0, STUDY_CTH103 = 0, WT = 69.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,18 +25,41 @@ Agbo F, Crass RL, Chiu YY, Chapel S, Galluppi G, Blum D et al. Population pharma
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 16 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Agbo_2021_apomorphine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_dose_fdepot` | -0.206 |  | as estimated |  |
+| `e_sexf_vc_sulf` | -0.31 |  | as estimated |  |
+| `e_slct_ka` | -0.194 |  | as estimated |  |
+| `e_study_cth103_vc` | -0.555 |  | as estimated |  |
+| `e_wt_vc` | 1.53 |  | as estimated |  |
+| `lcl` | 80.7 | L/h | log (shown back-transformed) | 37.09 |
+| `lfdepot` | 0.202 |  | log (shown back-transformed) | 39.75 |
+| `lfdepot_sulf` | 0.09 |  | log (shown back-transformed) |  |
+| `lk12` | 0.613 | 1/h | log (shown back-transformed) |  |
+| `lk21` | 0.0048 | 1/h | log (shown back-transformed) |  |
+| `lka` | 6.58 | 1/h | log (shown back-transformed) | 36.87 |
+| `lka2` | 17.6 | 1/h | log (shown back-transformed) |  |
+| `lka_sulf` | 0.205 | 1/h | log (shown back-transformed) |  |
+| `lkel_sulf` | 1.28 | 1/h | log (shown back-transformed) |  |
+| `lvc` | 438 | L | log (shown back-transformed) | 43.58 |
+| `lvc_sulf` | 1.42 | L | log (shown back-transformed) | 41.99 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.417). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,77 +69,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, depot2, transit3, transit4, depot_sulf, central_sulf.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, transit2, depot2, transit3, transit4, depot_sulf, central_sulf), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has apomorphine → apomorphine-sulfate (metabolism), the second reading none; it also differs on 20 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Agbo_2021_apomorphine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell cts13008-tbl-0003:row4:col5 = 'h–1'
-- unparsed cell cts13008-tbl-0003:row5:col5 = 'h–1'
-- unparsed cell cts13008-tbl-0003:row6:col5 = 'h–1'
-- unparsed cell cts13008-tbl-0003:row7:col4 = '(−0.15 to 0.55)'
-- unparsed cell cts13008-tbl-0003:row7:col5 = 'h–1'
-- unparsed cell cts13008-tbl-0003:row10:col5 = 'h–1'
-- unparsed cell cts13008-tbl-0003:row11:col5 = 'h–1'
-- unparsed cell cts13008-tbl-0003:row12:col4 = '(−0.870 to 0.459)'
-- unparsed cell cts13008-tbl-0003:row13:col4 = '(–0.428 to –0.0400)'
-- unparsed cell cts13008-tbl-0003:row15:col4 = '(–0.648 to −0.462)'
-- unparsed cell cts13008-tbl-0003:row16:col4 = '(–0.440 to –0.180)'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.417 (15/36 fields) | 21 |
-
-<details><summary>21 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['apomorphine', 'apomorphine-sulfate', 'metabolism']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[body_weight_on_v_2_f]` | 1.53 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f].covariate_forms` | ['additive_shift', 'additive_shift', 'linear_fractional'] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[contact_time_under_the_tongue_for_sublingual_film_on_k_a_for_sublingual_administration]` | -0.194 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fraction_not_swallowed_and_available_for_sublingual_absorption]` | 0.910 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k26]` | 0.613 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k30].parameter_id` | Q47 | Q373 | mismatch |
-| `gpt-oss-120b` | `parameters[k62]` |  | 0.00480 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k62]` | 0.00480 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 14.9 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q40_category]` |  | 0.910 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q49_category]` | 0.205 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q78_sex]` | -0.310 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q83_category]` |  | -0.194 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q95_category]` | 17.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v2_f_body_weight]` |  | 1.53 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v3_f_sex]` |  | -0.310 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v 2/f].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[v 2/f].parameter_id` | Q290 | Q82 | mismatch |
-| `gpt-oss-120b` | `parameters[v 3/f].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[v 3/f].parameter_id` | Q82 | Q78 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -157,5 +123,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bapomorphine%5D%20Apomorphine_Agbo2021_nlmixr2lib&amp;body=Drug%3A%20apomorphine%0ARecord%3A%20Apomorphine_Agbo2021_nlmixr2lib%0APaper%3A%20Agbo_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_apomorphine%2FApomorphine_Agbo2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 09:09 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bapomorphine%5D%20Apomorphine_Agbo2021_nlmixr2lib&amp;body=Drug%3A%20apomorphine%0ARecord%3A%20Apomorphine_Agbo2021_nlmixr2lib%0APaper%3A%20Agbo_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_apomorphine%2FApomorphine_Agbo2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

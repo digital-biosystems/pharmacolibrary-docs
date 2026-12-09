@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states venous, arterial, lung, adipose, bone, heart, kidney, muscle … (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="morphine" model-id="Morphine_Verscheijden2021_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="morphine" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Verscheijden_2021)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Verscheijden_2021_morphine_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Verscheijden_2021_morphine_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 3.3, HT = 0.606, SEXF = 0, WT = 1.59, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Verscheijden_2021_morphine_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Verscheijden_2021_morphine_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 3.3, HT = 0.606, SEXF = 0, WT = 1.59, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,79 @@ not matched (stem Verscheijden_2021)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 58 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Verscheijden_2021_morphine_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `abund_vitro` | 0.19 | pmol/mg | as estimated | yes |  |
+| `abund_vivo` | 4.21 | pmol/mg | as estimated | yes |  |
+| `age_pgp_mature` | 0.5 | year | as estimated | yes |  |
+| `bmvpgb` | 0.244 | mg/g | as estimated | yes |  |
+| `bp_fubb` | 1.14 |  | as estimated | yes |  |
+| `br50` | 59.26 | % | as estimated | yes |  |
+| `br50_m6g` | 17 | % | as estimated | yes |  |
+| `brain_wt_pgp` | 1400 | g | as estimated | yes |  |
+| `ep` | 1.34 |  | as estimated | yes |  |
+| `ep_m6g` | 0.15 |  | as estimated | yes |  |
+| `er_pgp` | 1.3 |  | as estimated | yes |  |
+| `f_pgp_term` | 0.41 |  | as estimated | yes |  |
+| `f_psc` | 0.5 |  | as estimated | yes |  |
+| `fm_m6g` | 0.1 |  | as estimated | yes |  |
+| `fmneo_m6g` | 0.044 |  | as estimated | yes |  |
+| `fu` | 0.64 |  | as estimated | yes |  |
+| `fu_br` | 0.5 |  | as estimated | yes |  |
+| `fu_br_m6g` | 0.99 |  | as estimated | yes |  |
+| `fu_csf` | 1 |  | as estimated | yes |  |
+| `fu_csf_m6g` | 1 |  | as estimated | yes |  |
+| `fu_m6g` | 0.83 |  | as estimated | yes |  |
+| `hill` | 4.217 |  | as estimated | yes |  |
+| `hill_bde` | 4.62 |  | as estimated | yes |  |
+| `hill_m6g` | 2.2 |  | as estimated | yes |  |
+| `kdec` | 0.59 |  | as estimated | yes |  |
+| `khal` | 4.01 | kg | as estimated | yes |  |
+| `km_m6g_nm` | 42.5 | nM | as estimated | yes |  |
+| `km_nm` | 11.8 | nM | as estimated | yes |  |
+| `kmax_bde` | 1.47 |  | as estimated | yes |  |
+| `kpscalar_m6g` | 0.5 |  | as estimated | yes |  |
+| `lcl_adult` | 1.962 | L/h/kg | log (shown back-transformed) | yes |  |
+| `lcl_child` | 1.62 | L/min | log (shown back-transformed) | yes |  |
+| `lcl_m6g_adult` | 0.131 | L/h/kg | log (shown back-transformed) | yes |  |
+| `lcl_m6g_child` | 0.114 | L/h/kg | log (shown back-transformed) | yes |  |
+| `lcl_m6g_neo` | 0.017 | L/h/kg | log (shown back-transformed) | yes |  |
+| `lf_bulk` | 0.25 |  | log (shown back-transformed) | yes | 8.013 |
+| `lf_sout` | 0.9 |  | log (shown back-transformed) | yes | 131.1 |
+| `lf_ssink` | 0.38 |  | log (shown back-transformed) | yes | 30.69 |
+| `lhct_adult_female` | 0.38 |  | log (shown back-transformed) | yes |  |
+| `lhct_adult_male` | 0.43 |  | log (shown back-transformed) | yes |  |
+| `logp` | 0.89 |  | as estimated | yes |  |
+| `logp_m6g` | -2.9 |  | as estimated | yes |  |
+| `logpvo` | -0.3577 |  | as estimated | yes |  |
+| `logpvo_m6g` | -4.583 |  | as estimated | yes |  |
+| `lpsb` | 0.2112 | L/h/kg | log (shown back-transformed) | yes |  |
+| `lpsb_m6g` | 0.0072 | L/h/kg | log (shown back-transformed) | yes |  |
+| `lpse` | 300 | L/h | log (shown back-transformed) | yes |  |
+| `lq_csf_prod_adult` | 0.021 | L/h | log (shown back-transformed) | yes |  |
+| `lq_csf_prod_child` | 0.024 | L/h | log (shown back-transformed) | yes |  |
+| `lq_csf_prod_neo` | 0.01 | L/h | log (shown back-transformed) | yes |  |
+| `mw` | 285.3 | g/mol | as estimated | yes |  |
+| `mw_m6g` | 461.5 | g/mol | as estimated | yes |  |
+| `papp_ab` | 2.12e-06 | cm/s | as estimated | yes |  |
+| `pka` | 8.21 |  | as estimated | yes |  |
+| `pka_m6g` | 2.87 |  | as estimated | yes |  |
+| `pkb_m6g` | 9.12 |  | as estimated | yes |  |
+| `prot_cell` | 81.4 | ug | as estimated | yes |  |
+| `sa_filter` | 0.33 | cm^2 | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +111,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states venous, arterial, lung, adipose, bone, heart, kidney, muscle … (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states venous, arterial, lung, adipose, bone, heart, kidney, muscle …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +124,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +164,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmorphine%5D%20Morphine_Verscheijden2021_nlmixr2lib_pbpk&amp;body=Drug%3A%20morphine%0ARecord%3A%20Morphine_Verscheijden2021_nlmixr2lib_pbpk%0APaper%3A%20Verscheijden_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_morphine%2FMorphine_Verscheijden2021_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmorphine%5D%20Morphine_Verscheijden2021_nlmixr2lib_pbpk&amp;body=Drug%3A%20morphine%0ARecord%3A%20Morphine_Verscheijden2021_nlmixr2lib_pbpk%0APaper%3A%20Verscheijden_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_morphine%2FMorphine_Verscheijden2021_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

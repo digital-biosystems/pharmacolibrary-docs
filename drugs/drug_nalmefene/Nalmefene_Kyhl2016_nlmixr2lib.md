@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 146.3%, AUC 146.3%).
 
-<div class="pk-model-meta" hidden drug="nalmefene" model-id="Nalmefene_Kyhl2016_nlmixr2lib" status="needs_review" stale="false" population="healthy subjects" measured-compound="nalmefene" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="nalmefene" model-id="Nalmefene_Kyhl2016_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="nalmefene" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Kyhl LE, Li S, Faerch KU, Soegaard B, Larsen F, Areberg J. Population pharmacokinetics of nalmefene in healthy subjects and its relation to μ-opioid receptor occupancy. British journal of clinical pharmacology 81(2):290–300 (2016).
   ·  DOI: [10.1111/bcp.12805](https://doi.org/10.1111/bcp.12805)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kyhl_2016_nalmefene`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kyhl_2016_nalmefene.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 28, FED = 0, FORM_TABLET = 0, LBM = 56.28, RIA_ASSAY = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kyhl_2016_nalmefene`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kyhl_2016_nalmefene.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 28, FED = 0, FORM_TABLET = 0, LBM = 56.28, RIA_ASSAY = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Kyhl LE, Li S, Faerch KU, Soegaard B, Larsen F, Areberg J. Population pharmacoki
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_nalmefene v1_f_nalmefene q_f_nalmefene v2_f_nalmefene kabs_nalmefene"></div>
 
@@ -45,9 +45,31 @@ Kyhl LE, Li S, Faerch KU, Soegaard B, Larsen F, Areberg J. Population pharmacoki
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nalmefene/Nalmefene_Kyhl2016_nlmixr2lib/Nalmefene_Kyhl2016_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kyhl_2016_nalmefene` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `addSd_Cc_lcms` | 0 | ng/mL | as estimated | yes |  |
+| `addSd_Cc_ria` | 0.0255 | ng/mL | as estimated |  |  |
+| `e_age_vc` | -2.11 | L/year | as estimated |  |  |
+| `e_fed_f_oral` | 0.294 |  | as estimated |  |  |
+| `e_lbm_cl` | 0.626 |  | as estimated |  |  |
+| `emax_mu_opioid` | 99.4 | % | as estimated |  |  |
+| `lcl` | 60.4 | L/h | log (shown back-transformed) |  |  |
+| `lec50_mu_opioid` | 0.338 | ng/mL | log (shown back-transformed) |  |  |
+| `lf_oral` | 0.406 |  | log (shown back-transformed) |  | 46.93 |
+| `lka_solution` | 1.4 | 1/h | log (shown back-transformed) |  |  |
+| `lka_tablet` | 0.751 | 1/h | log (shown back-transformed) |  | 93.76 |
+| `lq` | 109 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 266 | L | log (shown back-transformed) |  |  |
+| `lvp` | 537 | L | log (shown back-transformed) |  |  |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,8 +82,6 @@ Kyhl LE, Li S, Faerch KU, Soegaard B, Larsen F, Areberg J. Population pharmacoki
 **nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 146.3%, AUC 146.3%).**
 
 Extracted — nalmefene: CL/F 60.4 L/h, V1/F 266 L, Q/F 109 L/h, V2/F 537 L, kabs 1.4 1/h.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavailability: this record has 41, the second reading none; it also differs on 2 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -85,35 +105,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on bioavai
 **Interpretation flags:**
 - imported from nlmixr2lib model Kyhl_2016_nalmefene (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- no GROBID TEI available — transcribed from abstract in Kyhl_2016_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.667 (6/9 fields) | 3 |
-
-<details><summary>3 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.bioavailability.theta` | 41 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[absolute oral bioavailability]` | 41 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[without food intake]` |  | 41 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -163,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnalmefene%5D%20Nalmefene_Kyhl2016_nlmixr2lib&amp;body=Drug%3A%20nalmefene%0ARecord%3A%20Nalmefene_Kyhl2016_nlmixr2lib%0APaper%3A%20Kyhl_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nalmefene%2FNalmefene_Kyhl2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-24 01:22 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnalmefene%5D%20Nalmefene_Kyhl2016_nlmixr2lib&amp;body=Drug%3A%20nalmefene%0ARecord%3A%20Nalmefene_Kyhl2016_nlmixr2lib%0APaper%3A%20Kyhl_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nalmefene%2FNalmefene_Kyhl2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

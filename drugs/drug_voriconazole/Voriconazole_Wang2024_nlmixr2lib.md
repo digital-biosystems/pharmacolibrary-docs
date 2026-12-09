@@ -5,15 +5,15 @@
 
 # voriconazole — `Voriconazole_Wang2024_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="voriconazole" model-id="Voriconazole_Wang2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="elderly Chinese patients with invasive aspergillosis" measured-compound="voriconazole" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="voriconazole" model-id="Voriconazole_Wang2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="voriconazole" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Wang J, Shen Y, Wu Z, Ge W. Population Pharmacokinetics of Voriconazole and Dose Optimization in Elderly Chinese Patients. Journal of clinical pharmacology 64(2):253–263 (2024).
   ·  DOI: [10.1002/jcph.2357](https://doi.org/10.1002/jcph.2357)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2024_voriconazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2024_voriconazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 71.8, CRP = 73.6, PLT = 144, PT_SEC = 15, RRT_CRRT_ACTIVE = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2024_voriconazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2024_voriconazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 71.8, CRP = 73.6, PLT = 144, PT_SEC = 15, RRT_CRRT_ACTIVE = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Wang J, Shen Y, Wu Z, Ge W. Population Pharmacokinetics of Voriconazole and Dose
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 11 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_voriconazole/Voriconazole_Wang2024_nlmixr2lib/Voriconazole_Wang2024_nlmixr2lib.svg" alt="Voriconazole_Wang2024_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +44,32 @@ Wang J, Shen Y, Wu Z, Ge W. Population Pharmacokinetics of Voriconazole and Dose
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_voriconazole/Voriconazole_Wang2024_nlmixr2lib/Voriconazole_Wang2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wang_2024_voriconazole` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_crcl_cl` | 0.218 |  | as estimated |  |
+| `e_crp_cl` | -0.142 |  | as estimated |  |
+| `e_crrt_cl` | 0.3784 |  | as estimated |  |
+| `e_plt_cl` | 0.166 |  | as estimated |  |
+| `e_ptsec_cl` | -0.875 |  | as estimated |  |
+| `lcl` | 3.55 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 0.835 |  | log (shown back-transformed) |  |
+| `lka` | 1.2 | 1/h | log (shown back-transformed) | yes |
+| `lq` | 52.8 | L/h | log (shown back-transformed) |  |
+| `lvc` | 33.5 | L | log (shown back-transformed) |  |
+| `lvp` | 138 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.714). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +82,6 @@ Wang J, Shen Y, Wu Z, Ge W. Population Pharmacokinetics of Voriconazole and Dose
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of typical volume of distribution: this record has 194, the second reading none; it also differs on 1 more field. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -92,34 +109,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Wang_2024_voriconazole (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- no GROBID TEI available — transcribed from abstract in Wang_2024_metadata.yaml (5 record(s)); values are summary statistics, not a fitted model
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.714 (5/7 fields) | 2 |
-
-<details><summary>2 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[typical volume of distribution of voriconazole]` |  | 194 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical volume of distribution]` | 194 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -232,5 +224,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvoriconazole%5D%20Voriconazole_Wang2024_nlmixr2lib&amp;body=Drug%3A%20voriconazole%0ARecord%3A%20Voriconazole_Wang2024_nlmixr2lib%0APaper%3A%20Wang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_voriconazole%2FVoriconazole_Wang2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 13:06 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvoriconazole%5D%20Voriconazole_Wang2024_nlmixr2lib&amp;body=Drug%3A%20voriconazole%0ARecord%3A%20Voriconazole_Wang2024_nlmixr2lib%0APaper%3A%20Wang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_voriconazole%2FVoriconazole_Wang2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

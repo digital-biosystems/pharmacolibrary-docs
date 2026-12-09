@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states nefa, moderator1, moderator2, moderator3, moderator4, moderator5, moderator6, moderator7 ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="nicotinic acid" model-id="NicotinicAcid_Tapani2014_nlmixr2lib_rat_normal" status="needs_review" stale="false" population="normal Sprague-Dawley and obese Zucker rats" measured-compound="nicotinic acid" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="nicotinic acid" model-id="NicotinicAcid_Tapani2014_nlmixr2lib_rat_normal" status="needs_review" stale="false" population="" measured-compound="nicotinic acid" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Tapani S, Almquist J, Leander J, Ahlström C, Peletier LA, Jirstrand M et al. Joint feedback analysis modeling of nonesterified fatty acids in obese Zucker rats and normal Sprague-Dawley rats after different routes of administration of nicotinic acid. Journal of pharmaceutical sciences 103(8):2571–2584 (2014).
   ·  DOI: [10.1002/jps.24077](https://doi.org/10.1002/jps.24077)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tapani_2014_nicotinicAcid_rat_normal`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tapani_2014_nicotinicAcid_rat_normal.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tapani_2014_nicotinicAcid_rat_normal`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tapani_2014_nicotinicAcid_rat_normal.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -22,21 +22,45 @@ Tapani S, Almquist J, Leander J, Ahlström C, Peletier LA, Jirstrand M et al. Jo
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed nicotinic_acid, measured nicotinic acid.
-
 > **Species: rat.** This record comes from an animal study (rat), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM relevance screen, p(non-human) 1.00).
 
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 19 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Tapani_2014_nicotinicAcid_rat_normal` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `imax` | 1 |  | as estimated | yes |  |
+| `lgam` | 2.19 |  | log (shown back-transformed) |  |  |
+| `lic50` | 0.0757 | umol/L | log (shown back-transformed) |  | 224.1 |
+| `lka` | 0.00477 | 1/min | log (shown back-transformed) | yes | 10.83 |
+| `lkcap` | 0.0281 | mmol/L/min | log (shown back-transformed) |  |  |
+| `lkm_hi` | 0.235 | umol/L | log (shown back-transformed) | yes |  |
+| `lkm_lo` | 74.5 | umol/L | log (shown back-transformed) | yes |  |
+| `lkout` | 0.316 | L/mmol/min | log (shown back-transformed) |  | 50.19 |
+| `lkt_abs` | 20.5 | umol/kg | log (shown back-transformed) | yes |  |
+| `lktol` | 0.0239 | 1/min | log (shown back-transformed) |  |  |
+| `lpmod` | 1.15 |  | log (shown back-transformed) |  |  |
+| `lq` | 0.000852 | L/min/kg | log (shown back-transformed) | yes |  |
+| `lrbase` | 0.739 | mmol/L | log (shown back-transformed) |  | 20.1 |
+| `lsynt` | 0.00355 | umol/min/kg | log (shown back-transformed) | yes | 151 |
+| `ltmax_abs` | 2.96 | umol/min/kg | log (shown back-transformed) | yes | 10.83 |
+| `lvc` | 0.393 | L/kg | log (shown back-transformed) | yes |  |
+| `lvmax_hi` | 0.0871 | umol/min/kg | log (shown back-transformed) | yes | 116.7 |
+| `lvmax_lo` | 7.09 | umol/min/kg | log (shown back-transformed) | yes | 29.73 |
+| `lvp` | 0.172 | L/kg | log (shown back-transformed) | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -50,11 +74,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states nefa, moderator1, moderator2, moderator3, moderator4, moderator5, moderator6, moderator7 ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states nefa, moderator1, moderator2, moderator3, moderator4, moderator5, moderator6, moderator7 …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -63,7 +87,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -104,5 +128,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnicotinic_acid%5D%20NicotinicAcid_Tapani2014_nlmixr2lib_rat_normal&amp;body=Drug%3A%20nicotinic_acid%0ARecord%3A%20NicotinicAcid_Tapani2014_nlmixr2lib_rat_normal%0APaper%3A%20Tapani_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nicotinic_acid%2FNicotinicAcid_Tapani2014_nlmixr2lib_rat_normal%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 20:30 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnicotinic_acid%5D%20NicotinicAcid_Tapani2014_nlmixr2lib_rat_normal&amp;body=Drug%3A%20nicotinic_acid%0ARecord%3A%20NicotinicAcid_Tapani2014_nlmixr2lib_rat_normal%0APaper%3A%20Tapani_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nicotinic_acid%2FNicotinicAcid_Tapani2014_nlmixr2lib_rat_normal%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_metab (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="filgotinib" model-id="Filgotinib_Namour2015_nlmixr2lib" status="needs_review" stale="false" population="healthy adults and patients with rheumatoid arthritis" measured-compound="filgotinib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="filgotinib" model-id="Filgotinib_Namour2015_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="filgotinib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Namour F, Diderichsen PM, Cox E, Vayssière B, Van der Aa A, Tasset C et al. Pharmacokinetics and Pharmacokinetic/Pharmacodynamic Modeling of Filgotinib (GLPG0634), a Selective JAK1 Inhibitor, in Support of Phase IIB Dose Selection. Clinical pharmacokinetics 54(8):859–874 (2015).
   ·  DOI: [10.1007/s40262-015-0240-z](https://doi.org/10.1007/s40262-015-0240-z)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Namour_2015_filgotinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Namour_2015_filgotinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_RA = 0, DOSE_FILGOTINIB_MGD = None, SEXF = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Namour_2015_filgotinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Namour_2015_filgotinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_RA = 0, DOSE_FILGOTINIB_MGD = None, SEXF = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,37 @@ Namour F, Diderichsen PM, Cox E, Vayssière B, Van der Aa A, Tasset C et al. Pha
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 16 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Namour_2015_filgotinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_dis_ra_fdepot` | 0.216 |  | as estimated |  |
+| `e_sexf_vc` | 2.95 |  | as estimated |  |
+| `e_wt_cl` | 0.679 |  | as estimated |  |
+| `lcl` | 52.98 | L/h | log (shown back-transformed) | 32.77 |
+| `lcl_metab` | 2.829 | L/h | log (shown back-transformed) | 21.31 |
+| `lhill` | 1.974 |  | log (shown back-transformed) |  |
+| `lic50` | 292.9 | ng/mL | log (shown back-transformed) | 234.3 |
+| `lic50_metab` | 1686 | ng/mL | log (shown back-transformed) | 33.44 |
+| `lka` | 0.4805 | 1/h | log (shown back-transformed) |  |
+| `lq` | 7.538 | L/h | log (shown back-transformed) |  |
+| `lvc` | 21.76 | L | log (shown back-transformed) | 343.6 |
+| `lvc_metab` | 78.26 | L | log (shown back-transformed) | 20.66 |
+| `lvp` | 112.2 | L | log (shown back-transformed) |  |
+| `probitfm_dose300` | 0.375 |  | as estimated |  |
+| `probitfm_dose450` | 0.363 |  | as estimated |  |
+| `rbase` | 22.3 | % | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,77 +70,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_metab (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_metab), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates DOSE_FILGOTINIB_MGD), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Namour_2015_filgotinib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab4:row1:col3 = '−0.804 to −0.645'
-- unparsed cell Tab4:row2:col3 = '3.89 to 4.05'
-- unparsed cell Tab4:row2:col4 = '0.0375 to 0.206'
-- unparsed cell Tab4:row3:col3 = '0.137 to 1.06'
-- unparsed cell Tab4:row4:col3 = '2.23 to 3.58'
-- unparsed cell Tab4:row4:col4 = '1.44 to 4.39'
-- unparsed cell Tab4:row5:col3 = '0.688 to 8.94'
-- unparsed cell Tab4:row6:col3 = '1.74 to 2.31'
-- unparsed cell Tab4:row7:col3 = '4.41 to 4.99'
-- unparsed cell Tab4:row8:col3 = '0.974 to 1.11'
-- unparsed cell Tab4:row8:col4 = '0.0273 to 0.0578'
-- unparsed cell Tab4:row9:col3 = '4.28 to 4.43'
-- unparsed cell Tab4:row9:col4 = '0.0198 to 0.0621'
-- unparsed cell Tab4:row10:col3 = '0.195 to 0.579'
-- unparsed cell Tab4:row11:col3 = '0.0711 to 0.717'
-- unparsed cell Tab4:row12:col3 = '0.0451 to 0.413'
-- unparsed cell Tab4:row13:col3 = '0.282 to 0.394'
-- unparsed cell Tab4:row14:col3 = '0.0613 to 0.0861'
-- unparsed cell Tab4:row15:col3 = '0.0524 to 0.0856'
-- transposed table Namour_2015_table_2: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- unparsed cell Namour_2015_table_2:row2:col1 = '1 (0.5–2)'
-- unparsed cell Namour_2015_table_2:row2:col2 = '2.5 (1–3)'
-- unparsed cell Namour_2015_table_2:row2:col3 = '2 (0.5–3)'
-- unparsed cell Namour_2015_table_2:row2:col4 = '2 (0.5–3)'
-- unparsed cell Namour_2015_table_2:row2:col5 = '3 (1–3)'
-- unparsed cell Namour_2015_table_2:row2:col7 = '3 (1–2)'
-- unparsed cell Namour_2015_table_2:row2:col8 = '4 (3–5)'
-- unparsed cell Namour_2015_table_2:row2:col9 = '3 (0.5–5)'
-- unparsed cell Namour_2015_table_2:row2:col10 = '5 (5–5]'
-- unparsed cell Namour_2015_table_2:row2:col11 = '5 (3–8)'
-- companion parameter table 2 transcribed (48 record(s))
-- transposed table Namour_2015_table_3: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- unparsed cell Namour_2015_table_3:row0:col11 = '200 mg q.d. vs 100 mg b.i.d'
-- unparsed cell Namour_2015_table_3:row0:col23 = '200 mg q.d. vs 100 mg b.i.d.'
-- unparsed cell Namour_2015_table_3:row2:col22 = '300 450 200'
-- unparsed cell Namour_2015_table_3:row3:col1 = '0.5 (0.5–2)'
-- unparsed cell Namour_2015_table_3:row3:col2 = '1.5 (0.5–3)'
-- unparsed cell Namour_2015_table_3:row3:col3 = '3 (2–5)'
-- unparsed cell Namour_2015_table_3:row3:col6 = '2 (1–2)'
-- unparsed cell Namour_2015_table_3:row3:col7 = '1.5 (0.5–3)'
-- unparsed cell Namour_2015_table_3:row3:col8 = '2.5 (0.5–3)'
-- unparsed cell Namour_2015_table_3:row3:col13 = '1 (0–0.5)'
-- unparsed cell Namour_2015_table_3:row3:col14 = '3 (2–5)'
-- unparsed cell Namour_2015_table_3:row3:col15 = '5 (0–5)'
-- unparsed cell Namour_2015_table_3:row3:col18 = '5 (3–5)'
-- unparsed cell Namour_2015_table_3:row3:col19 = '5 (3–8)'
-- unparsed cell Namour_2015_table_3:row3:col20 = '5 (3–8)'
-- unparsed cell Namour_2015_table_3:row4:col5 = '25 50 50 100'
-- unparsed cell Namour_2015_table_3:row4:col10 = '300 200 200 450'
-- unparsed cell Namour_2015_table_3:row4:col22 = '300 450 200'
-- unparsed cell Namour_2015_table_3:row5:col17 = '50 25 25 100'
-- unparsed cell Namour_2015_table_3:row5:col22 = '300 450 450 200'
-- unparsed cell Namour_2015_table_3:row6:col10 = '200 450 450 300'
-- companion parameter table 3 transcribed (88 record(s))
-- LLM selected parameter table(s) 2, 3, 4
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -158,5 +124,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfilgotinib%5D%20Filgotinib_Namour2015_nlmixr2lib&amp;body=Drug%3A%20filgotinib%0ARecord%3A%20Filgotinib_Namour2015_nlmixr2lib%0APaper%3A%20Namour_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_filgotinib%2FFilgotinib_Namour2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 00:01 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfilgotinib%5D%20Filgotinib_Namour2015_nlmixr2lib&amp;body=Drug%3A%20filgotinib%0ARecord%3A%20Filgotinib_Namour2015_nlmixr2lib%0APaper%3A%20Namour_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_filgotinib%2FFilgotinib_Namour2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

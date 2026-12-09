@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_bevacizumab, peripheral1_bevacizumab, central_bevacizumab_lagged, peripheral1_bevacizumab_lagged, central_cisplatin, peripheral1_cisplatin, central_pemetrexed, peripheral1_pemetrexed … (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="bevacizumab" model-id="Bevacizumab_Schneider2025_nlmixr2lib_nsclc_tgi" status="needs_review" stale="false" population="" measured-compound="bevacizumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Schneider_2025)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Schneider_2025_bevacizumab_nsclc_tgi`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Schneider_2025_bevacizumab_nsclc_tgi.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at TUM_VOL = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Schneider_2025_bevacizumab_nsclc_tgi`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Schneider_2025_bevacizumab_nsclc_tgi.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at TUM_VOL = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,85 @@ not matched (stem Schneider_2025)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 64 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Schneider_2025_bevacizumab_nsclc_tgi` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `lalpha` | 0.00304 | 1/day | log (shown back-transformed) |  | 185.2 |
+| `lbeta` | 0.0398 | 1/day | log (shown back-transformed) |  | 68.46 |
+| `lcl_bevacizumab` | 0.2163 | L/day | log (shown back-transformed) | yes |  |
+| `lcl_carboplatin` | 177.1 | L/day | log (shown back-transformed) | yes |  |
+| `lcl_cisplatin` | 6.48 | L/day | log (shown back-transformed) | yes |  |
+| `lcl_docetaxel` | 723.1 | L/day | log (shown back-transformed) | yes |  |
+| `lcl_drozitumab` | 0.328 | L/day | log (shown back-transformed) | yes |  |
+| `lcl_erlotinib` | 103 | L/day | log (shown back-transformed) | yes |  |
+| `lcl_gemcitabine` | 3888 | L/day | log (shown back-transformed) | yes |  |
+| `lcl_paclitaxel` | 1.03e+04 | L/day | log (shown back-transformed) | yes |  |
+| `lcl_pemetrexed` | 131.9 | L/day | log (shown back-transformed) | yes |  |
+| `lfdepot_erlotinib` | 0.6 |  | log (shown back-transformed) | yes |  |
+| `lk12_bevacizumab` | 0.223 | 1/day | log (shown back-transformed) | yes |  |
+| `lk12_docetaxel` | 27.12 | 1/day | log (shown back-transformed) | yes |  |
+| `lk21_bevacizumab` | 0.215 | 1/day | log (shown back-transformed) | yes |  |
+| `lk21_docetaxel` | 3.6 | 1/day | log (shown back-transformed) | yes |  |
+| `lka_erlotinib` | 21.36 | 1/day | log (shown back-transformed) | yes |  |
+| `lkinj` | 0.0746 | 1/day | log (shown back-transformed) |  | 1438 |
+| `lkk` | 28 | 1/day | log (shown back-transformed) |  | 3.35e+04 |
+| `logitfrepair` | 0.364 |  | logit (shown back-transformed) |  | 235.2 |
+| `lq2_paclitaxel` | 5112 | L/day | log (shown back-transformed) | yes |  |
+| `lq_carboplatin` | 2172 | L/day | log (shown back-transformed) | yes |  |
+| `lq_cisplatin` | 456 | L/day | log (shown back-transformed) | yes |  |
+| `lq_drozitumab` | 0.793 | L/day | log (shown back-transformed) | yes |  |
+| `lq_gemcitabine` | 1008 | L/day | log (shown back-transformed) | yes |  |
+| `lq_paclitaxel` | 3216 | L/day | log (shown back-transformed) | yes |  |
+| `lq_pemetrexed` | 20.74 | L/day | log (shown back-transformed) | yes |  |
+| `lres_bevacizumab` | 0.0164 | mL/mg/day | log (shown back-transformed) |  | 404.9 |
+| `lres_carboplatin` | 0.000995 |  | log (shown back-transformed) |  | 42.67 |
+| `lres_cisplatin_rel` | 0.00101 | mL/mg/day | log (shown back-transformed) |  | 40.08 |
+| `lres_docetaxel` | 0.00134 |  | log (shown back-transformed) |  | 33.59 |
+| `lres_drozitumab` | 0.000656 | mL/mg/day | log (shown back-transformed) |  | 8.787 |
+| `lres_erlotinib` | 0.00119 | mL/mg/day | log (shown back-transformed) |  | 91.05 |
+| `lres_gemcitabine` | 0.00152 | mL/mg/day | log (shown back-transformed) |  | 49.72 |
+| `lres_paclitaxel_rel` | 0.00111 | mL/mg/day | log (shown back-transformed) |  | 40.08 |
+| `lres_pemetrexed` | 0.000796 | mL/mg/day | log (shown back-transformed) |  | 39.97 |
+| `ltau` | 0.254 | day | log (shown back-transformed) |  | 31.12 |
+| `lvc_bevacizumab` | 2.804 | L | log (shown back-transformed) | yes |  |
+| `lvc_carboplatin` | 11.9 | L | log (shown back-transformed) | yes |  |
+| `lvc_cisplatin` | 22.3 | L | log (shown back-transformed) | yes |  |
+| `lvc_docetaxel` | 7.9 | L | log (shown back-transformed) | yes |  |
+| `lvc_drozitumab` | 3.97 | L | log (shown back-transformed) | yes |  |
+| `lvc_erlotinib` | 210 | L | log (shown back-transformed) | yes |  |
+| `lvc_gemcitabine` | 15 | L | log (shown back-transformed) | yes |  |
+| `lvc_paclitaxel` | 229 | L | log (shown back-transformed) | yes |  |
+| `lvc_pemetrexed` | 12.9 | L | log (shown back-transformed) | yes |  |
+| `lvp2_paclitaxel` | 30.3 | L | log (shown back-transformed) | yes |  |
+| `lvp_carboplatin` | 8.23 | L | log (shown back-transformed) | yes |  |
+| `lvp_cisplatin` | 77 | L | log (shown back-transformed) | yes |  |
+| `lvp_drozitumab` | 3.84 | L | log (shown back-transformed) | yes |  |
+| `lvp_gemcitabine` | 15 | L | log (shown back-transformed) | yes |  |
+| `lvp_paclitaxel` | 856 | L | log (shown back-transformed) | yes |  |
+| `lvp_pemetrexed` | 3.38 | L | log (shown back-transformed) | yes |  |
+| `lw_bevacizumab` | 4.14 | mL/mg/day | log (shown back-transformed) |  | 3.712e+04 |
+| `lw_bevacizumab_gamma` | 0.727 | mL/mg | log (shown back-transformed) |  | 38.64 |
+| `lw_bevacizumab_rho` | 1.39 | mL/mg | log (shown back-transformed) |  | 122.4 |
+| `lw_carboplatin` | 0.257 |  | log (shown back-transformed) |  | 95.97 |
+| `lw_cisplatin_rel` | 0.917 | mL/mg/day | log (shown back-transformed) |  | 6.289e+04 |
+| `lw_docetaxel` | 0.939 |  | log (shown back-transformed) |  | 10.53 |
+| `lw_drozitumab` | 0.75 | mL/mg/day | log (shown back-transformed) |  | 19.58 |
+| `lw_erlotinib` | 0.62 | mL/mg/day | log (shown back-transformed) |  | 42.45 |
+| `lw_gemcitabine` | 1 | mL/mg/day | log (shown back-transformed) |  | 67.93 |
+| `lw_paclitaxel_rel` | 0.758 | mL/mg/day | log (shown back-transformed) |  | 57.81 |
+| `lw_pemetrexed` | 23.8 | mL/mg/day | log (shown back-transformed) |  | 251 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +117,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_bevacizumab, peripheral1_bevacizumab, central_bevacizumab_lagged, peripheral1_bevacizumab_lagged, central_cisplatin, peripheral1_cisplatin, central_pemetrexed, peripheral1_pemetrexed … (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_bevacizumab, peripheral1_bevacizumab, central_bevacizumab_lagged, peripheral1_bevacizumab_lagged, central_cisplatin, peripheral1_cisplatin, central_pemetrexed, peripheral1_pemetrexed …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates TUM_VOL), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +130,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +170,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbevacizumab%5D%20Bevacizumab_Schneider2025_nlmixr2lib_nsclc_tgi&amp;body=Drug%3A%20bevacizumab%0ARecord%3A%20Bevacizumab_Schneider2025_nlmixr2lib_nsclc_tgi%0APaper%3A%20Schneider_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bevacizumab%2FBevacizumab_Schneider2025_nlmixr2lib_nsclc_tgi%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbevacizumab%5D%20Bevacizumab_Schneider2025_nlmixr2lib_nsclc_tgi&amp;body=Drug%3A%20bevacizumab%0ARecord%3A%20Bevacizumab_Schneider2025_nlmixr2lib_nsclc_tgi%0APaper%3A%20Schneider_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bevacizumab%2FBevacizumab_Schneider2025_nlmixr2lib_nsclc_tgi%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

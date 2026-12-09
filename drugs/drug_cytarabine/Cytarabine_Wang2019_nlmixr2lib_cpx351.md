@@ -8,13 +8,13 @@
 
 > C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error).
 
-<div class="pk-model-meta" hidden drug="cytarabine" model-id="Cytarabine_Wang2019_nlmixr2lib_cpx351" status="rejected" stale="false" population="patients with hematologic malignancies (AML, ALL, MDS)" measured-compound="cytarabine" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="cytarabine" model-id="Cytarabine_Wang2019_nlmixr2lib_cpx351" status="rejected" stale="false" population="" measured-compound="cytarabine" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Wang Q, Banerjee K, Vasilinin G, Marier JF, Gibbons JA. Population Pharmacokinetics and Exposure-Response Analyses for CPX-351 in Patients With Hematologic Malignancies. Journal of clinical pharmacology 59(5):748–762 (2019).
   ·  DOI: [10.1002/jcph.1366](https://doi.org/10.1002/jcph.1366)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2019_cytarabine_cpx351`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2019_cytarabine_cpx351.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.95, TBILI = 17.1, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2019_cytarabine_cpx351`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2019_cytarabine_cpx351.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.95, TBILI = 17.1, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -22,17 +22,15 @@ Wang Q, Banerjee K, Vasilinin G, Marier JF, Gibbons JA. Population Pharmacokinet
 
 **Dosing:** iv.
 
-**Dosed compound ≠ measured compound:** dosed CPX-351, measured cytarabine.
-
 ## Model
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_cytarabine v1_cytarabine q_cytarabine v2_cytarabine"></div>
 
@@ -44,6 +42,24 @@ Wang Q, Banerjee K, Vasilinin G, Marier JF, Gibbons JA. Population Pharmacokinet
 | vp | V2 | 0.129 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cytarabine/Cytarabine_Wang2019_nlmixr2lib_cpx351/Cytarabine_Wang2019_nlmixr2lib_cpx351_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wang_2019_cytarabine_cpx351` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_bsa_cl` | 1.01 |  | as estimated |  |
+| `e_bsa_q` | 1 |  | as estimated | yes |
+| `e_bsa_vc` | 1.22 |  | as estimated |  |
+| `e_bsa_vp` | 1 |  | as estimated | yes |
+| `e_tbili_cl` | 0.197 |  | as estimated |  |
+| `expSd` | 0.187 |  | as estimated |  |
+| `lcl` | 0.107 | L/h | log (shown back-transformed) |  |
+| `lq` | 0.00165 | L/h | log (shown back-transformed) |  |
+| `lvc` | 4.92 | L | log (shown back-transformed) |  |
+| `lvp` | 0.129 | L | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -82,26 +98,9 @@ Extracted — cytarabine: CL 0.118 L/h, V1 4.92 L, Q 0.00165 L/h, V2 0.129 L.
 **Interpretation flags:**
 - imported from nlmixr2lib model Wang_2019_cytarabine_cpx351 (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell jcph1366-tbl-0004:row2:col2 = '64/262 (24.4)'
-- unparsed cell jcph1366-tbl-0004:row2:col3 = '0.429 (0.249–0.738)'
-- unparsed cell jcph1366-tbl-0004:row7:col2 = '162/262 (61.8)'
-- unparsed cell jcph1366-tbl-0004:row7:col3 = '1.460 (1.039–2.052)'
-- unparsed cell jcph1366-tbl-0004:row17:col2 = '227/263 (86.3)'
-- unparsed cell jcph1366-tbl-0004:row17:col3 = '0.459 (0.298–0.706)'
-- unparsed cell Wang_2019_table_2:row1:col2 = '61.0%'
-- unparsed cell Wang_2019_table_2:row1:col4 = '49.3%'
-- unparsed cell Wang_2019_table_2:row2:col2 = '24.7%'
-- unparsed cell Wang_2019_table_2:row2:col4 = '23.7%'
-- unparsed cell Wang_2019_table_2:row3:col4 = '69.3%'
-- unparsed cell Wang_2019_table_2:row4:col4 = '86.9%'
-- companion parameter table 2 transcribed (8 record(s))
-- LLM selected parameter table(s) 2
-- captured model equation θi = θ× exp (ηi)where θ
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -139,5 +138,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcytarabine%5D%20Cytarabine_Wang2019_nlmixr2lib_cpx351&amp;body=Drug%3A%20cytarabine%0ARecord%3A%20Cytarabine_Wang2019_nlmixr2lib_cpx351%0APaper%3A%20Wang_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cytarabine%2FCytarabine_Wang2019_nlmixr2lib_cpx351%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 16:40 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcytarabine%5D%20Cytarabine_Wang2019_nlmixr2lib_cpx351&amp;body=Drug%3A%20cytarabine%0ARecord%3A%20Cytarabine_Wang2019_nlmixr2lib_cpx351%0APaper%3A%20Wang_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cytarabine%2FCytarabine_Wang2019_nlmixr2lib_cpx351%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

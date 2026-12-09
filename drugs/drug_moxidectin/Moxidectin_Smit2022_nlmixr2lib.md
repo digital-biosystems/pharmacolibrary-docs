@@ -7,13 +7,13 @@
 
 > ## <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
 
-<div class="pk-model-meta" hidden drug="moxidectin" model-id="Moxidectin_Smit2022_nlmixr2lib" status="not_modelled" stale="false" population="adults infected with Strongyloides stercoralis" measured-compound="moxidectin" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="moxidectin" model-id="Moxidectin_Smit2022_nlmixr2lib" status="not_modelled" stale="false" population="" measured-compound="moxidectin" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Smit C, Hofmann D, Sayasone S, Keiser J, Pfister M. Characterization of the Population Pharmacokinetics of Moxidectin in Adults Infected with Strongyloides Stercoralis: Support for a Fixed-Dose Treatment Regimen. Clinical pharmacokinetics 61(1):123–132 (2022).
   ·  DOI: [10.1007/s40262-021-01048-4](https://doi.org/10.1007/s40262-021-01048-4)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Smit_2022_moxidectin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Smit_2022_moxidectin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 45, WT = 56.2, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Smit_2022_moxidectin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Smit_2022_moxidectin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 45, WT = 56.2, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,13 +25,13 @@ Smit C, Hofmann D, Sayasone S, Keiser J, Pfister M. Characterization of the Popu
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 11 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_moxidectin/Moxidectin_Smit2022_nlmixr2lib/Moxidectin_Smit2022_nlmixr2lib.svg" alt="Moxidectin_Smit2022_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Not simulated": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_moxidectin v1_f_moxidectin q_f_moxidectin v2_f_moxidectin kabs_moxidectin tlag_moxidectin"></div>
 
@@ -46,13 +46,32 @@ Smit C, Hofmann D, Sayasone S, Keiser J, Pfister M. Characterization of the Popu
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_moxidectin/Moxidectin_Smit2022_nlmixr2lib/Moxidectin_Smit2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Smit_2022_moxidectin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_vc` | -0.422 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `e_wt_vp` | 1 |  | as estimated | yes |
+| `lcl` | 4.47 | L/h | log (shown back-transformed) |  |
+| `lka` | 3.38 | 1/h | log (shown back-transformed) |  |
+| `lq` | 10 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 1.64 | h | log (shown back-transformed) |  |
+| `lvc` | 136 | L | log (shown back-transformed) |  |
+| `lvp` | 1172 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.63). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,8 +84,6 @@ Smit C, Hofmann D, Sayasone S, Keiser J, Pfister M. Characterization of the Popu
 **No model has been built from this record yet; the covariate scenarios were not simulated.**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[q/fpop [l/h]].covariate_forms`: this record has none, the second reading ['linear_fractional']; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -94,54 +111,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 **Interpretation flags:**
 - imported from nlmixr2lib model Smit_2022_moxidectin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row2:col2 = '1.63 (1.56–1.70)'
-- unparsed cell Tab2:row3:col2 = '3.35 (2.53–4.44)'
-- unparsed cell Tab2:row4:col2 = '4.47 (3.63–5.39)'
-- unparsed cell Tab2:row5:col2 = '136 (126–146)'
-- unparsed cell Tab2:row6:col2 = '10.0 (9.10–11.0)'
-- unparsed cell Tab2:row7:col2 = '1169 (875–1523)'
-- unparsed cell Tab2:row16:col2 = '0.604 (0.355–0.850)'
-- unparsed cell Tab2:row17:col2 = '0.627 (0.519–0.724)'
-- unparsed cell Tab2:row18:col2 = '0.291 (0.220–0.379)'
-- unparsed cell Tab2:row19:col2 = '0.344 (0.236–0.445)'
-- unparsed cell Tab2:row20:col2 = '0.743 (0.436–0.976)'
-- unparsed cell Tab2:row22:col2 = '0.169 (0.144–0.199)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.63 (17/27 fields) | 10 |
-
-<details><summary>10 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[q/fpop [l/h]].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_f_wt]` |  | 0.75 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q314_wt]` | 0.75 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q900_wt]` | 1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q_f_wt]` |  | 0.75 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v1_f_wt]` |  | 1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v2_f_wt]` |  | 1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v1/fpop [l]].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[v2/fpop [l]].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[wt_on_q_f]` | 0.75 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -208,5 +180,5 @@ Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmoxidectin%5D%20Moxidectin_Smit2022_nlmixr2lib&amp;body=Drug%3A%20moxidectin%0ARecord%3A%20Moxidectin_Smit2022_nlmixr2lib%0APaper%3A%20Smit_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_moxidectin%2FMoxidectin_Smit2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 10:54 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmoxidectin%5D%20Moxidectin_Smit2022_nlmixr2lib&amp;body=Drug%3A%20moxidectin%0ARecord%3A%20Moxidectin_Smit2022_nlmixr2lib%0APaper%3A%20Smit_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_moxidectin%2FMoxidectin_Smit2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

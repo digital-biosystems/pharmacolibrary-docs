@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_iv, depot_iv_m1, depot_iv_m2, gut_lumen, gut_lumen_m1, gut_lumen_m2, feces_m1, feces_m2 … (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="glimepiride" model-id="Glimepiride_Elias2025_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="glimepiride" parameterization="apparent" topology="manual_model_class"></div>
 
@@ -15,7 +15,7 @@
 Elias M, König M. A digital twin of glimepiride for personalized and stratified diabetes treatment. Frontiers in pharmacology 16:1686415 (2025).
   ·  DOI: [10.3389/fphar.2025.1686415](https://doi.org/10.3389/fphar.2025.1686415)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Elias_2025_glimepiride_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Elias_2025_glimepiride_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2C9 = 0, HEPFUNC_REL = None, RENALFUNC_REL = None, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Elias_2025_glimepiride_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Elias_2025_glimepiride_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2C9 = 0, HEPFUNC_REL = None, RENALFUNC_REL = None, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,56 @@ Elias M, König M. A digital twin of glimepiride for personalized and stratified
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 35 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Elias_2025_glimepiride_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `covbw` | 1.548 | mL/s/kg | as estimated | yes |
+| `f_absorption` | 1 |  | as estimated | yes |
+| `fblood` | 0.02 |  | as estimated | yes |
+| `fcardio` | 1 |  | as estimated | yes |
+| `fqgu` | 0.18 |  | as estimated | yes |
+| `fqh` | 0.215 |  | as estimated | yes |
+| `fqki` | 0.19 |  | as estimated | yes |
+| `fqlu` | 1 |  | as estimated | yes |
+| `ftissue_gli` | 0.0007086 | L/min | as estimated | yes |
+| `fvar` | 0.0257 | L/kg | as estimated | yes |
+| `fvgu` | 0.0171 | L/kg | as estimated | yes |
+| `fvhv` | 0.001 | L/kg | as estimated | yes |
+| `fvki` | 0.0044 | L/kg | as estimated | yes |
+| `fvli` | 0.021 | L/kg | as estimated | yes |
+| `fvlu` | 0.0076 | L/kg | as estimated | yes |
+| `fvpo` | 0.001 | L/kg | as estimated | yes |
+| `fvve` | 0.0514 | L/kg | as estimated | yes |
+| `gli2m1_km_gli` | 0.00225 | mmol/L | as estimated | yes |
+| `gli2m1_vmax` | 5.362e-05 | mmol/min/L | as estimated | yes |
+| `gliabs_k` | 0.0159 | 1/min | as estimated | yes |
+| `gliim_k` | 100 | 1/min | as estimated | yes |
+| `hct` | 0.51 |  | as estimated | yes |
+| `ka_dis_gli` | 2 | 1/h | as estimated | yes |
+| `kp_gli` | 10.02 |  | as estimated | yes |
+| `m12m2_k` | 0.01485 | 1/min | as estimated | yes |
+| `m1ex_ki_k` | 0.148 | 1/min | as estimated | yes |
+| `m1ex_li_k` | 0.07774 | 1/min | as estimated | yes |
+| `m2ex_ki_k` | 0.09849 | 1/min | as estimated | yes |
+| `m2ex_li_k` | 100 | 1/min | as estimated | yes |
+| `mexc_k` | 0.0001719 | 1/min | as estimated | yes |
+| `mr_gli` | 490.6 | g/mol | as estimated | yes |
+| `mr_m1` | 506.6 | g/mol | as estimated | yes |
+| `mr_m2` | 520.6 | g/mol | as estimated | yes |
+| `mreabs_k` | 0.01592 | 1/min | as estimated | yes |
+| `ti_iv` | 10 | s | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,11 +89,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_iv, depot_iv_m1, depot_iv_m2, gut_lumen, gut_lumen_m1, gut_lumen_m2, feces_m1, feces_m2 … (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot_iv, depot_iv_m1, depot_iv_m2, gut_lumen, gut_lumen_m1, gut_lumen_m2, feces_m1, feces_m2 …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates RENALFUNC_REL, HEPFUNC_REL), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -60,7 +102,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -101,5 +143,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglimepiride%5D%20Glimepiride_Elias2025_nlmixr2lib_pbpk&amp;body=Drug%3A%20glimepiride%0ARecord%3A%20Glimepiride_Elias2025_nlmixr2lib_pbpk%0APaper%3A%20Elias_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glimepiride%2FGlimepiride_Elias2025_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-22 14:10 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglimepiride%5D%20Glimepiride_Elias2025_nlmixr2lib_pbpk&amp;body=Drug%3A%20glimepiride%0ARecord%3A%20Glimepiride_Elias2025_nlmixr2lib_pbpk%0APaper%3A%20Elias_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glimepiride%2FGlimepiride_Elias2025_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

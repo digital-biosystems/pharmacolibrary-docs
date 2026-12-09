@@ -5,7 +5,7 @@
 
 # tobramycin — `Tobramycin_Ting2014_nlmixr2lib_inhaled`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="tobramycin" model-id="Tobramycin_Ting2014_nlmixr2lib_inhaled" status="accepted_with_caveats" stale="false" population="" measured-compound="tobramycin" parameterization="apparent" topology="2C"></div>
 
@@ -13,7 +13,7 @@
 Ting L, Aksenov S, Bhansali SG, Ramakrishna R, Tang P, Geller DE. Population pharmacokinetics of inhaled tobramycin powder in cystic fibrosis patients. CPT: pharmacometrics & systems pharmacology 3(2):e99 (2014).
   ·  DOI: [10.1038/psp.2013.76](https://doi.org/10.1038/psp.2013.76)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ting_2014_tobramycin_inhaled`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ting_2014_tobramycin_inhaled.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BMI = 18.8, FEV1_PCTPRED = 62.1, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ting_2014_tobramycin_inhaled`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ting_2014_tobramycin_inhaled.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BMI = 18.8, FEV1_PCTPRED = 62.1, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Ting L, Aksenov S, Bhansali SG, Ramakrishna R, Tang P, Geller DE. Population pha
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_tobramycin/Tobramycin_Ting2014_nlmixr2lib_inhaled/Tobramycin_Ting2014_nlmixr2lib_inhaled.svg" alt="Tobramycin_Ting2014_nlmixr2lib_inhaled diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,6 +42,21 @@ Ting L, Aksenov S, Bhansali SG, Ramakrishna R, Tang P, Geller DE. Population pha
 | ka | kabs | 2.39 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tobramycin/Tobramycin_Ting2014_nlmixr2lib_inhaled/Tobramycin_Ting2014_nlmixr2lib_inhaled_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ting_2014_tobramycin_inhaled` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_bmi_vc` | 0.624 |  | as estimated |
+| `e_fev1_vc` | -0.303 |  | as estimated |
+| `lcl` | 14.5 | L/h | log (shown back-transformed) |
+| `lka` | 2.39 | 1/h | log (shown back-transformed) |
+| `lq` | 6.43 | L/h | log (shown back-transformed) |
+| `lvc` | 85.1 | L | log (shown back-transformed) |
+| `lvp` | 210 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -91,7 +106,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -205,5 +220,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btobramycin%5D%20Tobramycin_Ting2014_nlmixr2lib_inhaled&amp;body=Drug%3A%20tobramycin%0ARecord%3A%20Tobramycin_Ting2014_nlmixr2lib_inhaled%0APaper%3A%20Ting_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tobramycin%2FTobramycin_Ting2014_nlmixr2lib_inhaled%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btobramycin%5D%20Tobramycin_Ting2014_nlmixr2lib_inhaled&amp;body=Drug%3A%20tobramycin%0ARecord%3A%20Tobramycin_Ting2014_nlmixr2lib_inhaled%0APaper%3A%20Ting_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tobramycin%2FTobramycin_Ting2014_nlmixr2lib_inhaled%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

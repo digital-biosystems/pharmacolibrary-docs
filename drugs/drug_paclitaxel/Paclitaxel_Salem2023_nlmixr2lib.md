@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_carboplatin, peripheral1_carboplatin, prol, transit1, transit2, transit3, circ (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="paclitaxel" model-id="Paclitaxel_Salem2023_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="paclitaxel" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Salem_2023)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Salem_2023_paclitaxel`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Salem_2023_paclitaxel.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 56, BSA = 1.8, SEXF = 0, TBILI = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Salem_2023_paclitaxel`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Salem_2023_paclitaxel.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 56, BSA = 1.8, SEXF = 0, TBILI = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,48 @@ not matched (stem Salem_2023)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 27 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Salem_2023_paclitaxel` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_age_vmax` | -0.352 |  | as estimated | yes |  |
+| `e_bsa_q2` | 0.724 |  | as estimated | yes |  |
+| `e_bsa_vmax` | 0.842 |  | as estimated | yes |  |
+| `e_bsa_vmtr` | 0.911 |  | as estimated | yes |  |
+| `e_bsa_vp2` | 1.17 |  | as estimated | yes |  |
+| `e_sexm_k21` | 0.893 |  | as estimated | yes |  |
+| `e_sexm_kmtr` | 2.11 |  | as estimated | yes |  |
+| `e_sexm_vmax` | 1.2 |  | as estimated | yes |  |
+| `e_sexm_vmtr` | 1.2 |  | as estimated | yes |  |
+| `e_tbili_vmax` | -0.167 |  | as estimated | yes |  |
+| `gamma` | 0.1958 |  | as estimated |  |  |
+| `lcirc0` | 6.279 | 10^9 cells/L | log (shown back-transformed) |  | 51.24 |
+| `lcl_carboplatin` | 7.38 | L/h | log (shown back-transformed) | yes |  |
+| `lk21` | 1.15 | 1/h | log (shown back-transformed) | yes |  |
+| `lkm` | 0.53 | umol/L | log (shown back-transformed) | yes |  |
+| `lkmtr` | 0.83 | umol/L | log (shown back-transformed) | yes |  |
+| `lmtt` | 143.7 | h | log (shown back-transformed) |  | 17.91 |
+| `lq2` | 20.1 | L/h | log (shown back-transformed) | yes |  |
+| `lq_carboplatin` | 90.5 | L/h | log (shown back-transformed) | yes |  |
+| `lslope` | 5.819 | L/umol | log (shown back-transformed) |  | 34.31 |
+| `lslope_carboplatin` | 0.005882 | L/mg | log (shown back-transformed) |  | 516.4 |
+| `lvc` | 12.8 | L | log (shown back-transformed) | yes |  |
+| `lvc_carboplatin` | 11.9 | L | log (shown back-transformed) | yes |  |
+| `lvmax` | 37.4 | umol/h | log (shown back-transformed) | yes |  |
+| `lvmtr` | 169 | umol/h | log (shown back-transformed) | yes |  |
+| `lvp2` | 252 | L | log (shown back-transformed) | yes |  |
+| `lvp_carboplatin` | 8.23 | L | log (shown back-transformed) | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +80,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_carboplatin, peripheral1_carboplatin, prol, transit1, transit2, transit3, circ (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_carboplatin, peripheral1_carboplatin, prol, transit1, transit2, transit3, circ), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates TBILI), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +93,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +133,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpaclitaxel%5D%20Paclitaxel_Salem2023_nlmixr2lib&amp;body=Drug%3A%20paclitaxel%0ARecord%3A%20Paclitaxel_Salem2023_nlmixr2lib%0APaper%3A%20Salem_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paclitaxel%2FPaclitaxel_Salem2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpaclitaxel%5D%20Paclitaxel_Salem2023_nlmixr2lib&amp;body=Drug%3A%20paclitaxel%0ARecord%3A%20Paclitaxel_Salem2023_nlmixr2lib%0APaper%3A%20Salem_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paclitaxel%2FPaclitaxel_Salem2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

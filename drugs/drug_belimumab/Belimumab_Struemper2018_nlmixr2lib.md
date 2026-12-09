@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 34.8%, AUC 34.8%).
 
-<div class="pk-model-meta" hidden drug="belimumab" model-id="Belimumab_Struemper2018_nlmixr2lib" status="needs_review" stale="false" population="healthy volunteers and patients with systemic lupus erythematosus" measured-compound="belimumab" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="belimumab" model-id="Belimumab_Struemper2018_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="belimumab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Struemper H, Thapar M, Roth D. Population Pharmacokinetic and Pharmacodynamic Analysis of Belimumab Administered Subcutaneously in Healthy Volunteers and Patients with Systemic Lupus Erythematosus. Clinical pharmacokinetics 57(6):717–728 (2018).
   ·  DOI: [10.1007/s40262-017-0586-5](https://doi.org/10.1007/s40262-017-0586-5)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Struemper_2017_belimumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Struemper_2017_belimumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 41, BMI = 24.7, IGG = 13.7, WT = 67, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Struemper_2017_belimumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Struemper_2017_belimumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 41, BMI = 24.7, IGG = 13.7, WT = 67, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Struemper H, Thapar M, Roth D. Population Pharmacokinetic and Pharmacodynamic An
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_belimumab v1_f_belimumab q_f_belimumab v2_f_belimumab kabs_belimumab tlag_belimumab"></div>
 
@@ -46,9 +46,31 @@ Struemper H, Thapar M, Roth D. Population Pharmacokinetic and Pharmacodynamic An
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belimumab/Belimumab_Struemper2018_nlmixr2lib/Belimumab_Struemper2018_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Struemper_2017_belimumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_alb_cl` | -0.736 |  | as estimated |  |
+| `e_bmi_vc` | -0.61 |  | as estimated |  |
+| `e_igg_cl` | 0.347 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `e_wt_vp` | 0.8 |  | as estimated | yes |
+| `lalag` | 0.179 | day | log (shown back-transformed) |  |
+| `lcl` | 0.204 | L/day | log (shown back-transformed) |  |
+| `lfdepot` | 0.742 |  | log (shown back-transformed) |  |
+| `lka` | 0.235 | 1/day | log (shown back-transformed) |  |
+| `lq` | 0.698 | L/day | log (shown back-transformed) |  |
+| `lvc` | 2.3 | L | log (shown back-transformed) |  |
+| `lvp` | 2.65 | L | log (shown back-transformed) |  |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.364). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,8 +83,6 @@ Struemper H, Thapar M, Roth D. Population Pharmacokinetic and Pharmacodynamic An
 **nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 34.8%, AUC 34.8%).**
 
 Extracted — belimumab: CL/F 0.0085 L/h, V1/F 2.3 L, Q/F 0.0291 L/h, V2/F 2.65 L, kabs 0.00979 1/h, tlag 4.3 h.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of effect of bbmi [kg/m2]: this record has none, the second reading none; it also differs on 6 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -87,45 +107,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Struemper_2017_belimumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row7:col2 = '−0.736 (14.1, −0.940 to −0.532)'
-- unparsed cell Tab3:row7:col3 = '−0.737 (14.6, −0.953 to −0.533)'
-- unparsed cell Tab3:row8:col2 = '0.347 (10.4, 0.276–0.418)'
-- unparsed cell Tab3:row8:col3 = '0.352 (11.7, 0.272–0.436)'
-- unparsed cell Tab3:row11:col2 = '−0.610 (28.2, −0.947 to −0.273)'
-- unparsed cell Tab3:row11:col3 = '−0.608 (36.7, –0.997 to −0.16)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.364 (4/11 fields) | 7 |
-
-<details><summary>7 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[effect of bbmi [kg/m2]]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[effect of bwt]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[lag time]` | 0.18 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[steady-state volume of distribution]` | 4950 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[total systemic cl]` | 204 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v c]` | 2300 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[volume of distribution of the peripheral compartment]` | 2650 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -176,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbelimumab%5D%20Belimumab_Struemper2018_nlmixr2lib&amp;body=Drug%3A%20belimumab%0ARecord%3A%20Belimumab_Struemper2018_nlmixr2lib%0APaper%3A%20Struemper_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_belimumab%2FBelimumab_Struemper2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 23:30 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbelimumab%5D%20Belimumab_Struemper2018_nlmixr2lib&amp;body=Drug%3A%20belimumab%0ARecord%3A%20Belimumab_Struemper2018_nlmixr2lib%0APaper%3A%20Struemper_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_belimumab%2FBelimumab_Struemper2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

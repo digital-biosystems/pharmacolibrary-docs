@@ -5,15 +5,15 @@
 
 # praziquantel — `Praziquantel_Bustinduy2016_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span>
 
-<div class="pk-model-meta" hidden drug="praziquantel" model-id="Praziquantel_Bustinduy2016_nlmixr2lib" status="curated_candidate" stale="false" population="Ugandan children with intestinal schistosomiasis" measured-compound="praziquantel" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="praziquantel" model-id="Praziquantel_Bustinduy2016_nlmixr2lib" status="curated_candidate" stale="false" population="" measured-compound="praziquantel" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Bustinduy AL, Waterhouse D, de Sousa-Figueiredo JC, Roberts SA, Atuhaire A, Van Dam GJ et al. Population Pharmacokinetics and Pharmacodynamics of Praziquantel in Ugandan Children with Intestinal Schistosomiasis: Higher Dosages Are Required for Maximal Efficacy. mBio 7(4) (2016).
   ·  DOI: [10.1128/mBio.00227-16](https://doi.org/10.1128/mBio.00227-16)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Bustinduy_2016_praziquantel`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Bustinduy_2016_praziquantel.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Bustinduy_2016_praziquantel`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Bustinduy_2016_praziquantel.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Bustinduy AL, Waterhouse D, de Sousa-Figueiredo JC, Roberts SA, Atuhaire A, Van 
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_praziquantel/Praziquantel_Bustinduy2016_nlmixr2lib/Praziquantel_Bustinduy2016_nlmixr2lib.svg" alt="Praziquantel_Bustinduy2016_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,6 +43,21 @@ Bustinduy AL, Waterhouse D, de Sousa-Figueiredo JC, Roberts SA, Atuhaire A, Van 
 | tlag | tlag | 1.94 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_praziquantel/Praziquantel_Bustinduy2016_nlmixr2lib/Praziquantel_Bustinduy2016_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Bustinduy_2016_praziquantel` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `lcl` | 608 | L/h | log (shown back-transformed) |  |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |  |
+| `lk12` | 25.9 | 1/h | log (shown back-transformed) |  | 72.92 |
+| `lk21` | 33.3 | 1/h | log (shown back-transformed) |  | 78.32 |
+| `lka` | 14.89 | 1/h | log (shown back-transformed) |  |  |
+| `ltlag` | 1.94 | h | log (shown back-transformed) |  |  |
+| `lvc` | 474 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -84,14 +99,9 @@ Bustinduy AL, Waterhouse D, de Sousa-Figueiredo JC, Roberts SA, Atuhaire A, Van 
 **Interpretation flags:**
 - imported from nlmixr2lib model Bustinduy_2016_praziquantel (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- transposed table Bustinduy_2016_table_2: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- companion parameter table 2 transcribed (16 record(s))
-- LLM selected parameter table(s) 2, 3
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -207,5 +217,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpraziquantel%5D%20Praziquantel_Bustinduy2016_nlmixr2lib&amp;body=Drug%3A%20praziquantel%0ARecord%3A%20Praziquantel_Bustinduy2016_nlmixr2lib%0APaper%3A%20Bustinduy_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_praziquantel%2FPraziquantel_Bustinduy2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 09:24 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpraziquantel%5D%20Praziquantel_Bustinduy2016_nlmixr2lib&amp;body=Drug%3A%20praziquantel%0ARecord%3A%20Praziquantel_Bustinduy2016_nlmixr2lib%0APaper%3A%20Bustinduy_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_praziquantel%2FPraziquantel_Bustinduy2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

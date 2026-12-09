@@ -1,18 +1,18 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;L01E&quot;,&quot;href&quot;:&quot;atc/L01E.md&quot;},{&quot;label&quot;:&quot;pirtobrutinib&quot;,&quot;href&quot;:&quot;drugs/drug_pirtobrutinib/&quot;},{&quot;label&quot;:&quot;Tian_2025 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pirtobrutinib_Tian2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Tian_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pirtobrutinib/Pirtobrutinib_Tian2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Pirtobrutinib_Tian2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Tian_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pirtobrutinib/Pirtobrutinib_Tian2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces paper&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Pirtobrutinib_Bell2026_nlmixr2lib&quot;,&quot;label&quot;:&quot;Bell_2026_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_pirtobrutinib/Pirtobrutinib_Bell2026_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # pirtobrutinib — `Pirtobrutinib_Tian2025_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span>
 
 <div class="pk-model-meta" hidden drug="pirtobrutinib" model-id="Pirtobrutinib_Tian2025_nlmixr2lib" status="curated_candidate" stale="false" population="" measured-compound="pirtobrutinib" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 not matched (stem Tian_2025)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tian_2025_pirtobrutinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tian_2025_pirtobrutinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tian_2025_pirtobrutinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tian_2025_pirtobrutinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Tian_2025)
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_pirtobrutinib/Pirtobrutinib_Tian2025_nlmixr2lib/Pirtobrutinib_Tian2025_nlmixr2lib.svg" alt="Pirtobrutinib_Tian2025_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,6 +43,22 @@ not matched (stem Tian_2025)
 | fdepot | Fab | 0.86 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pirtobrutinib/Pirtobrutinib_Tian2025_nlmixr2lib/Pirtobrutinib_Tian2025_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Tian_2025_pirtobrutinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `lcl_3a4` | 0.676 | L/h | log (shown back-transformed) | yes |
+| `lcl_other` | 0.894 | L/h | log (shown back-transformed) | yes |
+| `lcl_renal` | 0.12 | L/h | log (shown back-transformed) | yes |
+| `lk12` | 0.124 | 1/h | log (shown back-transformed) | yes |
+| `lk21` | 0.2595 | 1/h | log (shown back-transformed) | yes |
+| `lka` | 0.82 | 1/h | log (shown back-transformed) | yes |
+| `ltlag` | 0.25 | h | log (shown back-transformed) | yes |
+| `lvc` | 28.7 | L | log (shown back-transformed) | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -84,7 +100,7 @@ not matched (stem Tian_2025)
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -195,5 +211,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpirtobrutinib%5D%20Pirtobrutinib_Tian2025_nlmixr2lib&amp;body=Drug%3A%20pirtobrutinib%0ARecord%3A%20Pirtobrutinib_Tian2025_nlmixr2lib%0APaper%3A%20Tian_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pirtobrutinib%2FPirtobrutinib_Tian2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpirtobrutinib%5D%20Pirtobrutinib_Tian2025_nlmixr2lib&amp;body=Drug%3A%20pirtobrutinib%0ARecord%3A%20Pirtobrutinib_Tian2025_nlmixr2lib%0APaper%3A%20Tian_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pirtobrutinib%2FPirtobrutinib_Tian2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

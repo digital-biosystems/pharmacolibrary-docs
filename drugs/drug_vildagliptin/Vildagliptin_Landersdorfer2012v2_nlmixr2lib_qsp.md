@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, complex, complex_peripheral, glucose_gut_breakfast, glucose_gut_lunch, glucose_gut_dinner, glucose_gut_snack, glp1 ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="vildagliptin" model-id="Vildagliptin_Landersdorfer2012v2_nlmixr2lib_qsp" status="needs_review" stale="false" population="" measured-compound="vildagliptin" parameterization="apparent" topology="manual_model_class"></div>
 
@@ -15,7 +15,7 @@
 Landersdorfer CB, He YL, Jusko WJ. Mechanism-based population modelling of the effects of vildagliptin on GLP-1, glucose and insulin in patients with type 2 diabetes. British journal of clinical pharmacology 73(3):373–390 (2012).
   ·  DOI: [10.1111/j.1365-2125.2011.04109.x](https://doi.org/10.1111/j.1365-2125.2011.04109.x)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Landersdorfer_2012_vildagliptin_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Landersdorfer_2012_vildagliptin_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Landersdorfer_2012_vildagliptin_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Landersdorfer_2012_vildagliptin_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,56 @@ Landersdorfer CB, He YL, Jusko WJ. Mechanism-based population modelling of the e
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 35 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Landersdorfer_2012_vildagliptin_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `lbl_glc` | 133 | mg/dL | log (shown back-transformed) |  | 21.23 |
+| `lbl_glp` | 1.68 | pmol/L | log (shown back-transformed) |  | 75.27 |
+| `lbl_ins` | 9.75 | mIU/L | log (shown back-transformed) |  | 94.68 |
+| `lcf1` | 2.8 | mU/mL/min/nmol | log (shown back-transformed) |  | 17.12 |
+| `lcf2` | 0.641 | 1/h/nmol | log (shown back-transformed) |  | 109.9 |
+| `lcl` | 36.4 | L/h | log (shown back-transformed) |  | 25.4 |
+| `lfdepot` | 0.772 |  | log (shown back-transformed) | yes |  |
+| `lfdepot_breakfast` | 0.796 |  | log (shown back-transformed) |  | 27.5 |
+| `lfdepot_dinner` | 0.817 |  | log (shown back-transformed) |  | 16.1 |
+| `lfdepot_lunch` | 0.865 |  | log (shown back-transformed) |  | 16.1 |
+| `lfdepot_snack` | 0.342 |  | log (shown back-transformed) |  | 60.69 |
+| `lk2` | 23.4 | 1/h | log (shown back-transformed) |  | 79.52 |
+| `lka1` | 1.26 | 1/h | log (shown back-transformed) |  | 48.54 |
+| `lka2` | 1.05 | 1/h | log (shown back-transformed) |  | 14.07 |
+| `lka_breakfast` | 0.732 | 1/h | log (shown back-transformed) |  | 45.07 |
+| `lka_dinner` | 0.252 | 1/h | log (shown back-transformed) |  | 31.76 |
+| `lka_lunch` | 0.52 | 1/h | log (shown back-transformed) |  | 46.22 |
+| `lka_snack` | 0.169 | 1/h | log (shown back-transformed) |  | 109.9 |
+| `lkd` | 71.9 | nmol/L | log (shown back-transformed) |  | 58.19 |
+| `lkdeg` | 0.11 | 1/h | log (shown back-transformed) |  | 96.29 |
+| `lkoff` | 0.612 | 1/h | log (shown back-transformed) |  | 119.1 |
+| `lkout_glc` | 0.334 | 1/h | log (shown back-transformed) |  | 102.9 |
+| `lkout_glp_lin` | 2.07 | 1/h | log (shown back-transformed) |  | 131.1 |
+| `lkout_ins` | 14 | 1/h | log (shown back-transformed) |  | 127 |
+| `lq` | 40.1 | L/h | log (shown back-transformed) |  | 35.01 |
+| `lrmaxc` | 5 | nmol | log (shown back-transformed) |  | 12.04 |
+| `lrmaxp` | 1.3e+04 | nmol | log (shown back-transformed) |  | 71.15 |
+| `ls1` | 0.049 | 1/g | log (shown back-transformed) |  | 25.4 |
+| `ls2` | 0.0701 | L/pmol | log (shown back-transformed) |  | 576.8 |
+| `ls3` | 0.0185 | dL/mg | log (shown back-transformed) |  | 227.8 |
+| `ls4` | 1.9 | L/pmol | log (shown back-transformed) |  | 48.54 |
+| `ls5` | 0.584 | mL/mIU | log (shown back-transformed) |  | 291.3 |
+| `lv_glc` | 250 | dL | log (shown back-transformed) | yes |  |
+| `lvc` | 22.2 | L | log (shown back-transformed) |  | 38.3 |
+| `lvp` | 97.3 | L | log (shown back-transformed) |  | 38.3 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,11 +89,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, complex, complex_peripheral, glucose_gut_breakfast, glucose_gut_lunch, glucose_gut_dinner, glucose_gut_snack, glp1 ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, complex, complex_peripheral, glucose_gut_breakfast, glucose_gut_lunch, glucose_gut_dinner, glucose_gut_snack, glp1 …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -60,7 +102,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -101,5 +143,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvildagliptin%5D%20Vildagliptin_Landersdorfer2012v2_nlmixr2lib_qsp&amp;body=Drug%3A%20vildagliptin%0ARecord%3A%20Vildagliptin_Landersdorfer2012v2_nlmixr2lib_qsp%0APaper%3A%20Landersdorfer_2012_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vildagliptin%2FVildagliptin_Landersdorfer2012v2_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 16:22 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvildagliptin%5D%20Vildagliptin_Landersdorfer2012v2_nlmixr2lib_qsp&amp;body=Drug%3A%20vildagliptin%0ARecord%3A%20Vildagliptin_Landersdorfer2012v2_nlmixr2lib_qsp%0APaper%3A%20Landersdorfer_2012_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vildagliptin%2FVildagliptin_Landersdorfer2012v2_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

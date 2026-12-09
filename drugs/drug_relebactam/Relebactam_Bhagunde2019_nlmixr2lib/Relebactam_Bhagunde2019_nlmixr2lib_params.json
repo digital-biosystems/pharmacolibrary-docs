@@ -2,11 +2,17 @@
  "dose_source": "library default",
  "model_id": "Relebactam_Bhagunde2019_nlmixr2lib",
  "molar_masses": {
-  "C_central": 0.34837
+  "C_central": 0.34837,
+  "C_peripheral1": 0.34837
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "paper_reference": {
   "cmax": [

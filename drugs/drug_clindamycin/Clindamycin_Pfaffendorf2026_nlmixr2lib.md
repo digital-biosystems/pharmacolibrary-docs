@@ -5,15 +5,15 @@
 
 # clindamycin — `Clindamycin_Pfaffendorf2026_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="clindamycin" model-id="Clindamycin_Pfaffendorf2026_nlmixr2lib" status="accepted_with_caveats" stale="false" population="children and adults with uncomplicated P. falciparum malaria" measured-compound="clindamycin" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="clindamycin" model-id="Clindamycin_Pfaffendorf2026_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="clindamycin" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Pfaffendorf C, Dejon-Agobé JC, Edoa JR, Maïga-Ascofaré O, Ahenkan E, Adegnika AA et al. Population pharmacokinetics of fosmidomycin and clindamycin in combination with artesunate for uncomplicated Plasmodium falciparum malaria in Gabonese children and adults. Malaria journal 25(1) (2026).
   ·  DOI: [10.1186/s12936-026-05872-6](https://doi.org/10.1186/s12936-026-05872-6)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Pfaffendorf_2026_clindamycin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Pfaffendorf_2026_clindamycin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at OCC = 0, WT = 29.05, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Pfaffendorf_2026_clindamycin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Pfaffendorf_2026_clindamycin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at OCC = 0, WT = 29.05, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -21,13 +21,11 @@ Pfaffendorf C, Dejon-Agobé JC, Edoa JR, Maïga-Ascofaré O, Ahenkan E, Adegnika
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed clindamycin, fosmidomycin, artesunate, measured clindamycin.
-
 ## Model
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_clindamycin/Clindamycin_Pfaffendorf2026_nlmixr2lib/Clindamycin_Pfaffendorf2026_nlmixr2lib.svg" alt="Clindamycin_Pfaffendorf2026_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +42,28 @@ Pfaffendorf C, Dejon-Agobé JC, Edoa JR, Maïga-Ascofaré O, Ahenkan E, Adegnika
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_clindamycin/Clindamycin_Pfaffendorf2026_nlmixr2lib/Clindamycin_Pfaffendorf2026_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Pfaffendorf_2026_clindamycin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `lcl` | 8.02 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 2.2 | 1/h | log (shown back-transformed) |  |
+| `ltlag` | 0.227 | h | log (shown back-transformed) |  |
+| `lvc` | 28.4 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.583). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +76,6 @@ Pfaffendorf C, Dejon-Agobé JC, Edoa JR, Maïga-Ascofaré O, Ahenkan E, Adegnika
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has clindamycin, fosmidomycin, artesunate, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -90,61 +101,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Pfaffendorf_2026_clindamycin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row3:col1 = 'Apparent clearance (for a 29.05 kg person at 37.1 °C)'
-- unparsed cell Tab2:row3:col4 = '[51.0, 67.8]'
-- unparsed cell Tab2:row4:col1 = 'Apparent volume of distribution (for a 29.05 kg person)'
-- unparsed cell Tab2:row4:col4 = '[201.9, 302.8]'
-- unparsed cell Tab2:row5:col2 = 'h⁻1'
-- unparsed cell Tab2:row5:col4 = '[0.48, 1.0]'
-- unparsed cell Tab2:row6:col4 = '[0.03, 0.17]'
-- unparsed cell Tab2:row9:col4 = '[3.6, 9.7]'
-- unparsed cell Tab2:row11:col4 = '[45.8, 102.1]'
-- unparsed cell Tab2:row12:col4 = '[24.3, 48.8]'
-- unparsed cell Tab2:row14:col4 = '[29.7, 41.9]'
-- unparsed cell Tab2:row15:col4 = '[0.15, 0.25]'
-- unparsed cell Tab2:row18:col1 = 'Apparent clearance (for a 29.05 kg person)'
-- unparsed cell Tab2:row18:col4 = '[7.2, 9.0]'
-- unparsed cell Tab2:row19:col1 = 'Apparent volume of distribution (for a 29.05 kg person)'
-- unparsed cell Tab2:row19:col4 = '[25.4, 32.6]'
-- unparsed cell Tab2:row20:col2 = 'h⁻1'
-- unparsed cell Tab2:row20:col4 = '[1.3, 3.8]'
-- unparsed cell Tab2:row21:col4 = '[0.20, 0.24]'
-- unparsed cell Tab2:row23:col4 = '[65.2, 129.1]'
-- unparsed cell Tab2:row24:col4 = '[4.9, 20.6]'
-- unparsed cell Tab2:row27:col4 = '[23.7, 34.5]'
-- unparsed cell Tab2:row29:col4 = '[27.5.0, 39.2]'
-- unparsed cell Tab2:row30:col4 = '[0.003, 0.006]'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.583 (7/12 fields) | 5 |
-
-<details><summary>5 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [] | [['none', 'none', 'none']] | mismatch |
-| `gpt-oss-120b` | `parameters[θtemp]` | 6.68 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θtemp]` |  | 6.68 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | clindamycin, fosmidomycin, artesunate | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | clindamycin, fosmidomycin | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -253,5 +212,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclindamycin%5D%20Clindamycin_Pfaffendorf2026_nlmixr2lib&amp;body=Drug%3A%20clindamycin%0ARecord%3A%20Clindamycin_Pfaffendorf2026_nlmixr2lib%0APaper%3A%20Pfaffendorf_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_clindamycin%2FClindamycin_Pfaffendorf2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 07:34 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bclindamycin%5D%20Clindamycin_Pfaffendorf2026_nlmixr2lib&amp;body=Drug%3A%20clindamycin%0ARecord%3A%20Clindamycin_Pfaffendorf2026_nlmixr2lib%0APaper%3A%20Pfaffendorf_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_clindamycin%2FClindamycin_Pfaffendorf2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot2, central_acid, central_hmsv, central_hmsva, central_dhsv (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="simvastatin" model-id="Simvastatin_Ogungbenro2019_nlmixr2lib" status="needs_review" stale="false" population="children and adolescents" measured-compound="simvastatin" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="simvastatin" model-id="Simvastatin_Ogungbenro2019_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="simvastatin" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Ogungbenro K, Wagner JB, Abdel-Rahman S, Leeder JS, Galetin A. A population pharmacokinetic model for simvastatin and its metabolites in children and adolescents. European journal of clinical pharmacology 75(9):1227–1235 (2019).
   ·  DOI: [10.1007/s00228-019-02697-y](https://doi.org/10.1007/s00228-019-02697-y)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ogungbenro_2019_simvastatin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ogungbenro_2019_simvastatin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 40, SNP_SLCO1B1_RS4149056_HET = 0, SNP_SLCO1B1_RS4149056_HOM = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ogungbenro_2019_simvastatin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ogungbenro_2019_simvastatin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 40, SNP_SLCO1B1_RS4149056_HET = 0, SNP_SLCO1B1_RS4149056_HOM = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,68 @@ Ogungbenro K, Wagner JB, Abdel-Rahman S, Leeder JS, Galetin A. A population phar
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 43 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ogungbenro_2019_simvastatin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_age_kel_dhsv` | 0.9 |  | as estimated |  |  |
+| `e_age_kel_hmsva` | 1 |  | as estimated | yes |  |
+| `e_slco1b1_521_kmet_acid` | 0.93 |  | as estimated |  |  |
+| `e_slco1b1_521_vc_acid` | -0.37 |  | as estimated |  |  |
+| `expSd1Early` | 0.6164 |  | as estimated |  |  |
+| `expSd1Early_dhsv` | 0.4899 |  | as estimated |  |  |
+| `expSd1Early_hmsv` | 0.5385 |  | as estimated |  |  |
+| `expSd1Late` | 0.5657 |  | as estimated |  |  |
+| `expSd1Late_dhsv` | 0.4583 |  | as estimated |  |  |
+| `expSd1Late_hmsv` | 0.4899 |  | as estimated |  |  |
+| `expSd1_acid` | 0.5099 |  | as estimated |  |  |
+| `expSd1_hmsva` | 0.4243 |  | as estimated |  |  |
+| `expSd2` | 0.5477 |  | as estimated |  |  |
+| `expSd2_acid` | 0.4 |  | as estimated |  |  |
+| `expSd2_dhsv` | 0.2933 |  | as estimated |  |  |
+| `expSd2_hmsv` | 0.3464 |  | as estimated |  |  |
+| `expSd2_hmsva` | 0.3162 |  | as estimated |  |  |
+| `hill_hmsv` | 0.86 |  | as estimated |  |  |
+| `lage50_kel_dhsv` | 6.3 | year | log (shown back-transformed) |  |  |
+| `lage50_kel_hmsva` | 5.34 | year | log (shown back-transformed) |  |  |
+| `lcl` | 1300 | L/h | log (shown back-transformed) |  | 63 |
+| `ld1` | 0.069 | h | log (shown back-transformed) |  |  |
+| `ld2` | 0.39 | h | log (shown back-transformed) |  | 207 |
+| `lka_fast` | 0.41 | 1/h | log (shown back-transformed) |  | 41 |
+| `lka_slow` | 0.03 | 1/h | log (shown back-transformed) |  |  |
+| `lkel_acid` | 0.13 | 1/h | log (shown back-transformed) |  | 79 |
+| `lkel_dhsv` | 12.9 | 1/h | log (shown back-transformed) |  | 28 |
+| `lkel_hmsva` | 4.91 | 1/h | log (shown back-transformed) |  | 18 |
+| `lkm_hmsv` | 20 | nmol/L | log (shown back-transformed) |  | 67 |
+| `lkmet_acid` | 0.043 | 1/h | log (shown back-transformed) |  | 96 |
+| `lkmet_dhsv` | 4.11 | 1/h | log (shown back-transformed) |  | 29 |
+| `lkmet_hmsv` | 16.1 | 1/h | log (shown back-transformed) |  | 26 |
+| `lkmet_hmsva` | 0.48 | 1/h | log (shown back-transformed) |  | 33 |
+| `lkmet_hmsva_hmsv` | 0.55 | 1/h | log (shown back-transformed) |  | 51 |
+| `logitfrel` | 0.5618 |  | logit (shown back-transformed) |  |  |
+| `ltlag` | 0.18 | h | log (shown back-transformed) |  | 170 |
+| `lvc` | 110 | L | log (shown back-transformed) |  | 217 |
+| `lvmax_hmsv` | 660 | nmol/L/h | log (shown back-transformed) |  |  |
+| `mRes` | 0.012 | nmol/L | as estimated |  |  |
+| `mRes_acid` | 0.22 | nmol/L | as estimated |  |  |
+| `mRes_dhsv` | 0.0001 | nmol/L | as estimated | yes |  |
+| `mRes_hmsv` | 0.0001 | nmol/L | as estimated | yes |  |
+| `mRes_hmsva` | 0.0001 | nmol/L | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,60 +97,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot2, central_acid, central_hmsv, central_hmsva, central_dhsv (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot2, central_acid, central_hmsv, central_hmsva, central_dhsv), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has simvastatin → simvastatin acid (metabolism); simvastatin → 6-hydroxymethyl simvastatin (metabolism); simvastatin → 3,5-dihydrodiol simvastatin (metabolism) …, the second reading simvastatin → simvastatin acid (metabolism); simvastatin → 6-hydroxymethyl simvastatin (metabolism); simvastatin → 6-hydroxymethyl simvastatin acid (metabolism) …; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Ogungbenro_2019_simvastatin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table Tab1: unbound_uncertainty
-- table Tab1: ragged_grid
-- table Tab1: representations disagree; selected evidence retained, not merged
-- LLM selected parameter table(s) 1
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.5 (12/24 fields) | 12 |
-
-<details><summary>12 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['simvastatin', 'simvastatin acid', 'metabolism'], ['simvastatin', '6-hydroxymethyl simvastatin', 'metabolism'], ['simvastatin', '3,5-dihydrodiol simvastatin', 'metabolism'], ['simvastatin acid', '6-hydroxymethyl simvastatin acid', 'metabolism'], ['6-hydroxymethyl simvastatin', '6-hydroxymethyl simvastatin acid', 'metabolism']] | [['simvastatin', 'simvastatin acid', 'metabolism'], ['simvastatin', '6-hydroxymethyl simvastatin', 'metabolism'], ['simvastatin', '6-hydroxymethyl simvastatin acid', 'metabolism'], ['simvastatin', '3,5-dihydrodiol simvastatin', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[age1_age_fra_on_clhsvae]` | 1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[age3_age_fra_on_cldhse]` | 0.90 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ba*].parameter_id` | Q900 | Q87 | mismatch |
-| `gpt-oss-120b` | `parameters[clemax/vhsv]` |  | 660 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clhsvhsva/vhsva].parameter_id` | Q305 | Q370 | mismatch |
-| `gpt-oss-120b` | `parameters[clsle/f].covariate_forms` | ['linear_fractional', 'linear_fractional'] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[dhsv]` |  | 4.11 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[hmsv]` |  | 16.1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q22_age]` |  | 6.3 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q22_age]` |  | 1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q356_age]` |  | 0.90 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -141,5 +151,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsimvastatin%5D%20Simvastatin_Ogungbenro2019_nlmixr2lib&amp;body=Drug%3A%20simvastatin%0ARecord%3A%20Simvastatin_Ogungbenro2019_nlmixr2lib%0APaper%3A%20Ogungbenro_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_simvastatin%2FSimvastatin_Ogungbenro2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-20 03:04 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsimvastatin%5D%20Simvastatin_Ogungbenro2019_nlmixr2lib&amp;body=Drug%3A%20simvastatin%0ARecord%3A%20Simvastatin_Ogungbenro2019_nlmixr2lib%0APaper%3A%20Ogungbenro_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_simvastatin%2FSimvastatin_Ogungbenro2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -5,15 +5,15 @@
 
 # infliximab — `Infliximab_Song2025_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="infliximab" model-id="Infliximab_Song2025_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients with inflammatory bowel disease" measured-compound="infliximab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="infliximab" model-id="Infliximab_Song2025_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="infliximab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Song JH, Hong SN, Kim MG, Kim M, Kim SK, Kim ER et al. Population Pharmacokinetic Model for the Use of Intravenous or Subcutaneous Infliximab in Patients with Inflammatory Bowel Disease: Real-World Data from a Prospective Cohort Study. Gut and liver 19(3):376–387 (2025).
   ·  DOI: [10.5009/gnl240503](https://doi.org/10.5009/gnl240503)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Song_2025_infliximab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Song_2025_infliximab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, BMI = 22.5, CONC_ADA_NGML = 10, CRP = 5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Song_2025_infliximab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Song_2025_infliximab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, BMI = 22.5, CONC_ADA_NGML = 10, CRP = 5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Song JH, Hong SN, Kim MG, Kim M, Kim SK, Kim ER et al. Population Pharmacokineti
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_infliximab/Infliximab_Song2025_nlmixr2lib/Infliximab_Song2025_nlmixr2lib.svg" alt="Infliximab_Song2025_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +44,33 @@ Song JH, Hong SN, Kim MG, Kim M, Kim SK, Kim ER et al. Population Pharmacokineti
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_infliximab/Infliximab_Song2025_nlmixr2lib/Infliximab_Song2025_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Song_2025_infliximab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_alb_cl` | -0.372 |  | as estimated |  |
+| `e_bmi_cl` | 0.36 |  | as estimated |  |
+| `e_bmi_f` | -0.832 |  | as estimated |  |
+| `e_conc_ada_cl` | 0.022 |  | as estimated |  |
+| `e_conc_ada_f` | -0.213 |  | as estimated |  |
+| `e_crp_cl` | 0.022 |  | as estimated |  |
+| `lcl` | 0.248 | L/day | log (shown back-transformed) |  |
+| `lfdepot` | 0.667 |  | log (shown back-transformed) |  |
+| `lka` | 0.083 | 1/day | log (shown back-transformed) |  |
+| `lq` | 0.599 | L/day | log (shown back-transformed) | yes |
+| `lvc` | 1.87 | L | log (shown back-transformed) |  |
+| `lvp` | 1.96 | L | log (shown back-transformed) | yes |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.941). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +83,6 @@ Song JH, Hong SN, Kim MG, Kim M, Kim SK, Kim ER et al. Population Pharmacokineti
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of θada-f: this record has none, the second reading -0.213. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -92,48 +110,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Song_2025_infliximab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell T2:row1:col2 = '0.249 (0.173 to 0.344)'
-- unparsed cell T2:row2:col2 = '1.88 (0.23 to 4.36)'
-- unparsed cell T2:row5:col2 = '0.677 (0.477 to 0.921)'
-- unparsed cell T2:row6:col2 = '0.083 (0.051 to 0.151)'
-- unparsed cell T2:row7:col2 = '–0.383 (–0.592 to –0.154)'
-- unparsed cell T2:row8:col2 = '0.023 (0.010 to 0.036)'
-- unparsed cell T2:row9:col2 = '0.021 (0.001 to 0.042)'
-- unparsed cell T2:row10:col2 = '0.354 (0.150 to 0.627)'
-- unparsed cell T2:row11:col2 = '–0.209 (–0.298 to –0.057)'
-- unparsed cell T2:row12:col2 = '–0.838 (–1.450 to –0.300)'
-- unparsed cell T2:row13:col2 = '20.0 (17.2 to 23.4)'
-- unparsed cell T2:row14:col2 = '21.0 (10.8 to 29.3)'
-- unparsed cell T2:row15:col2 = '0.017 (–0.002 to 0.039)'
-- unparsed cell T2:row16:col2 = '0.328 (0.290 to 0.368)'
-- unparsed cell T2:row17:col2 = '0.571 (0.438 to 0.732)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.941 (16/17 fields) | 1 |
-
-<details><summary>1 field discrepancy</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[θada-f]` |  | -0.213 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -245,5 +224,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binfliximab%5D%20Infliximab_Song2025_nlmixr2lib&amp;body=Drug%3A%20infliximab%0ARecord%3A%20Infliximab_Song2025_nlmixr2lib%0APaper%3A%20Song_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_infliximab%2FInfliximab_Song2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 23:53 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binfliximab%5D%20Infliximab_Song2025_nlmixr2lib&amp;body=Drug%3A%20infliximab%0ARecord%3A%20Infliximab_Song2025_nlmixr2lib%0APaper%3A%20Song_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_infliximab%2FInfliximab_Song2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

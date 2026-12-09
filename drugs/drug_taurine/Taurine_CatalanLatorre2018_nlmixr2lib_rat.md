@@ -13,7 +13,7 @@
 ## Citation
 not matched (stem CatalanLatorre_2018)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`CatalanLatorre_2018_taurine_rat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/CatalanLatorre_2018_taurine_rat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at MAL_NOURISH = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`CatalanLatorre_2018_taurine_rat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/CatalanLatorre_2018_taurine_rat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at MAL_NOURISH = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,11 +25,11 @@ not matched (stem CatalanLatorre_2018)
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="v1_f_taurine q_f_taurine v2_f_taurine kabs_taurine"></div>
 
@@ -41,6 +41,24 @@ not matched (stem CatalanLatorre_2018)
 | ka | kabs | 1.19 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_taurine/Taurine_CatalanLatorre2018_nlmixr2lib_rat/Taurine_CatalanLatorre2018_nlmixr2lib_rat_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `CatalanLatorre_2018_taurine_rat` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_mal_nourish_vms` | -0.094 |  | as estimated |  |
+| `lk12` | 2.61 | 1/h | log (shown back-transformed) | 120.4 |
+| `lk21` | 0.73 | 1/h | log (shown back-transformed) | 93.4 |
+| `lka` | 1.19 | 1/h | log (shown back-transformed) |  |
+| `lkmr` | 96.1 | mg/L | log (shown back-transformed) |  |
+| `lkms` | 399 | mg/L | log (shown back-transformed) |  |
+| `lq0` | 13.7 | mg/h | log (shown back-transformed) | 25.7 |
+| `lvc` | 0.0416 | L | log (shown back-transformed) |  |
+| `lvmr` | 16.9 | mg/h | log (shown back-transformed) |  |
+| `lvms` | 192 | mg/h | log (shown back-transformed) | 17.1 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -81,7 +99,7 @@ No model template covers this structure. Extracted — taurine: V1/F 0.0416 L, Q
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -129,5 +147,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btaurine%5D%20Taurine_CatalanLatorre2018_nlmixr2lib_rat&amp;body=Drug%3A%20taurine%0ARecord%3A%20Taurine_CatalanLatorre2018_nlmixr2lib_rat%0APaper%3A%20CatalanLatorre_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_taurine%2FTaurine_CatalanLatorre2018_nlmixr2lib_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btaurine%5D%20Taurine_CatalanLatorre2018_nlmixr2lib_rat&amp;body=Drug%3A%20taurine%0ARecord%3A%20Taurine_CatalanLatorre2018_nlmixr2lib_rat%0APaper%3A%20CatalanLatorre_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_taurine%2FTaurine_CatalanLatorre2018_nlmixr2lib_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

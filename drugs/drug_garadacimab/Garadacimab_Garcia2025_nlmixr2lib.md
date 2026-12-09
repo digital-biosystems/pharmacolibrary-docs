@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B06A&quot;,&quot;href&quot;:&quot;atc/B06A.md&quot;},{&quot;label&quot;:&quot;garadacimab&quot;,&quot;href&quot;:&quot;drugs/drug_garadacimab/&quot;},{&quot;label&quot;:&quot;Garcia_2025 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Garadacimab_Garcia2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Garcia_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_garadacimab/Garadacimab_Garcia2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Garadacimab_Garcia2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Garcia_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_garadacimab/Garadacimab_Garcia2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Garadacimab_Garcia2025_nlmixr2lib_hae_attack&quot;,&quot;label&quot;:&quot;Garcia_2025_nlmixr2lib_hae_attack&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_garadacimab/Garadacimab_Garcia2025_nlmixr2lib_hae_attack.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0145, model 0.00762); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="garadacimab" model-id="Garadacimab_Garcia2025_nlmixr2lib" status="needs_review" stale="false" population="healthy volunteers and patients with hereditary angioedema" measured-compound="garadacimab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="garadacimab" model-id="Garadacimab_Garcia2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="garadacimab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Garcia R, Cheng S, Glassman F, Sharma A, De Miguel-Lillo B, Wiens M et al. Population Pharmacokinetic/Pharmacodynamic and Exposure-Response Modeling of Garadacimab in Healthy Volunteers and Patients With Hereditary Angioedema. CPT: pharmacometrics & systems pharmacology 14(5):954–963 (2025).
   ·  DOI: [10.1002/psp4.70009](https://doi.org/10.1002/psp4.70009)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Garcia_2025_garadacimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Garcia_2025_garadacimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALT = 25, CREAT = 0.75, DIS_HAE = 0, RACE_CHINESE = 0, RACE_JAPANESE = 0, TBILI = 8, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Garcia_2025_garadacimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Garcia_2025_garadacimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALT = 25, CREAT = 0.75, DIS_HAE = 0, RACE_CHINESE = 0, RACE_JAPANESE = 0, TBILI = 8, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Garcia R, Cheng S, Glassman F, Sharma A, De Miguel-Lillo B, Wiens M et al. Popul
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 18 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_garadacimab/Garadacimab_Garcia2025_nlmixr2lib/Garadacimab_Garcia2025_nlmixr2lib.svg" alt="Garadacimab_Garcia2025_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_garadacimab v1_garadacimab q_garadacimab v2_garadacimab kabs_garadacimab fab_garadacimab"></div>
 
@@ -48,13 +48,39 @@ Garcia R, Cheng S, Glassman F, Sharma A, De Miguel-Lillo B, Wiens M et al. Popul
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_garadacimab/Garadacimab_Garcia2025_nlmixr2lib/Garadacimab_Garcia2025_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Garcia_2025_garadacimab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_alt_cl` | -0.0773 |  | as estimated |  |
+| `e_creat_cl` | -0.0343 |  | as estimated |  |
+| `e_dis_hae_cl` | 0.04879 |  | as estimated |  |
+| `e_race_chinese_cl` | 0.0198 |  | as estimated |  |
+| `e_race_japanese_cl` | 0.239 |  | as estimated |  |
+| `e_tbili_cl` | -0.136 |  | as estimated |  |
+| `e_wt_cl` | 1.16 |  | as estimated |  |
+| `e_wt_vc` | 0.843 |  | as estimated |  |
+| `lcl` | 0.00664 | L/h | log (shown back-transformed) |  |
+| `le0` | 98.8 | % | log (shown back-transformed) | 16.48 |
+| `lec50` | 1.76e+04 | ng/mL | log (shown back-transformed) | 42.77 |
+| `lemax` | 0.988 |  | log (shown back-transformed) |  |
+| `lhill` | 2.05 |  | log (shown back-transformed) | 40.23 |
+| `lka` | 0.00824 | 1/h | log (shown back-transformed) |  |
+| `logitfdepot` | 0.387 |  | logit (shown back-transformed) | 65.72 |
+| `lq` | 0.00685 | L/h | log (shown back-transformed) |  |
+| `lvc` | 2.37 | L | log (shown back-transformed) |  |
+| `lvp` | 1.41 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,8 +93,6 @@ Garcia R, Cheng S, Glassman F, Sharma A, De Miguel-Lillo B, Wiens M et al. Popul
 **The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0145, model 0.00762); the covariate scenarios were not simulated.**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — garadacimab: CL 0.00664 L/h, V1 2.37 L, Q 0.00685 L/h, V2 1.41 L, kabs 0.00824 1/h, Fab 0.387.
-
-Independently confirmed by `gpt-oss-120b`.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -98,22 +122,7 @@ Independently confirmed by `gpt-oss-120b`.
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (4/4 fields) | none |
-
-_All readers agree on the compared fields of this record._
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -227,5 +236,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgaradacimab%5D%20Garadacimab_Garcia2025_nlmixr2lib&amp;body=Drug%3A%20garadacimab%0ARecord%3A%20Garadacimab_Garcia2025_nlmixr2lib%0APaper%3A%20Garcia_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_garadacimab%2FGaradacimab_Garcia2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 01:47 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgaradacimab%5D%20Garadacimab_Garcia2025_nlmixr2lib&amp;body=Drug%3A%20garadacimab%0ARecord%3A%20Garadacimab_Garcia2025_nlmixr2lib%0APaper%3A%20Garcia_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_garadacimab%2FGaradacimab_Garcia2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

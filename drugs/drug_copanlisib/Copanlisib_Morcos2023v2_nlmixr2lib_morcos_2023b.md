@@ -5,7 +5,7 @@
 
 # copanlisib — `Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="copanlisib" model-id="Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b" status="accepted_with_caveats" stale="false" population="" measured-compound="copanlisib" parameterization="mechanistic" topology="3C"></div>
 
@@ -13,7 +13,7 @@
 Morcos PN, Schlender J, Burghaus R, Moss J, Lloyd A, Childs BH et al. Model-informed approach to support pediatric dosing for the pan-PI3K inhibitor copanlisib in children and adolescents with relapsed/refractory solid tumors. Clinical and translational science 16(7):1197–1209 (2023).
   ·  DOI: [10.1111/cts.13523](https://doi.org/10.1111/cts.13523)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Morcos_2023b_copanlisib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Morcos_2023b_copanlisib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.88, CONMED_ITRACONAZOLE = 0, CONMED_RIFAMPICIN = 0, HEPIMP = 0, REGION_JAPAN = 0, SEXF = 0, STUDY_CHRONOS3 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Morcos_2023b_copanlisib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Morcos_2023b_copanlisib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.88, CONMED_ITRACONAZOLE = 0, CONMED_RIFAMPICIN = 0, HEPIMP = 0, REGION_JAPAN = 0, SEXF = 0, STUDY_CHRONOS3 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Morcos PN, Schlender J, Burghaus R, Moss J, Lloyd A, Childs BH et al. Model-info
 
 **Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 23 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_copanlisib/Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b/Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b.svg" alt="Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,6 +43,37 @@ Morcos PN, Schlender J, Burghaus R, Moss J, Lloyd A, Childs BH et al. Model-info
 | vp2 | V3 | 522 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_copanlisib/Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b/Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Morcos_2023b_copanlisib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_bsa_cl` | 1 |  | as estimated | yes |
+| `e_bsa_q` | 1 |  | as estimated | yes |
+| `e_bsa_q2` | 1 |  | as estimated | yes |
+| `e_bsa_vc` | 1 |  | as estimated | yes |
+| `e_bsa_vp` | 1 |  | as estimated | yes |
+| `e_bsa_vp2` | 1 |  | as estimated | yes |
+| `e_conmed_itraconazole_cl` | -0.361 |  | as estimated |  |
+| `e_conmed_rifampicin_cl` | 1.91 |  | as estimated |  |
+| `e_conmed_rifampicin_vc` | 1.08 |  | as estimated |  |
+| `e_hepimp_cl` | -0.192 |  | as estimated |  |
+| `e_region_japan_cl` | -0.204 |  | as estimated |  |
+| `e_sexf_cl` | -0.167 |  | as estimated |  |
+| `e_sexf_vc` | -0.429 |  | as estimated |  |
+| `e_study_chronos3_cl` | -0.184 |  | as estimated |  |
+| `expSd_Cc_early` | 2.258 |  | as estimated |  |
+| `expSd_Cc_phase12` | 0.4195 |  | as estimated |  |
+| `expSd_Cc_phase3` | 0.795 |  | as estimated |  |
+| `lcl` | 22.2 | L/h | log (shown back-transformed) |  |
+| `lq` | 79.3 | L/h | log (shown back-transformed) |  |
+| `lq2` | 7.34 | L/h | log (shown back-transformed) |  |
+| `lvc` | 92.1 | L | log (shown back-transformed) |  |
+| `lvp` | 508 | L | log (shown back-transformed) |  |
+| `lvp2` | 522 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -89,7 +120,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -204,5 +235,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcopanlisib%5D%20Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b&amp;body=Drug%3A%20copanlisib%0ARecord%3A%20Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b%0APaper%3A%20Morcos_2023_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_copanlisib%2FCopanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 11:31 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcopanlisib%5D%20Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b&amp;body=Drug%3A%20copanlisib%0ARecord%3A%20Copanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b%0APaper%3A%20Morcos_2023_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_copanlisib%2FCopanlisib_Morcos2023v2_nlmixr2lib_morcos_2023b%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

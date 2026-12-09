@@ -5,15 +5,15 @@
 
 # pipamperone — `Pipamperone_Kloosterboer2020_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="pipamperone" model-id="Pipamperone_Kloosterboer2020_nlmixr2lib" status="accepted_with_caveats" stale="false" population="children and adolescents with psychiatric disorders (autism/behavioral problems)" measured-compound="pipamperone" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="pipamperone" model-id="Pipamperone_Kloosterboer2020_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="pipamperone" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Kloosterboer SM, Egberts KM, de Winter BCM, van Gelder T, Gerlach M, Hillegers MHJ et al. Pipamperone Population Pharmacokinetics Related to Effectiveness and Side Effects in Children and Adolescents. Clinical pharmacokinetics 59(11):1393–1405 (2020).
   ·  DOI: [10.1007/s40262-020-00894-y](https://doi.org/10.1007/s40262-020-00894-y)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kloosterboer_2020_pipamperone`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kloosterboer_2020_pipamperone.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ASSAY_LCMSMS = 0, SAMPLE_DBS = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kloosterboer_2020_pipamperone`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kloosterboer_2020_pipamperone.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ASSAY_LCMSMS = 0, SAMPLE_DBS = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Kloosterboer SM, Egberts KM, de Winter BCM, van Gelder T, Gerlach M, Hillegers M
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_pipamperone/Pipamperone_Kloosterboer2020_nlmixr2lib/Pipamperone_Kloosterboer2020_nlmixr2lib.svg" alt="Pipamperone_Kloosterboer2020_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -41,13 +41,30 @@ Kloosterboer SM, Egberts KM, de Winter BCM, van Gelder T, Gerlach M, Hillegers M
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pipamperone/Pipamperone_Kloosterboer2020_nlmixr2lib/Pipamperone_Kloosterboer2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kloosterboer_2020_pipamperone` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `addSd` | 0.21 | ug/L | as estimated |  |
+| `addSd_hplc` | 26.6 | ug/L | as estimated |  |
+| `cal_int_dbs` | 3.9 | ug/L | as estimated |  |
+| `cal_slope_dbs` | 0.33 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `lcl` | 22.1 | L/h | log (shown back-transformed) |  |
+| `lka` | 2 | 1/h | log (shown back-transformed) | yes |
+| `lvc` | 416 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,8 +77,6 @@ Kloosterboer SM, Egberts KM, de Winter BCM, van Gelder T, Gerlach M, Hillegers M
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has pipamperone, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -87,44 +102,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Kloosterboer_2020_pipamperone (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row2:col2 = '481 (279–2251)'
-- unparsed cell Tab2:row5:col2 = '0.21 (0.11–10.5)'
-- unparsed cell Tab2:row9:col2 = '0.31 (0.19–0.40)'
-- unparsed cell Tab2:row10:col2 = '3.87 (3.42–14.84)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.2 (2/10 fields) | 8 |
-
-<details><summary>8 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[a]` | 0.33 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[a]` |  | 0.33 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[kaa]` | 2 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[kaa]` |  | 2 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v/fb]` | 416 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v/fb]` |  | 416 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | pipamperone | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | pipamperone | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -234,5 +214,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpipamperone%5D%20Pipamperone_Kloosterboer2020_nlmixr2lib&amp;body=Drug%3A%20pipamperone%0ARecord%3A%20Pipamperone_Kloosterboer2020_nlmixr2lib%0APaper%3A%20Kloosterboer_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pipamperone%2FPipamperone_Kloosterboer2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 16:45 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpipamperone%5D%20Pipamperone_Kloosterboer2020_nlmixr2lib&amp;body=Drug%3A%20pipamperone%0ARecord%3A%20Pipamperone_Kloosterboer2020_nlmixr2lib%0APaper%3A%20Kloosterboer_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pipamperone%2FPipamperone_Kloosterboer2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

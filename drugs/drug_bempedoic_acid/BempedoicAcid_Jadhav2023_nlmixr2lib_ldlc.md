@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, LDL.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="bempedoic acid" model-id="BempedoicAcid_Jadhav2023_nlmixr2lib_ldlc" status="needs_review" stale="false" population="healthy subjects and patients with dyslipidemia" measured-compound="bempedoic acid" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="bempedoic acid" model-id="BempedoicAcid_Jadhav2023_nlmixr2lib_ldlc" status="needs_review" stale="false" population="" measured-compound="bempedoic acid" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Jadhav SB, Amore BM, Bockbrader H, Crass RL, Chapel S, Sasiela WJ et al. Population pharmacokinetic and pharmacokinetic-pharmacodynamic modeling of bempedoic acid and low-density lipoprotein cholesterol in healthy subjects and patients with dyslipidemia. Journal of pharmacokinetics and pharmacodynamics 50(5):351–364 (2023).
   ·  DOI: [10.1007/s10928-023-09864-w](https://doi.org/10.1007/s10928-023-09864-w)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jadhav_2023_bempedoicAcid_ldlc`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jadhav_2023_bempedoicAcid_ldlc.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 62, CONMED_ATORVASTATIN = 0, CONMED_EZE = 0, CONMED_SIMVASTATIN = 0, CONMED_STATIN_HI = 0, CONMED_STATIN_LI = 0, CONMED_STATIN_MI = 0, CRCL = 89.3, DIS_DIAB = 0, DIS_HEFH = 0, DIS_HYPERLIP = 0, FED = 0, PRIOR_EZE = 0, PRIOR_STATIN = 0, RACE_BLACK = 0, SAMPLE_INTENSIVE = 0, SEXF = 0, WT = 83.7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jadhav_2023_bempedoicAcid_ldlc`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jadhav_2023_bempedoicAcid_ldlc.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 62, CONMED_ATORVASTATIN = 0, CONMED_EZE = 0, CONMED_SIMVASTATIN = 0, CONMED_STATIN_HI = 0, CONMED_STATIN_LI = 0, CONMED_STATIN_MI = 0, CRCL = 89.3, DIS_DIAB = 0, DIS_HEFH = 0, DIS_HYPERLIP = 0, FED = 0, PRIOR_EZE = 0, PRIOR_STATIN = 0, RACE_BLACK = 0, SAMPLE_INTENSIVE = 0, SEXF = 0, WT = 83.7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,65 @@ Jadhav SB, Amore BM, Bockbrader H, Crass RL, Chapel S, Sasiela WJ et al. Populat
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 40 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Jadhav_2023_bempedoicAcid_ldlc` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_age_vc` | 0.743 |  | as estimated |  |  |
+| `e_conmed_atorvastatin_fdepot` | 0.142 |  | as estimated |  |  |
+| `e_conmed_eze_cl` | -0.0934 |  | as estimated |  |  |
+| `e_conmed_eze_imax` | 0.19 |  | as estimated |  |  |
+| `e_conmed_simvastatin_vc` | -0.154 |  | as estimated |  |  |
+| `e_conmed_statin_hi_imax` | -0.424 |  | as estimated |  |  |
+| `e_conmed_statin_hi_rbase` | -0.293 |  | as estimated |  |  |
+| `e_conmed_statin_li_imax` | -0.238 |  | as estimated |  |  |
+| `e_conmed_statin_li_rbase` | -0.159 |  | as estimated |  |  |
+| `e_conmed_statin_mi_imax` | -0.302 |  | as estimated |  |  |
+| `e_conmed_statin_mi_rbase` | -0.268 |  | as estimated |  |  |
+| `e_crcl_cl` | 0.574 |  | as estimated |  |  |
+| `e_dis_diab_cl` | -0.177 |  | as estimated |  |  |
+| `e_dis_diab_rbase` | -0.0661 |  | as estimated |  |  |
+| `e_dis_hefh_rbase` | 0.0671 |  | as estimated |  |  |
+| `e_dis_hyperlip_cl` | -0.0945 |  | as estimated |  |  |
+| `e_fed_ka` | -0.777 |  | as estimated |  |  |
+| `e_prior_eze_rbase` | -0.0596 |  | as estimated |  |  |
+| `e_prior_statin_imax` | -0.373 |  | as estimated |  |  |
+| `e_prior_statin_rbase` | -0.296 |  | as estimated |  |  |
+| `e_race_black_cl` | -0.143 |  | as estimated |  |  |
+| `e_race_black_imax` | -0.24 |  | as estimated |  |  |
+| `e_sexf_cl` | -0.127 |  | as estimated |  |  |
+| `e_sexf_imax` | 0.203 |  | as estimated |  |  |
+| `e_sexf_vc` | -0.0895 |  | as estimated |  |  |
+| `e_wt_cl` | 0.61 |  | as estimated |  |  |
+| `e_wt_imax` | 0.544 |  | as estimated |  |  |
+| `e_wt_vc` | 0.94 |  | as estimated |  |  |
+| `lcl` | 0.755 | L/h | log (shown back-transformed) |  | 29.7 |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |  |
+| `lic50` | 3.17 | ug/mL | log (shown back-transformed) |  |  |
+| `limax` | 0.35 |  | log (shown back-transformed) |  | 43.1 |
+| `lk12` | 0.184 | 1/h | log (shown back-transformed) |  |  |
+| `lk21` | 0.156 | 1/h | log (shown back-transformed) |  |  |
+| `lka` | 1.41 | 1/h | log (shown back-transformed) |  | 73.9 |
+| `lkout` | 0.01166 | 1/h | log (shown back-transformed) |  |  |
+| `lrbase` | 143 | mg/dL | log (shown back-transformed) |  | 23.9 |
+| `lvc` | 19.1 | L | log (shown back-transformed) |  | 100 |
+| `propSd_Cc_intensive` | 0.319 |  | as estimated |  |  |
+| `propSd_Cc_sparse` | 0.543 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.944). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,112 +94,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, LDL.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, LDL), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of turn: this record has none, the second reading 85.8. That field does not shape the model.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Jadhav_2023_bempedoicAcid_ldlc (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row2:col3 = '(0.314, 0.386)'
-- unparsed cell Tab3:row3:col3 = '(2.07, 4.26)'
-- unparsed cell Tab3:row4:col3 = '(141, 145)'
-- unparsed cell Tab3:row5:col3 = '(70.2, 101)'
-- unparsed cell Tab3:row7:col3 = '(0.114, 0.266)'
-- unparsed cell Tab3:row8:col1 = '− 0.238'
-- unparsed cell Tab3:row8:col3 = '(− 0.325, − 0.150)'
-- unparsed cell Tab3:row9:col1 = '− 0.302'
-- unparsed cell Tab3:row9:col3 = '(− 0.346, − 0.257)'
-- unparsed cell Tab3:row10:col1 = '− 0.424'
-- unparsed cell Tab3:row10:col3 = '(− 0.461, − 0.387)'
-- unparsed cell Tab3:row11:col3 = '(0.137, 0.269)'
-- unparsed cell Tab3:row12:col3 = '(0.410, 0.679)'
-- unparsed cell Tab3:row13:col1 = '− 0.240'
-- unparsed cell Tab3:row13:col3 = '(− 0.330, − 0.150)'
-- unparsed cell Tab3:row14:col1 = '− 0.373'
-- unparsed cell Tab3:row14:col3 = '(− 0.525, − 0.222)'
-- unparsed cell Tab3:row16:col1 = '− 0.159'
-- unparsed cell Tab3:row16:col3 = '(− 0.191, − 0.128)'
-- unparsed cell Tab3:row17:col1 = '− 0.268'
-- unparsed cell Tab3:row17:col3 = '(− 0.282, − 0.253)'
-- unparsed cell Tab3:row18:col1 = '− 0.293'
-- unparsed cell Tab3:row18:col3 = '(− 0.307, − 0.279)'
-- unparsed cell Tab3:row19:col3 = '(0.0316, 0.103)'
-- unparsed cell Tab3:row20:col1 = '− 0.0661'
-- unparsed cell Tab3:row20:col3 = '(− 0.0830, − 0.0492)'
-- unparsed cell Tab3:row21:col1 = '− 0.0596'
-- unparsed cell Tab3:row21:col3 = '(− 0.0917, − 0.0274)'
-- unparsed cell Tab3:row22:col1 = '− 0.296'
-- unparsed cell Tab3:row22:col3 = '(− 0.345, − 0.247)'
-- unparsed cell Tab3:row24:col3 = '(15.0, 15.6)'
-- unparsed cell Tab3:row25:col3 = '(3.24, 4.64)'
-- unparsed cell Tab3:row27:col3 = '(40.8, 45.3)'
-- unparsed cell Tab3:row28:col3 = '(23.4, 24.5)'
-- unparsed cell Jadhav_2023_table_2:row0:col3 = '(0.716, 0.794)'
-- unparsed cell Jadhav_2023_table_2:row1:col3 = '(16.5, 21.7)'
-- unparsed cell Jadhav_2023_table_2:row2:col3 = '(1.25, 1.56)'
-- unparsed cell Jadhav_2023_table_2:row3:col3 = '(0.154, 0.215)'
-- unparsed cell Jadhav_2023_table_2:row4:col3 = '(0.143, 0.169)'
-- unparsed cell Jadhav_2023_table_2:row5:col1 = '− 0.777'
-- unparsed cell Jadhav_2023_table_2:row5:col3 = '(− 0.799, − 0.754)'
-- unparsed cell Jadhav_2023_table_2:row7:col1 = '− 0.127'
-- unparsed cell Jadhav_2023_table_2:row7:col3 = '(− 0.169, − 0.0846)'
-- unparsed cell Jadhav_2023_table_2:row8:col3 = '(0.493, 0.727)'
-- unparsed cell Jadhav_2023_table_2:row9:col1 = '− 0.143'
-- unparsed cell Jadhav_2023_table_2:row9:col3 = '(− 0.194, − 0.0924)'
-- unparsed cell Jadhav_2023_table_2:row10:col1 = '− 0.0945'
-- unparsed cell Jadhav_2023_table_2:row10:col3 = '(− 0.147, − 0.0416)'
-- unparsed cell Jadhav_2023_table_2:row11:col1 = '− 0.177'
-- unparsed cell Jadhav_2023_table_2:row11:col3 = '(− 0.235, − 0.119)'
-- unparsed cell Jadhav_2023_table_2:row12:col3 = '(0.503, 0.645)'
-- unparsed cell Jadhav_2023_table_2:row13:col1 = '− 0.0934'
-- unparsed cell Jadhav_2023_table_2:row13:col3 = '(− 0.146, − 0.0413)'
-- unparsed cell Jadhav_2023_table_2:row15:col1 = '− 0.0895'
-- unparsed cell Jadhav_2023_table_2:row15:col3 = '(− 0.148, − 0.0308)'
-- unparsed cell Jadhav_2023_table_2:row16:col3 = '(0.511, 0.976)'
-- unparsed cell Jadhav_2023_table_2:row17:col3 = '(0.557, 1.32)'
-- unparsed cell Jadhav_2023_table_2:row18:col1 = '− 0.154'
-- unparsed cell Jadhav_2023_table_2:row18:col3 = '(− 0.242, − 0.0654)'
-- unparsed cell Jadhav_2023_table_2:row20:col3 = '(0.0886, 0.195)'
-- unparsed cell Jadhav_2023_table_2:row22:col3 = '(31.2, 32.6)'
-- unparsed cell Jadhav_2023_table_2:row23:col3 = '(52.9, 55.7)'
-- unparsed cell Jadhav_2023_table_2:row25:col3 = '(27.7, 31.5)'
-- unparsed cell Jadhav_2023_table_2:row26:col3 = '(93.9, 106)'
-- unparsed cell Jadhav_2023_table_2:row27:col3 = '(65.8, 81.2)'
-- companion parameter table 2 transcribed (35 record(s), model stage 'final')
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.944 (17/18 fields) | 1 |
-
-<details><summary>1 field discrepancy</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[turn]` |  | 85.8 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -193,5 +148,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbempedoic_acid%5D%20BempedoicAcid_Jadhav2023_nlmixr2lib_ldlc&amp;body=Drug%3A%20bempedoic_acid%0ARecord%3A%20BempedoicAcid_Jadhav2023_nlmixr2lib_ldlc%0APaper%3A%20Jadhav_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bempedoic_acid%2FBempedoicAcid_Jadhav2023_nlmixr2lib_ldlc%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 10:51 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbempedoic_acid%5D%20BempedoicAcid_Jadhav2023_nlmixr2lib_ldlc&amp;body=Drug%3A%20bempedoic_acid%0ARecord%3A%20BempedoicAcid_Jadhav2023_nlmixr2lib_ldlc%0APaper%3A%20Jadhav_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bempedoic_acid%2FBempedoicAcid_Jadhav2023_nlmixr2lib_ldlc%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

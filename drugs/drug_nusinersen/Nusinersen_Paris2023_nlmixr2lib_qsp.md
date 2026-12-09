@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states csf, spinal_cord_cervical, brain, spinal_cord_lumbar, brain_deep, spinal_cord_thoracic, pons, effect1 ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="nusinersen" model-id="Nusinersen_Paris2023_nlmixr2lib_qsp" status="needs_review" stale="false" population="" measured-compound="nusinersen" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Paris_2023)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Paris_2023_nusinersen_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Paris_2023_nusinersen_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at HT = 170, WT = 480, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Paris_2023_nusinersen_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Paris_2023_nusinersen_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at HT = 170, WT = 480, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,72 @@ not matched (stem Paris_2023)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 51 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Paris_2023_nusinersen_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `bl_pnfh_blood` | 47 | ng/mL | as estimated | yes |  |
+| `bl_pnfh_cns` | 1e+05 | ng/mL | as estimated | yes |  |
+| `bl_pnfh_csf_cranial` | 1.15 | ng/mL | as estimated | yes |  |
+| `bl_pnfh_csf_spinal` | 5.4 | ng/mL | as estimated | yes |  |
+| `bl_pnfh_endo` | 3.4 | ng/mL | as estimated | yes |  |
+| `bl_pnfh_isf` | 0.018 | ng/mL | as estimated | yes |  |
+| `bl_pnfh_pns` | 2e+06 | ng/mL | as estimated | yes |  |
+| `f_nf_stat` | 0.9 |  | as estimated | yes |  |
+| `lec50` | 550 | ng | log (shown back-transformed) |  | 38.18 |
+| `lk_brain_csf` | 0.0004 | 1/h | log (shown back-transformed) | yes |  |
+| `lk_brain_deep` | 0.00257 | 1/h | log (shown back-transformed) | yes |  |
+| `lk_cerv_csf` | 0.0001 | 1/h | log (shown back-transformed) | yes |  |
+| `lk_csf_brain` | 0.006 | 1/h | log (shown back-transformed) | yes |  |
+| `lk_csf_cerv` | 0.00171 | 1/h | log (shown back-transformed) | yes |  |
+| `lk_csf_lumb` | 0.00286 | 1/h | log (shown back-transformed) | yes |  |
+| `lk_csf_plasma` | 0.0891 | 1/h | log (shown back-transformed) | yes |  |
+| `lk_csf_pons` | 0.00157 | 1/h | log (shown back-transformed) | yes |  |
+| `lk_csf_thor` | 0.0021 | 1/h | log (shown back-transformed) | yes |  |
+| `lk_deep_brain` | 0.0001 | 1/h | log (shown back-transformed) | yes |  |
+| `lk_leak` | 1.7e-06 | 1/day | log (shown back-transformed) |  |  |
+| `lk_lumb_csf` | 0.0003 | 1/h | log (shown back-transformed) | yes |  |
+| `lk_periph_plasma` | 0.0001 | 1/h | log (shown back-transformed) | yes |  |
+| `lk_plasma_periph` | 0.00818 | 1/h | log (shown back-transformed) | yes |  |
+| `lk_pons_csf` | 0.0002 | 1/h | log (shown back-transformed) | yes |  |
+| `lk_thor_csf` | 0.00045 | 1/h | log (shown back-transformed) | yes |  |
+| `lkel` | 0.206 | 1/h | log (shown back-transformed) | yes |  |
+| `lkel_pnfh` | 0.0986 | 1/day | log (shown back-transformed) |  | 10 |
+| `lktr` | 0.09 | 1/day | log (shown back-transformed) |  | 88.89 |
+| `lr14_c` | 3.3 |  | log (shown back-transformed) |  | 27.26 |
+| `p1_prune` | -541.5 |  | as estimated |  |  |
+| `p2_prune` | 0.1598 | 1/year | as estimated |  |  |
+| `p3_prune` | 527.2 |  | as estimated |  |  |
+| `p4_prune` | 0.1341 | 1/year | as estimated |  |  |
+| `p5_prune` | 42.22 |  | as estimated |  |  |
+| `q_cran_blood` | 90 | mL/day | as estimated | yes |  |
+| `q_cran_spin` | 7.471 | mL/day | as estimated | yes |  |
+| `q_endo_csf` | 449.3 | mL/day | as estimated | yes |  |
+| `q_isf_csf` | 449.3 | mL/day | as estimated | yes |  |
+| `q_spin_blood` | 259.2 | mL/day | as estimated | yes |  |
+| `q_spin_cran` | 20.15 | mL/day | as estimated | yes |  |
+| `r14_a` | 1.6e-07 | 1/day | as estimated |  |  |
+| `r14_b` | 1.8e-05 | 1/day | as estimated |  |  |
+| `thalf_nf_mov` | 22 | day | as estimated | yes |  |
+| `thalf_nf_stat` | 90 | day | as estimated | yes |  |
+| `v0_blood` | 267.3 | mL | as estimated | yes |  |
+| `v0_cns` | 338 | mL | as estimated | yes |  |
+| `v0_csf_cranial` | 60 | mL | as estimated | yes |  |
+| `v0_csf_spinal` | 60 | mL | as estimated | yes |  |
+| `v0_endo` | 25.88 | mL | as estimated | yes |  |
+| `v0_isf` | 50.7 | mL | as estimated | yes |  |
+| `v0_pns` | 38.23 | mL | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +103,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states csf, spinal_cord_cervical, brain, spinal_cord_lumbar, brain_deep, spinal_cord_thoracic, pons, effect1 ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states csf, spinal_cord_cervical, brain, spinal_cord_lumbar, brain_deep, spinal_cord_thoracic, pons, effect1 …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +116,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +156,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnusinersen%5D%20Nusinersen_Paris2023_nlmixr2lib_qsp&amp;body=Drug%3A%20nusinersen%0ARecord%3A%20Nusinersen_Paris2023_nlmixr2lib_qsp%0APaper%3A%20Paris_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nusinersen%2FNusinersen_Paris2023_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnusinersen%5D%20Nusinersen_Paris2023_nlmixr2lib_qsp&amp;body=Drug%3A%20nusinersen%0ARecord%3A%20Nusinersen_Paris2023_nlmixr2lib_qsp%0APaper%3A%20Paris_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nusinersen%2FNusinersen_Paris2023_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

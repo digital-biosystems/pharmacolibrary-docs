@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: modelled infusion duration or rate (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="asunaprevir" model-id="Asunaprevir_Zhu2018_nlmixr2lib" status="needs_review" stale="false" population="adults with chronic HCV infection" measured-compound="asunaprevir" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="asunaprevir" model-id="Asunaprevir_Zhu2018_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="asunaprevir" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Zhu L, Li H, Chan P, Eley T, Gandhi Y, Bifano M et al. Population Pharmacokinetic Analysis of Asunaprevir in Subjects with Hepatitis C Virus Infection. Infectious diseases and therapy 7(2):261–275 (2018).
   ·  DOI: [10.1007/s40121-018-0197-y](https://doi.org/10.1007/s40121-018-0197-y)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhu_2018_asunaprevir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhu_2018_asunaprevir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 55, AST = 25, AST_BL = None, DIS_CIRRHOSIS = 0, DOSE_600MG = 0, FORM_TABLET = 0, RACE_ASIAN = 0, RACE_BLACK = 0, RACE_OTHER = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhu_2018_asunaprevir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhu_2018_asunaprevir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 55, AST = 25, AST_BL = None, DIS_CIRRHOSIS = 0, DOSE_600MG = 0, FORM_TABLET = 0, RACE_ASIAN = 0, RACE_BLACK = 0, RACE_OTHER = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,48 @@ Zhu L, Li H, Chan P, Eley T, Gandhi Y, Bifano M et al. Population Pharmacokineti
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 23 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Zhu_2018_asunaprevir` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_age_cl` | -0.341 |  | as estimated |  |  |
+| `e_ast_bl_cl` | -0.458 |  | as estimated |  |  |
+| `e_ast_cl` | -0.291 |  | as estimated |  |  |
+| `e_dis_cirrhosis_cl` | -0.378 |  | as estimated |  |  |
+| `e_dis_cirrhosis_vc` | -0.835 |  | as estimated |  |  |
+| `e_dose_600mg_fdepot` | 0.65 |  | as estimated |  |  |
+| `e_form_tablet_d1` | 0.864 |  | as estimated |  |  |
+| `e_form_tablet_fdepot` | -0.215 |  | as estimated |  |  |
+| `e_form_tablet_ka` | -0.503 |  | as estimated |  |  |
+| `e_induction_cl` | 0.355 |  | as estimated |  |  |
+| `e_race_asian_cl` | -0.255 |  | as estimated |  |  |
+| `e_race_black_cl` | 0.0386 |  | as estimated |  |  |
+| `e_race_other_cl` | -0.0678 |  | as estimated |  |  |
+| `e_sexf_cl` | -0.117 |  | as estimated |  |  |
+| `e_sexf_vc` | -0.608 |  | as estimated |  |  |
+| `e_wt_vp` | 1.42 |  | as estimated |  |  |
+| `lcl` | 50.8 | L/h | log (shown back-transformed) |  | 42.77 |
+| `ld1` | 1.12 | h | log (shown back-transformed) |  |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |  |
+| `lka` | 0.484 | 1/h | log (shown back-transformed) |  | 59.15 |
+| `lq` | 21.6 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 47.6 | L | log (shown back-transformed) |  | 281.7 |
+| `lvp` | 561 | L | log (shown back-transformed) |  | 108.4 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,78 +77,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: modelled infusion duration or rate (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates AST_BL), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-Independently confirmed by `gpt-oss-120b`.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Zhu_2018_asunaprevir (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row2:col3 = '43.3, 59.1'
-- unparsed cell Tab2:row3:col3 = '39.4, 60.3'
-- unparsed cell Tab2:row4:col3 = '0.42, 0.563'
-- unparsed cell Tab2:row5:col3 = '18.3, 25.8'
-- unparsed cell Tab2:row6:col3 = '483, 661'
-- unparsed cell Tab2:row7:col3 = '1.00, 1.28'
-- unparsed cell Tab2:row8:col3 = '0.199, 0.5'
-- unparsed cell Tab2:row9:col1 = '− 0.215'
-- unparsed cell Tab2:row9:col3 = '− 0.265, − 0.154'
-- unparsed cell Tab2:row10:col3 = '0.7, 1.03'
-- unparsed cell Tab2:row11:col1 = '− 0.341'
-- unparsed cell Tab2:row11:col3 = '− 0.477, − 0.203'
-- unparsed cell Tab2:row12:col1 = '− 0.608'
-- unparsed cell Tab2:row12:col3 = '− 0.857, − 0.36'
-- unparsed cell Tab2:row13:col1 = '− 0.117'
-- unparsed cell Tab2:row13:col3 = '− 0.168, − 0.058'
-- unparsed cell Tab2:row14:col3 = '0.686, 2.242'
-- unparsed cell Tab2:row15:col3 = '− 0.095, 0.188'
-- unparsed cell Tab2:row16:col1 = '− 0.255'
-- unparsed cell Tab2:row16:col3 = '− 0.32, − 0.198'
-- unparsed cell Tab2:row17:col1 = '− 0.0678'
-- unparsed cell Tab2:row17:col3 = '− 0.276, 0.123'
-- unparsed cell Tab2:row18:col1 = '− 0.46'
-- unparsed cell Tab2:row18:col3 = '− 0.512, − 0.403'
-- unparsed cell Tab2:row19:col1 = '− − 0.29'
-- unparsed cell Tab2:row19:col3 = '− 0.325, − 0.251'
-- unparsed cell Tab2:row20:col1 = '− 0.835'
-- unparsed cell Tab2:row20:col3 = '− 1.251, − 0.475'
-- unparsed cell Tab2:row21:col1 = '− 0.378'
-- unparsed cell Tab2:row21:col3 = '− 0.447, − 0.298'
-- unparsed cell Tab2:row22:col1 = '− 0.503'
-- unparsed cell Tab2:row22:col3 = '− 0.635, − 0.356'
-- unparsed cell Tab2:row23:col3 = '0.473, 0.825'
-- unparsed cell Tab2:row25:col3 = '0.145, 0.186'
-- unparsed cell Tab2:row26:col3 = '1.877, 2.519'
-- unparsed cell Tab2:row27:col3 = '0.229, 0.395'
-- unparsed cell Tab2:row28:col3 = '0.444, 1.101'
-- unparsed cell Tab2:row30:col3 = '0.36, 0.407'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (22/22 fields) | none |
-
-_All readers agree on the compared fields of this record._
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -159,5 +131,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Basunaprevir%5D%20Asunaprevir_Zhu2018_nlmixr2lib&amp;body=Drug%3A%20asunaprevir%0ARecord%3A%20Asunaprevir_Zhu2018_nlmixr2lib%0APaper%3A%20Zhu_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_asunaprevir%2FAsunaprevir_Zhu2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 15:17 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Basunaprevir%5D%20Asunaprevir_Zhu2018_nlmixr2lib&amp;body=Drug%3A%20asunaprevir%0ARecord%3A%20Asunaprevir_Zhu2018_nlmixr2lib%0APaper%3A%20Zhu_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_asunaprevir%2FAsunaprevir_Zhu2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

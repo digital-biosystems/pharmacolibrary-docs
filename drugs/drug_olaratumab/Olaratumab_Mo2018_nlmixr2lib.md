@@ -5,15 +5,15 @@
 
 # olaratumab — `Olaratumab_Mo2018_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="olaratumab" model-id="Olaratumab_Mo2018_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients with advanced and/or metastatic cancer" measured-compound="olaratumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="olaratumab" model-id="Olaratumab_Mo2018_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="olaratumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Mo G, Baldwin JR, Luffer-Atlas D, Ilaria RL, Conti I, Heathman M et al. Population Pharmacokinetic Modeling of Olaratumab, an Anti-PDGFRα Human Monoclonal Antibody, in Patients with Advanced and/or Metastatic Cancer. Clinical pharmacokinetics 57(3):355–365 (2018).
   ·  DOI: [10.1007/s40262-017-0562-0](https://doi.org/10.1007/s40262-017-0562-0)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mo_2018_olaratumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Mo_2018_olaratumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at TUMSZ = 86.5, WT = 79.7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mo_2018_olaratumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Mo_2018_olaratumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at TUMSZ = 86.5, WT = 79.7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Mo G, Baldwin JR, Luffer-Atlas D, Ilaria RL, Conti I, Heathman M et al. Populati
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_olaratumab/Olaratumab_Mo2018_nlmixr2lib/Olaratumab_Mo2018_nlmixr2lib.svg" alt="Olaratumab_Mo2018_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -41,6 +41,21 @@ Mo G, Baldwin JR, Luffer-Atlas D, Ilaria RL, Conti I, Heathman M et al. Populati
 | vp | V2 | 3.58 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_olaratumab/Olaratumab_Mo2018_nlmixr2lib/Olaratumab_Mo2018_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Mo_2018_olaratumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_tumsz_cl` | 0.00158 | 1/mm | as estimated |
+| `e_wt_cl` | 0.431 |  | as estimated |
+| `e_wt_vc` | 0.61 |  | as estimated |
+| `lcl` | 0.0233 | L/h | log (shown back-transformed) |
+| `lq` | 0.0315 | L/h | log (shown back-transformed) |
+| `lvc` | 4.16 | L | log (shown back-transformed) |
+| `lvp` | 3.58 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -83,27 +98,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Mo_2018_olaratumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row3:col2 = '38.2% (15.7)'
-- unparsed cell Tab3:row3:col4 = '33.3% (12.9)'
-- unparsed cell Tab3:row3:col5 = '0.0233 (0.0215–0.0253)'
-- unparsed cell Tab3:row3:col6 = '32.8% (27.7–38.0)'
-- unparsed cell Tab3:row4:col2 = '22.2% (18.8)'
-- unparsed cell Tab3:row4:col4 = '15.6% (30.1)'
-- unparsed cell Tab3:row4:col5 = '4.15 (3.99–4.31)'
-- unparsed cell Tab3:row4:col6 = '15.4% (11.4–19.1)'
-- unparsed cell Tab3:row5:col5 = '3.66 (2.69–4.90)'
-- unparsed cell Tab3:row6:col5 = '0.0335 (0.0196–0.0524)'
-- unparsed cell Tab3:row8:col5 = '11.4 (3.56–31.5)'
-- unparsed cell Tab3:row11:col5 = '0.433 (0.216–0.654)'
-- unparsed cell Tab3:row12:col5 = '0.611 (0.476–0.760)'
-- unparsed cell Tab3:row13:col5 = '0.00159 (0.000817–0.00252)'
-- LLM selected parameter table(s) 3
-- LLM region Mo_2018:other_prose: no JSON records returned
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -212,5 +209,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolaratumab%5D%20Olaratumab_Mo2018_nlmixr2lib&amp;body=Drug%3A%20olaratumab%0ARecord%3A%20Olaratumab_Mo2018_nlmixr2lib%0APaper%3A%20Mo_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_olaratumab%2FOlaratumab_Mo2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 18:57 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolaratumab%5D%20Olaratumab_Mo2018_nlmixr2lib&amp;body=Drug%3A%20olaratumab%0ARecord%3A%20Olaratumab_Mo2018_nlmixr2lib%0APaper%3A%20Mo_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_olaratumab%2FOlaratumab_Mo2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

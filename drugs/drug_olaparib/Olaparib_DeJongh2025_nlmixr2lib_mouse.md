@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates DOSE_AZD7648_MGKGD.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="olaparib" model-id="Olaparib_DeJongh2025_nlmixr2lib_mouse" status="needs_review" stale="false" population="SCID and Nude mice" measured-compound="olaparib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="olaparib" model-id="Olaparib_DeJongh2025_nlmixr2lib_mouse" status="needs_review" stale="false" population="" measured-compound="olaparib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 DeJongh J, Cadogan E, Davies M, Ramos-Montoya A, Smith A, van Steeg T et al. Defining preclinical efficacy with the DNAPK inhibitor AZD7648 in combination with olaparib: a minimal systems pharmacokinetic-pharmacodynamic model. Journal of pharmacokinetics and pharmacodynamics 52(2):17 (2025).
   ·  DOI: [10.1007/s10928-025-09962-x](https://doi.org/10.1007/s10928-025-09962-x)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`DeJongh_2025_olaparib_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/DeJongh_2025_olaparib_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_AZD7648_MGKGD = None, STRAIN_NUDE = 0, STUDY_S1143 = 0, STUDY_S1721 = 0, STUDY_S1734 = 0, STUDY_S1770 = 0, STUDY_S1816 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`DeJongh_2025_olaparib_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/DeJongh_2025_olaparib_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_AZD7648_MGKGD = None, STRAIN_NUDE = 0, STUDY_S1143 = 0, STUDY_S1721 = 0, STUDY_S1734 = 0, STUDY_S1770 = 0, STUDY_S1816 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -23,25 +23,43 @@ DeJongh J, Cadogan E, Davies M, Ramos-Montoya A, Smith A, van Steeg T et al. Def
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed AZD7648, olaparib, measured olaparib.
-
 > **Species: mouse.** This record comes from an animal study (mouse), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM relevance screen, p(non-human) 1.00).
 
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 13 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `DeJongh_2025_olaparib_mouse` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `lcl` | 1.946 | L/h | log (shown back-transformed) |  |  |
+| `lcmd50` | 82.54 | mg/kg/day | log (shown back-transformed) |  |  |
+| `lfdepot_s1143` | 0.1744 |  | log (shown back-transformed) |  |  |
+| `lfdepot_s11448` | 0.4254 |  | log (shown back-transformed) |  |  |
+| `lfdepot_s1721` | 0.4887 |  | log (shown back-transformed) |  |  |
+| `lfdepot_s1734nude` | 0.2383 |  | log (shown back-transformed) |  |  |
+| `lfdepot_s1734scid` | 0.5975 |  | log (shown back-transformed) |  |  |
+| `lfdepot_s1770` | 1.479 |  | log (shown back-transformed) |  |  |
+| `lfdepot_s1816` | 4.182 |  | log (shown back-transformed) |  |  |
+| `lka` | 10 | 1/h | log (shown back-transformed) | yes |  |
+| `lq` | 0.6676 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 1.166 | L/kg | log (shown back-transformed) |  | 89.77 |
+| `lvp` | 2.661 | L/kg | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.696). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,62 +69,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates DOSE_AZD7648_MGKGD.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates DOSE_AZD7648_MGKGD), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has AZD7648, olaparib, the second reading olaparib; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model DeJongh_2025_olaparib_mouse (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row2:col1 = 'F1'
-- unparsed cell DeJongh_2025_table_1:row1:col2 = '(h−1)'
-- unparsed cell DeJongh_2025_table_1:row10:col3 = '− 0.0291'
-- unparsed cell DeJongh_2025_table_1:row10:col5 = '− 0.0977'
-- unparsed cell DeJongh_2025_table_1:row10:col7 = '− 120'
-- unparsed cell DeJongh_2025_table_1:row13:col3 = '− 0.520'
-- unparsed cell DeJongh_2025_table_1:row13:col5 = '− 0.880'
-- unparsed cell DeJongh_2025_table_1:row13:col6 = '− 0.160'
-- unparsed cell DeJongh_2025_table_1:row13:col7 = '− 35.3'
-- companion parameter table 1 transcribed (48 record(s))
-- LLM selected parameter table(s) 1, 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.696 (16/23 fields) | 7 |
-
-<details><summary>7 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['azd7648', 'olaparib', 'interconversion']] | [['azd7648', 'olaparib', 'interaction']] | mismatch |
-| `gpt-oss-120b` | `parameters[absolute bio-avail].parameter_id` | Q44 | Q40 | mismatch |
-| `gpt-oss-120b` | `parameters[clearance].covariate_forms` | ['additive_shift'] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[intercomp. clearance]` |  | 0.932 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_category]` | 82.5 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q_category]` |  | 82.5 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | AZD7648, olaparib | olaparib | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -147,5 +123,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolaparib%5D%20Olaparib_DeJongh2025_nlmixr2lib_mouse&amp;body=Drug%3A%20olaparib%0ARecord%3A%20Olaparib_DeJongh2025_nlmixr2lib_mouse%0APaper%3A%20DeJongh_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_olaparib%2FOlaparib_DeJongh2025_nlmixr2lib_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 21:16 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolaparib%5D%20Olaparib_DeJongh2025_nlmixr2lib_mouse&amp;body=Drug%3A%20olaparib%0ARecord%3A%20Olaparib_DeJongh2025_nlmixr2lib_mouse%0APaper%3A%20DeJongh_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_olaparib%2FOlaparib_DeJongh2025_nlmixr2lib_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot3, stomach, a_small_intestine, plasma, a_liver, a_kidney, a_muscle, a_fat … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Flunixin" model-id="Flunixin_Chou2022_nlmixr2lib_swine_pbpk" status="needs_review" stale="false" population="" measured-compound="flunixin" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Chou_2022)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chou_2022_flunixin_swine_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chou_2022_flunixin_swine_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 92, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chou_2022_flunixin_swine_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chou_2022_flunixin_swine_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 92, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,58 @@ not matched (stem Chou_2022)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 37 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chou_2022_flunixin_swine_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `frac_im` | 1 |  | as estimated | yes |  |
+| `frac_sc` | 1 |  | as estimated | yes |  |
+| `fv_blood` | 0.0412 |  | as estimated | yes |  |
+| `fv_fat` | 0.1544 |  | as estimated | yes |  |
+| `fv_kidney` | 0.0037 |  | as estimated | yes |  |
+| `fv_liver` | 0.0204 |  | as estimated | yes |  |
+| `fv_muscle` | 0.3632 |  | as estimated | yes |  |
+| `fv_remainder` | 0.4171 |  | as estimated | yes |  |
+| `hct` | 0.412 |  | as estimated | yes |  |
+| `lcl_bile` | 0.4012 | L/h/kg | log (shown back-transformed) |  | 30 |
+| `lcl_bile_5oh` | 0.03385 | L/h/kg | log (shown back-transformed) |  | 30 |
+| `lcl_renal` | 0.2533 | L/h/kg | log (shown back-transformed) |  | 30 |
+| `lcl_renal_5oh` | 0.007134 | L/h/kg | log (shown back-transformed) |  | 30 |
+| `lfq_fat` | 0.128 |  | log (shown back-transformed) | yes | 29.69 |
+| `lfq_kidney` | 0.114 |  | log (shown back-transformed) | yes | 28.07 |
+| `lfq_liver` | 0.273 |  | log (shown back-transformed) | yes | 30.04 |
+| `lfq_muscle` | 0.342 |  | log (shown back-transformed) | yes | 89.47 |
+| `lfq_remainder` | 0.143 |  | log (shown back-transformed) | yes | 30 |
+| `lfu` | 0.1275 |  | log (shown back-transformed) |  | 10 |
+| `lfu_5oh` | 0.01 |  | log (shown back-transformed) | yes | 10 |
+| `lka` | 0.4 | 1/h | log (shown back-transformed) | yes | 30 |
+| `lka_im` | 1 | 1/h | log (shown back-transformed) | yes | 30 |
+| `lka_sc` | 0.4 | 1/h | log (shown back-transformed) | yes | 30 |
+| `lkfec` | 0.5 | 1/h | log (shown back-transformed) | yes | 30 |
+| `lkmet` | 0.004257 | 1/h/kg | log (shown back-transformed) |  | 30 |
+| `lkp_fat` | 0.6 |  | log (shown back-transformed) | yes | 20 |
+| `lkp_kidney` | 6.998 |  | log (shown back-transformed) |  | 20 |
+| `lkp_kidney_5oh` | 4 |  | log (shown back-transformed) | yes | 20 |
+| `lkp_liver` | 2.301 |  | log (shown back-transformed) |  | 20 |
+| `lkp_liver_5oh` | 9.26 |  | log (shown back-transformed) | yes | 20 |
+| `lkp_muscle` | 0.314 |  | log (shown back-transformed) |  | 20 |
+| `lkp_muscle_5oh` | 1.57 |  | log (shown back-transformed) | yes | 20 |
+| `lkp_remainder` | 20.72 |  | log (shown back-transformed) |  | 20 |
+| `lkp_remainder_5oh` | 5 |  | log (shown back-transformed) | yes | 20 |
+| `lkreab` | 0.004063 | 1/h/kg | log (shown back-transformed) |  | 30 |
+| `lkst` | 0.182 | 1/h | log (shown back-transformed) | yes |  |
+| `lqcc` | 8.7 | L/h/kg | log (shown back-transformed) | yes | 18.62 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +89,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot3, stomach, a_small_intestine, plasma, a_liver, a_kidney, a_muscle, a_fat … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot3, stomach, a_small_intestine, plasma, a_liver, a_kidney, a_muscle, a_fat …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +102,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +143,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bflunixin%5D%20Flunixin_Chou2022_nlmixr2lib_swine_pbpk&amp;body=Drug%3A%20flunixin%0ARecord%3A%20Flunixin_Chou2022_nlmixr2lib_swine_pbpk%0APaper%3A%20Chou_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_flunixin%2FFlunixin_Chou2022_nlmixr2lib_swine_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bflunixin%5D%20Flunixin_Chou2022_nlmixr2lib_swine_pbpk&amp;body=Drug%3A%20flunixin%0ARecord%3A%20Flunixin_Chou2022_nlmixr2lib_swine_pbpk%0APaper%3A%20Chou_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_flunixin%2FFlunixin_Chou2022_nlmixr2lib_swine_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

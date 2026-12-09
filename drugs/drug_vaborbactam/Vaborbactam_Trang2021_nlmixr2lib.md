@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states urine (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Vaborbactam" model-id="Vaborbactam_Trang2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="vaborbactam" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -15,7 +15,7 @@
 Trang M, Griffith DC, Bhavnani SM, Loutit JS, Dudley MN, Ambrose PG et al. Population Pharmacokinetics of Meropenem and Vaborbactam Based on Data from Noninfected Subjects and Infected Patients. Antimicrobial agents and chemotherapy 65(9):e0260620 (2021).
   ·  DOI: [10.1128/AAC.02606-20](https://doi.org/10.1128/AAC.02606-20)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Trang_2021_vaborbactam`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Trang_2021_vaborbactam.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.88, CRCL = 100, HT = 168, STUDY_PHASE3 = 0, URINE_VOL_INTERVAL = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Trang_2021_vaborbactam`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Trang_2021_vaborbactam.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.88, CRCL = 100, HT = 168, STUDY_PHASE3 = 0, URINE_VOL_INTERVAL = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,33 @@ Trang M, Griffith DC, Bhavnani SM, Loutit JS, Dudley MN, Ambrose PG et al. Popul
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Trang_2021_vaborbactam` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_bsa_vc` | 1.5 |  | as estimated |  |
+| `e_ht_cl` | 2.24 |  | as estimated |  |
+| `e_phase1_cl` | 0.517 |  | as estimated |  |
+| `e_phase1_vc` | -0.215 |  | as estimated |  |
+| `e_phase1_vp` | 1.28 |  | as estimated |  |
+| `lcl_nonren` | 0.157 | L/h | log (shown back-transformed) |  |
+| `lcl_renal_max` | 8.86 | L/h | log (shown back-transformed) |  |
+| `lcrcl50` | 49.7 | mL/min/1.73 m^2 | log (shown back-transformed) |  |
+| `lhill` | 2.25 |  | log (shown back-transformed) |  |
+| `lq` | 2.75 | L/h | log (shown back-transformed) | 34.5 |
+| `lvc` | 17.1 | L | log (shown back-transformed) | 39.4 |
+| `lvp` | 1.77 | L | log (shown back-transformed) | 23 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,11 +66,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states urine (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states urine), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates URINE_VOL_INTERVAL), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -60,7 +79,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +119,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvaborbactam%5D%20Vaborbactam_Trang2021_nlmixr2lib&amp;body=Drug%3A%20vaborbactam%0ARecord%3A%20Vaborbactam_Trang2021_nlmixr2lib%0APaper%3A%20Trang_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vaborbactam%2FVaborbactam_Trang2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 11:49 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvaborbactam%5D%20Vaborbactam_Trang2021_nlmixr2lib&amp;body=Drug%3A%20vaborbactam%0ARecord%3A%20Vaborbactam_Trang2021_nlmixr2lib%0APaper%3A%20Trang_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vaborbactam%2FVaborbactam_Trang2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

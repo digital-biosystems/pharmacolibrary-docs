@@ -5,15 +5,15 @@
 
 # Samidorphan — `Samidorphan_Sun2021_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="Samidorphan" model-id="Samidorphan_Sun2021_nlmixr2lib" status="accepted_with_caveats" stale="false" population="healthy subjects and patients with schizophrenia" measured-compound="samidorphan" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="Samidorphan" model-id="Samidorphan_Sun2021_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="samidorphan" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Sun L, Mills R, Sadler BM, Rege B. Population Pharmacokinetics of Olanzapine and Samidorphan When Administered in Combination in Healthy Subjects and Patients With Schizophrenia. Journal of clinical pharmacology 61(11):1430–1441 (2021).
   ·  DOI: [10.1002/jcph.1911](https://doi.org/10.1002/jcph.1911)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sun_2021_samidorphan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sun_2021_samidorphan.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_RIFAMPICIN = 0, FED = 0, FORM_SAM_TAB = 0, HEPIMP_MOD = 0, RENALIMP_SEV = 0, STUDY_ALK3831A305 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sun_2021_samidorphan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sun_2021_samidorphan.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_RIFAMPICIN = 0, FED = 0, FORM_SAM_TAB = 0, HEPIMP_MOD = 0, RENALIMP_SEV = 0, STUDY_ALK3831A305 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -21,13 +21,11 @@ Sun L, Mills R, Sadler BM, Rege B. Population Pharmacokinetics of Olanzapine and
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed olanzapine and samidorphan (OLZ/SAM combination tablet), measured samidorphan.
-
 ## Model
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_samidorphan/Samidorphan_Sun2021_nlmixr2lib/Samidorphan_Sun2021_nlmixr2lib.svg" alt="Samidorphan_Sun2021_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -46,13 +44,35 @@ Sun L, Mills R, Sadler BM, Rege B. Population Pharmacokinetics of Olanzapine and
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_samidorphan/Samidorphan_Sun2021_nlmixr2lib/Samidorphan_Sun2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Sun_2021_samidorphan` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_conmed_rifampicin_cl` | 2.7 |  | as estimated |  |
+| `e_fed_ka` | 0.107 |  | as estimated |  |
+| `e_form_sam_tab_tlag` | 1.41 |  | as estimated |  |
+| `e_hepimp_mod_cl` | 0.81 |  | as estimated |  |
+| `e_renalimp_sev_cl` | 0.57 |  | as estimated |  |
+| `e_study_alk3831a305_tlag` | 10.1 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `lcl` | 35.4 | L/h | log (shown back-transformed) |  |
+| `lka` | 6.61 | 1/h | log (shown back-transformed) |  |
+| `lq` | 12.1 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.323 | h | log (shown back-transformed) |  |
+| `lvc` | 297 | L | log (shown back-transformed) |  |
+| `lvp` | 124 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.705). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,8 +85,6 @@ Sun L, Mills R, Sadler BM, Rege B. Population Pharmacokinetics of Olanzapine and
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has olanzapine and samidorphan (OLZ/SAM combination tablet), the second reading unknown; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -94,82 +112,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Sun_2021_samidorphan (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell jcph1911-tbl-0004:row1:col3 = '34.3‐36.5'
-- unparsed cell jcph1911-tbl-0004:row2:col3 = '288‐306'
-- unparsed cell jcph1911-tbl-0004:row3:col3 = '102‐146'
-- unparsed cell jcph1911-tbl-0004:row4:col3 = '4.77‐8.45'
-- unparsed cell jcph1911-tbl-0004:row5:col3 = '0.288‐0.358'
-- unparsed cell jcph1911-tbl-0004:row6:col3 = '10.2‐14.0'
-- unparsed cell jcph1911-tbl-0004:row9:col3 = '2.54‐2.86'
-- unparsed cell jcph1911-tbl-0004:row10:col3 = '0.667‐0.953'
-- unparsed cell jcph1911-tbl-0004:row11:col3 = '0.503‐0.637'
-- unparsed cell jcph1911-tbl-0004:row12:col3 = '0.0296‐0.184'
-- unparsed cell jcph1911-tbl-0004:row13:col3 = '7.92‐12.3'
-- unparsed cell jcph1911-tbl-0004:row14:col3 = '1.25‐1.57'
-- unparsed cell jcph1911-tbl-0004:row16:col3 = '0.066‐0.107'
-- unparsed cell jcph1911-tbl-0004:row17:col3 = '0.034‐0.075'
-- unparsed cell jcph1911-tbl-0004:row18:col3 = '1.18‐2.34'
-- unparsed cell jcph1911-tbl-0004:row19:col3 = '0.067‐0.195'
-- unparsed cell jcph1911-tbl-0004:row20:col3 = '0.354‐1.010'
-- unparsed cell jcph1911-tbl-0004:row22:col3 = '0.053‐0.069'
-- unparsed cell Sun_2021_table_3:row0:col3 = '14.6‐16.4'
-- unparsed cell Sun_2021_table_3:row1:col3 = '627‐685'
-- unparsed cell Sun_2021_table_3:row2:col3 = '0.765‐0.957'
-- unparsed cell Sun_2021_table_3:row4:col3 = '183‐267'
-- unparsed cell Sun_2021_table_3:row5:col3 = '3.94‐8.36'
-- unparsed cell Sun_2021_table_3:row8:col3 = '1.64‐1.96'
-- unparsed cell Sun_2021_table_3:row9:col3 = '1.21‐1.39'
-- unparsed cell Sun_2021_table_3:row10:col3 = '0.901‐0.985'
-- unparsed cell Sun_2021_table_3:row11:col3 = '0.273‐0.439'
-- unparsed cell Sun_2021_table_3:row13:col3 = '0.712‐0.890'
-- unparsed cell Sun_2021_table_3:row14:col3 = '1.03‐1.17'
-- unparsed cell Sun_2021_table_3:row15:col3 = '0.802‐0.922'
-- unparsed cell Sun_2021_table_3:row17:col3 = '0.137‐0.205'
-- unparsed cell Sun_2021_table_3:row18:col3 = '0.084‐0.171'
-- unparsed cell Sun_2021_table_3:row19:col3 = '0.003‐0.415'
-- unparsed cell Sun_2021_table_3:row20:col3 = '0.259‐0.379'
-- unparsed cell Sun_2021_table_3:row23:col3 = '0.455‐0.805'
-- unparsed cell Sun_2021_table_3:row24:col3 = '0.0405‐0.0519'
-- companion parameter table 3 transcribed (50 record(s), model stage 'final')
-- LLM selected parameter table(s) 3, 4
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.705 (31/44 fields) | 13 |
-
-<details><summary>13 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl/f].covariate_forms` | ['linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional'] | ['linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[rifampin inducer effect (in the presence vs absence of rifampin) on cl/f]` |  | 1.80 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_f_hepatic].rse_percent` |  | 9.04 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_f_hepatic].value` | 0.875 | 0.810 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_f_race]` |  | 1.10 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q314_race]` | 1.10 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q314_wt]` | 0.75 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q31_hepatic]` | 0.810 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v1_f_wt]` |  | 1.0 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc/f].covariate_forms` | ['linear_fractional'] | ['linear_fractional', 'linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[wt_on_vc_f_b]` | 1.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | olanzapine and samidorphan (OLZ/SAM combination tablet) | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | samidorphan | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -289,5 +234,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsamidorphan%5D%20Samidorphan_Sun2021_nlmixr2lib&amp;body=Drug%3A%20samidorphan%0ARecord%3A%20Samidorphan_Sun2021_nlmixr2lib%0APaper%3A%20Sun_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_samidorphan%2FSamidorphan_Sun2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 17:18 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsamidorphan%5D%20Samidorphan_Sun2021_nlmixr2lib&amp;body=Drug%3A%20samidorphan%0ARecord%3A%20Samidorphan_Sun2021_nlmixr2lib%0APaper%3A%20Sun_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_samidorphan%2FSamidorphan_Sun2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

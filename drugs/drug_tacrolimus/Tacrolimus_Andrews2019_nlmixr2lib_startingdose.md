@@ -5,14 +5,14 @@
 
 # tacrolimus — `Tacrolimus_Andrews2019_nlmixr2lib_startingdose`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="tacrolimus" model-id="Tacrolimus_Andrews2019_nlmixr2lib_startingdose" status="accepted_with_caveats" stale="false" population="" measured-compound="tacrolimus" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 not matched (stem Andrews_2019)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Andrews_2019_tacrolimus_startingdose`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Andrews_2019_tacrolimus_startingdose.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 55.72, BSA = 1.93, CYP3A5_EXPR = 0, IMMUNOASSAY = 0, SNP_CYP3A4_RS35599367 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Andrews_2019_tacrolimus_startingdose`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Andrews_2019_tacrolimus_startingdose.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 55.72, BSA = 1.93, CYP3A5_EXPR = 0, IMMUNOASSAY = 0, SNP_CYP3A4_RS35599367 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Andrews_2019)
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_tacrolimus/Tacrolimus_Andrews2019_nlmixr2lib_startingdose/Tacrolimus_Andrews2019_nlmixr2lib_startingdose.svg" alt="Tacrolimus_Andrews2019_nlmixr2lib_startingdose diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,6 +42,28 @@ not matched (stem Andrews_2019)
 | tlag | tlag | 0.39 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tacrolimus/Tacrolimus_Andrews2019_nlmixr2lib_startingdose/Tacrolimus_Andrews2019_nlmixr2lib_startingdose_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Andrews_2019_tacrolimus_startingdose` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `addSd_Cc_immuno` | 1.02 | ng/mL | as estimated |  |
+| `addSd_Cc_lcms` | 0 | ng/mL | as estimated | yes |
+| `e_age_cl` | -0.5 |  | as estimated |  |
+| `e_bsa_cl` | 0.72 |  | as estimated |  |
+| `e_cyp3a4_22_cl` | 0.814 |  | as estimated |  |
+| `e_cyp3a5_expr_cl` | 1.62 |  | as estimated |  |
+| `lcl` | 22.5 | L/h | log (shown back-transformed) |  |
+| `lka` | 3.7 | 1/h | log (shown back-transformed) |  |
+| `lq` | 10.6 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.39 | h | log (shown back-transformed) |  |
+| `lvc` | 685 | L | log (shown back-transformed) |  |
+| `lvp` | 6590 | L | log (shown back-transformed) |  |
+| `propSd_Cc_immuno` | 0.169 |  | as estimated |  |
+| `propSd_Cc_lcms` | 0.244 |  | as estimated |  |
+
 
 ## Caveats
 
@@ -91,7 +113,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -203,5 +225,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btacrolimus%5D%20Tacrolimus_Andrews2019_nlmixr2lib_startingdose&amp;body=Drug%3A%20tacrolimus%0ARecord%3A%20Tacrolimus_Andrews2019_nlmixr2lib_startingdose%0APaper%3A%20Andrews_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tacrolimus%2FTacrolimus_Andrews2019_nlmixr2lib_startingdose%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btacrolimus%5D%20Tacrolimus_Andrews2019_nlmixr2lib_startingdose&amp;body=Drug%3A%20tacrolimus%0ARecord%3A%20Tacrolimus_Andrews2019_nlmixr2lib_startingdose%0APaper%3A%20Andrews_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tacrolimus%2FTacrolimus_Andrews2019_nlmixr2lib_startingdose%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

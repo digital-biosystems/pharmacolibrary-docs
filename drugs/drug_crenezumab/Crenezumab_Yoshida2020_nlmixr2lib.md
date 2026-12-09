@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states total_ab40, total_ab40_peripheral, total_ab42, total_ab42_peripheral.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Crenezumab" model-id="Crenezumab_Yoshida2020_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="crenezumab" parameterization="apparent" topology="manual_model_class"></div>
 
@@ -14,7 +14,7 @@
 Yoshida K, Moein A, Bittner T, Ostrowitzki S, Lin H, Honigberg L et al. Pharmacokinetics and pharmacodynamic effect of crenezumab on plasma and cerebrospinal fluid beta-amyloid in patients with mild-to-moderate Alzheimer's disease. Alzheimer's research & therapy (2020).
   ·  DOI: [10.1186/s13195-020-0580-2](https://doi.org/10.1186/s13195-020-0580-2)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yoshida_2020_crenezumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yoshida_2020_crenezumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 72, CRCL = 72.5, SEXF = 0, WT = 72.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yoshida_2020_crenezumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yoshida_2020_crenezumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 72, CRCL = 72.5, SEXF = 0, WT = 72.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,46 @@ Yoshida K, Moein A, Bittner T, Ostrowitzki S, Lin H, Honigberg L et al. Pharmaco
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 25 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yoshida_2020_crenezumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_age_rbase_ab40` | 0.0037 | 1/year | as estimated |  |  |
+| `e_crcl_rbase_ab40` | -0.0035 |  | as estimated |  |  |
+| `e_crcl_rbase_ab42` | -0.0048 |  | as estimated |  |  |
+| `e_sex_kdeg` | -0.16 |  | as estimated |  |  |
+| `e_wt_cl` | 0.835 |  | as estimated |  |  |
+| `e_wt_clint` | 0.474 |  | as estimated |  |  |
+| `e_wt_vc` | 0.725 |  | as estimated |  |  |
+| `lcl` | 0.159 | L/day | log (shown back-transformed) |  | 19.1 |
+| `lclint` | 1.01 | L/day | log (shown back-transformed) |  | 15.3 |
+| `lfdepot` | 0.662 |  | log (shown back-transformed) |  |  |
+| `lka` | 0.161 | 1/day | log (shown back-transformed) |  |  |
+| `lkd_ab40` | 12 | nM | log (shown back-transformed) |  |  |
+| `lkd_ab42` | 9.37 | nM | log (shown back-transformed) |  |  |
+| `lkdeg_ab40` | 114 | 1/day | log (shown back-transformed) |  |  |
+| `lkdeg_ab42` | 287 | 1/day | log (shown back-transformed) |  |  |
+| `lq` | 0.142 | L/day | log (shown back-transformed) |  |  |
+| `lq_ab40` | 8.72 | L/day | log (shown back-transformed) |  |  |
+| `lq_ab42` | 229 | L/day | log (shown back-transformed) |  |  |
+| `lrbase_ab40` | 142 | pM | log (shown back-transformed) |  | 8.3 |
+| `lrbase_ab42` | 5.98 | pM | log (shown back-transformed) |  | 13.8 |
+| `lvc` | 2.89 | L | log (shown back-transformed) |  | 18.3 |
+| `lvp` | 1.84 | L | log (shown back-transformed) |  | 75.2 |
+| `lvp_ab40` | 3.77 | L | log (shown back-transformed) |  |  |
+| `lvp_ab42` | 8.19 | L | log (shown back-transformed) |  |  |
+| `mw` | 1.5e+05 | g/mol | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +78,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states total_ab40, total_ab40_peripheral, total_ab42, total_ab42_peripheral.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states total_ab40, total_ab40_peripheral, total_ab42, total_ab42_peripheral), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +91,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +132,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcrenezumab%5D%20Crenezumab_Yoshida2020_nlmixr2lib&amp;body=Drug%3A%20crenezumab%0ARecord%3A%20Crenezumab_Yoshida2020_nlmixr2lib%0APaper%3A%20Yoshida_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_crenezumab%2FCrenezumab_Yoshida2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcrenezumab%5D%20Crenezumab_Yoshida2020_nlmixr2lib&amp;body=Drug%3A%20crenezumab%0ARecord%3A%20Crenezumab_Yoshida2020_nlmixr2lib%0APaper%3A%20Yoshida_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_crenezumab%2FCrenezumab_Yoshida2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

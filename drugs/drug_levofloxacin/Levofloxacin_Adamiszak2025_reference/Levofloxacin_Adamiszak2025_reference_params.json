@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 500 mg parenteral (J01MA12)",
  "model_id": "Levofloxacin_Adamiszak2025_reference",
  "molar_masses": {
-  "C_central": 0.3613675
+  "C_central": 0.3613675,
+  "C_peripheral1": 0.3613675
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 1.295e-06,

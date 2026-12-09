@@ -5,15 +5,15 @@
 
 # pomalidomide — `Pomalidomide_Li2015_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="pomalidomide" model-id="Pomalidomide_Li2015_nlmixr2lib" status="accepted_with_caveats" stale="false" population="healthy participants and patients with multiple myeloma" measured-compound="pomalidomide" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="pomalidomide" model-id="Pomalidomide_Li2015_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="pomalidomide" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Li Y, Xu Y, Liu L, Wang X, Palmisano M, Zhou S. Population pharmacokinetics of pomalidomide. Journal of clinical pharmacology 55(5):563–572 (2015).
   ·  DOI: [10.1002/jcph.455](https://doi.org/10.1002/jcph.455)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Li_2015_pomalidomide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Li_2015_pomalidomide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_MM = 0, SEXF = 0, TPRO = 73, WT = 78.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Li_2015_pomalidomide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Li_2015_pomalidomide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_MM = 0, SEXF = 0, TPRO = 73, WT = 78.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Li Y, Xu Y, Liu L, Wang X, Palmisano M, Zhou S. Population pharmacokinetics of p
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 16 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_pomalidomide/Pomalidomide_Li2015_nlmixr2lib/Pomalidomide_Li2015_nlmixr2lib.svg" alt="Pomalidomide_Li2015_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +44,37 @@ Li Y, Xu Y, Liu L, Wang X, Palmisano M, Zhou S. Population pharmacokinetics of p
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pomalidomide/Pomalidomide_Li2015_nlmixr2lib/Pomalidomide_Li2015_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Li_2015_pomalidomide` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_mm_cl` | 0.913 |  | as estimated |
+| `e_mm_q` | 3.71 |  | as estimated |
+| `e_mm_vc` | 1.2 |  | as estimated |
+| `e_mm_vp` | 8.46 |  | as estimated |
+| `e_sexf_cl` | -0.234 |  | as estimated |
+| `e_tpro_vc` | 0.00609 |  | as estimated |
+| `e_wt_vc` | 0.686 |  | as estimated |
+| `expSd_Cc_hv` | 0.2 |  | as estimated |
+| `expSd_Cc_patient` | 0.49 |  | as estimated |
+| `lcl` | 8.52 | L/h | log (shown back-transformed) |
+| `lka` | 1.25 | 1/h | log (shown back-transformed) |
+| `lq` | 1.01 | L/h | log (shown back-transformed) |
+| `ltlag_hnp` | 0.385 | h | log (shown back-transformed) |
+| `ltlag_mm` | 0.206 | h | log (shown back-transformed) |
+| `lvc` | 58.3 | L | log (shown back-transformed) |
+| `lvp` | 8.45 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.867). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +87,6 @@ Li Y, Xu Y, Liu L, Wang X, Palmisano M, Zhou S. Population pharmacokinetics of p
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has pomalidomide, the second reading unknown; it also differs on 1 more field. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -92,54 +114,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Li_2015_pomalidomide (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell tbl2:row1:col2 = '1.25 (1.07–1.47)'
-- unparsed cell tbl2:row2:col2 = '58.25 (55.79–60.88)'
-- unparsed cell tbl2:row3:col2 = '8.48 (7.47–9.40)'
-- unparsed cell tbl2:row4:col2 = '1.00 (0.75–1.28)'
-- unparsed cell tbl2:row5:col2 = '8.51 (8.04–8.99)'
-- unparsed cell tbl2:row6:col2 = '0.38 (0.37–0.40)'
-- unparsed cell tbl2:row7:col2 = '0.911 (0.798–1.056)'
-- unparsed cell tbl2:row8:col2 = '0.207 (0.177–0.231)'
-- unparsed cell tbl2:row9:col2 = '8.38 (5.92–11.80)'
-- unparsed cell tbl2:row10:col2 = '3.68 (2.50–5.35)'
-- unparsed cell tbl2:row11:col2 = '1.19 (1.07–1.37)'
-- unparsed cell tbl2:row12:col2 = '0.00602 (0.0024–0.0103)'
-- unparsed cell tbl2:row13:col2 = '0.685 (0.497–0.862)'
-- unparsed cell tbl2:row14:col2 = '−0.232 (−0.369 to −0.077)'
-- unparsed cell tbl2:row16:col2 = '0.961 (0.652–1.388)'
-- unparsed cell tbl2:row17:col2 = '0.0349 (0.0240–0.050)'
-- unparsed cell tbl2:row18:col2 = '0.0589 (0.0395–0.0841)'
-- unparsed cell tbl2:row19:col2 = '0.164 (0.127–0.213)'
-- unparsed cell tbl2:row21:col2 = '0.04 (0.033–0.047)'
-- unparsed cell tbl2:row22:col2 = '0.235 (0.192–0.295)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.867 (13/15 fields) | 2 |
-
-<details><summary>2 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `screen.dose_compound` | pomalidomide | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | pomalidomide | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -256,5 +233,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpomalidomide%5D%20Pomalidomide_Li2015_nlmixr2lib&amp;body=Drug%3A%20pomalidomide%0ARecord%3A%20Pomalidomide_Li2015_nlmixr2lib%0APaper%3A%20Li_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pomalidomide%2FPomalidomide_Li2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 00:12 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpomalidomide%5D%20Pomalidomide_Li2015_nlmixr2lib&amp;body=Drug%3A%20pomalidomide%0ARecord%3A%20Pomalidomide_Li2015_nlmixr2lib%0APaper%3A%20Li_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pomalidomide%2FPomalidomide_Li2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

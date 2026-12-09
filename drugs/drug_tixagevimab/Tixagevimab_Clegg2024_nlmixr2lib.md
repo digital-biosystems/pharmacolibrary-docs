@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's nlmixr2lib auc (paper 2.97e+04, model 2.59e+04); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="Tixagevimab" model-id="Tixagevimab_Clegg2024_nlmixr2lib" status="needs_review" stale="false" population="adults with COVID-19 or for pre-exposure prophylaxis" measured-compound="tixagevimab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="Tixagevimab" model-id="Tixagevimab_Clegg2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="tixagevimab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Clegg LE, Stepanov O, Schmidt H, Tang W, Zhang H, Webber C et al. Accelerating therapeutics development during a pandemic: population pharmacokinetics of the long-acting antibody combination AZD7442 (tixagevimab/cilgavimab) in the prophylaxis and treatment of COVID-19. Antimicrobial agents and chemotherapy 68(5):e0158723 (2024).
   ·  DOI: [10.1128/aac.01587-23](https://doi.org/10.1128/aac.01587-23)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Clegg_2024_tixagevimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Clegg_2024_tixagevimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 50.5, BMI = 24.2, DIS_DIAB = 0, INJSITE_THIGH = 0, RACE_BLACK = 0, ROUTE_IV = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Clegg_2024_tixagevimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Clegg_2024_tixagevimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 50.5, BMI = 24.2, DIS_DIAB = 0, INJSITE_THIGH = 0, RACE_BLACK = 0, ROUTE_IV = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -23,19 +23,17 @@ Clegg LE, Stepanov O, Schmidt H, Tang W, Zhang H, Webber C et al. Accelerating t
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed AZD7442, measured tixagevimab.
-
 ## Model
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 19 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_tixagevimab/Tixagevimab_Clegg2024_nlmixr2lib/Tixagevimab_Clegg2024_nlmixr2lib.svg" alt="Tixagevimab_Clegg2024_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_tixagevimab v1_tixagevimab q_tixagevimab v2_tixagevimab kabs_tixagevimab fab_tixagevimab"></div>
 
@@ -49,6 +47,33 @@ Clegg LE, Stepanov O, Schmidt H, Tang W, Zhang H, Webber C et al. Accelerating t
 | fdepot | Fab | 0.615 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tixagevimab/Tixagevimab_Clegg2024_nlmixr2lib/Tixagevimab_Clegg2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Clegg_2024_tixagevimab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_ka` | -0.443 |  | as estimated |  |
+| `e_bmi_ka` | -0.217 |  | as estimated |  |
+| `e_dis_diab_cl` | 0.167 |  | as estimated |  |
+| `e_dis_diab_ka` | -0.262 |  | as estimated |  |
+| `e_injsite_thigh_fdepot` | 0.378 |  | as estimated |  |
+| `e_race_black_vc` | -0.242 |  | as estimated |  |
+| `e_sexf_ka` | 0.632 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `e_wt_vp` | 1 |  | as estimated | yes |
+| `expSd_Cc_im` | 0.272 |  | as estimated |  |
+| `expSd_Cc_iv` | 0.108 |  | as estimated |  |
+| `lcl` | 0.0457 | L/day | log (shown back-transformed) |  |
+| `lfdepot` | 0.615 |  | log (shown back-transformed) |  |
+| `lka` | 0.122 | 1/day | log (shown back-transformed) |  |
+| `lq` | 0.432 | L/day | log (shown back-transformed) |  |
+| `lvc` | 3.17 | L | log (shown back-transformed) |  |
+| `lvp` | 1.77 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -98,7 +123,7 @@ Simulated as the paper dosed it, the model's nlmixr2lib auc differs from the val
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -210,5 +235,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btixagevimab%5D%20Tixagevimab_Clegg2024_nlmixr2lib&amp;body=Drug%3A%20tixagevimab%0ARecord%3A%20Tixagevimab_Clegg2024_nlmixr2lib%0APaper%3A%20Clegg_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tixagevimab%2FTixagevimab_Clegg2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 15:05 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btixagevimab%5D%20Tixagevimab_Clegg2024_nlmixr2lib&amp;body=Drug%3A%20tixagevimab%0ARecord%3A%20Tixagevimab_Clegg2024_nlmixr2lib%0APaper%3A%20Clegg_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tixagevimab%2FTixagevimab_Clegg2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

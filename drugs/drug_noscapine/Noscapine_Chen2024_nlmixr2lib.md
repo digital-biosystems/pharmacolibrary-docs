@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4, liver (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="noscapine" model-id="Noscapine_Chen2024_nlmixr2lib" status="needs_review" stale="false" population="healthy adults" measured-compound="noscapine" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="noscapine" model-id="Noscapine_Chen2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="noscapine" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Chen Z, Taubert M, Chen C, Boland J, Dong Q, Bilal M et al. A Semi-Mechanistic Population Pharmacokinetic Model of Noscapine in Healthy Subjects Considering Hepatic First-Pass Extraction and CYP2C9 Genotypes. Drugs in R&D 24(2):187–199 (2024).
   ·  DOI: [10.1007/s40268-024-00466-6](https://doi.org/10.1007/s40268-024-00466-6)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chen_2024_noscapine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chen_2024_noscapine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 29, CYP2C9_IM_AS15 = 0, CYP2C9_PM_IM_AS10 = 0, FORM_NOSCAPINE_TEST = 0, OCC = 0, WT = 77.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chen_2024_noscapine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chen_2024_noscapine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 29, CYP2C9_IM_AS15 = 0, CYP2C9_PM_IM_AS10 = 0, FORM_NOSCAPINE_TEST = 0, OCC = 0, WT = 77.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,36 @@ Chen Z, Taubert M, Chen C, Boland J, Dong Q, Bilal M et al. A Semi-Mechanistic P
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chen_2024_noscapine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_age_q` | 0.348 |  | as estimated |  |  |
+| `e_cyp2c9im_as15_lcl` | -0.5901 |  | as estimated |  |  |
+| `e_cyp2c9pmim_as10_lcl` | -1.027 |  | as estimated |  |  |
+| `e_wt_cl` | 1.34 |  | as estimated |  |  |
+| `lcl` | 958 | L/h | log (shown back-transformed) |  | 57.3 |
+| `ld1` | 0.0624 | h | log (shown back-transformed) |  | 226 |
+| `lf1` | -0.1887 |  | as estimated |  | 34.1 |
+| `lktr` | 13 | 1/h | log (shown back-transformed) |  |  |
+| `lq` | 18.9 | L/h | log (shown back-transformed) |  |  |
+| `lq2` | 25.8 | L/h | log (shown back-transformed) |  |  |
+| `lqh` | 55 | L/h | log (shown back-transformed) | yes |  |
+| `lvc` | 49.7 | L | log (shown back-transformed) |  | 28.5 |
+| `lvliver` | 1.5 | L | log (shown back-transformed) | yes |  |
+| `lvp` | 243 | L | log (shown back-transformed) |  |  |
+| `lvp2` | 31.2 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,32 +68,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4, liver (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, transit2, transit3, transit4, liver), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Chen_2024_noscapine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab4:row17:col1 = '226 (19.1%)c'
-- unparsed cell Tab4:row18:col1 = '57.3 (0.1%)'
-- unparsed cell Tab4:row19:col1 = '28.5 (5.2%)'
-- unparsed cell Tab4:row20:col1 = '34.1 (1.2%)'
-- unparsed cell Tab4:row23:col1 = '− 0.175'
-- unparsed cell Tab4:row26:col1 = '50.7 (2.7%)c'
-- unparsed cell Tab4:row27:col1 = '30.4 (14.5%)'
-- unparsed cell Tab4:row29:col1 = '0.0420d (9.5%)c'
-- LLM selected parameter table(s) 4
-- captured model equation CLF = (TBW/77.3)^1.34
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -111,5 +121,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnoscapine%5D%20Noscapine_Chen2024_nlmixr2lib&amp;body=Drug%3A%20noscapine%0ARecord%3A%20Noscapine_Chen2024_nlmixr2lib%0APaper%3A%20Chen_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_noscapine%2FNoscapine_Chen2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 22:31 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnoscapine%5D%20Noscapine_Chen2024_nlmixr2lib&amp;body=Drug%3A%20noscapine%0ARecord%3A%20Noscapine_Chen2024_nlmixr2lib%0APaper%3A%20Chen_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_noscapine%2FNoscapine_Chen2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

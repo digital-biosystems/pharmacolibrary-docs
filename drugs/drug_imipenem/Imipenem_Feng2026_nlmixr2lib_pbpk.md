@@ -5,14 +5,14 @@
 
 # Imipenem — `Imipenem_Feng2026_nlmixr2lib_pbpk`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="Imipenem" model-id="Imipenem_Feng2026_nlmixr2lib_pbpk" status="accepted_with_caveats" stale="false" population="" measured-compound="imipenem" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 not matched (stem Feng_2026)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Feng_2026_imipenem_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Feng_2026_imipenem_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 40, RENALIMP_MILD = 0, RENALIMP_MOD = 0, RENALIMP_SEV = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Feng_2026_imipenem_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Feng_2026_imipenem_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 40, RENALIMP_MILD = 0, RENALIMP_MOD = 0, RENALIMP_SEV = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Feng_2026)
 
 **Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 2 mapped to a Modelica template; the nlmixr2lib model has 22 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_imipenem/Imipenem_Feng2026_nlmixr2lib_pbpk/Imipenem_Feng2026_nlmixr2lib_pbpk.svg" alt="Imipenem_Feng2026_nlmixr2lib_pbpk diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -38,6 +38,36 @@ not matched (stem Feng_2026)
 | vc | V1 | 11.452 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_imipenem/Imipenem_Feng2026_nlmixr2lib_pbpk/Imipenem_Feng2026_nlmixr2lib_pbpk_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Feng_2026_imipenem_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_renalimp_mild_cl_adolescent` | 0.9483 |  | as estimated | yes |
+| `e_renalimp_mild_cl_adult` | 0.9558 |  | as estimated | yes |
+| `e_renalimp_mild_cl_preschool` | 0.9625 |  | as estimated | yes |
+| `e_renalimp_mild_cl_schoolage` | 0.9572 |  | as estimated | yes |
+| `e_renalimp_mod_cl_adolescent` | 0.7458 |  | as estimated | yes |
+| `e_renalimp_mod_cl_adult` | 0.5705 |  | as estimated | yes |
+| `e_renalimp_mod_cl_preschool` | 0.8055 |  | as estimated | yes |
+| `e_renalimp_mod_cl_schoolage` | 0.7964 |  | as estimated | yes |
+| `e_renalimp_sev_cl_adolescent` | 0.4243 |  | as estimated | yes |
+| `e_renalimp_sev_cl_adult` | 0.3119 |  | as estimated | yes |
+| `e_renalimp_sev_cl_preschool` | 0.4965 |  | as estimated | yes |
+| `e_renalimp_sev_cl_schoolage` | 0.4683 |  | as estimated | yes |
+| `fup_adult` | 0.8 |  | as estimated | yes |
+| `fup_adult_mild` | 0.8059 |  | as estimated | yes |
+| `fup_adult_mod` | 0.8272 |  | as estimated | yes |
+| `fup_adult_sev` | 0.8335 |  | as estimated | yes |
+| `fup_ped` | 0.8122 |  | as estimated | yes |
+| `lclPerKg_adolescent` | 0.1728 | L/h/kg | log (shown back-transformed) | yes |
+| `lclPerKg_preschool` | 0.4783 | L/h/kg | log (shown back-transformed) | yes |
+| `lclPerKg_schoolage` | 0.3503 | L/h/kg | log (shown back-transformed) | yes |
+| `lcl_adult` | 11.18 | L/h | log (shown back-transformed) | yes |
+| `lvcPerKg` | 0.1636 | L/kg | log (shown back-transformed) | yes |
+
 
 ## Caveats
 
@@ -80,7 +110,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -181,5 +211,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bimipenem%5D%20Imipenem_Feng2026_nlmixr2lib_pbpk&amp;body=Drug%3A%20imipenem%0ARecord%3A%20Imipenem_Feng2026_nlmixr2lib_pbpk%0APaper%3A%20Feng_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_imipenem%2FImipenem_Feng2026_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bimipenem%5D%20Imipenem_Feng2026_nlmixr2lib_pbpk&amp;body=Drug%3A%20imipenem%0ARecord%3A%20Imipenem_Feng2026_nlmixr2lib_pbpk%0APaper%3A%20Feng_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_imipenem%2FImipenem_Feng2026_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

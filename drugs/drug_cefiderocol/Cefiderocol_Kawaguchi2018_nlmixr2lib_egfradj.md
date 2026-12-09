@@ -12,7 +12,7 @@
 ## Citation
 not matched (stem Kawaguchi_2018)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kawaguchi_2018_cefiderocol_egfradj`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kawaguchi_2018_cefiderocol_egfradj.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 77, DIS_INFECT_ACTIVE = 0, WT = 74.1, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kawaguchi_2018_cefiderocol_egfradj`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kawaguchi_2018_cefiderocol_egfradj.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 77, DIS_INFECT_ACTIVE = 0, WT = 74.1, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,13 +24,13 @@ not matched (stem Kawaguchi_2018)
 
 **Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 11 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_cefiderocol/Cefiderocol_Kawaguchi2018_nlmixr2lib_egfradj/Cefiderocol_Kawaguchi2018_nlmixr2lib_egfradj.svg" alt="Cefiderocol_Kawaguchi2018_nlmixr2lib_egfradj diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Not simulated": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_cefiderocol v1_cefiderocol q_cefiderocol v2_cefiderocol q2_cefiderocol v3_cefiderocol"></div>
 
@@ -44,6 +44,25 @@ not matched (stem Kawaguchi_2018)
 | vp2 | V3 | 0.736 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cefiderocol/Cefiderocol_Kawaguchi2018_nlmixr2lib_egfradj/Cefiderocol_Kawaguchi2018_nlmixr2lib_egfradj_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kawaguchi_2018_cefiderocol_egfradj` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_crcl_cl` | 0.631 |  | as estimated |
+| `e_infect_vc` | 1.35 |  | as estimated |
+| `e_wt_cl` | 0.531 |  | as estimated |
+| `e_wt_vc` | 0.8 |  | as estimated |
+| `e_wt_vp` | 0.689 |  | as estimated |
+| `lcl` | 5.02 | L/h | log (shown back-transformed) |
+| `lq` | 5.81 | L/h | log (shown back-transformed) |
+| `lq2` | 0.109 | L/h | log (shown back-transformed) |
+| `lvc` | 7.93 | L | log (shown back-transformed) |
+| `lvp` | 5.41 | L | log (shown back-transformed) |
+| `lvp2` | 0.736 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -90,7 +109,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -198,5 +217,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcefiderocol%5D%20Cefiderocol_Kawaguchi2018_nlmixr2lib_egfradj&amp;body=Drug%3A%20cefiderocol%0ARecord%3A%20Cefiderocol_Kawaguchi2018_nlmixr2lib_egfradj%0APaper%3A%20Kawaguchi_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cefiderocol%2FCefiderocol_Kawaguchi2018_nlmixr2lib_egfradj%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcefiderocol%5D%20Cefiderocol_Kawaguchi2018_nlmixr2lib_egfradj&amp;body=Drug%3A%20cefiderocol%0ARecord%3A%20Cefiderocol_Kawaguchi2018_nlmixr2lib_egfradj%0APaper%3A%20Kawaguchi_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cefiderocol%2FCefiderocol_Kawaguchi2018_nlmixr2lib_egfradj%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

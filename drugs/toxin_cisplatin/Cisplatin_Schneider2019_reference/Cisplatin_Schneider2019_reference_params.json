@@ -2,11 +2,17 @@
  "dose_source": "library default",
  "model_id": "Cisplatin_Schneider2019_reference",
  "molar_masses": {
-  "central.C": 0.300042
+  "central.C": 0.300042,
+  "peripheral.C": 0.300042
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 1.5266203703703706e-06,

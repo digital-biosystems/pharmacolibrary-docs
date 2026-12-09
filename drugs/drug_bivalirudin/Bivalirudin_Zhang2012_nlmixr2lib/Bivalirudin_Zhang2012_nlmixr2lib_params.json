@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 250 mg parenteral (B01AE06)",
  "model_id": "Bivalirudin_Zhang2012_nlmixr2lib",
  "molar_masses": {
-  "C_central": 2.1802853
+  "C_central": 2.1802853,
+  "C_peripheral1": 2.1802853
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 5.383333333333333e-06,

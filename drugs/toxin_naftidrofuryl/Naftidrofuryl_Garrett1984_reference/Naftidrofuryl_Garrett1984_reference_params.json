@@ -2,8 +2,13 @@
  "dose_source": "WHO ATC DDD 600 mg oral (C04AX21)",
  "model_id": "Naftidrofuryl_Garrett1984_reference",
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 2.158333333333333e-05,

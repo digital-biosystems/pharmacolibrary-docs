@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="axatilimab" model-id="Axatilimab_Yang2025v2_nlmixr2lib_cpk_increase" status="needs_review" stale="false" population="" measured-compound="axatilimab" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -14,7 +14,7 @@
 Yang YO, Volkova A, Sokolov V, Liu X, Leon C, Kosinsky Y et al. Exposure-Response Relationships for Axatilimab in Patients with Chronic Graft-Versus-Host Disease. Clinical pharmacology and therapeutics 118(4):853–864 (2025).
   ·  DOI: [10.1002/cpt.3731](https://doi.org/10.1002/cpt.3731)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yang_2025_axatilimab_cpk_increase`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yang_2025_axatilimab_cpk_increase.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AUC_AXATILIMAB_SS = None, CPK = 64, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yang_2025_axatilimab_cpk_increase`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yang_2025_axatilimab_cpk_increase.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AUC_AXATILIMAB_SS = None, CPK = 64, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,24 @@ Yang YO, Volkova A, Sokolov V, Liu X, Leon C, Kosinsky Y et al. Exposure-Respons
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 3 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yang_2025_axatilimab_cpk_increase` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_auc_axatilimab_ss_logit` | 0.0042 |  | as estimated |
+| `e_cpk_logit` | 0.0102 |  | as estimated |
+| `logit_ref` | -2.14 |  | logit; inverse logit 0.1053 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +56,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates AUC_AXATILIMAB_SS), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +69,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +109,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baxatilimab%5D%20Axatilimab_Yang2025v2_nlmixr2lib_cpk_increase&amp;body=Drug%3A%20axatilimab%0ARecord%3A%20Axatilimab_Yang2025v2_nlmixr2lib_cpk_increase%0APaper%3A%20Yang_2025_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_axatilimab%2FAxatilimab_Yang2025v2_nlmixr2lib_cpk_increase%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 23:41 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baxatilimab%5D%20Axatilimab_Yang2025v2_nlmixr2lib_cpk_increase&amp;body=Drug%3A%20axatilimab%0ARecord%3A%20Axatilimab_Yang2025v2_nlmixr2lib_cpk_increase%0APaper%3A%20Yang_2025_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_axatilimab%2FAxatilimab_Yang2025v2_nlmixr2lib_cpk_increase%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -15,7 +15,7 @@
 Jiang X, Yu KS, Nam DH, Oh J. A Population Pharmacokinetic Study to Compare a Novel Empagliflozin L-Proline Formulation with Its Conventional Formulation in Healthy Subjects. Pharmaceuticals (Basel, Switzerland) 17(4) (2024).
   ·  DOI: [10.3390/ph17040522](https://doi.org/10.3390/ph17040522)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jiang_2024_empagliflozin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jiang_2024_empagliflozin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at OCC = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jiang_2024_empagliflozin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jiang_2024_empagliflozin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at OCC = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Jiang X, Yu KS, Nam DH, Oh J. A Population Pharmacokinetic Study to Compare a No
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_empagliflozin v1_f_empagliflozin q_f_empagliflozin v2_f_empagliflozin kabs_empagliflozin"></div>
 
@@ -44,6 +44,23 @@ Jiang X, Yu KS, Nam DH, Oh J. A Population Pharmacokinetic Study to Compare a No
 | ka | kabs | 0.26 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_empagliflozin/Empagliflozin_Jiang2024_nlmixr2lib/Empagliflozin_Jiang2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Jiang_2024_empagliflozin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_wt_cl` | 0.64 |  | as estimated |
+| `e_wt_vp` | 0.57 |  | as estimated |
+| `lcl` | 8.21 | L/h | log (shown back-transformed) |
+| `lka` | 0.26 | 1/h | log (shown back-transformed) |
+| `lktr` | 9.19 | 1/h | log (shown back-transformed) |
+| `lmtt` | 0.63 | h | log (shown back-transformed) |
+| `lq` | 4.92 | L/h | log (shown back-transformed) |
+| `lvc` | 0.6 | L | log (shown back-transformed) |
+| `lvp` | 44.6 | L | log (shown back-transformed) |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -85,7 +102,7 @@ Extracted — empagliflozin: CL/F 8.21 L/h, V1/F 0.6 L, Q/F 4.92 L/h, V2/F 44.6 
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -135,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bempagliflozin%5D%20Empagliflozin_Jiang2024_nlmixr2lib&amp;body=Drug%3A%20empagliflozin%0ARecord%3A%20Empagliflozin_Jiang2024_nlmixr2lib%0APaper%3A%20Jiang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_empagliflozin%2FEmpagliflozin_Jiang2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-22 09:58 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bempagliflozin%5D%20Empagliflozin_Jiang2024_nlmixr2lib&amp;body=Drug%3A%20empagliflozin%0ARecord%3A%20Empagliflozin_Jiang2024_nlmixr2lib%0APaper%3A%20Jiang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_empagliflozin%2FEmpagliflozin_Jiang2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

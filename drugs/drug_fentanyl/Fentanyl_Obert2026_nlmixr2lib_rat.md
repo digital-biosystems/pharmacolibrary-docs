@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_norfentanyl (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="fentanyl" model-id="Fentanyl_Obert2026_nlmixr2lib_rat" status="needs_review" stale="false" population="male and female Sprague-Dawley rats" measured-compound="fentanyl" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="fentanyl" model-id="Fentanyl_Obert2026_nlmixr2lib_rat" status="needs_review" stale="false" population="" measured-compound="fentanyl" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Obert DP, McKnite A, Park GH, Watt KM, Reilly CA, Vincent KF et al. Pharmacokinetics of repeated, high-dose fentanyl administration in rats. Drug metabolism and disposition: the biological fate of chemicals 54(9):100390 (2026).
   ·  DOI: [10.1016/j.dmd.2026.100390](https://doi.org/10.1016/j.dmd.2026.100390)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Obert_2026_fentanyl_rat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Obert_2026_fentanyl_rat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYCLE = None, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Obert_2026_fentanyl_rat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Obert_2026_fentanyl_rat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYCLE = None, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -28,18 +28,37 @@ Obert DP, McKnite A, Park GH, Watt KM, Reilly CA, Vincent KF et al. Pharmacokine
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Obert_2026_fentanyl_rat` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_cycle10_cl` | -0.0796 |  | as estimated |  |
+| `e_sexf_cl` | -0.158 |  | as estimated |  |
+| `e_sexf_cl_norfentanyl` | -0.445 |  | as estimated |  |
+| `e_sexf_vmax_norfentanyl` | -0.764 |  | as estimated |  |
+| `lcl` | 774 | mL/h | log (shown back-transformed) | 9.201 |
+| `lcl_norfentanyl` | 23.6 | mL/h | log (shown back-transformed) | 24.91 |
+| `lkm_norfentanyl` | 2.89 | ng/mL | log (shown back-transformed) |  |
+| `lq` | 232 | mL/h | log (shown back-transformed) |  |
+| `lvc` | 275 | mL | log (shown back-transformed) |  |
+| `lvc_norfentanyl` | 10.4 | mL | log (shown back-transformed) |  |
+| `lvmax_norfentanyl` | 78.8 | ng/h | log (shown back-transformed) | 27.24 |
+| `lvp` | 326 | mL | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.645). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,56 +68,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_norfentanyl (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_norfentanyl), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates CYCLE), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[clfent].covariate_forms`: this record has ['linear_fractional'], the second reading ['linear_fractional', 'linear_fractional']; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Obert_2026_fentanyl_rat (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.645 (20/31 fields) | 11 |
-
-<details><summary>11 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[clfent].covariate_forms` | ['linear_fractional'] | ['linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[clfent_sex]` | -0.158 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clnor].covariate_forms` | ['linear_fractional'] | ['linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[t1pp ranged from]` | 15.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_sex_clfent]` |  | -0.158 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_sex_clnor]` |  | -0.445 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q27_sex_clnor]` | -0.445 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q66_sex_vmax]` |  | -0.764 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_vmax_sex_vmax]` | -0.764 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vmax].covariate_forms` | ['linear_fractional'] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[vmax].parameter_id` | Q66 | Q305 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -138,5 +121,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfentanyl%5D%20Fentanyl_Obert2026_nlmixr2lib_rat&amp;body=Drug%3A%20fentanyl%0ARecord%3A%20Fentanyl_Obert2026_nlmixr2lib_rat%0APaper%3A%20Obert_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fentanyl%2FFentanyl_Obert2026_nlmixr2lib_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-20 04:33 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfentanyl%5D%20Fentanyl_Obert2026_nlmixr2lib_rat&amp;body=Drug%3A%20fentanyl%0ARecord%3A%20Fentanyl_Obert2026_nlmixr2lib_rat%0APaper%3A%20Obert_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fentanyl%2FFentanyl_Obert2026_nlmixr2lib_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

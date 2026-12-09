@@ -5,15 +5,15 @@
 
 # donepezil — `Donepezil_Khwarg2024_nlmixr2lib_oral`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span>
 
-<div class="pk-model-meta" hidden drug="donepezil" model-id="Donepezil_Khwarg2024_nlmixr2lib_oral" status="curated_candidate" stale="false" population="healthy adults" measured-compound="donepezil" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="donepezil" model-id="Donepezil_Khwarg2024_nlmixr2lib_oral" status="curated_candidate" stale="false" population="" measured-compound="donepezil" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Khwarg J, Lee H, Yu KS, Seol E, Chung JY. Population Pharmacokinetic Modeling and Simulation for Dose Optimization of GB-5001, a Long-Acting Intramuscular Injection of Donepezil, in Healthy Participants. Neurology and therapy 13(5):1453–1466 (2024).
   ·  DOI: [10.1007/s40120-024-00643-4](https://doi.org/10.1007/s40120-024-00643-4)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Khwarg_2024_donepezil_oral`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Khwarg_2024_donepezil_oral.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Khwarg_2024_donepezil_oral`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Khwarg_2024_donepezil_oral.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Khwarg J, Lee H, Yu KS, Seol E, Chung JY. Population Pharmacokinetic Modeling an
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_donepezil/Donepezil_Khwarg2024_nlmixr2lib_oral/Donepezil_Khwarg2024_nlmixr2lib_oral.svg" alt="Donepezil_Khwarg2024_nlmixr2lib_oral diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,6 +44,21 @@ Khwarg J, Lee H, Yu KS, Seol E, Chung JY. Population Pharmacokinetic Modeling an
 | fdepot | Fab | 1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_donepezil/Donepezil_Khwarg2024_nlmixr2lib_oral/Donepezil_Khwarg2024_nlmixr2lib_oral_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Khwarg_2024_donepezil_oral` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `lcl` | 14.3 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 0.203 | 1/h | log (shown back-transformed) |  |
+| `lq` | 84.9 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.931 | h | log (shown back-transformed) |  |
+| `lvc` | 39.5 | L | log (shown back-transformed) |  |
+| `lvp` | 1080 | L | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -83,74 +98,9 @@ Khwarg J, Lee H, Yu KS, Seol E, Chung JY. Population Pharmacokinetic Modeling an
 **Interpretation flags:**
 - imported from nlmixr2lib model Khwarg_2024_donepezil_oral (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row2:col2 = 'F1'
-- unparsed cell Tab2:row3:col2 = '0.203 h−1'
-- unparsed cell Tab2:row3:col3 = '11.40%'
-- unparsed cell Tab2:row4:col3 = '6.50%'
-- unparsed cell Tab2:row5:col1 = 'V2'
-- unparsed cell Tab2:row5:col2 = '39.5 L'
-- unparsed cell Tab2:row5:col3 = '36.50%'
-- unparsed cell Tab2:row6:col3 = '9.60%'
-- unparsed cell Tab2:row7:col1 = 'V3'
-- unparsed cell Tab2:row7:col2 = '1080 L'
-- unparsed cell Tab2:row7:col3 = '5.90%'
-- unparsed cell Tab2:row8:col1 = 'ALAG1'
-- unparsed cell Tab2:row8:col3 = '1.70%'
-- unparsed cell Tab2:row9:col2 = '0.0475 (22.1%)b'
-- unparsed cell Tab2:row9:col3 = '39.20%'
-- unparsed cell Tab2:row9:col4 = '48.30%'
-- unparsed cell Tab2:row10:col2 = '1.59 (197.6%)b'
-- unparsed cell Tab2:row10:col3 = '31.10%'
-- unparsed cell Tab2:row10:col4 = '45.60%'
-- unparsed cell Tab2:row12:col2 = '0.0153 (12.4%)b'
-- unparsed cell Tab2:row12:col3 = '44.10%'
-- unparsed cell Tab2:row12:col4 = '61%'
-- unparsed cell Tab2:row13:col2 = '0.0162 (12.8%)b'
-- unparsed cell Tab2:row13:col3 = '28.60%'
-- unparsed cell Tab2:row13:col4 = '50.70%'
-- unparsed cell Tab2:row14:col3 = '11.50%'
-- unparsed cell Tab2:row15:col3 = '13%'
-- unparsed cell Tab2:row16:col2 = 'F4'
-- unparsed cell Tab2:row16:col4 = '1.90%'
-- unparsed cell Tab2:row17:col1 = 'F5'
-- unparsed cell Tab2:row17:col3 = '11.20%'
-- unparsed cell Tab2:row18:col1 = 'KA4'
-- unparsed cell Tab2:row18:col2 = '0.00402 h−1'
-- unparsed cell Tab2:row18:col3 = '6.70%'
-- unparsed cell Tab2:row19:col1 = 'KA5'
-- unparsed cell Tab2:row19:col2 = '0.0134 h−1'
-- unparsed cell Tab2:row19:col3 = '17.20%'
-- unparsed cell Tab2:row19:col6 = '(0.011—0.034)'
-- unparsed cell Tab2:row20:col3 = '6.10%'
-- unparsed cell Tab2:row21:col1 = 'V2'
-- unparsed cell Tab2:row21:col2 = '503 L'
-- unparsed cell Tab2:row21:col3 = '29%'
-- unparsed cell Tab2:row22:col3 = '18.10%'
-- unparsed cell Tab2:row23:col1 = 'V3'
-- unparsed cell Tab2:row23:col2 = '1160 L'
-- unparsed cell Tab2:row23:col3 = '8.30%'
-- unparsed cell Tab2:row24:col1 = 'D2'
-- unparsed cell Tab2:row24:col3 = '0.20%'
-- unparsed cell Tab2:row25:col1 = 'ALAG4'
-- unparsed cell Tab2:row25:col3 = '0.50%'
-- unparsed cell Tab2:row26:col1 = 'ALAG5'
-- unparsed cell Tab2:row26:col3 = '0.20%'
-- unparsed cell Tab2:row27:col2 = '0.0936 (31.3%)b'
-- unparsed cell Tab2:row27:col3 = '24%'
-- unparsed cell Tab2:row27:col4 = '18.10%'
-- unparsed cell Tab2:row28:col2 = '1.13 (144.8%)b'
-- unparsed cell Tab2:row28:col3 = '39.70%'
-- unparsed cell Tab2:row28:col4 = '20.70%'
-- unparsed cell Tab2:row29:col3 = '55.20%'
-- unparsed cell Tab2:row29:col6 = '(− 0.02–0.239)'
-- unparsed cell Tab2:row30:col3 = '5%'
-- unparsed cell Tab2:row31:col3 = '14.40%'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -270,5 +220,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdonepezil%5D%20Donepezil_Khwarg2024_nlmixr2lib_oral&amp;body=Drug%3A%20donepezil%0ARecord%3A%20Donepezil_Khwarg2024_nlmixr2lib_oral%0APaper%3A%20Khwarg_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_donepezil%2FDonepezil_Khwarg2024_nlmixr2lib_oral%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 01:30 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdonepezil%5D%20Donepezil_Khwarg2024_nlmixr2lib_oral&amp;body=Drug%3A%20donepezil%0ARecord%3A%20Donepezil_Khwarg2024_nlmixr2lib_oral%0APaper%3A%20Khwarg_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_donepezil%2FDonepezil_Khwarg2024_nlmixr2lib_oral%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

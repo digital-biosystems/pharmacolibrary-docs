@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 200 mg parenteral (N02AD01)",
  "model_id": "Pentazocine_Omori2022_reference",
  "molar_masses": {
-  "central.C": 0.285431
+  "central.C": 0.285431,
+  "peripheral.C": 0.285431
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 2.3138888888888884e-05,

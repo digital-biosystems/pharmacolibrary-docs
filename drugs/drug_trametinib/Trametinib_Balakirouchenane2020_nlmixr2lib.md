@@ -5,15 +5,15 @@
 
 # trametinib — `Trametinib_Balakirouchenane2020_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span>
 
-<div class="pk-model-meta" hidden drug="trametinib" model-id="Trametinib_Balakirouchenane2020_nlmixr2lib" status="curated_candidate" stale="false" population="patients with BRAF-mutated metastatic solid tumors" measured-compound="trametinib" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="trametinib" model-id="Trametinib_Balakirouchenane2020_nlmixr2lib" status="curated_candidate" stale="false" population="" measured-compound="trametinib" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Balakirouchenane D, Guégan S, Csajka C, Jouinot A, Heidelberger V, Puszkiel A et al. Population Pharmacokinetics/Pharmacodynamics of Dabrafenib Plus Trametinib in Patients with BRAF-Mutated Metastatic Melanoma. Cancers 12(4) (2020).
   ·  DOI: [10.3390/cancers12040931](https://doi.org/10.3390/cancers12040931)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Balakirouchenane_2020_trametinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Balakirouchenane_2020_trametinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Balakirouchenane_2020_trametinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Balakirouchenane_2020_trametinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -21,13 +21,11 @@ Balakirouchenane D, Guégan S, Csajka C, Jouinot A, Heidelberger V, Puszkiel A e
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed dabrafenib and trametinib, measured trametinib.
-
 ## Model
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 6 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_trametinib/Trametinib_Balakirouchenane2020_nlmixr2lib/Trametinib_Balakirouchenane2020_nlmixr2lib.svg" alt="Trametinib_Balakirouchenane2020_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -45,6 +43,20 @@ Balakirouchenane D, Guégan S, Csajka C, Jouinot A, Heidelberger V, Puszkiel A e
 | tlag | tlag | 0.709 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trametinib/Trametinib_Balakirouchenane2020_nlmixr2lib/Trametinib_Balakirouchenane2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Balakirouchenane_2020_trametinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `lcl` | 5.83 | L/h | log (shown back-transformed) |
+| `lka` | 0.913 | 1/h | log (shown back-transformed) |
+| `lq` | 64.9 | L/h | log (shown back-transformed) |
+| `ltlag` | 0.709 | h | log (shown back-transformed) |
+| `lvc` | 61.9 | L | log (shown back-transformed) |
+| `lvp` | 417 | L | log (shown back-transformed) |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -86,30 +98,9 @@ Balakirouchenane D, Guégan S, Csajka C, Jouinot A, Heidelberger V, Puszkiel A e
 **Interpretation flags:**
 - imported from nlmixr2lib model Balakirouchenane_2020_trametinib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Balakirouchenane_2020_table_4:row1:col1 = '9624 (8121–11676)'
-- unparsed cell Balakirouchenane_2020_table_4:row1:col2 = '7485 (3399–17712)'
-- unparsed cell Balakirouchenane_2020_table_4:row2:col1 = '7509.5 (4918–10300)'
-- unparsed cell Balakirouchenane_2020_table_4:row2:col2 = '5812 (2459–10300)'
-- unparsed cell Balakirouchenane_2020_table_4:row3:col1 = '16855 (13491–21976)'
-- unparsed cell Balakirouchenane_2020_table_4:row3:col2 = '13605 (5877–28012)'
-- unparsed cell Balakirouchenane_2020_table_4:row4:col1 = '54.5 (37–81)'
-- unparsed cell Balakirouchenane_2020_table_4:row4:col2 = '59 (20–90)'
-- unparsed cell Balakirouchenane_2020_table_4:row5:col1 = '25.9 (20.4–33.4)'
-- unparsed cell Balakirouchenane_2020_table_4:row5:col2 = '25.1 (19.6–40.9)'
-- unparsed cell Balakirouchenane_2020_table_4:row16:col1 = '268 (144–448)'
-- unparsed cell Balakirouchenane_2020_table_4:row16:col2 = '268 (111–750)'
-- unparsed cell Balakirouchenane_2020_table_4:row17:col1 = '55 (37–90)'
-- unparsed cell Balakirouchenane_2020_table_4:row17:col2 = '61 (20–89)'
-- unparsed cell Balakirouchenane_2020_table_4:row18:col1 = '25.9 (20.4–35.5)'
-- unparsed cell Balakirouchenane_2020_table_4:row18:col2 = '25.2 (19.6–40.9)'
-- companion parameter table 4 transcribed (26 record(s))
-- LLM selected parameter table(s) 4
-- dropped sensitivity-analysis table(s) 2, 3 from the LLM selection — perturbations of a model, not a model
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -224,5 +215,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrametinib%5D%20Trametinib_Balakirouchenane2020_nlmixr2lib&amp;body=Drug%3A%20trametinib%0ARecord%3A%20Trametinib_Balakirouchenane2020_nlmixr2lib%0APaper%3A%20Balakirouchenane_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trametinib%2FTrametinib_Balakirouchenane2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 08:27 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrametinib%5D%20Trametinib_Balakirouchenane2020_nlmixr2lib&amp;body=Drug%3A%20trametinib%0ARecord%3A%20Trametinib_Balakirouchenane2020_nlmixr2lib%0APaper%3A%20Balakirouchenane_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trametinib%2FTrametinib_Balakirouchenane2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

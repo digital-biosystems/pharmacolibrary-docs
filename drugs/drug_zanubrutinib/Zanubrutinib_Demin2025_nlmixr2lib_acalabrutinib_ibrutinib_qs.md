@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states gut_zan, depot_zan, central_zan, peripheral1_zan, gut_aca, transit1_aca, transit2_aca, transit3_aca … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="zanubrutinib" model-id="Zanubrutinib_Demin2025_nlmixr2lib_acalabrutinib_ibrutinib_qs" status="needs_review" stale="false" population="" measured-compound="zanubrutinib" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Demin_2025)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Demin_2025_zanubrutinib_acalabrutinib_ibrutinib_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Demin_2025_zanubrutinib_acalabrutinib_ibrutinib_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Demin_2025_zanubrutinib_acalabrutinib_ibrutinib_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Demin_2025_zanubrutinib_acalabrutinib_ibrutinib_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,101 @@ not matched (stem Demin_2025)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 80 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Demin_2025_zanubrutinib_acalabrutinib_ibrutinib_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `alag_ibr` | 0.009917 | day | as estimated | yes |  |
+| `bl_btk` | 561.3 | nmol/L | as estimated | yes |  |
+| `bp_aca` | 0.79 |  | as estimated | yes |  |
+| `bp_acp` | 0.66 |  | as estimated | yes |  |
+| `bp_ibr` | 0.7 |  | as estimated | yes |  |
+| `bp_pci` | 1.1 |  | as estimated | yes |  |
+| `bp_zan` | 0.804 |  | as estimated | yes |  |
+| `c_adj_pbmc` | 7.219 |  | as estimated | yes |  |
+| `coef_kdeg_bm` | 0.4276 |  | as estimated | yes |  |
+| `coef_kdeg_ln` | 0.7724 |  | as estimated | yes |  |
+| `f1_ibr` | 1 |  | as estimated | yes |  |
+| `f1_zan` | 1 |  | as estimated | yes |  |
+| `fm_aca` | 0.4 |  | as estimated | yes |  |
+| `fup_aca` | 0.025 |  | as estimated | yes |  |
+| `fup_acp` | 0.014 |  | as estimated | yes |  |
+| `fup_ibr` | 0.027 |  | as estimated | yes |  |
+| `fup_pci` | 0.09 |  | as estimated | yes |  |
+| `fup_zan` | 0.055 |  | as estimated | yes |  |
+| `hct_ref` | 0.43 |  | as estimated | yes |  |
+| `kabs_aca` | 60 | 1/day | as estimated | yes |  |
+| `kabs_ibr` | 37.44 | 1/day | as estimated | yes |  |
+| `kabs_zan` | 11.39 | 1/day | as estimated | yes |  |
+| `kd_aca` | 0.816 | nmol/L | as estimated | yes |  |
+| `kd_acp` | 0.8 | nmol/L | as estimated | yes |  |
+| `kd_atp` | 2.6e+04 | nmol/L | as estimated | yes |  |
+| `kd_ibr` | 0.24 | nmol/L | as estimated | yes |  |
+| `kd_pci` | 3.6 | nmol/L | as estimated | yes |  |
+| `kd_zan` | 0.264 | nmol/L | as estimated | yes |  |
+| `kinact_aca` | 483 | 1/day | as estimated | yes |  |
+| `kinact_acp` | 267.8 | 1/day | as estimated | yes |  |
+| `kinact_ibr` | 2298 | 1/day | as estimated | yes |  |
+| `kinact_pci` | 2298 | 1/day | as estimated | yes |  |
+| `kinact_zan` | 2877 | 1/day | as estimated | yes |  |
+| `koff_aca` | 7.92 | 1/day | as estimated | yes |  |
+| `koff_acp` | 7.92 | 1/day | as estimated | yes |  |
+| `koff_atp` | 1.21e+04 | 1/day | as estimated | yes |  |
+| `koff_ibr` | 11.17 | 1/day | as estimated | yes |  |
+| `koff_pci` | 11.17 | 1/day | as estimated | yes |  |
+| `koff_zan` | 8.122 | 1/day | as estimated | yes |  |
+| `kp_isf_aca` | 1 |  | as estimated | yes |  |
+| `kp_isf_acp` | 1 |  | as estimated | yes |  |
+| `kp_isf_ibr` | 1 |  | as estimated | yes |  |
+| `kp_isf_pci` | 1 |  | as estimated | yes |  |
+| `kp_isf_zan` | 1 |  | as estimated | yes |  |
+| `latp` | 2.271e+06 | nmol/L | log (shown back-transformed) | yes | 40 |
+| `lcl_aca` | 2450 | L/day | log (shown back-transformed) | yes | 23.8 |
+| `lcl_acp` | 523.2 | L/day | log (shown back-transformed) | yes | 31.4 |
+| `lcl_ibr` | 5808 | L/day | log (shown back-transformed) | yes | 66.5 |
+| `lcl_pci` | 4344 | L/day | log (shown back-transformed) | yes | 50.7 |
+| `lcl_zan` | 2143 | L/day | log (shown back-transformed) | yes | 37.6 |
+| `lclmet_ibr` | 3600 | L/day | log (shown back-transformed) | yes | 64.4 |
+| `ld1_ibr` | 0.04121 | day | log (shown back-transformed) | yes | 115.2 |
+| `ld1_zan` | 0.05134 | day | log (shown back-transformed) | yes | 51.9 |
+| `lf1_aca` | 1 |  | log (shown back-transformed) | yes | 56.1 |
+| `lkabs_pci` | 29.04 | 1/day | log (shown back-transformed) | yes | 64.2 |
+| `lkdeg_btk` | 1.04 | 1/day | log (shown back-transformed) | yes | 30 |
+| `lmtt_aca` | 0.01042 | day | log (shown back-transformed) | yes | 118 |
+| `lq_aca` | 350.4 | L/day | log (shown back-transformed) | yes |  |
+| `lq_acp` | 146.4 | L/day | log (shown back-transformed) | yes | 40.7 |
+| `lq_ibr` | 4104 | L/day | log (shown back-transformed) | yes |  |
+| `lq_pci` | 1200 | L/day | log (shown back-transformed) | yes |  |
+| `lq_zan` | 318.3 | L/day | log (shown back-transformed) | yes | 118.7 |
+| `lvc_aca` | 31 | L | log (shown back-transformed) | yes | 270 |
+| `lvc_acp` | 38.5 | L | log (shown back-transformed) | yes | 77.1 |
+| `lvc_ibr` | 1010 | L | log (shown back-transformed) | yes | 81.8 |
+| `lvc_zan` | 74 | L | log (shown back-transformed) | yes | 65 |
+| `lvp_aca` | 213 | L | log (shown back-transformed) | yes |  |
+| `lvp_acp` | 38.4 | L | log (shown back-transformed) | yes | 19.2 |
+| `lvp_ibr` | 1480 | L | log (shown back-transformed) | yes | 76.9 |
+| `lvp_zan` | 489.3 | L | log (shown back-transformed) | yes | 72.8 |
+| `mr_aca` | 465.5 | g/mol | as estimated | yes |  |
+| `mr_acp` | 481.5 | g/mol | as estimated | yes |  |
+| `mr_ibr` | 440.5 | g/mol | as estimated | yes |  |
+| `mr_pci` | 474.5 | g/mol | as estimated | yes |  |
+| `mr_zan` | 471.6 | g/mol | as estimated | yes |  |
+| `ntr_aca` | 5 |  | as estimated | yes |  |
+| `q_bm` | 267.8 | L/day | as estimated | yes |  |
+| `q_ln` | 151.8 | L/day | as estimated | yes |  |
+| `v_isf_bm` | 0.2 | L | as estimated | yes |  |
+| `v_isf_ln` | 0.051 | L | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +133,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states gut_zan, depot_zan, central_zan, peripheral1_zan, gut_aca, transit1_aca, transit2_aca, transit3_aca … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states gut_zan, depot_zan, central_zan, peripheral1_zan, gut_aca, transit1_aca, transit2_aca, transit3_aca …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +146,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +186,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzanubrutinib%5D%20Zanubrutinib_Demin2025_nlmixr2lib_acalabrutinib_ibrutinib_qs&amp;body=Drug%3A%20zanubrutinib%0ARecord%3A%20Zanubrutinib_Demin2025_nlmixr2lib_acalabrutinib_ibrutinib_qs%0APaper%3A%20Demin_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_zanubrutinib%2FZanubrutinib_Demin2025_nlmixr2lib_acalabrutinib_ibrutinib_qs%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzanubrutinib%5D%20Zanubrutinib_Demin2025_nlmixr2lib_acalabrutinib_ibrutinib_qs&amp;body=Drug%3A%20zanubrutinib%0ARecord%3A%20Zanubrutinib_Demin2025_nlmixr2lib_acalabrutinib_ibrutinib_qs%0APaper%3A%20Demin_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_zanubrutinib%2FZanubrutinib_Demin2025_nlmixr2lib_acalabrutinib_ibrutinib_qs%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

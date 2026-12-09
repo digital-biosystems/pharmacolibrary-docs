@@ -2,11 +2,17 @@
  "dose_source": "library default",
  "model_id": "Vincristine_Centanni2024_reference",
  "molar_masses": {
-  "central.C": 0.8249719999999999
+  "central.C": 0.8249719999999999,
+  "peripheral.C": 0.8249719999999999
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 1.2555555555555557e-05,

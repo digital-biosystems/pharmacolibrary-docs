@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 20 mg oral (C10AA05)",
  "model_id": "Atorvastatin_Stillemans2022_reference",
  "molar_masses": {
-  "central.C": 0.55865
+  "central.C": 0.55865,
+  "peripheral.C": 0.55865
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 0.0001486111111111111,

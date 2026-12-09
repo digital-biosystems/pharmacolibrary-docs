@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states Aehc, Aserosa, AsDPP4c_serosa, AsDPP4f_serosa, AtDPP4c_serosa, AtDPP4f_serosa, Amucosal_blood, AsDPP4c_mucosal_blood … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="linagliptin" model-id="Linagliptin_Nakamura2024_nlmixr2lib_rat_pbpk" status="needs_review" stale="false" population="" measured-compound="linagliptin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Nakamura_2024)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Nakamura_2024_linagliptin_rat_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Nakamura_2024_linagliptin_rat_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Nakamura_2024_linagliptin_rat_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Nakamura_2024_linagliptin_rat_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,111 @@ not matched (stem Nakamura_2024)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 90 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Nakamura_2024_linagliptin_rat_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `AR` | 1 |  | as estimated | yes |
+| `Alpha` | 1 |  | as estimated | yes |
+| `Gammaent` | 1 |  | as estimated | yes |
+| `RB` | 0.691 |  | as estimated | yes |
+| `fDPP4_kidney` | 0.682 |  | as estimated | yes |
+| `fDPP4_liver` | 0.1837 |  | as estimated | yes |
+| `fDPP4_lung` | 0.01645 |  | as estimated | yes |
+| `fDPP4_reprod` | 0.01497 |  | as estimated | yes |
+| `fDPP4_saliva` | 0.001411 |  | as estimated | yes |
+| `fDPP4_skin` | 0.04019 |  | as estimated | yes |
+| `fDPP4_spleen` | 0.004561 |  | as estimated | yes |
+| `fDPP4_thymus` | 0.001276 |  | as estimated | yes |
+| `fVkvesv` | 0.105 |  | as estimated | yes |
+| `fVlv` | 0.262 |  | as estimated | yes |
+| `fVpanv` | 0.1 |  | as estimated | yes |
+| `fVremv` | 0.1 |  | as estimated | yes |
+| `fVrepv` | 0.02 |  | as estimated | yes |
+| `fVsalv` | 0.1 |  | as estimated | yes |
+| `fVserosav` | 0.1 |  | as estimated | yes |
+| `fVsplv` | 0.282 |  | as estimated | yes |
+| `fVsv` | 0.019 |  | as estimated | yes |
+| `fVthyv` | 0.03 |  | as estimated | yes |
+| `fbile` | 0.395 |  | as estimated |  |
+| `fgut` | 0.232 |  | as estimated | yes |
+| `flumen_gut` | 0.605 |  | as estimated |  |
+| `flumen_kidney` | 0.0419 |  | as estimated |  |
+| `fsDPP4` | 0.001976 |  | as estimated | yes |
+| `ftDPP4` | 0.998 |  | as estimated | yes |
+| `fupAlb` | 0.225 |  | as estimated | yes |
+| `lADPP4` | 15.79 | nmol | log (shown back-transformed) |  |
+| `lCLinth` | 5.16 | L/h | log (shown back-transformed) |  |
+| `lCLreabDPP4` | 7.16e-06 | L/h | log (shown back-transformed) |  |
+| `lCLsecint` | 0.695 | L/h | log (shown back-transformed) |  |
+| `lGFR` | 0.0785 | L/h | log (shown back-transformed) | yes |
+| `lKd` | 0.0238 | nmol/L | log (shown back-transformed) |  |
+| `lKmPgp` | 1.87e+05 | nmol/L | log (shown back-transformed) | yes |
+| `lKpa_calc` | 0.201 |  | log (shown back-transformed) | yes |
+| `lKpgut_calc` | 1.181 |  | log (shown back-transformed) | yes |
+| `lKph_calc` | 1.915 |  | log (shown back-transformed) | yes |
+| `lKph_vivo` | 12.94 |  | log (shown back-transformed) | yes |
+| `lKphrt_calc` | 1.008 |  | log (shown back-transformed) | yes |
+| `lKpk_calc` | 2.058 |  | log (shown back-transformed) | yes |
+| `lKpl_calc` | 1.59 |  | log (shown back-transformed) | yes |
+| `lKpm_calc` | 0.913 |  | log (shown back-transformed) | yes |
+| `lKppan_calc` | 0.9229 |  | log (shown back-transformed) | yes |
+| `lKprem_vivo` | 3.13 |  | log (shown back-transformed) |  |
+| `lKprep_vivo` | 2.31 |  | log (shown back-transformed) |  |
+| `lKps_calc` | 0.726 |  | log (shown back-transformed) | yes |
+| `lKpsal_vivo` | 1.76 |  | log (shown back-transformed) |  |
+| `lKpspl_calc` | 1.367 |  | log (shown back-transformed) | yes |
+| `lKpthy_calc` | 1.189 |  | log (shown back-transformed) | yes |
+| `lLR` | 4.29 |  | log (shown back-transformed) |  |
+| `lPSdifentBE` | 0.00141 | L/h | log (shown back-transformed) |  |
+| `lQh` | 0.612 | L/h | log (shown back-transformed) | yes |
+| `lQha_proper` | 0.2125 | L/h | log (shown back-transformed) | yes |
+| `lQk` | 0.398 | L/h | log (shown back-transformed) | yes |
+| `lQl` | 3.06 | L/h | log (shown back-transformed) | yes |
+| `lQmucosal` | 0.03325 | L/h | log (shown back-transformed) | yes |
+| `lQpan` | 0.0428 | L/h | log (shown back-transformed) | yes |
+| `lQrem` | 1.636 | L/h | log (shown back-transformed) | yes |
+| `lQrep` | 0.026 | L/h | log (shown back-transformed) | yes |
+| `lQs` | 0.315 | L/h | log (shown back-transformed) | yes |
+| `lQsal` | 0.052 | L/h | log (shown back-transformed) | yes |
+| `lQserosa` | 0.3 | L/h | log (shown back-transformed) | yes |
+| `lQspl` | 0.0245 | L/h | log (shown back-transformed) | yes |
+| `lQthy` | 0.0214 | L/h | log (shown back-transformed) | yes |
+| `lQu` | 0.002083 | L/h | log (shown back-transformed) | yes |
+| `lVBlood` | 0.01786 | L | log (shown back-transformed) | yes |
+| `lVeh` | 0.00328 | L | log (shown back-transformed) | yes |
+| `lVenterocyte` | 0.0002083 | L | log (shown back-transformed) | yes |
+| `lVh` | 0.0118 | L | log (shown back-transformed) | yes |
+| `lVintestinal_lumen` | 0.001389 | L | log (shown back-transformed) | yes |
+| `lVktubule` | 0.0009071 | L | log (shown back-transformed) | yes |
+| `lVkves` | 0.001093 | L | log (shown back-transformed) | yes |
+| `lVl` | 0.00155 | L | log (shown back-transformed) | yes |
+| `lVmaxPgp` | 4170 | nmol/h | log (shown back-transformed) |  |
+| `lVmucosal_blood` | 0.0001125 | L | log (shown back-transformed) | yes |
+| `lVpan` | 0.00125 | L | log (shown back-transformed) | yes |
+| `lVplasma` | 0.01 | L | log (shown back-transformed) | yes |
+| `lVrem` | 0.1791 | L | log (shown back-transformed) | yes |
+| `lVrep` | 0.00288 | L | log (shown back-transformed) | yes |
+| `lVs` | 0.04 | L | log (shown back-transformed) | yes |
+| `lVsal` | 0.00043 | L | log (shown back-transformed) | yes |
+| `lVserosa` | 0.002888 | L | log (shown back-transformed) | yes |
+| `lVspl` | 0.00075 | L | log (shown back-transformed) | yes |
+| `lVthy` | 0.00025 | L | log (shown back-transformed) | yes |
+| `lkbile` | 0.0623 | 1/h | log (shown back-transformed) |  |
+| `lkfeces` | 0.637 | 1/h | log (shown back-transformed) | yes |
+| `lkoff` | 0.165 | 1/h | log (shown back-transformed) |  |
+| `lrGL` | 0.291 |  | log (shown back-transformed) | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +142,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states Aehc, Aserosa, AsDPP4c_serosa, AsDPP4f_serosa, AtDPP4c_serosa, AtDPP4f_serosa, Amucosal_blood, AsDPP4c_mucosal_blood … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states Aehc, Aserosa, AsDPP4c_serosa, AsDPP4f_serosa, AtDPP4c_serosa, AtDPP4f_serosa, Amucosal_blood, AsDPP4c_mucosal_blood …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +155,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +195,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blinagliptin%5D%20Linagliptin_Nakamura2024_nlmixr2lib_rat_pbpk&amp;body=Drug%3A%20linagliptin%0ARecord%3A%20Linagliptin_Nakamura2024_nlmixr2lib_rat_pbpk%0APaper%3A%20Nakamura_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_linagliptin%2FLinagliptin_Nakamura2024_nlmixr2lib_rat_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blinagliptin%5D%20Linagliptin_Nakamura2024_nlmixr2lib_rat_pbpk&amp;body=Drug%3A%20linagliptin%0ARecord%3A%20Linagliptin_Nakamura2024_nlmixr2lib_rat_pbpk%0APaper%3A%20Nakamura_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_linagliptin%2FLinagliptin_Nakamura2024_nlmixr2lib_rat_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -5,15 +5,15 @@
 
 # everolimus — `Everolimus_Itohara2022_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="everolimus" model-id="Everolimus_Itohara2022_nlmixr2lib" status="accepted_with_caveats" stale="false" population="Japanese adult liver transplant patients" measured-compound="everolimus" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="everolimus" model-id="Everolimus_Itohara2022_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="everolimus" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Itohara K, Yano I, Nakagawa S, Sugimoto M, Hirai M, Yonezawa A et al. Population pharmacokinetics of everolimus in adult liver transplant patients: Comparison to tacrolimus disposition and extrapolation to pediatrics. Clinical and translational science 15(11):2652–2662 (2022).
   ·  DOI: [10.1111/cts.13389](https://doi.org/10.1111/cts.13389)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Itohara_2022_everolimus`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Itohara_2022_everolimus.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_FLUCONAZOLE = 0, CRCL = 55.2, DOSE_EVEROLIMUS_MGD = 1, SEXF = 0, WT = 57, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Itohara_2022_everolimus`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Itohara_2022_everolimus.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_FLUCONAZOLE = 0, CRCL = 55.2, DOSE_EVEROLIMUS_MGD = 1, SEXF = 0, WT = 57, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Itohara K, Yano I, Nakagawa S, Sugimoto M, Hirai M, Yonezawa A et al. Population
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_everolimus/Everolimus_Itohara2022_nlmixr2lib/Everolimus_Itohara2022_nlmixr2lib.svg" alt="Everolimus_Itohara2022_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -41,13 +41,30 @@ Itohara K, Yano I, Nakagawa S, Sugimoto M, Hirai M, Yonezawa A et al. Population
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_everolimus/Everolimus_Itohara2022_nlmixr2lib/Everolimus_Itohara2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Itohara_2022_everolimus` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_conmed_fluconazole_cl` | 0.823 |  | as estimated |  |
+| `e_crcl_cl` | 0.258 |  | as estimated |  |
+| `e_dose_everolimus_cl` | 0.31 |  | as estimated |  |
+| `e_sexf_cl` | 1.23 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `lcl` | 6.89 | L/h | log (shown back-transformed) |  |
+| `lka` | 6.07 | 1/h | log (shown back-transformed) | yes |
+| `lvc` | 312 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.312). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -60,8 +77,6 @@ Itohara K, Yano I, Nakagawa S, Sugimoto M, Hirai M, Yonezawa A et al. Population
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of cl/f: this record has none, the second reading none; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -87,44 +102,9 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 **Interpretation flags:**
 - imported from nlmixr2lib model Itohara_2022_everolimus (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 2
-- captured model equation CL/F = θ 1 * (BW/57)^0.75 * (TDD/1.0)^θ2 * θ 3 FLCZ * (eGFR/55.2)^θ4 * θ 5 Female
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | not confirmed | 0.312 (5/16 fields) | 11 |
-
-<details><summary>11 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[cl/f]` |  |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[ka]` |  | 6.07 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_cl_f_egfr_power]` |  |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q27_egfr_power]` |  |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ 1].covariate_forms` | ['power'] | [] | mismatch |
-| `qwen3.8-27b` | `parameters[θ 1].parameter_id` | Q27 | Q30 | mismatch |
-| `qwen3.8-27b` | `parameters[θ 1].value` |  | 6.23 | mismatch |
-| `qwen3.8-27b` | `parameters[θ 2]` | 0.310 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ 3].parameter_id` | Q49 | Q308 | mismatch |
-| `qwen3.8-27b` | `parameters[θ 3].value` | 0.823 | 0.722 | mismatch |
-| `qwen3.8-27b` | `parameters[θ 6]` |  | 258 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -232,5 +212,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beverolimus%5D%20Everolimus_Itohara2022_nlmixr2lib&amp;body=Drug%3A%20everolimus%0ARecord%3A%20Everolimus_Itohara2022_nlmixr2lib%0APaper%3A%20Itohara_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_everolimus%2FEverolimus_Itohara2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 00:31 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beverolimus%5D%20Everolimus_Itohara2022_nlmixr2lib&amp;body=Drug%3A%20everolimus%0ARecord%3A%20Everolimus_Itohara2022_nlmixr2lib%0APaper%3A%20Itohara_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_everolimus%2FEverolimus_Itohara2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

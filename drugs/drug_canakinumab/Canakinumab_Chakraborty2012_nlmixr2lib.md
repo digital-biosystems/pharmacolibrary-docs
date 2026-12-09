@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_il1b, peripheral1_il1b.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="canakinumab" model-id="Canakinumab_Chakraborty2012_nlmixr2lib" status="needs_review" stale="false" population="CAPS patients" measured-compound="canakinumab" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="canakinumab" model-id="Canakinumab_Chakraborty2012_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="canakinumab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Chakraborty A, Tannenbaum S, Rordorf C, Lowe PJ, Floch D, Gram H et al. Pharmacokinetic and pharmacodynamic properties of canakinumab, a human anti-interleukin-1β monoclonal antibody. Clinical pharmacokinetics 51(6):e1–e18 (2012).
   ·  DOI: [10.2165/11599820-000000000-00000](https://doi.org/10.2165/11599820-000000000-00000)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chakraborty_2012_canakinumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chakraborty_2012_canakinumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 34, ALB = 43, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chakraborty_2012_canakinumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chakraborty_2012_canakinumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 34, ALB = 43, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,36 @@ Chakraborty A, Tannenbaum S, Rordorf C, Lowe PJ, Floch D, Gram H et al. Pharmaco
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chakraborty_2012_canakinumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_age_ka` | -0.555 |  | as estimated |  |
+| `e_alb_cl` | -0.916 |  | as estimated |  |
+| `e_wt_cl` | 0.695 |  | as estimated |  |
+| `e_wt_vc` | 0.684 |  | as estimated |  |
+| `e_wt_vp` | 0.798 |  | as estimated |  |
+| `lcl` | 0.174 | L/day | log (shown back-transformed) | 29.95 |
+| `lcl_ligand` | 14.2 | L/day | log (shown back-transformed) | 67.02 |
+| `lfdepot` | 0.7 |  | logit (shown back-transformed) |  |
+| `lka` | 0.269 | 1/day | log (shown back-transformed) | 70.77 |
+| `lkd` | 1.07 | nmol/L | log (shown back-transformed) | 69.6 |
+| `lksyn` | 9.57 | ng/day | log (shown back-transformed) | 54.61 |
+| `lq` | 0.429 | L/day | log (shown back-transformed) | 56.84 |
+| `lqp` | 0.386 | L/day | log (shown back-transformed) | 53.77 |
+| `lvc` | 3.3 | L | log (shown back-transformed) | 24.63 |
+| `lvp` | 2.71 | L | log (shown back-transformed) | 29.18 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,46 +69,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_il1b, peripheral1_il1b.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_il1b, peripheral1_il1b), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Chakraborty_2012_canakinumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- no TEI final-model table id; trying text-pointer table recovery
-- LLM selected parameter table(s) 2, 3, 4, 5
-- transposed table Chakraborty_2012_table_3: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- unparsed cell Chakraborty_2012_table_3:row0:col9 = '600 mg IV SD'
-- unparsed cell Chakraborty_2012_table_3:row0:col10 = '150 mg SC SD'
-- unparsed cell Chakraborty_2012_table_3:row0:col11 = '300 mg SC SD'
-- unparsed cell Chakraborty_2012_table_3:row0:col12 = '600 mg IV + 300 mg SC'
-- unparsed cell Chakraborty_2012_table_3:row0:col19 = '150 mg SC SD'
-- unparsed cell Chakraborty_2012_table_3:row0:col22 = '150 mg SC SD'
-- unparsed cell Chakraborty_2012_table_3:row0:col23 = '150 mg SC SD'
-- unparsed cell Chakraborty_2012_table_3:row3:col24 = '24.7c'
-- unparsed cell Chakraborty_2012_table_3:row4:col24 = '3.39c'
-- unparsed cell Chakraborty_2012_table_3:row6:col24 = '0.0966c'
-- unparsed cell Chakraborty_2012_table_4:row2:col2 = '0.0859±0.0147 (29%)'
-- unparsed cell Chakraborty_2012_table_4:row8:col2 = '0.0589±0.0205 (24%)'
-- unparsed cell Chakraborty_2012_table_4:row9:col2 = '0.0817±0.0200 (29%)'
-- unparsed cell Chakraborty_2012_table_4:row10:col2 = '0.280±0.107 (53%)'
-- unparsed cell Chakraborty_2012_table_4:row12:col2 = '0.406±0.107 (64%)'
-- unparsed cell Chakraborty_2012_table_4:row19:col2 = '0.371±0.0800 (61%)'
-- unparsed cell Chakraborty_2012_table_4:row26:col2 = '0.261±0.0464 (51%)'
-- unparsed cell Chakraborty_2012_table_4:row33:col2 = '0.395±0.130 (63%)'
-- unparsed cell Chakraborty_2012_table_4:row39:col2 = '0.254±0.139 (50%)'
-- unparsed cell Chakraborty_2012_table_5:row7:col1 = '0.0527 ± 0.00572 (23%)'
-- unparsed cell Chakraborty_2012_table_5:row8:col1 = '0.0840 ± 0.0113 (29%)'
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -127,5 +123,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcanakinumab%5D%20Canakinumab_Chakraborty2012_nlmixr2lib&amp;body=Drug%3A%20canakinumab%0ARecord%3A%20Canakinumab_Chakraborty2012_nlmixr2lib%0APaper%3A%20Chakraborty_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_canakinumab%2FCanakinumab_Chakraborty2012_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 23:49 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcanakinumab%5D%20Canakinumab_Chakraborty2012_nlmixr2lib&amp;body=Drug%3A%20canakinumab%0ARecord%3A%20Canakinumab_Chakraborty2012_nlmixr2lib%0APaper%3A%20Chakraborty_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_canakinumab%2FCanakinumab_Chakraborty2012_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

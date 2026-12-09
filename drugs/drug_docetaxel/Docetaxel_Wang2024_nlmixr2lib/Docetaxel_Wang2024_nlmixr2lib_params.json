@@ -2,11 +2,20 @@
  "dose_source": "library default",
  "model_id": "Docetaxel_Wang2024_nlmixr2lib",
  "molar_masses": {
-  "C_central": 0.8078792
+  "C_central": 0.8078792,
+  "C_peripheral1": 0.8078792,
+  "C_peripheral2": 0.8078792
  },
  "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment",
+  "C_peripheral2": "second peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1",
+  "C_peripheral2"
  ],
  "parameters": {
   "Cl": 2.4281666666666668e-05,

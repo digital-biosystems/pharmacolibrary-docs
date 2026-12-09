@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 600 mg oral (J05AF06)",
  "model_id": "Abacavir_Cella2011_model_2_mean",
  "molar_masses": {
-  "central.C": 0.2863323
+  "central.C": 0.2863323,
+  "peripheral.C": 0.2863323
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 3.7222222222222225e-06,

@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states a_metabolized, a_metabolized_pb, a_remainder, a_remainder_pb, adipose, adipose_pb, arterial, arterial_pb … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="quinine" model-id="Quinine_SaeHeng2022_nlmixr2lib_phenobarbital_pbpk" status="needs_review" stale="false" population="" measured-compound="quinine" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem SaeHeng_2022)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`SaeHeng_2022_quinine_phenobarbital_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/SaeHeng_2022_quinine_phenobarbital_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 629, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`SaeHeng_2022_quinine_phenobarbital_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/SaeHeng_2022_quinine_phenobarbital_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 629, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,103 @@ not matched (stem SaeHeng_2022)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 82 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `SaeHeng_2022_quinine_phenobarbital_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `CL_liver_CYP3A4` | 11.6 | not stated | as estimated | yes |
+| `CL_liver_UGT1A1` | 14.22 | not stated | as estimated | yes |
+| `CLint_liver_pb` | 0.124 | not stated | as estimated | yes |
+| `EC502C19` | 116 | mg/L | as estimated | yes |
+| `EC50UGT1A1` | 232 | mg/L | as estimated | yes |
+| `ECmax2C19` | 1.6 |  | as estimated | yes |
+| `ECmaxUGT1A1` | 2.8 |  | as estimated | yes |
+| `Ec502B6_pb` | 1 | mg/L | as estimated | yes |
+| `Ec502C8_pb` | 1 | mg/L | as estimated | yes |
+| `Ec503A4_pb` | 75 | mg/L | as estimated | yes |
+| `Emax2B6_pb` | 1 |  | as estimated | yes |
+| `Emax2C8_pb` | 1 |  | as estimated | yes |
+| `Emax3A4_pb` | 9.2 |  | as estimated | yes |
+| `HBD` | 1 |  | as estimated | yes |
+| `Ki2B6` | 1 | mg/L | as estimated | yes |
+| `Ki2C8` | 1 | mg/L | as estimated | yes |
+| `Ki3A4` | 17.84 | mg/L | as estimated | yes |
+| `Kpc` | 3.44 |  | as estimated | yes |
+| `Kpc_pb` | 1.47 |  | as estimated | yes |
+| `PSA` | 1 | not stated | as estimated | yes |
+| `Vadn` | 0.79 |  | as estimated | yes |
+| `Vadp` | 0.002 |  | as estimated | yes |
+| `Vadw` | 0.18 |  | as estimated | yes |
+| `Vbon` | 0.074 |  | as estimated | yes |
+| `Vbop` | 0.0011 |  | as estimated | yes |
+| `Vbow` | 0.439 |  | as estimated | yes |
+| `Vbrn` | 0.051 |  | as estimated | yes |
+| `Vbrp` | 0.0565 |  | as estimated | yes |
+| `Vbrw` | 0.77 |  | as estimated | yes |
+| `Vd_correct_fact` | 0.5 |  | as estimated | yes |
+| `Vd_correct_fact_pb` | 0.8 |  | as estimated | yes |
+| `Vgun` | 0.0487 |  | as estimated | yes |
+| `Vgup` | 0.0163 |  | as estimated | yes |
+| `Vguw` | 0.718 |  | as estimated | yes |
+| `Vhen` | 0.0115 |  | as estimated | yes |
+| `Vhep` | 0.0166 |  | as estimated | yes |
+| `Vhew` | 0.758 |  | as estimated | yes |
+| `Vkin` | 0.0207 |  | as estimated | yes |
+| `Vkip` | 0.0162 |  | as estimated | yes |
+| `Vkiw` | 0.783 |  | as estimated | yes |
+| `Vlin` | 0.0348 |  | as estimated | yes |
+| `Vlip` | 0.0252 |  | as estimated | yes |
+| `Vliw` | 0.751 |  | as estimated | yes |
+| `Vlun` | 0.003 |  | as estimated | yes |
+| `Vlup` | 0.009 |  | as estimated | yes |
+| `Vluw` | 0.811 |  | as estimated | yes |
+| `Vmun` | 0.0238 |  | as estimated | yes |
+| `Vmup` | 0.0072 |  | as estimated | yes |
+| `Vmuw` | 0.76 |  | as estimated | yes |
+| `Vnlp` | 0.0035 |  | as estimated | yes |
+| `Vphp` | 0.00225 |  | as estimated | yes |
+| `Vskn` | 0.0284 |  | as estimated | yes |
+| `Vskp` | 0.0111 |  | as estimated | yes |
+| `Vskw` | 0.718 |  | as estimated | yes |
+| `Vspn` | 0.0201 |  | as estimated | yes |
+| `Vspp` | 0.0198 |  | as estimated | yes |
+| `Vspw` | 0.788 |  | as estimated | yes |
+| `Vwp` | 0.945 |  | as estimated | yes |
+| `bpr` | 1.13 |  | as estimated | yes |
+| `bpr_pb` | 0.83 |  | as estimated | yes |
+| `fInd2C19_1_total` | 1 |  | as estimated | yes |
+| `fu` | 0.07 |  | as estimated | yes |
+| `fu_pb` | 0.49 |  | as estimated | yes |
+| `im_area` | 0.004 |  | as estimated | yes |
+| `kinf` | 250 | 1/h | as estimated | yes |
+| `kinf_pb` | 180 | 1/h | as estimated | yes |
+| `kp_gonads_pb` | 1 |  | as estimated | yes |
+| `kp_pancreas` | 1 |  | as estimated | yes |
+| `kp_pancreas_pb` | 1 |  | as estimated | yes |
+| `kp_remainder` | 1 |  | as estimated | yes |
+| `kp_remainder_pb` | 1 |  | as estimated | yes |
+| `kp_stomach` | 1 |  | as estimated | yes |
+| `kp_stomach_pb` | 1 |  | as estimated | yes |
+| `kurine` | 0.012 |  | as estimated | yes |
+| `kurine_pb` | 0.045 | 1/h | as estimated | yes |
+| `novarsw` | 0 |  | as estimated | yes |
+| `pH` | 7.4 |  | as estimated | yes |
+| `pKa` | 8.5 |  | as estimated | yes |
+| `pKa_2` | 1 |  | as estimated | yes |
+| `pKa_pb` | 7.3 |  | as estimated | yes |
+| `sub_area` | 0.002 |  | as estimated | yes |
+| `varsw` | 1 |  | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +135,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states a_metabolized, a_metabolized_pb, a_remainder, a_remainder_pb, adipose, adipose_pb, arterial, arterial_pb … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states a_metabolized, a_metabolized_pb, a_remainder, a_remainder_pb, adipose, adipose_pb, arterial, arterial_pb …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +148,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +188,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquinine%5D%20Quinine_SaeHeng2022_nlmixr2lib_phenobarbital_pbpk&amp;body=Drug%3A%20quinine%0ARecord%3A%20Quinine_SaeHeng2022_nlmixr2lib_phenobarbital_pbpk%0APaper%3A%20SaeHeng_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_quinine%2FQuinine_SaeHeng2022_nlmixr2lib_phenobarbital_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquinine%5D%20Quinine_SaeHeng2022_nlmixr2lib_phenobarbital_pbpk&amp;body=Drug%3A%20quinine%0ARecord%3A%20Quinine_SaeHeng2022_nlmixr2lib_phenobarbital_pbpk%0APaper%3A%20SaeHeng_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_quinine%2FQuinine_SaeHeng2022_nlmixr2lib_phenobarbital_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

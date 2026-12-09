@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's peak concentration (Cmax) (paper 0.943, model 0.0107); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="ensitrelvir" model-id="Ensitrelvir_Ishibashi2024_nlmixr2lib" status="needs_review" stale="false" population="healthy participants and participants infected with SARS-CoV-2" measured-compound="ensitrelvir" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="ensitrelvir" model-id="Ensitrelvir_Ishibashi2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="ensitrelvir" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Ishibashi T, Shimizu R, Kubota R. Population Pharmacokinetics of Ensitrelvir in Healthy Participants and Participants with SARS-CoV-2 Infection in the SCORPIO-SR Study. Clinical pharmacokinetics 63(12):1723–1734 (2024).
   ·  DOI: [10.1007/s40262-024-01446-4](https://doi.org/10.1007/s40262-024-01446-4)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ishibashi_2024_ensitrelvir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ishibashi_2024_ensitrelvir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FED = 0, FORM_TABLET = 0, WT = 62.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ishibashi_2024_ensitrelvir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ishibashi_2024_ensitrelvir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FED = 0, FORM_TABLET = 0, WT = 62.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Ishibashi T, Shimizu R, Kubota R. Population Pharmacokinetics of Ensitrelvir in 
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_ensitrelvir/Ensitrelvir_Ishibashi2024_nlmixr2lib/Ensitrelvir_Ishibashi2024_nlmixr2lib.svg" alt="Ensitrelvir_Ishibashi2024_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_ensitrelvir v1_f_ensitrelvir q_f_ensitrelvir v2_f_ensitrelvir kabs_ensitrelvir"></div>
 
@@ -46,6 +46,23 @@ Ishibashi T, Shimizu R, Kubota R. Population Pharmacokinetics of Ensitrelvir in 
 | ka | kabs | 1.5 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ensitrelvir/Ensitrelvir_Ishibashi2024_nlmixr2lib/Ensitrelvir_Ishibashi2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ishibashi_2024_ensitrelvir` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_fed_ka` | 0.594 |  | as estimated |
+| `e_form_tablet_ka` | 0.362 |  | as estimated |
+| `e_wt_cl` | 0.521 |  | as estimated |
+| `e_wt_vc` | 1.04 |  | as estimated |
+| `lcl` | 0.211 | L/h | log (shown back-transformed) |
+| `lka` | 1.5 | 1/h | log (shown back-transformed) |
+| `lq` | 0.539 | L/h | log (shown back-transformed) |
+| `lvc` | 14.7 | L | log (shown back-transformed) |
+| `lvp` | 2.5 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -93,58 +110,9 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 **Interpretation flags:**
 - imported from nlmixr2lib model Ishibashi_2024_ensitrelvir (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row2:col1 = '1.50 (1.25–1.75)'
-- unparsed cell Tab3:row2:col3 = '1.50 (1.23–1.80)'
-- unparsed cell Tab3:row2:col4 = '1.50 (1.23–1.80)'
-- unparsed cell Tab3:row3:col1 = '0.211 (0.208–0.214)'
-- unparsed cell Tab3:row3:col3 = '0.211 (0.207–0.214)'
-- unparsed cell Tab3:row3:col4 = '0.211 (0.207–0.214)'
-- unparsed cell Tab3:row4:col1 = '14.7 (13.9–15.5)'
-- unparsed cell Tab3:row4:col3 = '14.8 (13.9–15.5)'
-- unparsed cell Tab3:row4:col4 = '14.8 (13.9–15.5)'
-- unparsed cell Tab3:row5:col1 = '0.539 (0.321–0.757)'
-- unparsed cell Tab3:row5:col3 = '0.534 (0.331–0.823)'
-- unparsed cell Tab3:row5:col4 = '0.534 (0.331–0.823)'
-- unparsed cell Tab3:row6:col1 = '2.50 (1.80–3.20)'
-- unparsed cell Tab3:row6:col3 = '2.49 (1.74–3.26)'
-- unparsed cell Tab3:row6:col4 = '2.49 (1.74–3.26)'
-- unparsed cell Tab3:row7:col1 = '0.594 (0.398–0.790)'
-- unparsed cell Tab3:row7:col3 = '0.599 (0.447–1.00)'
-- unparsed cell Tab3:row7:col4 = '0.599 (0.447–1.00)'
-- unparsed cell Tab3:row8:col1 = '0.362 (0.262–0.462)'
-- unparsed cell Tab3:row8:col3 = '0.367 (0.280–0.469)'
-- unparsed cell Tab3:row8:col4 = '0.367 (0.280–0.469)'
-- unparsed cell Tab3:row9:col1 = '0.521 (0.456–0.586)'
-- unparsed cell Tab3:row9:col3 = '0.527 (0.459–0.585)'
-- unparsed cell Tab3:row9:col4 = '0.527 (0.459–0.585)'
-- unparsed cell Tab3:row10:col1 = '1.04 (0.960–1.12)'
-- unparsed cell Tab3:row10:col3 = '1.04 (0.959–1.11)'
-- unparsed cell Tab3:row10:col4 = '1.04 (0.959–1.11)'
-- unparsed cell Tab3:row12:col1 = '72.9 (64.3–80.6)'
-- unparsed cell Tab3:row12:col3 = '72.1 (64.4–80.4)'
-- unparsed cell Tab3:row12:col4 = '72.1 (64.4–80.4)'
-- unparsed cell Tab3:row13:col1 = '21.3 (19.7–22.8)'
-- unparsed cell Tab3:row13:col3 = '21.3 (20.0–23.0)'
-- unparsed cell Tab3:row13:col4 = '21.3 (20.0–23.0)'
-- unparsed cell Tab3:row14:col3 = '0.0217 (0.0179–0.0263)'
-- unparsed cell Tab3:row14:col4 = '0.0217 (0.0179–0.0263)'
-- unparsed cell Tab3:row15:col1 = '14.7 (12.8–16.3)'
-- unparsed cell Tab3:row15:col3 = '14.6 (12.7–16.5)'
-- unparsed cell Tab3:row15:col4 = '14.6 (12.7–16.5)'
-- unparsed cell Tab3:row17:col1 = '19.9 (18.5–21.3)'
-- unparsed cell Tab3:row17:col3 = '19.8 (18.6–21.2)'
-- unparsed cell Tab3:row17:col4 = '19.8 (18.6–21.2)'
-- unparsed cell Tab3:row18:col1 = '0.0317 (0.0224–0.0410)'
-- unparsed cell Tab3:row18:col3 = '0.0331 (0.00945–0.0570)'
-- unparsed cell Tab3:row18:col4 = '0.0331 (0.00945–0.0570)'
-- companion parameter table 4 transcribed (140 record(s))
-- LLM selected parameter table(s) 4
-- dropped sensitivity-analysis table(s) 3 from the LLM selection — perturbations of a model, not a model
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -304,5 +272,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bensitrelvir%5D%20Ensitrelvir_Ishibashi2024_nlmixr2lib&amp;body=Drug%3A%20ensitrelvir%0ARecord%3A%20Ensitrelvir_Ishibashi2024_nlmixr2lib%0APaper%3A%20Ishibashi_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ensitrelvir%2FEnsitrelvir_Ishibashi2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 15:23 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bensitrelvir%5D%20Ensitrelvir_Ishibashi2024_nlmixr2lib&amp;body=Drug%3A%20ensitrelvir%0ARecord%3A%20Ensitrelvir_Ishibashi2024_nlmixr2lib%0APaper%3A%20Ishibashi_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ensitrelvir%2FEnsitrelvir_Ishibashi2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

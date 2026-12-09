@@ -2,11 +2,20 @@
  "dose_source": "library default",
  "model_id": "Alvespimycin_Aregbe2012_nlmixr2lib",
  "molar_masses": {
-  "C_central": 0.6167455
+  "C_central": 0.6167455,
+  "C_peripheral1": 0.6167455,
+  "C_peripheral2": 0.6167455
  },
  "note": "Values for the shared PK_3C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment",
+  "C_peripheral2": "second peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1",
+  "C_peripheral2"
  ],
  "parameters": {
   "Cl": 2.3333333333333336e-06,

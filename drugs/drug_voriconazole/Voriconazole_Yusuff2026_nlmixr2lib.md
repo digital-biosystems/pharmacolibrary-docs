@@ -14,7 +14,7 @@
 ## Citation
 not matched (stem Yusuff_2026)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yusuff_2026_voriconazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yusuff_2026_voriconazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2C19_IM = 0, CYP2C19_PM = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yusuff_2026_voriconazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yusuff_2026_voriconazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2C19_IM = 0, CYP2C19_PM = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ not matched (stem Yusuff_2026)
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 2 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_voriconazole v1_voriconazole"></div>
 
@@ -40,6 +40,21 @@ not matched (stem Yusuff_2026)
 | vc | V1 | 144.79 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_voriconazole/Voriconazole_Yusuff2026_nlmixr2lib/Voriconazole_Yusuff2026_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yusuff_2026_voriconazole` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_cyp2c19impm_cl_late` | -0.44 |  | as estimated |  |
+| `lcl` | 6.22 | L/h | log (shown back-transformed) |  |
+| `lcl_exp_component` | 17.68 | L/h | log (shown back-transformed) |  |
+| `lcl_exp_kdes` | 0.1662 | 1/h | log (shown back-transformed) |  |
+| `lcl_late` | 22.26 | L/h | log (shown back-transformed) | 86.7 |
+| `lcl_t50` | 87.96 | h | log (shown back-transformed) | 81.9 |
+| `lvc` | 144.8 | L | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -78,7 +93,7 @@ Extracted — voriconazole: CL 23.9 L/h, V1 145 L.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -124,5 +139,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvoriconazole%5D%20Voriconazole_Yusuff2026_nlmixr2lib&amp;body=Drug%3A%20voriconazole%0ARecord%3A%20Voriconazole_Yusuff2026_nlmixr2lib%0APaper%3A%20Yusuff_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_voriconazole%2FVoriconazole_Yusuff2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvoriconazole%5D%20Voriconazole_Yusuff2026_nlmixr2lib&amp;body=Drug%3A%20voriconazole%0ARecord%3A%20Voriconazole_Yusuff2026_nlmixr2lib%0APaper%3A%20Yusuff_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_voriconazole%2FVoriconazole_Yusuff2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

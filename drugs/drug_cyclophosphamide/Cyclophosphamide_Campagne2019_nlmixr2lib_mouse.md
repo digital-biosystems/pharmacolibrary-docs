@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states ecf, central_4ohctx, peripheral1_4ohctx, ecf_4ohctx, central_cepm, peripheral1_cepm, ecf_cepm.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="cyclophosphamide" model-id="Cyclophosphamide_Campagne2019_nlmixr2lib_mouse" status="needs_review" stale="false" population="" measured-compound="cyclophosphamide" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Campagne_2019)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Campagne_2019_cyclophosphamide_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Campagne_2019_cyclophosphamide_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Campagne_2019_cyclophosphamide_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Campagne_2019_cyclophosphamide_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,43 @@ not matched (stem Campagne_2019)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 22 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Campagne_2019_cyclophosphamide_mouse` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `fu` | 0.26 |  | as estimated | yes |  |
+| `fu_4ohctx` | 0.39 |  | as estimated | yes |  |
+| `fu_cepm` | 0.31 |  | as estimated | yes |  |
+| `lcl` | 4.4 | L/h/kg | log (shown back-transformed) |  | 11.03 |
+| `lcl_4ohctx` | 11 | L/h/kg | log (shown back-transformed) |  | 13.06 |
+| `lcl_cepm` | 6.4 | L/h/kg | log (shown back-transformed) |  | 9.421 |
+| `lclef` | 0.0024 | L/h/kg | log (shown back-transformed) |  | 23.31 |
+| `lclef_4ohctx` | 0.0033 | L/h/kg | log (shown back-transformed) |  |  |
+| `lclef_cepm` | 0.0015 | L/h/kg | log (shown back-transformed) |  | 20.2 |
+| `lclin` | 0.00043 | L/h/kg | log (shown back-transformed) |  | 31.76 |
+| `lclin_4ohctx` | 0.00023 | L/h/kg | log (shown back-transformed) |  | 104.6 |
+| `lclin_cepm` | 8.8e-05 | L/h/kg | log (shown back-transformed) |  | 68.46 |
+| `lq` | 0.18 | L/h/kg | log (shown back-transformed) |  |  |
+| `lq_4ohctx` | 0.075 | L/h/kg | log (shown back-transformed) |  |  |
+| `lq_cepm` | 1.6 | L/h/kg | log (shown back-transformed) |  |  |
+| `lvc` | 0.65 | L/kg | log (shown back-transformed) |  |  |
+| `lvc_4ohctx` | 2.4 | L/kg | log (shown back-transformed) |  |  |
+| `lvc_cepm` | 1.1 | L/kg | log (shown back-transformed) |  | 22.27 |
+| `lvecf` | 0.001 | L/kg | log (shown back-transformed) | yes |  |
+| `lvp` | 0.062 | L/kg | log (shown back-transformed) |  |  |
+| `lvp_4ohctx` | 0.22 | L/kg | log (shown back-transformed) |  |  |
+| `lvp_cepm` | 1.7 | L/kg | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +75,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states ecf, central_4ohctx, peripheral1_4ohctx, ecf_4ohctx, central_cepm, peripheral1_cepm, ecf_cepm.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states ecf, central_4ohctx, peripheral1_4ohctx, ecf_4ohctx, central_cepm, peripheral1_cepm, ecf_cepm), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +88,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +128,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcyclophosphamide%5D%20Cyclophosphamide_Campagne2019_nlmixr2lib_mouse&amp;body=Drug%3A%20cyclophosphamide%0ARecord%3A%20Cyclophosphamide_Campagne2019_nlmixr2lib_mouse%0APaper%3A%20Campagne_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cyclophosphamide%2FCyclophosphamide_Campagne2019_nlmixr2lib_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcyclophosphamide%5D%20Cyclophosphamide_Campagne2019_nlmixr2lib_mouse&amp;body=Drug%3A%20cyclophosphamide%0ARecord%3A%20Cyclophosphamide_Campagne2019_nlmixr2lib_mouse%0APaper%3A%20Campagne_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cyclophosphamide%2FCyclophosphamide_Campagne2019_nlmixr2lib_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

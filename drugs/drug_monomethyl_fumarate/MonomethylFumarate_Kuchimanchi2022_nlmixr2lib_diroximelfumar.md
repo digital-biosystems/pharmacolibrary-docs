@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4, transit5, transit6, transit7, transit8 ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="monomethyl fumarate" model-id="MonomethylFumarate_Kuchimanchi2022_nlmixr2lib_diroximelfumar" status="needs_review" stale="false" population="" measured-compound="monomethyl fumarate" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Kuchimanchi_2022)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kuchimanchi_2022_diroximelFumarate`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kuchimanchi_2022_diroximelFumarate.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 111.9, DIS_HEALTHY = 0, DOSETIME_EVENING = 0, FED_HIGHFAT = 0, FED_LOWFAT = 0, FED_MEDFAT = 0, FED_MISSING = 0, WT = 78, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kuchimanchi_2022_diroximelFumarate`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kuchimanchi_2022_diroximelFumarate.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 111.9, DIS_HEALTHY = 0, DOSETIME_EVENING = 0, FED_HIGHFAT = 0, FED_LOWFAT = 0, FED_MEDFAT = 0, FED_MISSING = 0, WT = 78, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,57 @@ not matched (stem Kuchimanchi_2022)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 36 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kuchimanchi_2022_diroximelFumarate` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_crcl_cl_hes` | 0.547 |  | as estimated |  |  |
+| `e_dosetime_evening_ka` | -0.592 |  | as estimated | yes |  |
+| `e_dosetime_evening_ka_hes` | -0.267 |  | as estimated | yes |  |
+| `e_dosetime_evening_tlag_hes` | 1.96 | h | as estimated | yes |  |
+| `e_fed_highfat_fdepot` | -0.131 |  | as estimated | yes |  |
+| `e_fed_highfat_ka` | -0.666 |  | as estimated | yes |  |
+| `e_fed_highfat_ka_hes` | -0.621 |  | as estimated | yes |  |
+| `e_fed_lowfat_fdepot` | -0.296 |  | as estimated | yes |  |
+| `e_fed_lowfat_ka` | -0.368 |  | as estimated | yes |  |
+| `e_fed_lowfat_ka_hes` | -0.335 |  | as estimated | yes |  |
+| `e_fed_lowfat_tlag_hes` | 0.421 | h | as estimated | yes |  |
+| `e_fed_medfat_fdepot` | -0.301 |  | as estimated | yes |  |
+| `e_fed_medfat_ka` | -0.512 |  | as estimated | yes |  |
+| `e_fed_medfat_ka_hes` | -0.492 |  | as estimated | yes |  |
+| `e_fed_missing_ka` | 0.843 |  | as estimated |  |  |
+| `e_fed_missing_ka_hes` | 0.399 |  | as estimated |  |  |
+| `e_patient_cl` | -0.284 |  | as estimated |  |  |
+| `e_patient_cl_hes` | -0.122 |  | as estimated |  |  |
+| `e_wt_cl` | 0.831 |  | as estimated |  |  |
+| `e_wt_cl_hes` | 0.335 |  | as estimated |  |  |
+| `e_wt_vc` | 0.878 |  | as estimated |  |  |
+| `expSd` | 0.895 |  | as estimated |  |  |
+| `expSdEvening` | 1.12 |  | as estimated |  |  |
+| `expSdEvening_hes` | 0.184 |  | as estimated |  |  |
+| `expSdFed` | 1.03 |  | as estimated |  |  |
+| `expSdFedMissing` | 1.02 |  | as estimated |  |  |
+| `expSdFedMissing_hes` | 0.372 |  | as estimated |  |  |
+| `expSdFed_hes` | 0.468 |  | as estimated |  |  |
+| `expSd_hes` | 0.252 |  | as estimated |  |  |
+| `lcl` | 13.5 | L/h | log (shown back-transformed) |  | 24.04 |
+| `lcl_hes` | 1.49 | L/h | log (shown back-transformed) |  | 18.15 |
+| `lfdepot` | 0.162 |  | log (shown back-transformed) |  |  |
+| `lfdepot_hes` | 0.6 |  | log (shown back-transformed) | yes |  |
+| `lka` | 5.04 | 1/h | log (shown back-transformed) |  | 38.3 |
+| `lka_hes` | 3.24 | 1/h | log (shown back-transformed) |  | 44.38 |
+| `lvc` | 30.4 | L | log (shown back-transformed) |  | 20 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +88,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4, transit5, transit6, transit7, transit8 ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, transit2, transit3, transit4, transit5, transit6, transit7, transit8 …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +101,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +142,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmonomethyl_fumarate%5D%20MonomethylFumarate_Kuchimanchi2022_nlmixr2lib_diroximelfumar&amp;body=Drug%3A%20monomethyl_fumarate%0ARecord%3A%20MonomethylFumarate_Kuchimanchi2022_nlmixr2lib_diroximelfumar%0APaper%3A%20Kuchimanchi_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_monomethyl_fumarate%2FMonomethylFumarate_Kuchimanchi2022_nlmixr2lib_diroximelfumar%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmonomethyl_fumarate%5D%20MonomethylFumarate_Kuchimanchi2022_nlmixr2lib_diroximelfumar&amp;body=Drug%3A%20monomethyl_fumarate%0ARecord%3A%20MonomethylFumarate_Kuchimanchi2022_nlmixr2lib_diroximelfumar%0APaper%3A%20Kuchimanchi_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_monomethyl_fumarate%2FMonomethylFumarate_Kuchimanchi2022_nlmixr2lib_diroximelfumar%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

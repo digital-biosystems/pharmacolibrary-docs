@@ -13,7 +13,7 @@
 Takahashi T, Al-Kofahi M, Jaber M, Bratrude B, Betz K, Suessmuth Y et al. Higher abatacept exposure after transplant decreases acute GVHD risk without increasing adverse events. Blood 142(8):700–710 (2023).
   ·  DOI: [10.1182/blood.2023020035](https://doi.org/10.1182/blood.2023020035)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Takahashi_2023_abatacept`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Takahashi_2023_abatacept.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at STUDY_ABA2_HLA78 = 0, STUDY_ABA2_HLA88 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Takahashi_2023_abatacept`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Takahashi_2023_abatacept.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at STUDY_ABA2_HLA78 = 0, STUDY_ABA2_HLA88 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,13 +25,13 @@ Takahashi T, Al-Kofahi M, Jaber M, Bratrude B, Betz K, Suessmuth Y et al. Higher
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_abatacept/Abatacept_Takahashi2023_nlmixr2lib/Abatacept_Takahashi2023_nlmixr2lib.svg" alt="Abatacept_Takahashi2023_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Not simulated": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_abatacept v1_abatacept q_abatacept v2_abatacept"></div>
 
@@ -43,6 +43,26 @@ Takahashi T, Al-Kofahi M, Jaber M, Bratrude B, Betz K, Suessmuth Y et al. Higher
 | vp | V2 | 5.34 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abatacept/Abatacept_Takahashi2023_nlmixr2lib/Abatacept_Takahashi2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Takahashi_2023_abatacept` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_wt_cl` | 0.65 |  | as estimated |
+| `e_wt_q` | 0.63 |  | as estimated |
+| `e_wt_vc` | 0.7 |  | as estimated |
+| `e_wt_vp` | 1.02 |  | as estimated |
+| `lcl` | 0.552 | L/day | log (shown back-transformed) |
+| `lq` | 0.744 | L/day | log (shown back-transformed) |
+| `lvc` | 3.06 | L | log (shown back-transformed) |
+| `lvp` | 5.34 | L | log (shown back-transformed) |
+| `r_hct78_cl` | 0.7 |  | as estimated |
+| `r_hct78_vc` | 0.99 |  | as estimated |
+| `r_hct88_cl` | 0.91 |  | as estimated |
+| `r_hct88_vc` | 1.32 |  | as estimated |
+
 
 ## Caveats
 
@@ -87,7 +107,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -192,5 +212,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Babatacept%5D%20Abatacept_Takahashi2023_nlmixr2lib&amp;body=Drug%3A%20abatacept%0ARecord%3A%20Abatacept_Takahashi2023_nlmixr2lib%0APaper%3A%20Takahashi_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_abatacept%2FAbatacept_Takahashi2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 23:32 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Babatacept%5D%20Abatacept_Takahashi2023_nlmixr2lib&amp;body=Drug%3A%20abatacept%0ARecord%3A%20Abatacept_Takahashi2023_nlmixr2lib%0APaper%3A%20Takahashi_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_abatacept%2FAbatacept_Takahashi2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

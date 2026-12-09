@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, gallbladder, transit1_m2, transit2_m2, transit3_m2, central_m2, peripheral1_m2 ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="regorafenib" model-id="Regorafenib_Keunecke2020_nlmixr2lib_phase1" status="needs_review" stale="false" population="patients with advanced solid tumours" measured-compound="regorafenib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="regorafenib" model-id="Regorafenib_Keunecke2020_nlmixr2lib_phase1" status="needs_review" stale="false" population="" measured-compound="regorafenib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Keunecke A, Hoefman S, Drenth HJ, Zisowsky J, Cleton A, Ploeger BA. Population pharmacokinetics of regorafenib in solid tumours: Exposure in clinical practice considering enterohepatic circulation and food intake. British journal of clinical pharmacology 86(12):2362–2376 (2020).
   ·  DOI: [10.1111/bcp.14334](https://doi.org/10.1111/bcp.14334)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Keunecke_2020_regorafenib_phase1`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Keunecke_2020_regorafenib_phase1.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Keunecke_2020_regorafenib_phase1`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Keunecke_2020_regorafenib_phase1.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,18 +25,40 @@ Keunecke A, Hoefman S, Drenth HJ, Zisowsky J, Cleton A, Ploeger BA. Population p
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Keunecke_2020_regorafenib_phase1` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `dge` | 0.5 | h | as estimated | yes |  |
+| `lcl` | 4.02 | L/h | log (shown back-transformed) | yes | 35.23 |
+| `lcl_m2` | 2.45 | L/h | log (shown back-transformed) |  | 55.32 |
+| `lcl_m5` | 0.746 | L/h | log (shown back-transformed) |  | 245.5 |
+| `lka` | 0.482 | 1/h | log (shown back-transformed) | yes | 36.8 |
+| `lkbm` | 0.141 | 1/h | log (shown back-transformed) | yes |  |
+| `lkehc` | 100 | 1/h | log (shown back-transformed) | yes |  |
+| `logitfm_m2` | -0.355 |  | logit; inverse logit 0.4122 |  | 41.09 |
+| `logitfm_m5` | -1.09 |  | logit; inverse logit 0.2516 |  | 114.8 |
+| `lq` | 11 | L/h | log (shown back-transformed) | yes |  |
+| `lvc` | 10.7 | L | log (shown back-transformed) | yes |  |
+| `lvp` | 162 | L | log (shown back-transformed) | yes |  |
+| `tmeal1` | 8 | h | as estimated | yes |  |
+| `tmeal2` | 12 | h | as estimated | yes |  |
+| `tmeal3` | 18 | h | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (not confirmed, agreement 0.71), qwen3.8-27b (partly confirmed, agreement 0.806). Primary extraction retained.">cross-checked ✓ (majority) 0/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,69 +68,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, gallbladder, transit1_m2, transit2_m2, transit3_m2, central_m2, peripheral1_m2 ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, transit2, gallbladder, transit1_m2, transit2_m2, transit3_m2, central_m2, peripheral1_m2 …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[clp/(1‐frm2)].covariate_forms`: this record has ['linear_fractional'], the second reading ['linear_fractional', 'linear_fractional']; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Keunecke_2020_regorafenib_phase1 (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table bcp14334-tbl-0003: unbound_uncertainty
-- table bcp14334-tbl-0003: unparsed_numeric_cell
-- table Keunecke_2020_table_1: unbound_uncertainty
-- table Keunecke_2020_table_1: unparsed_numeric_cell
-- companion parameter table 1 transcribed (39 record(s))
-- table Keunecke_2020_table_2: unbound_uncertainty
-- table Keunecke_2020_table_2: unparsed_numeric_cell
-- companion parameter table 2 transcribed (86 record(s))
-- LLM selected parameter table(s) 1, 2, 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓ (majority)</span>  ·  0 of 2 readers agree  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.71 (22/31 fields) | 9 |
-| `qwen3.8-27b` | partly confirmed | 0.806 (25/31 fields) | 6 |
-
-<details><summary>15 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[clm‐2].covariate_forms` | ['linear_fractional'] | ['linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[clm‐5].covariate_forms` | ['linear_fractional'] | ['linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[clp/(1‐frm2)].covariate_forms` | ['linear_fractional'] | ['linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[k cg]` | 0.141 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k ge]` |  | 100 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[qp/(1‐frm2)]` |  | 11.0 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_sex]` |  | 0.380 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q31_sex]` |  | 0.169 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q31_sex]` |  | 0.761 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[k cg]` | 0.141 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[k ge]` | 100 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[sex_on_regorafenib_clearance]` |  | 0.169 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_cl_sex]` | 0.169 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q351_sex]` | 0.380 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[vp/foral]` | 162 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -149,5 +122,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bregorafenib%5D%20Regorafenib_Keunecke2020_nlmixr2lib_phase1&amp;body=Drug%3A%20regorafenib%0ARecord%3A%20Regorafenib_Keunecke2020_nlmixr2lib_phase1%0APaper%3A%20Keunecke_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_regorafenib%2FRegorafenib_Keunecke2020_nlmixr2lib_phase1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 16:24 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bregorafenib%5D%20Regorafenib_Keunecke2020_nlmixr2lib_phase1&amp;body=Drug%3A%20regorafenib%0ARecord%3A%20Regorafenib_Keunecke2020_nlmixr2lib_phase1%0APaper%3A%20Keunecke_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_regorafenib%2FRegorafenib_Keunecke2020_nlmixr2lib_phase1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

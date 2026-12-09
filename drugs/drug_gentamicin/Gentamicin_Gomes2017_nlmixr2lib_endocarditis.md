@@ -5,14 +5,14 @@
 
 # gentamicin — `Gentamicin_Gomes2017_nlmixr2lib_endocarditis`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="gentamicin" model-id="Gentamicin_Gomes2017_nlmixr2lib_endocarditis" status="accepted_with_caveats" stale="false" population="" measured-compound="gentamicin" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 not matched (stem Gomes_2017)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gomes_2017_gentamicin_endocarditis`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gomes_2017_gentamicin_endocarditis.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, HT = 170, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gomes_2017_gentamicin_endocarditis`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gomes_2017_gentamicin_endocarditis.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, HT = 170, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Gomes_2017)
 
 **Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 2 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_gentamicin/Gentamicin_Gomes2017_nlmixr2lib_endocarditis/Gentamicin_Gomes2017_nlmixr2lib_endocarditis.svg" alt="Gentamicin_Gomes2017_nlmixr2lib_endocarditis diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -38,6 +38,21 @@ not matched (stem Gomes_2017)
 | vc | V1 | 21.0456 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gentamicin/Gentamicin_Gomes2017_nlmixr2lib_endocarditis/Gentamicin_Gomes2017_nlmixr2lib_endocarditis_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Gomes_2017_gentamicin_endocarditis` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `addSd` | 0.0766 | mg/L | as estimated | yes |  |
+| `e_wt_vd` | 0.4 |  | as estimated | yes |  |
+| `lcl_nonren` | 0.2765 | L/h | log (shown back-transformed) | yes |  |
+| `le_crcl_cl_renal` | 0.6977 |  | log (shown back-transformed) |  | 51.28 |
+| `lvd` | 0.3115 | L/kg | log (shown back-transformed) |  | 24.53 |
+| `propSd` | 0.0006 |  | as estimated | yes |  |
+| `quadSd` | 0.0064 | L/mg | as estimated | yes |  |
+
 
 ## Caveats
 
@@ -80,7 +95,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -182,5 +197,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgentamicin%5D%20Gentamicin_Gomes2017_nlmixr2lib_endocarditis&amp;body=Drug%3A%20gentamicin%0ARecord%3A%20Gentamicin_Gomes2017_nlmixr2lib_endocarditis%0APaper%3A%20Gomes_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gentamicin%2FGentamicin_Gomes2017_nlmixr2lib_endocarditis%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgentamicin%5D%20Gentamicin_Gomes2017_nlmixr2lib_endocarditis&amp;body=Drug%3A%20gentamicin%0ARecord%3A%20Gentamicin_Gomes2017_nlmixr2lib_endocarditis%0APaper%3A%20Gomes_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gentamicin%2FGentamicin_Gomes2017_nlmixr2lib_endocarditis%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

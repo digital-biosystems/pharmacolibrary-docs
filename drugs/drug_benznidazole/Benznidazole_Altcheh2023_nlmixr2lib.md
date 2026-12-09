@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00832, model 0.00619); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="benznidazole" model-id="Benznidazole_Altcheh2023_nlmixr2lib" status="needs_review" stale="false" population="neonates, infants and children with Chagas disease" measured-compound="benznidazole" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="benznidazole" model-id="Benznidazole_Altcheh2023_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="benznidazole" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Altcheh J, Moscatelli G, Caruso M, Moroni S, Bisio M, Miranda MR et al. Population pharmacokinetics of benznidazole in neonates, infants and children using a new pediatric formulation. PLoS neglected tropical diseases 17(5):e0010850 (2023).
   ·  DOI: [10.1371/journal.pntd.0010850](https://doi.org/10.1371/journal.pntd.0010850)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Altcheh_2023_benznidazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Altcheh_2023_benznidazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Altcheh_2023_benznidazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Altcheh_2023_benznidazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Altcheh J, Moscatelli G, Caruso M, Moroni S, Bisio M, Miranda MR et al. Populati
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 5 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_benznidazole/Benznidazole_Altcheh2023_nlmixr2lib/Benznidazole_Altcheh2023_nlmixr2lib.svg" alt="Benznidazole_Altcheh2023_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_benznidazole v1_f_benznidazole kabs_benznidazole"></div>
 
@@ -45,13 +45,26 @@ Altcheh J, Moscatelli G, Caruso M, Moroni S, Bisio M, Miranda MR et al. Populati
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_benznidazole/Benznidazole_Altcheh2023_nlmixr2lib/Benznidazole_Altcheh2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Altcheh_2023_benznidazole` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 0.804 | L/kg | as estimated |  |
+| `lcl` | 2.1 | L/h | log (shown back-transformed) |  |
+| `lka` | 1.22 | 1/h | log (shown back-transformed) |  |
+| `lvc` | 1.75 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.571). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,8 +77,6 @@ Altcheh J, Moscatelli G, Caruso M, Moroni S, Bisio M, Miranda MR et al. Populati
 **The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00832, model 0.00619); the covariate scenarios were not simulated.**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — benznidazole: CL/F 2.1 L/h, V1/F 58 L, kabs 1.22 1/h.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has benznidazole, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -91,39 +102,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Altcheh_2023_benznidazole (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell pntd.0010850.t002:row2:col2 = '47.4% [28.7; 59.2%]'
-- unparsed cell pntd.0010850.t002:row3:col2 = '38.3% [26.7; 51.4%]'
-- LLM selected parameter table(s) 2
-- dropped sensitivity-analysis table(s) 3 from the LLM selection — perturbations of a model, not a model
-- captured model equation CL/F = b1 * (WT/70)^ 0.75
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.571 (4/7 fields) | 3 |
-
-<details><summary>3 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[bnz clearance for a 70 kg adult]` |  | 2.1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[estimated bnz clearance for a 70 kg adult]` | 2.1 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | benznidazole | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -234,5 +215,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbenznidazole%5D%20Benznidazole_Altcheh2023_nlmixr2lib&amp;body=Drug%3A%20benznidazole%0ARecord%3A%20Benznidazole_Altcheh2023_nlmixr2lib%0APaper%3A%20Altcheh_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_benznidazole%2FBenznidazole_Altcheh2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 07:36 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbenznidazole%5D%20Benznidazole_Altcheh2023_nlmixr2lib&amp;body=Drug%3A%20benznidazole%0ARecord%3A%20Benznidazole_Altcheh2023_nlmixr2lib%0APaper%3A%20Altcheh_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_benznidazole%2FBenznidazole_Altcheh2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

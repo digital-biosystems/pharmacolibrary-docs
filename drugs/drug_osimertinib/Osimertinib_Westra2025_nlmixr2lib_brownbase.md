@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_az5104.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="osimertinib" model-id="Osimertinib_Westra2025_nlmixr2lib_brownbase" status="needs_review" stale="false" population="patients with NSCLC in the OSIBOOST cohort" measured-compound="osimertinib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="osimertinib" model-id="Osimertinib_Westra2025_nlmixr2lib_brownbase" status="needs_review" stale="false" population="" measured-compound="osimertinib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Westra N, Kruithof PD, Croes S, van Geel RMJM, Hendriks LEL, Touw DJ et al. Osimertinib Cost Minimization in Non-Small Cell Lung Cancer (NSCLC) Treatment: Hypothesis Generation for a Population Pharmacokinetic Approach for Equivalent Dose Optimization of Osimertinib in Combination with Cobicistat. Journal of clinical pharmacology 65(12):1687–1698 (2025).
   ·  DOI: [10.1002/jcph.70085](https://doi.org/10.1002/jcph.70085)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Westra_2025_osimertinib_brownbase`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Westra_2025_osimertinib_brownbase.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, CONMED_COBICISTAT = 0, WT = 78.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Westra_2025_osimertinib_brownbase`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Westra_2025_osimertinib_brownbase.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, CONMED_COBICISTAT = 0, WT = 78.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -23,23 +23,38 @@ Westra N, Kruithof PD, Croes S, van Geel RMJM, Hendriks LEL, Touw DJ et al. Osim
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed osimertinib and cobicistat, measured osimertinib.
-
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Westra_2025_osimertinib_brownbase` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_alb_vc` | 1.33 |  | as estimated | yes |  |
+| `e_cobi_cl` | 0.678 |  | as estimated |  |  |
+| `e_wt_cl` | 0.56 |  | as estimated | yes |  |
+| `e_wt_cl_az5104` | 0.99 |  | as estimated | yes |  |
+| `e_wt_vc` | 0.65 |  | as estimated | yes |  |
+| `lcl` | 14.2 | L/h | log (shown back-transformed) | yes | 76.42 |
+| `lcl_az5104` | 31.5 | L/h | log (shown back-transformed) | yes | 82.58 |
+| `lka` | 0.24 | 1/h | log (shown back-transformed) | yes | 119.8 |
+| `lvc` | 986 | L | log (shown back-transformed) | yes | 82.58 |
+| `lvc_az5104` | 207 | L | log (shown back-transformed) | yes | 92.68 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.357). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,80 +64,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_az5104.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_az5104), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which compound was dosed: this record has osimertinib and cobicistat, the second reading osimertinib; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Westra_2025_osimertinib_brownbase (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell jcph70085-tbl-0002:row3:col1 = '990 (29%)'
-- unparsed cell jcph70085-tbl-0002:row3:col3 = '669‐1859'
-- unparsed cell jcph70085-tbl-0002:row4:col1 = '184 (48.5%)'
-- unparsed cell jcph70085-tbl-0002:row4:col3 = '65‐7547'
-- unparsed cell jcph70085-tbl-0002:row5:col1 = '19.0 (8.5%)'
-- unparsed cell jcph70085-tbl-0002:row5:col3 = '16.1‐22.6'
-- unparsed cell jcph70085-tbl-0002:row6:col1 = '47.3 (7.8%)'
-- unparsed cell jcph70085-tbl-0002:row6:col3 = '31.1‐55.4'
-- unparsed cell jcph70085-tbl-0002:row7:col1 = '0.704 (3.5%)'
-- unparsed cell jcph70085-tbl-0002:row7:col3 = '0.639‐0.743'
-- unparsed cell jcph70085-tbl-0002:row8:col1 = '0.178 (10.6%)'
-- unparsed cell jcph70085-tbl-0002:row8:col3 = '0.142‐0.216'
-- unparsed cell Westra_2025_table_3:row4:col2 = '1.43 [1.40‐1.46]'
-- unparsed cell Westra_2025_table_3:row4:col3 = '0.96 [0.94‐0.98]'
-- unparsed cell Westra_2025_table_3:row4:col4 = '0.73 [0.71‐0.74]'
-- unparsed cell Westra_2025_table_3:row5:col2 = '1.39 [1.37‐1.42]'
-- unparsed cell Westra_2025_table_3:row5:col3 = '1.06 [1.04‐1.08]'
-- unparsed cell Westra_2025_table_3:row5:col4 = '0.79 [0.78‐0.81]'
-- unparsed cell Westra_2025_table_3:row10:col2 = '1.0 [0.99‐1.03]'
-- unparsed cell Westra_2025_table_3:row10:col3 = '0.67 [0.66‐0.68]'
-- unparsed cell Westra_2025_table_3:row10:col4 = '0.51 [0.50‐0.52]'
-- unparsed cell Westra_2025_table_3:row11:col2 = '0.9 [0.97‐1.01]'
-- unparsed cell Westra_2025_table_3:row11:col3 = '0.74 [0.73‐0.76]'
-- unparsed cell Westra_2025_table_3:row11:col4 = '0.56 [0.55‐0.57]'
-- companion parameter table 3 transcribed (4 record(s))
-- LLM selected parameter table(s) 3
-- dropped sensitivity-analysis table(s) 2 from the LLM selection — perturbations of a model, not a model
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | not confirmed | 0.357 (5/14 fields) | 9 |
-
-<details><summary>9 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[cl/f osimertinib (l/h) b]` |  | 19.0 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[cl/f osimertinib (l/h) b]` | 19.0 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[gmr auc0‐144h [90% ci]]` | 1 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[gmr cmax [90% ci]]` | 1 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[ka (/h) b]` |  | 0.24 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[ka (/h) b]` | 0.24 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[v/f osimertinib (l) b]` |  | 966 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[v/f osimertinib (l) b]` | 966 |  | only_one_extracted |
-| `qwen3.8-27b` | `screen.dose_compound` | osimertinib and cobicistat | osimertinib | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -163,5 +118,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bosimertinib%5D%20Osimertinib_Westra2025_nlmixr2lib_brownbase&amp;body=Drug%3A%20osimertinib%0ARecord%3A%20Osimertinib_Westra2025_nlmixr2lib_brownbase%0APaper%3A%20Westra_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_osimertinib%2FOsimertinib_Westra2025_nlmixr2lib_brownbase%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 03:49 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bosimertinib%5D%20Osimertinib_Westra2025_nlmixr2lib_brownbase&amp;body=Drug%3A%20osimertinib%0ARecord%3A%20Osimertinib_Westra2025_nlmixr2lib_brownbase%0APaper%3A%20Westra_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_osimertinib%2FOsimertinib_Westra2025_nlmixr2lib_brownbase%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

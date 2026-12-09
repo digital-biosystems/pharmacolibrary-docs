@@ -5,7 +5,7 @@
 
 # aficamten — `Aficamten_Xu2025_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="aficamten" model-id="Aficamten_Xu2025_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="aficamten" parameterization="apparent" topology="2C"></div>
 
@@ -13,7 +13,7 @@
 Xu D, Li H, Heitner SB, Jacoby DL, Kupfer S, German P et al. Toward a Quantitative Understanding of Aficamten Clinical Pharmacology: Population Pharmacokinetic Modeling. CPT: pharmacometrics & systems pharmacology (2025).
   ·  DOI: [10.1002/psp4.70099](https://doi.org/10.1002/psp4.70099)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Xu_2025_aficamten`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Xu_2025_aficamten.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_HEALTHY = 0, FED = 0, FED_HIGHFAT = 0, FORM_CAPSULE = 0, SEXF = 0, WT = 80, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Xu_2025_aficamten`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Xu_2025_aficamten.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_HEALTHY = 0, FED = 0, FED_HIGHFAT = 0, FORM_CAPSULE = 0, SEXF = 0, WT = 80, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Xu D, Li H, Heitner SB, Jacoby DL, Kupfer S, German P et al. Toward a Quantitati
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 18 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_aficamten/Aficamten_Xu2025_nlmixr2lib/Aficamten_Xu2025_nlmixr2lib.svg" alt="Aficamten_Xu2025_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,6 +43,32 @@ Xu D, Li H, Heitner SB, Jacoby DL, Kupfer S, German P et al. Toward a Quantitati
 | tlag | tlag | 0.229 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aficamten/Aficamten_Xu2025_nlmixr2lib/Aficamten_Xu2025_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Xu_2025_aficamten` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_dis_healthy_cl` | 0.356 |  | as estimated |  |
+| `e_dis_healthy_vp` | 0.266 |  | as estimated |  |
+| `e_fed_highfat_fdepot` | 0.0687 |  | as estimated |  |
+| `e_fed_highfat_ka` | -0.365 |  | as estimated |  |
+| `e_fed_highfat_tlag` | 0.115 |  | as estimated |  |
+| `e_fed_ka` | 0.17 |  | as estimated |  |
+| `e_sexf_cl` | -0.128 |  | as estimated |  |
+| `e_sexf_vp` | -0.193 |  | as estimated |  |
+| `e_wt_cl_q` | 0.586 |  | as estimated |  |
+| `e_wt_vc_vp` | 0.882 |  | as estimated |  |
+| `lcl` | 2.62 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 0.337 | 1/h | log (shown back-transformed) |  |
+| `lq` | 57.6 | L/h | log (shown back-transformed) |  |
+| `ltlag_cap` | 0.248 | h | log (shown back-transformed) |  |
+| `ltlag_tab` | 0.229 | h | log (shown back-transformed) |  |
+| `lvc` | 18.1 | L | log (shown back-transformed) |  |
+| `lvp` | 295 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -92,7 +118,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -207,5 +233,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baficamten%5D%20Aficamten_Xu2025_nlmixr2lib&amp;body=Drug%3A%20aficamten%0ARecord%3A%20Aficamten_Xu2025_nlmixr2lib%0APaper%3A%20Xu_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aficamten%2FAficamten_Xu2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baficamten%5D%20Aficamten_Xu2025_nlmixr2lib&amp;body=Drug%3A%20aficamten%0ARecord%3A%20Aficamten_Xu2025_nlmixr2lib%0APaper%3A%20Xu_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aficamten%2FAficamten_Xu2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

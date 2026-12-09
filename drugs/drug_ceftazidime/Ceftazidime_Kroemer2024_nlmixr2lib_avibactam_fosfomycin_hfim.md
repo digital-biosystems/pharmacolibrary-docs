@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states bact_susceptible, bact_resistant, bact_resistant_cza, bact_resistant_fof, conc_caz, conc_avi, conc_fof (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="ceftazidime" model-id="Ceftazidime_Kroemer2024_nlmixr2lib_avibactam_fosfomycin_hfim" status="needs_review" stale="false" population="" measured-compound="ceftazidime" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Kroemer_2024)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kroemer_2024_ceftazidime_avibactam_fosfomycin_hfim`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kroemer_2024_ceftazidime_avibactam_fosfomycin_hfim.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kroemer_2024_ceftazidime_avibactam_fosfomycin_hfim`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kroemer_2024_ceftazidime_avibactam_fosfomycin_hfim.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,63 @@ not matched (stem Kroemer_2024)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 42 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kroemer_2024_ceftazidime_avibactam_fosfomycin_hfim` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `ec50_avi_s` | 22.3 | mg/L | as estimated | yes |  |
+| `ec50_caz_r` | 74.4 | mg/L | as estimated | yes |  |
+| `ec50_caz_s` | 5.31 | mg/L | as estimated | yes |  |
+| `ec50_cza_rcza` | 0.576 | mg/L | as estimated |  |  |
+| `ec50_cza_rfof` | 0.049 | mg/L | as estimated |  |  |
+| `ec50_fof_r` | 4.7 | mg/L | as estimated | yes |  |
+| `ec50_fof_rcza` | 1.38 | mg/L | as estimated |  |  |
+| `ec50_fof_rfof` | 6.84 | mg/L | as estimated |  |  |
+| `emax_avi_s` | 3.3 | 1/h | as estimated | yes |  |
+| `emax_caz_r` | 0.659 | 1/h | as estimated | yes |  |
+| `emax_caz_s` | 3.4 | 1/h | as estimated | yes |  |
+| `emax_fof_r` | 0.635 | 1/h | as estimated | yes |  |
+| `hill_avi_r` | 0.317 |  | as estimated | yes |  |
+| `hill_avi_s` | 1.13 |  | as estimated | yes |  |
+| `hill_caz_r` | 8.45 |  | as estimated | yes |  |
+| `hill_caz_s` | 2.32 |  | as estimated | yes |  |
+| `hill_cza_rcza` | 1 |  | as estimated | yes |  |
+| `hill_cza_rfof` | 2.49 |  | as estimated |  |  |
+| `hill_fof_r` | 4.08 |  | as estimated | yes |  |
+| `hill_fof_rcza` | 20 |  | as estimated | yes |  |
+| `hill_fof_rfof` | 20 |  | as estimated | yes |  |
+| `hill_fof_s` | 0.333 |  | as estimated | yes |  |
+| `hillint_avi_caz_r` | 1 |  | as estimated | yes |  |
+| `hillint_avi_caz_s` | 0.266 |  | as estimated | yes |  |
+| `hillint_caz_fof_r` | 0.239 |  | as estimated | yes |  |
+| `kgr` | 0.45 | 1/h | as estimated | yes |  |
+| `kgr2` | 2.37 | 1/h | as estimated |  |  |
+| `kgs` | 1.81 | 1/h | as estimated | yes |  |
+| `lec50int_avi_caz_r` | 0.005354 | mg/L | log (shown back-transformed) | yes |  |
+| `lec50int_avi_caz_s` | 9.214e-08 | mg/L | log (shown back-transformed) | yes |  |
+| `lec50int_caz_fof_r` | 4.119e-06 | mg/L | log (shown back-transformed) | yes |  |
+| `lint_avi_caz_r` | 1.371e-06 |  | log (shown back-transformed) | yes |  |
+| `lint_avi_caz_s` | 0.001231 |  | log (shown back-transformed) | yes |  |
+| `lint_caz_fof_r` | 0.0003898 |  | log (shown back-transformed) | yes |  |
+| `log10bmax` | 9.73 | log10 CFU/mL | as estimated |  |  |
+| `log10inoc_r` | 2.89 | log10 CFU/mL | as estimated |  | 48.2 |
+| `log10inoc_rcza` | -18 | log10 CFU/mL | as estimated | yes | 47.7 |
+| `log10inoc_rfof` | -2.15 | log10 CFU/mL | as estimated |  |  |
+| `log10inoc_s` | 6.86 | log10 CFU/mL | as estimated | yes |  |
+| `slope_avi_r` | 0.0787 |  | as estimated | yes |  |
+| `slope_fof_s` | 2.71 |  | as estimated | yes |  |
+| `thalf` | 1.81 | h | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +95,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states bact_susceptible, bact_resistant, bact_resistant_cza, bact_resistant_fof, conc_caz, conc_avi, conc_fof (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states bact_susceptible, bact_resistant, bact_resistant_cza, bact_resistant_fof, conc_caz, conc_avi, conc_fof), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +108,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +148,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bceftazidime%5D%20Ceftazidime_Kroemer2024_nlmixr2lib_avibactam_fosfomycin_hfim&amp;body=Drug%3A%20ceftazidime%0ARecord%3A%20Ceftazidime_Kroemer2024_nlmixr2lib_avibactam_fosfomycin_hfim%0APaper%3A%20Kroemer_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ceftazidime%2FCeftazidime_Kroemer2024_nlmixr2lib_avibactam_fosfomycin_hfim%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bceftazidime%5D%20Ceftazidime_Kroemer2024_nlmixr2lib_avibactam_fosfomycin_hfim&amp;body=Drug%3A%20ceftazidime%0ARecord%3A%20Ceftazidime_Kroemer2024_nlmixr2lib_avibactam_fosfomycin_hfim%0APaper%3A%20Kroemer_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ceftazidime%2FCeftazidime_Kroemer2024_nlmixr2lib_avibactam_fosfomycin_hfim%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

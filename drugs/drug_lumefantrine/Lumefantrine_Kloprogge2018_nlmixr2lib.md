@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates PARA.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="Lumefantrine" model-id="Lumefantrine_Kloprogge2018_nlmixr2lib" status="needs_review" stale="false" population="patients with uncomplicated Plasmodium falciparum malaria (children and pregnant women)" measured-compound="lumefantrine" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="Lumefantrine" model-id="Lumefantrine_Kloprogge2018_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="lumefantrine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Kloprogge F, Workman L, Borrmann S, Tékété M, Lefèvre G, Hamed K et al. Artemether-lumefantrine dosing for malaria treatment in young children and pregnant women: A pharmacokinetic-pharmacodynamic meta-analysis. PLoS medicine 15(6):e1002579 (2018).
   ·  DOI: [10.1371/journal.pmed.1002579](https://doi.org/10.1371/journal.pmed.1002579)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kloprogge_2018_lumefantrine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kloprogge_2018_lumefantrine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE = 1, PARA = None, PREG = 0, WT = 42, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kloprogge_2018_lumefantrine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kloprogge_2018_lumefantrine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE = 1, PARA = None, PREG = 0, WT = 42, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -23,23 +23,39 @@ Kloprogge F, Workman L, Borrmann S, Tékété M, Lefèvre G, Hamed K et al. Arte
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed artemether-lumefantrine, measured lumefantrine.
-
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 11 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kloprogge_2018_lumefantrine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `dose50` | 3.86 | mg/kg | as estimated |  |  |
+| `e_lnpc_f` | -0.643 |  | as estimated |  |  |
+| `e_preg_ka` | 0.352 |  | as estimated |  |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc` | 1 |  | as estimated | yes |  |
+| `lcl` | 1.35 | L/h | log (shown back-transformed) |  |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 70.3 |
+| `lka` | 0.0386 | 1/h | log (shown back-transformed) |  |  |
+| `lq` | 0.344 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 11.2 | L | log (shown back-transformed) |  | 144 |
+| `lvp` | 59 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.136). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,93 +65,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates PARA.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates PARA), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has artemether-lumefantrine, the second reading lumefantrine; it also differs on 18 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Kloprogge_2018_lumefantrine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell pmed.1002579.t002:row2:col4 = '5.95 (65.3–75.3)'
-- unparsed cell pmed.1002579.t002:row4:col2 = '2.72 (0.0368 to 0.0410)'
-- unparsed cell pmed.1002579.t002:row5:col2 = '29.7 (0.538 to 2.19)'
-- unparsed cell pmed.1002579.t002:row6:col2 = '30.3 (4.65 to 18.8)'
-- unparsed cell pmed.1002579.t002:row6:col4 = '10.8 (115–165)'
-- unparsed cell pmed.1002579.t002:row7:col2 = '29.8 (0.137 to 0.566)'
-- unparsed cell pmed.1002579.t002:row8:col2 = '29.7 (23.6 to 96.4)'
-- unparsed cell pmed.1002579.t002:row9:col2 = '41.5 (1.25 to 8.04)'
-- unparsed cell pmed.1002579.t002:row10:col2 = '21.2 (0.212 to 0.510)'
-- unparsed cell pmed.1002579.t002:row12:col2 = '4.88 (0.293 to 0.357)'
-- unparsed cell Kloprogge_2018_table_4:row1:col4 = '57.2 (49.0 to 64.9)'
-- unparsed cell Kloprogge_2018_table_4:row3:col2 = '13.3 (0.0349 to 0.0567)'
-- unparsed cell Kloprogge_2018_table_4:row4:col2 = '6.24 (1.40 to 1.77)'
-- unparsed cell Kloprogge_2018_table_4:row5:col2 = '19.5 (14.6 to 30.5)'
-- unparsed cell Kloprogge_2018_table_4:row5:col4 = '110 (87.5 to 134)'
-- unparsed cell Kloprogge_2018_table_4:row6:col2 = '11.3 (0.313 to 0.497)'
-- unparsed cell Kloprogge_2018_table_4:row7:col2 = '8.60 (46.2 to 65.2)'
-- unparsed cell Kloprogge_2018_table_4:row8:col2 = '7.80 (64.6 to 88.5)'
-- unparsed cell Kloprogge_2018_table_4:row8:col4 = '39.8 (32.0 to 51.0)'
-- unparsed cell Kloprogge_2018_table_4:row9:col2 = '13.1 (1,960 to 3,280)'
-- unparsed cell Kloprogge_2018_table_4:row9:col4 = '82.3 (49.5 to 110)'
-- unparsed cell Kloprogge_2018_table_4:row10:col2 = '13.2 (78.3 to 131)'
-- unparsed cell Kloprogge_2018_table_4:row10:col4 = '33.8 (0.339 to 53.0)'
-- unparsed cell Kloprogge_2018_table_4:row11:col2 = '14.2 (6,990 to 11,800)'
-- unparsed cell Kloprogge_2018_table_4:row11:col4 = '45.3 (0.453 to 68.9)'
-- unparsed cell Kloprogge_2018_table_4:row13:col2 = '52.4 (0.264 to 0.889)'
-- unparsed cell Kloprogge_2018_table_4:row15:col2 = '11.8 (0.196 to 0.315)'
-- unparsed cell Kloprogge_2018_table_4:row16:col2 = '8.46 (0.0467 to 0.0657)'
-- companion parameter table 4 transcribed (20 record(s))
-- LLM selected parameter table(s) 2, 4
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.136 (3/22 fields) | 19 |
-
-<details><summary>19 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.bioavailability.theta` | 1 | 57.9 | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f]` |  | 1.35 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f]` | 1.35 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cldlf/f].value` | 78.4 | 38.8 | mismatch |
-| `gpt-oss-120b` | `parameters[f: relative bioavailability]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[f]` |  | 57.9 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[f]` | 1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` |  | 0.0409 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 0.0386 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q/f]` |  | 0.344 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q/f]` | 0.344 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[qdlf/f].value` | 104 | 34.9 | mismatch |
-| `gpt-oss-120b` | `parameters[vc dlf/f].value` | 2470 | 86.0 | mismatch |
-| `gpt-oss-120b` | `parameters[vc/f]` |  | 144 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc/f]` | 11.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp dlf/f].value` | 8650 | 47.7 | mismatch |
-| `gpt-oss-120b` | `parameters[vp/f]` |  | 59.0 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp/f]` | 59.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | artemether-lumefantrine | lumefantrine | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -176,5 +119,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blumefantrine%5D%20Lumefantrine_Kloprogge2018_nlmixr2lib&amp;body=Drug%3A%20lumefantrine%0ARecord%3A%20Lumefantrine_Kloprogge2018_nlmixr2lib%0APaper%3A%20Kloprogge_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lumefantrine%2FLumefantrine_Kloprogge2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 07:11 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blumefantrine%5D%20Lumefantrine_Kloprogge2018_nlmixr2lib&amp;body=Drug%3A%20lumefantrine%0ARecord%3A%20Lumefantrine_Kloprogge2018_nlmixr2lib%0APaper%3A%20Kloprogge_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lumefantrine%2FLumefantrine_Kloprogge2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

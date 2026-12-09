@@ -5,15 +5,15 @@
 
 # tofacitinib — `Tofacitinib_Chang2024_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="tofacitinib" model-id="Tofacitinib_Chang2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="children and adolescents with juvenile idiopathic arthritis" measured-compound="tofacitinib" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="tofacitinib" model-id="Tofacitinib_Chang2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="tofacitinib" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Chang C, Vong C, Wang X, Hazra A, Diehl A, Nicholas T et al. Tofacitinib pharmacokinetics in children and adolescents with juvenile idiopathic arthritis. CPT: pharmacometrics & systems pharmacology 13(4):599–611 (2024).
   ·  DOI: [10.1002/psp4.13104](https://doi.org/10.1002/psp4.13104)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chang_2024_tofacitinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chang_2024_tofacitinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FORM_SOLUTION = 0, WT = 46.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chang_2024_tofacitinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chang_2024_tofacitinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FORM_SOLUTION = 0, WT = 46.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Chang C, Vong C, Wang X, Hazra A, Diehl A, Nicholas T et al. Tofacitinib pharmac
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_tofacitinib/Tofacitinib_Chang2024_nlmixr2lib/Tofacitinib_Chang2024_nlmixr2lib.svg" alt="Tofacitinib_Chang2024_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -41,6 +41,24 @@ Chang C, Vong C, Wang X, Hazra A, Diehl A, Nicholas T et al. Tofacitinib pharmac
 | tlag | tlag | 0.19 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tofacitinib/Tofacitinib_Chang2024_nlmixr2lib/Tofacitinib_Chang2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chang_2024_tofacitinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_form_solution_ka` | 1.64 |  | as estimated |
+| `e_wt_cl` | 0.31 |  | as estimated |
+| `e_wt_vc` | 0.54 |  | as estimated |
+| `expSd_Cc_early` | 0.6796 |  | as estimated |
+| `expSd_Cc_late` | 0.4098 |  | as estimated |
+| `lcl` | 26.05 | L/h | log (shown back-transformed) |
+| `lka` | 2.78 | 1/h | log (shown back-transformed) |
+| `ltlag` | 0.19 | h | log (shown back-transformed) |
+| `lvc` | 89.22 | L | log (shown back-transformed) |
+| `vc_eta_scale` | 0.27 |  | as estimated |
+
 
 ## Caveats
 
@@ -86,18 +104,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Chang_2024_tofacitinib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp413104-tbl-0003:row12:col3 = '−0.15 to −0.05'
-- unparsed cell psp413104-tbl-0003:row15:col3 = '−0.68 to −0.44'
-- unparsed cell Chang_2024_table_4:row0:col3 = '1.04 (1.00–1.09)'
-- unparsed cell Chang_2024_table_4:row1:col3 = '1.04 (1.00–1.09)'
-- unparsed cell Chang_2024_table_4:row2:col3 = '1.10 (1.00–1.21)'
-- companion parameter table 4 transcribed (8 record(s))
-- LLM selected parameter table(s) 3, 4
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -208,5 +217,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btofacitinib%5D%20Tofacitinib_Chang2024_nlmixr2lib&amp;body=Drug%3A%20tofacitinib%0ARecord%3A%20Tofacitinib_Chang2024_nlmixr2lib%0APaper%3A%20Chang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tofacitinib%2FTofacitinib_Chang2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 00:54 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btofacitinib%5D%20Tofacitinib_Chang2024_nlmixr2lib&amp;body=Drug%3A%20tofacitinib%0ARecord%3A%20Tofacitinib_Chang2024_nlmixr2lib%0APaper%3A%20Chang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tofacitinib%2FTofacitinib_Chang2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

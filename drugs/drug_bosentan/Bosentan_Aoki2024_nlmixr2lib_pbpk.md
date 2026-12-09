@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states is_liver1, is_liver2, is_liver3, is_liver4, is_liver5, int_liver1, int_liver2, int_liver3 … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="bosentan" model-id="Bosentan_Aoki2024_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="bosentan" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Aoki_2024)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Aoki_2024_bosentan_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Aoki_2024_bosentan_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Aoki_2024_bosentan_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Aoki_2024_bosentan_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,45 @@ not matched (stem Aoki_2024)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 24 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Aoki_2024_bosentan_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `fu_b` | 0.033 |  | as estimated | yes |
+| `fu_liver` | 0.0696 |  | as estimated | yes |
+| `gamma_dif` | 0.243 |  | as estimated | yes |
+| `lcl_met` | 9.23 | L/h | log (shown back-transformed) |  |
+| `lcl_renal` | 0.144 | L/h | log (shown back-transformed) | yes |
+| `lk_adipose` | 0.121 |  | log (shown back-transformed) | yes |
+| `lk_muscle` | 0.119 |  | log (shown back-transformed) | yes |
+| `lk_skin` | 0.483 |  | log (shown back-transformed) | yes |
+| `lkd` | 0.0108 | umol/L | log (shown back-transformed) |  |
+| `lkm` | 0.665 | umol/L | log (shown back-transformed) |  |
+| `lkoff` | 0.404 | 1/h | log (shown back-transformed) |  |
+| `lps_dif` | 3.5 | L/h | log (shown back-transformed) |  |
+| `lq_adipose` | 17.4 | L/h | log (shown back-transformed) | yes |
+| `lq_liver` | 96.9 | L/h | log (shown back-transformed) | yes |
+| `lq_muscle` | 50.1 | L/h | log (shown back-transformed) | yes |
+| `lq_skin` | 20.1 | L/h | log (shown back-transformed) | yes |
+| `lrtot` | 20.1 | umol | log (shown back-transformed) |  |
+| `lv_adipose` | 11.1 | L | log (shown back-transformed) | yes |
+| `lv_liver` | 1.36 | L | log (shown back-transformed) | yes |
+| `lv_liver_ex` | 0.521 | L | log (shown back-transformed) | yes |
+| `lv_muscle` | 33.4 | L | log (shown back-transformed) | yes |
+| `lv_skin` | 8.69 | L | log (shown back-transformed) | yes |
+| `lvc` | 8.95 | L | log (shown back-transformed) |  |
+| `lvmax` | 962 | umol/h | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +77,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states is_liver1, is_liver2, is_liver3, is_liver4, is_liver5, int_liver1, int_liver2, int_liver3 … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states is_liver1, is_liver2, is_liver3, is_liver4, is_liver5, int_liver1, int_liver2, int_liver3 …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +90,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +130,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbosentan%5D%20Bosentan_Aoki2024_nlmixr2lib_pbpk&amp;body=Drug%3A%20bosentan%0ARecord%3A%20Bosentan_Aoki2024_nlmixr2lib_pbpk%0APaper%3A%20Aoki_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bosentan%2FBosentan_Aoki2024_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbosentan%5D%20Bosentan_Aoki2024_nlmixr2lib_pbpk&amp;body=Drug%3A%20bosentan%0ARecord%3A%20Bosentan_Aoki2024_nlmixr2lib_pbpk%0APaper%3A%20Aoki_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bosentan%2FBosentan_Aoki2024_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

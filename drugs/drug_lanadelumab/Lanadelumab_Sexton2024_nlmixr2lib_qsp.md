@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states trigger, fxii, fxiia, c1inh, hmwk, prekal, kal, chmwk ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="lanadelumab" model-id="Lanadelumab_Sexton2024_nlmixr2lib_qsp" status="needs_review" stale="false" population="" measured-compound="lanadelumab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Sexton_2024)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sexton_2024_lanadelumab_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sexton_2024_lanadelumab_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sexton_2024_lanadelumab_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sexton_2024_lanadelumab_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,80 @@ not matched (stem Sexton_2024)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 59 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Sexton_2024_lanadelumab_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `aa_duration` | 12 | h | as estimated | yes |  |
+| `aa_fold_max` | 12 |  | as estimated | yes |  |
+| `avogadro` | 6.02e+23 | 1/mol | as estimated | yes |  |
+| `bk_exchange_ratio` | 30 |  | as estimated | yes |  |
+| `bk_threshold` | 0.02 | nM | as estimated | yes |  |
+| `circ_rate` | 0.01 | 1/s | as estimated | yes |  |
+| `e_wt_cl` | 0.891 |  | as estimated | yes |  |
+| `e_wt_vc` | 0.717 |  | as estimated | yes |  |
+| `init_bdkrb2` | 1e+05 | receptors/cell | as estimated | yes |  |
+| `init_c1inh` | 720 | nM | as estimated | yes |  |
+| `init_fxii` | 375 | nM | as estimated | yes |  |
+| `init_gc1qr` | 1e+05 | receptors/cell | as estimated | yes |  |
+| `init_hmwk` | 670 | nM | as estimated | yes |  |
+| `init_prekal` | 450 | nM | as estimated | yes |  |
+| `kcat_fxii_act` | 15 | 1/h | as estimated | yes |  |
+| `kcat_fxii_autoact` | 0.0475 | 1/h | as estimated | yes |  |
+| `kcat_hmwk_cleave` | 394.7 | 1/h | as estimated | yes |  |
+| `kcat_prekal_act` | 18 | 1/h | as estimated | yes |  |
+| `kd_bk_bdkrb2` | 0.5 | nM | as estimated | yes |  |
+| `kd_c1inh_fxiia` | 1720 | nM | as estimated | yes |  |
+| `kd_c1inh_kal` | 150 | nM | as estimated | yes |  |
+| `kd_chmwk_gc1qr` | 10.35 | nM | as estimated | yes |  |
+| `kd_fxii_gc1qr` | 144 | nM | as estimated | yes |  |
+| `kd_fxiia_gc1qr` | 144 | nM | as estimated | yes |  |
+| `kd_hmwk_gc1qr` | 10.35 | nM | as estimated | yes |  |
+| `kd_kal_chmwk` | 72 | nM | as estimated | yes |  |
+| `kd_kal_hmwk` | 15 | nM | as estimated | yes |  |
+| `kd_kal_lana` | 0.12 | nM | as estimated | yes |  |
+| `kd_prekal_hmwk` | 12 | nM | as estimated | yes |  |
+| `km_fxii_act` | 510 | nM | as estimated | yes |  |
+| `km_prekal_act` | 91 | nM | as estimated | yes |  |
+| `kon_bk_bdkrb2` | 36 |  | as estimated | yes |  |
+| `kon_c1inh_fxiia` | 0.1332 |  | as estimated | yes |  |
+| `kon_c1inh_kal` | 0.0612 |  | as estimated | yes |  |
+| `kon_complex_ratio` | 10 |  | as estimated | yes |  |
+| `kon_hmwk_gc1qr` | 0.4428 |  | as estimated | yes |  |
+| `kon_kal_lana` | 12.1 |  | as estimated | yes |  |
+| `ksyn_c1inh` | 11.88 | nM/h | as estimated | yes |  |
+| `ksyn_fxii` | 10.83 | nM/h | as estimated | yes |  |
+| `ksyn_hmwk` | 39.93 | nM/h | as estimated | yes |  |
+| `ksyn_prekal` | 41.59 | nM/h | as estimated | yes |  |
+| `lcl` | 0.0249 | L/h | log (shown back-transformed) | yes | 31.7 |
+| `lka` | 0.0179 | 1/h | log (shown back-transformed) | yes | 88.7 |
+| `lvc` | 12.8 | L | log (shown back-transformed) | yes | 29.6 |
+| `mw_lana` | 1.5e+05 | g/mol | as estimated | yes |  |
+| `pct_chmwk_basal` | 35.6 | % | as estimated | yes |  |
+| `thalf_bdkrb2` | 2 | h | as estimated | yes |  |
+| `thalf_bk` | 0.0125 | h | as estimated | yes |  |
+| `thalf_bound_c1inh` | 0.05 | h | as estimated | yes |  |
+| `thalf_c1inh` | 42 | h | as estimated | yes |  |
+| `thalf_chmwk` | 11.21 | h | as estimated | yes |  |
+| `thalf_fxii` | 60 | h | as estimated | yes |  |
+| `thalf_fxiia` | 0.08333 | h | as estimated | yes |  |
+| `thalf_gc1qr` | 2 | h | as estimated | yes |  |
+| `thalf_hmwk` | 157 | h | as estimated | yes |  |
+| `thalf_kal` | 0.08333 | h | as estimated | yes |  |
+| `thalf_prekal` | 24 | h | as estimated | yes |  |
+| `v_medium` | 1.23e-12 | L | as estimated | yes |  |
+| `v_proximal` | 8e-15 | L | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +112,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states trigger, fxii, fxiia, c1inh, hmwk, prekal, kal, chmwk ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states trigger, fxii, fxiia, c1inh, hmwk, prekal, kal, chmwk …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +125,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +166,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blanadelumab%5D%20Lanadelumab_Sexton2024_nlmixr2lib_qsp&amp;body=Drug%3A%20lanadelumab%0ARecord%3A%20Lanadelumab_Sexton2024_nlmixr2lib_qsp%0APaper%3A%20Sexton_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lanadelumab%2FLanadelumab_Sexton2024_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blanadelumab%5D%20Lanadelumab_Sexton2024_nlmixr2lib_qsp&amp;body=Drug%3A%20lanadelumab%0ARecord%3A%20Lanadelumab_Sexton2024_nlmixr2lib_qsp%0APaper%3A%20Sexton_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lanadelumab%2FLanadelumab_Sexton2024_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

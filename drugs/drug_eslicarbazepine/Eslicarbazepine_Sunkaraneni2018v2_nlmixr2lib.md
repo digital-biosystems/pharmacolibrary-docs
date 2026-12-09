@@ -5,15 +5,15 @@
 
 # eslicarbazepine — `Eslicarbazepine_Sunkaraneni2018v2_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="eslicarbazepine" model-id="Eslicarbazepine_Sunkaraneni2018v2_nlmixr2lib" status="accepted_with_caveats" stale="false" population="pediatric patients with partial-onset seizures" measured-compound="eslicarbazepine" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="eslicarbazepine" model-id="Eslicarbazepine_Sunkaraneni2018v2_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="eslicarbazepine" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Sunkaraneni S, Ludwig E, Fiedler-Kelly J, Hopkins S, Galluppi G, Blum D. Modeling and simulations to support dose selection for eslicarbazepine acetate therapy in pediatric patients with partial-onset seizures. Journal of pharmacokinetics and pharmacodynamics 45(4):649–658 (2018).
   ·  DOI: [10.1007/s10928-018-9596-7](https://doi.org/10.1007/s10928-018-9596-7)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sunkaraneni_2018_eslicarbazepine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sunkaraneni_2018_eslicarbazepine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_CBZ = 0, CONMED_LEV = 0, CONMED_PB = 0, CONMED_PHT = 0, CONMED_PRM = 0, FORM_TABLET = 0, WT = 33, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sunkaraneni_2018_eslicarbazepine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sunkaraneni_2018_eslicarbazepine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_CBZ = 0, CONMED_LEV = 0, CONMED_PB = 0, CONMED_PHT = 0, CONMED_PRM = 0, FORM_TABLET = 0, WT = 33, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -21,13 +21,11 @@ Sunkaraneni S, Ludwig E, Fiedler-Kelly J, Hopkins S, Galluppi G, Blum D. Modelin
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed eslicarbazepine acetate, measured eslicarbazepine.
-
 ## Model
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_eslicarbazepine/Eslicarbazepine_Sunkaraneni2018v2_nlmixr2lib/Eslicarbazepine_Sunkaraneni2018v2_nlmixr2lib.svg" alt="Eslicarbazepine_Sunkaraneni2018v2_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,13 +41,30 @@ Sunkaraneni S, Ludwig E, Fiedler-Kelly J, Hopkins S, Galluppi G, Blum D. Modelin
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eslicarbazepine/Eslicarbazepine_Sunkaraneni2018v2_nlmixr2lib/Eslicarbazepine_Sunkaraneni2018v2_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Sunkaraneni_2018_eslicarbazepine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_conmed_cbz_fdepot` | 0.679 |  | as estimated |  |
+| `e_conmed_lev_cl` | -0.176 |  | as estimated |  |
+| `e_pblike_cl` | 0.626 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `lcl` | 1.69 | L/h | log (shown back-transformed) |  |
+| `lka_susp` | 1.43 | 1/h | as estimated | yes |
+| `lka_tablet` | -0.1109 | 1/h | as estimated | yes |
+| `lvc` | 32.8 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -62,8 +77,6 @@ Sunkaraneni S, Ludwig E, Fiedler-Kelly J, Hopkins S, Galluppi G, Blum D. Modelin
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-Independently confirmed by `gpt-oss-120b`.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -89,39 +102,9 @@ Independently confirmed by `gpt-oss-120b`.
 **Interpretation flags:**
 - imported from nlmixr2lib model Sunkaraneni_2018_eslicarbazepine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row2:col3 = '25.0 %CV'
-- unparsed cell Tab3:row2:col5 = '1.61, 1.77'
-- unparsed cell Tab3:row3:col1 = '− 0.176'
-- unparsed cell Tab3:row3:col3 = '− 0.247, − 0.101'
-- unparsed cell Tab3:row4:col3 = '0.439, 0.86'
-- unparsed cell Tab3:row5:col3 = '13.2 %CV'
-- unparsed cell Tab3:row5:col5 = '30.8, 45.8'
-- unparsed cell Tab3:row6:col3 = '83.8 %CV'
-- unparsed cell Tab3:row8:col5 = '0.61, 0.761'
-- unparsed cell Tab3:row9:col3 = '328–23.3 %CVF [100–50,000]'
-- unparsed cell Tab3:row9:col5 = '0.0443, 0.0643'
-- unparsed cell Tab3:row10:col3 = '32,300, 224,000'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (10/10 fields) | none |
-
-_All readers agree on the compared fields of this record._
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -230,5 +213,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beslicarbazepine%5D%20Eslicarbazepine_Sunkaraneni2018v2_nlmixr2lib&amp;body=Drug%3A%20eslicarbazepine%0ARecord%3A%20Eslicarbazepine_Sunkaraneni2018v2_nlmixr2lib%0APaper%3A%20Sunkaraneni_2018_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_eslicarbazepine%2FEslicarbazepine_Sunkaraneni2018v2_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 07:38 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beslicarbazepine%5D%20Eslicarbazepine_Sunkaraneni2018v2_nlmixr2lib&amp;body=Drug%3A%20eslicarbazepine%0ARecord%3A%20Eslicarbazepine_Sunkaraneni2018v2_nlmixr2lib%0APaper%3A%20Sunkaraneni_2018_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_eslicarbazepine%2FEslicarbazepine_Sunkaraneni2018v2_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

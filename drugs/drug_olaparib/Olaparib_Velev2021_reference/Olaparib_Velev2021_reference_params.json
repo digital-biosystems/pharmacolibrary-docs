@@ -2,11 +2,17 @@
  "dose_source": "paper",
  "model_id": "Olaparib_Velev2021_reference",
  "molar_masses": {
-  "central.C": 0.43446280000000004
+  "central.C": 0.43446280000000004,
+  "peripheral.C": 0.43446280000000004
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [

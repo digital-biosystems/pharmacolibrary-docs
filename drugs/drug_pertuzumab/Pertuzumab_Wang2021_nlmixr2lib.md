@@ -5,15 +5,15 @@
 
 # pertuzumab — `Pertuzumab_Wang2021_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="pertuzumab" model-id="Pertuzumab_Wang2021_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients with HER2-positive early breast cancer" measured-compound="pertuzumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="pertuzumab" model-id="Pertuzumab_Wang2021_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="pertuzumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Wang B, Deng R, Hennig S, Badovinac Crnjevic T, Kaewphluk M, Kågedal M et al. Population pharmacokinetic and exploratory exposure-response analysis of the fixed-dose combination of pertuzumab and trastuzumab for subcutaneous injection in patients with HER2-positive early breast cancer in the FeDeriCa study. Cancer chemotherapy and pharmacology 88(3):499–512 (2021).
   ·  DOI: [10.1007/s00280-021-04296-0](https://doi.org/10.1007/s00280-021-04296-0)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2021_pertuzumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2021_pertuzumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 43.25, LBM = 45.09, RACE_ASIAN = 0, ROUTE_IV = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2021_pertuzumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2021_pertuzumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 43.25, LBM = 45.09, RACE_ASIAN = 0, ROUTE_IV = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Wang B, Deng R, Hennig S, Badovinac Crnjevic T, Kaewphluk M, Kågedal M et al. P
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 13 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_pertuzumab/Pertuzumab_Wang2021_nlmixr2lib/Pertuzumab_Wang2021_nlmixr2lib.svg" alt="Pertuzumab_Wang2021_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +44,34 @@ Wang B, Deng R, Hennig S, Badovinac Crnjevic T, Kaewphluk M, Kågedal M et al. P
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pertuzumab/Pertuzumab_Wang2021_nlmixr2lib/Pertuzumab_Wang2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wang_2021_pertuzumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_alb_cl` | -0.629 |  | as estimated |
+| `e_asian_cl` | 0.123 |  | as estimated |
+| `e_lbw_cl` | 1.252 |  | as estimated |
+| `e_lbw_vc` | 0.839 |  | as estimated |
+| `e_lbw_vp` | 0.716 |  | as estimated |
+| `lcl` | 0.163 | L/day | log (shown back-transformed) |
+| `lfdepot` | 0.712 |  | log (shown back-transformed) |
+| `lka` | 0.348 | 1/day | log (shown back-transformed) |
+| `lq` | 0.616 | L/day | log (shown back-transformed) |
+| `lvc` | 2.77 | L | log (shown back-transformed) |
+| `lvp` | 2.49 | L | log (shown back-transformed) |
+| `propSd_Cc_iv` | 0.175 |  | as estimated |
+| `propSd_Cc_sc` | 0.155 |  | as estimated |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.286). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +84,6 @@ Wang B, Deng R, Hennig S, Badovinac Crnjevic T, Kaewphluk M, Kågedal M et al. P
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of f: this record has none, the second reading none; it also differs on 9 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -92,62 +111,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Wang_2021_pertuzumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- transposed table Tab1: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- unparsed cell Tab1:row1:col1 = 'Estimate (95% CI)'
-- unparsed cell Tab1:row1:col2 = '0.163 (0.144, 0.182)'
-- unparsed cell Tab1:row1:col3 = '2.77 (2.60, 2.94)'
-- unparsed cell Tab1:row1:col4 = '0.616 (0.553, 0.679)'
-- unparsed cell Tab1:row1:col5 = '2.49 (2.11, 2.87)'
-- unparsed cell Tab1:row1:col6 = '0.348 (0.295, 0.401)'
-- unparsed cell Tab1:row1:col7 = '0.712 (0.489, 0.935)'
-- unparsed cell Tab1:row1:col9 = '0.155 (0.142, 0.168)'
-- unparsed cell Tab1:row1:col10 = '0.175 (0.160, 0.190)'
-- unparsed cell Tab1:row1:col12 = '–0.629 (–0.221, –1.04)'
-- unparsed cell Tab1:row1:col13 = '1.25 (0.922, 1.58)'
-- unparsed cell Tab1:row1:col14 = '0.839 (0.545, 1.13)'
-- unparsed cell Tab1:row1:col15 = '0.716 (0.251, 1.18)'
-- unparsed cell Tab1:row1:col16 = '0.123 (0.049, 0.197)'
-- unparsed cell Tab1:row3:col1 = 'IIV, CV% (95% CI)'
-- unparsed cell Tab1:row3:col2 = '23.5 (4.89, 32.8)'
-- unparsed cell Tab1:row3:col3 = '34.8 (32.1, 37.3)'
-- unparsed cell Tab1:row3:col5 = '25.6 (23.5, 27.5)'
-- unparsed cell Tab1:row3:col7 = '17.8 (17.6, 18.0)'
-- LLM selected parameter table(s) 1
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.286 (4/14 fields) | 10 |
-
-<details><summary>10 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[f]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q]` | 0.616 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[rse_for_estimate]` |  | 31.0 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q318_category]` | 31.0 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tpcr q1 count]` |  | 38 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tpcr q2 count]` |  | 32 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ1 cl]` | 0.163 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ2 vc]` | 2.77 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ4 vp]` | 2.49 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ5 ka]` | 0.348 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -270,5 +236,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpertuzumab%5D%20Pertuzumab_Wang2021_nlmixr2lib&amp;body=Drug%3A%20pertuzumab%0ARecord%3A%20Pertuzumab_Wang2021_nlmixr2lib%0APaper%3A%20Wang_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pertuzumab%2FPertuzumab_Wang2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 18:35 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpertuzumab%5D%20Pertuzumab_Wang2021_nlmixr2lib&amp;body=Drug%3A%20pertuzumab%0ARecord%3A%20Pertuzumab_Wang2021_nlmixr2lib%0APaper%3A%20Wang_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pertuzumab%2FPertuzumab_Wang2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

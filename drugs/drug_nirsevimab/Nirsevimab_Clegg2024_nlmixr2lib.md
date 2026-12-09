@@ -8,13 +8,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 19.2%, AUC 19.2%).
 
-<div class="pk-model-meta" hidden drug="nirsevimab" model-id="Nirsevimab_Clegg2024_nlmixr2lib" status="needs_review" stale="false" population="preterm and term infants" measured-compound="nirsevimab" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="nirsevimab" model-id="Nirsevimab_Clegg2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="nirsevimab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Clegg L, Freshwater E, Leach A, Villafana T, Hamrén UW. Population Pharmacokinetics of Nirsevimab in Preterm and Term Infants. Journal of clinical pharmacology 64(5):555–567 (2024).
   ·  DOI: [10.1002/jcph.2401](https://doi.org/10.1002/jcph.2401)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Clegg_2024_nirsevimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Clegg_2024_nirsevimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, PAGE = 40, RACE_ASIAN_AMIND_MULTI = 0, RACE_BLACK_OTH = 0, SEASON2 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Clegg_2024_nirsevimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Clegg_2024_nirsevimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, PAGE = 40, RACE_ASIAN_AMIND_MULTI = 0, RACE_BLACK_OTH = 0, SEASON2 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ Clegg L, Freshwater E, Leach A, Villafana T, Hamrén UW. Population Pharmacokine
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_nirsevimab v1_f_nirsevimab q_f_nirsevimab v2_f_nirsevimab kabs_nirsevimab"></div>
 
@@ -44,9 +44,32 @@ Clegg L, Freshwater E, Leach A, Villafana T, Hamrén UW. Population Pharmacokine
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirsevimab/Nirsevimab_Clegg2024_nlmixr2lib/Nirsevimab_Clegg2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Clegg_2024_nirsevimab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `beta_cl` | 0.364 |  | as estimated |
+| `e_ada_cl` | 0.124 |  | as estimated |
+| `e_asian_amind_multi_cl` | -0.0894 |  | as estimated |
+| `e_asian_amind_multi_vc` | -0.226 |  | as estimated |
+| `e_black_oth_cl` | 0.132 |  | as estimated |
+| `e_season2_cl` | -0.122 |  | as estimated |
+| `e_wt_cl_q` | 0.589 |  | as estimated |
+| `e_wt_vc_vp` | 0.84 |  | as estimated |
+| `lcl` | 0.0388 | L/day | log (shown back-transformed) |
+| `lfdepot` | 0.839 |  | log (shown back-transformed) |
+| `lka` | 0.401 | 1/day | log (shown back-transformed) |
+| `lq` | 0.709 | L/day | log (shown back-transformed) |
+| `lvc` | 1.98 | L | log (shown back-transformed) |
+| `lvp` | 2.4 | L | log (shown back-transformed) |
+| `t50_cl` | 14.8 | month | as estimated |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (primary re-run, agreement 0.4). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,8 +82,6 @@ Clegg L, Freshwater E, Leach A, Villafana T, Hamrén UW. Population Pharmacokine
 **nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 19.2%, AUC 19.2%).**
 
 Extracted — nirsevimab: CL/F 0.00137 L/h, V1/F 1.98 L, Q/F 0.0295 L/h, V2/F 2.4 L, kabs 0.0167 1/h.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has nirsevimab, the second reading unknown; it also differs on 2 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -84,35 +105,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Clegg_2024_nirsevimab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- no GROBID TEI available — transcribed from abstract in Clegg_2024_metadata.yaml (0 record(s)); values are summary statistics, not a fitted model
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | primary re-run | 0.4 (2/5 fields) | 3 |
-
-<details><summary>3 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[typical cl]` |  | 3.4 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | nirsevimab | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | nirsevimab | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -162,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnirsevimab%5D%20Nirsevimab_Clegg2024_nlmixr2lib&amp;body=Drug%3A%20nirsevimab%0ARecord%3A%20Nirsevimab_Clegg2024_nlmixr2lib%0APaper%3A%20Clegg_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nirsevimab%2FNirsevimab_Clegg2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 14:40 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnirsevimab%5D%20Nirsevimab_Clegg2024_nlmixr2lib&amp;body=Drug%3A%20nirsevimab%0ARecord%3A%20Nirsevimab_Clegg2024_nlmixr2lib%0APaper%3A%20Clegg_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nirsevimab%2FNirsevimab_Clegg2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

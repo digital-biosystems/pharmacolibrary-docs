@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states gut_lumen, a_enterocytes, a_gut_vascular, a_stomach, a_portal, a_liver, a_venous, a_lung … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="metformin" model-id="Metformin_Zake2021_nlmixr2lib_human_pbpk" status="needs_review" stale="false" population="" measured-compound="metformin" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Zake_2021)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zake_2021_metformin_human_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zake_2021_metformin_human_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zake_2021_metformin_human_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zake_2021_metformin_human_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,83 @@ not matched (stem Zake_2021)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 62 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Zake_2021_metformin_human_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `f_intestine` | 0.7 |  | as estimated | yes |
+| `f_kidney` | 320 |  | as estimated | yes |
+| `f_surface` | 2188 |  | as estimated | yes |
+| `fq_brain` | 0.114 |  | as estimated | yes |
+| `fq_fat` | 0.052 |  | as estimated | yes |
+| `fq_gut` | 0.106 |  | as estimated | yes |
+| `fq_heart` | 0.04 |  | as estimated | yes |
+| `fq_hepatic_artery` | 0.046 |  | as estimated | yes |
+| `fq_kidney` | 0.175 |  | as estimated | yes |
+| `fq_muscle` | 0.191 |  | as estimated | yes |
+| `fq_portal` | 0.064 |  | as estimated | yes |
+| `fq_remainder` | 0.201 |  | as estimated | yes |
+| `fq_stomach` | 0.011 |  | as estimated | yes |
+| `fv_arterial` | 0.0107 |  | as estimated | yes |
+| `fv_brain` | 0.02 |  | as estimated | yes |
+| `fv_enterocytes` | 0.0012 |  | as estimated | yes |
+| `fv_fat` | 0.215 |  | as estimated | yes |
+| `fv_gut_vascular` | 0.009 |  | as estimated | yes |
+| `fv_heart` | 0.005 |  | as estimated | yes |
+| `fv_kidney_plasma` | 0.00146 |  | as estimated | yes |
+| `fv_kidney_tissue` | 0.00146 |  | as estimated | yes |
+| `fv_kidney_tubule` | 0.00146 |  | as estimated | yes |
+| `fv_liver` | 0.0257 |  | as estimated | yes |
+| `fv_lung` | 0.0076 |  | as estimated | yes |
+| `fv_muscle` | 0.4 |  | as estimated | yes |
+| `fv_portal` | 0.0028 |  | as estimated | yes |
+| `fv_rbc` | 0.0314 |  | as estimated | yes |
+| `fv_remainder` | 0.233 |  | as estimated | yes |
+| `fv_stomach` | 0.0021 |  | as estimated | yes |
+| `fv_venous` | 0.0321 |  | as estimated | yes |
+| `lgfr` | 5600 | mL/h | log (shown back-transformed) | yes |
+| `lkm_mate1` | 230 | nmol/mL | log (shown back-transformed) | yes |
+| `lkm_oct1_gut` | 1.23e+04 | nmol/mL | log (shown back-transformed) | yes |
+| `lkm_oct2` | 1380 | nmol/mL | log (shown back-transformed) | yes |
+| `lkm_paracellular` | 60 | nmol/mL | log (shown back-transformed) | yes |
+| `lkm_pmat` | 900 | nmol/mL | log (shown back-transformed) | yes |
+| `lkp_brain` | 0.8 |  | log (shown back-transformed) | yes |
+| `lkp_fat` | 0.73 |  | log (shown back-transformed) | yes |
+| `lkp_gut` | 4.6 |  | log (shown back-transformed) | yes |
+| `lkp_heart` | 2.5 |  | log (shown back-transformed) | yes |
+| `lkp_kidney` | 4.5 |  | log (shown back-transformed) | yes |
+| `lkp_liver` | 5.5 |  | log (shown back-transformed) | yes |
+| `lkp_lung` | 3 |  | log (shown back-transformed) | yes |
+| `lkp_muscle` | 4.1 |  | log (shown back-transformed) | yes |
+| `lkp_remainder` | 0.8 |  | log (shown back-transformed) | yes |
+| `lkp_stomach` | 3.2 |  | log (shown back-transformed) | yes |
+| `lps_enterocyte` | 0.14 | mL/h | log (shown back-transformed) | yes |
+| `lps_paracellular` | 0.26 | mL/h | log (shown back-transformed) | yes |
+| `lq_fecal` | 650 | mL/h | log (shown back-transformed) | yes |
+| `lq_gastric` | 350 | mL/h | log (shown back-transformed) | yes |
+| `lq_rbc_in` | 84 | mL/h | log (shown back-transformed) | yes |
+| `lq_rbc_out` | 96 | mL/h | log (shown back-transformed) | yes |
+| `lq_urine` | 70 | mL/h | log (shown back-transformed) | yes |
+| `lqc` | 3.12e+05 | mL/h | log (shown back-transformed) | yes |
+| `lvmax_mate1` | 3000 | nmol/h | log (shown back-transformed) | yes |
+| `lvmax_oct1_gut` | 495 | nmol/h | log (shown back-transformed) | yes |
+| `lvmax_oct2` | 8.734e+04 | nmol/h | log (shown back-transformed) | yes |
+| `lvmax_paracellular` | 19.2 | nmol/h | log (shown back-transformed) | yes |
+| `lvmax_pmat` | 1271 | nmol/h | log (shown back-transformed) | yes |
+| `mw` | 129.2 | g/mol | as estimated | yes |
+| `v_gut_lumen` | 500 | mL | as estimated | yes |
+| `v_stomach_lumen` | 350 | mL | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +115,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states gut_lumen, a_enterocytes, a_gut_vascular, a_stomach, a_portal, a_liver, a_venous, a_lung … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states gut_lumen, a_enterocytes, a_gut_vascular, a_stomach, a_portal, a_liver, a_venous, a_lung …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +128,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +169,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmetformin%5D%20Metformin_Zake2021_nlmixr2lib_human_pbpk&amp;body=Drug%3A%20metformin%0ARecord%3A%20Metformin_Zake2021_nlmixr2lib_human_pbpk%0APaper%3A%20Zake_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_metformin%2FMetformin_Zake2021_nlmixr2lib_human_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmetformin%5D%20Metformin_Zake2021_nlmixr2lib_human_pbpk&amp;body=Drug%3A%20metformin%0ARecord%3A%20Metformin_Zake2021_nlmixr2lib_human_pbpk%0APaper%3A%20Zake_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_metformin%2FMetformin_Zake2021_nlmixr2lib_human_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3 (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="dupilumab" model-id="Dupilumab_Kovalenko2020_nlmixr2lib_covariate" status="needs_review" stale="false" population="healthy volunteers and patients with moderate‐to‐severe atopic dermatitis" measured-compound="dupilumab" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="dupilumab" model-id="Dupilumab_Kovalenko2020_nlmixr2lib_covariate" status="needs_review" stale="false" population="" measured-compound="dupilumab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Kovalenko P, Davis JD, Li M, Rippley R, Ardeleanu M, Shumel B et al. Base and Covariate Population Pharmacokinetic Analyses of Dupilumab Using Phase 3 Data. Clinical pharmacology in drug development 9(6):756–767 (2020).
   ·  DOI: [10.1002/cpdd.780](https://doi.org/10.1002/cpdd.780)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kovalenko_2020_dupilumab_covariate`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kovalenko_2020_dupilumab_covariate.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 44, BMI = 26, RACE_WHITE = 0, SCORE_EASI = 32, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kovalenko_2020_dupilumab_covariate`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kovalenko_2020_dupilumab_covariate.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 44, BMI = 26, RACE_WHITE = 0, SCORE_EASI = 32, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,35 @@ Kovalenko P, Davis JD, Li M, Rippley R, Ardeleanu M, Shumel B et al. Base and Co
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kovalenko_2020_dupilumab_covariate` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_alb_vc` | -0.653 |  | as estimated |  |  |
+| `e_bmi_kel` | 0.368 |  | as estimated |  |  |
+| `e_race_white_kel` | -0.123 |  | as estimated |  |  |
+| `e_score_easi_kel` | 0.143 |  | as estimated |  |  |
+| `e_wt_vc` | 0.817 |  | as estimated |  |  |
+| `km` | 0.01 | mg/L | as estimated | yes |  |
+| `lfdepot` | 0.642 |  | log (shown back-transformed) | yes |  |
+| `lk12` | 0.211 | 1/day | log (shown back-transformed) | yes |  |
+| `lk21` | 0.31 | 1/day | log (shown back-transformed) | yes |  |
+| `lka` | 0.306 | 1/day | log (shown back-transformed) | yes |  |
+| `lkel` | 0.0477 | 1/day | log (shown back-transformed) |  | 29.94 |
+| `lmtt` | 0.105 | day | log (shown back-transformed) | yes |  |
+| `lvc` | 2.74 | L | log (shown back-transformed) |  | 20.82 |
+| `lvmax` | 1.07 | mg/L/day | log (shown back-transformed) | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,46 +68,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3 (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, transit2, transit3), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Kovalenko_2020_dupilumab_covariate (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell cpdd780-tbl-0002:row1:col2 = '0.972 (0.915, 1.02)'
-- unparsed cell cpdd780-tbl-0002:row1:col3 = '0.972 (0.896, 1.03)'
-- unparsed cell cpdd780-tbl-0002:row1:col4 = '0.972 (0.876, 1.05)'
-- unparsed cell cpdd780-tbl-0002:row2:col2 = '0.960 (0.935, 0.990)'
-- unparsed cell cpdd780-tbl-0002:row2:col3 = '0.960 (0.931, 0.995)'
-- unparsed cell cpdd780-tbl-0002:row2:col4 = '0.960 (0.919, 1.01)'
-- unparsed cell Kovalenko_2020_table_2:row4:col1 = '0.0476a'
-- unparsed cell Kovalenko_2020_table_2:row5:col3 = '0.131a'
-- unparsed cell Kovalenko_2020_table_2:row7:col2 = '&lt;10−10'
-- unparsed cell Kovalenko_2020_table_2:row7:col4 = '&lt;10−10'
-- unparsed cell Kovalenko_2020_table_2:row8:col2 = '10−8'
-- unparsed cell Kovalenko_2020_table_2:row8:col4 = '&lt;10−10'
-- unparsed cell Kovalenko_2020_table_2:row9:col2 = '&lt;10−10'
-- unparsed cell Kovalenko_2020_table_2:row10:col2 = '&lt;10−10'
-- unparsed cell Kovalenko_2020_table_2:row11:col2 = '1.5 × 10−5'
-- unparsed cell Kovalenko_2020_table_2:row12:col2 = '&lt;10−10'
-- unparsed cell Kovalenko_2020_table_2:row13:col2 = '&lt;10−10'
-- unparsed cell Kovalenko_2020_table_2:row14:col4 = '&lt;10−10'
-- unparsed cell Kovalenko_2020_table_2:row15:col4 = '&lt;10−10'
-- unparsed cell Kovalenko_2020_table_2:row16:col4 = '&lt;10−10'
-- companion parameter table 2 transcribed (16 record(s), model stage 'full')
-- LLM selected parameter table(s) 2
-- dropped sensitivity-analysis table(s) 1 from the LLM selection — perturbations of a model, not a model
-- LLM region cpdd780-fig-0001:caption: Error code: 429 - {'error': {'message': 'Rate limit exceeded for api_key: 8d79104cac3d0b5a8019d9c3dd60ff02e7a84591fb3552ddb3bbcabd52b31d23. Limit type: max_parallel_requests. Current limit: 4, Remaining: 0. Limit resets at: 2026-10-07 08:44:46 UTC', 'type': 'throttling_error', 'param': None, 'code': '429'}}
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -127,5 +122,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdupilumab%5D%20Dupilumab_Kovalenko2020_nlmixr2lib_covariate&amp;body=Drug%3A%20dupilumab%0ARecord%3A%20Dupilumab_Kovalenko2020_nlmixr2lib_covariate%0APaper%3A%20Kovalenko_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dupilumab%2FDupilumab_Kovalenko2020_nlmixr2lib_covariate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 08:14 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdupilumab%5D%20Dupilumab_Kovalenko2020_nlmixr2lib_covariate&amp;body=Drug%3A%20dupilumab%0ARecord%3A%20Dupilumab_Kovalenko2020_nlmixr2lib_covariate%0APaper%3A%20Kovalenko_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dupilumab%2FDupilumab_Kovalenko2020_nlmixr2lib_covariate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

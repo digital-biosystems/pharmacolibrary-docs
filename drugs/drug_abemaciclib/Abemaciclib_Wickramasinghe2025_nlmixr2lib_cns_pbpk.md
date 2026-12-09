@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states brain_vascular, brain_csf_adjacent, brain_deep, tumor_rim, tumor_bulk, tumor_core, brain_csf_ventricular, brain_csf_sas_cranial … (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="abemaciclib" model-id="Abemaciclib_Wickramasinghe2025_nlmixr2lib_cns_pbpk" status="needs_review" stale="false" population="" measured-compound="abemaciclib" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Wickramasinghe_2025)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wickramasinghe_2025_abemaciclib_cns_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wickramasinghe_2025_abemaciclib_cns_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CP_ABEMACICLIB_UM = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wickramasinghe_2025_abemaciclib_cns_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wickramasinghe_2025_abemaciclib_cns_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CP_ABEMACICLIB_UM = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,106 @@ not matched (stem Wickramasinghe_2025)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 85 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wickramasinghe_2025_abemaciclib_cns_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `CLeffT3` | 0 | L/h | as estimated | yes |  |
+| `CLeffccsf` | 0 | L/h | as estimated | yes |  |
+| `CLeffvcsf` | 0 | L/h | as estimated | yes |  |
+| `CLmet1` | 0 | L/h | as estimated | yes |  |
+| `CLmet2` | 0 | L/h | as estimated | yes |  |
+| `CLupT1` | 0 | L/h | as estimated | yes |  |
+| `CLupT2` | 0 | L/h | as estimated | yes |  |
+| `CLupT3` | 0 | L/h | as estimated | yes |  |
+| `CLupbbb1` | 0 | L/h | as estimated | yes |  |
+| `CLupbbb2` | 0 | L/h | as estimated | yes |  |
+| `CLupccsf` | 0 | L/h | as estimated | yes |  |
+| `CLupvcsf` | 0 | L/h | as estimated | yes |  |
+| `QSoutr` | 0 | L/h | as estimated | yes |  |
+| `lCLeffT1` | 0.0584 | L/h | log (shown back-transformed) | yes | 20 |
+| `lCLeffT2` | 0.0088 | L/h | log (shown back-transformed) | yes | 20 |
+| `lCLeffbbb1` | 0.292 | L/h | log (shown back-transformed) | yes | 20 |
+| `lCLeffbbb2` | 2.92 | L/h | log (shown back-transformed) | yes | 20 |
+| `lPSB1` | 2.548 | L/h | log (shown back-transformed) | yes | 20 |
+| `lPSB1B2` | 0.01 | L/h | log (shown back-transformed) | yes | 20 |
+| `lPSB2` | 25.48 | L/h | log (shown back-transformed) | yes | 20 |
+| `lPSB2T1` | 0.01 | L/h | log (shown back-transformed) | yes | 20 |
+| `lPSC` | 1.707 | L/h | log (shown back-transformed) | yes | 20 |
+| `lPSE1` | 50.96 | L/h | log (shown back-transformed) | yes | 20 |
+| `lPSE2` | 25.48 | L/h | log (shown back-transformed) | yes | 20 |
+| `lPST1` | 2.038 | L/h | log (shown back-transformed) | yes | 20 |
+| `lPST1T2` | 0.01 | L/h | log (shown back-transformed) | yes | 20 |
+| `lPST2` | 5.096 | L/h | log (shown back-transformed) | yes | 20 |
+| `lPST2T3` | 0.01 | L/h | log (shown back-transformed) | yes | 20 |
+| `lPST3` | 0.5096 | L/h | log (shown back-transformed) | yes | 20 |
+| `lPSV` | 0.8408 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQCsink` | 0.013 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQSin1` | 0.0126 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQSin1r` | 0.0013 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQSin2` | 0.0084 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQSin2r` | 0.0008 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQSout` | 0.0004 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQSsink` | 0.008 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbrain` | 39 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkB1B2` | 0.0005 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkB1C` | 0.0016 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkB1V` | 0.0002 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkB2B1` | 0.0005 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkB2C` | 0.0142 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkB2T1` | 0.0005 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkCB1` | 0.0013 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkCB2` | 0.0113 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkCT1` | 0.0013 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkCT2` | 0.0002 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkCT3` | 0.0002 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkT1B2` | 0.0005 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkT1C` | 0.0016 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkT1T2` | 0.0002 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkT2C` | 0.0003 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkT2T1` | 0.0002 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkT2T3` | 0.0002 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkT3C` | 0.0002 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkT3T2` | 0.0002 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQbulkVB1` | 0.0001 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQglyccsf` | 0.0065 | L/h | log (shown back-transformed) | yes | 20 |
+| `lQglyscsf` | 0.004 | L/h | log (shown back-transformed) | yes | 20 |
+| `lVT1` | 0.07 | L | log (shown back-transformed) | yes | 20 |
+| `lVT2` | 0.035 | L | log (shown back-transformed) | yes | 20 |
+| `lVT3` | 0.0035 | L | log (shown back-transformed) | yes | 20 |
+| `lVbb` | 0.063 | L | log (shown back-transformed) | yes | 20 |
+| `lVbm1` | 0.12 | L | log (shown back-transformed) | yes | 20 |
+| `lVbm2` | 1.08 | L | log (shown back-transformed) | yes | 20 |
+| `lVccsf` | 0.045 | L | log (shown back-transformed) | yes | 20 |
+| `lVscsf` | 0.08 | L | log (shown back-transformed) | yes | 20 |
+| `lVvcsf` | 0.025 | L | log (shown back-transformed) | yes | 20 |
+| `lfuT1` | 0.009 |  | log (shown back-transformed) | yes | 20 |
+| `lfuT2` | 0.016 |  | log (shown back-transformed) | yes | 20 |
+| `lfuT3` | 0.016 |  | log (shown back-transformed) | yes | 20 |
+| `lfubb` | 0.026 |  | log (shown back-transformed) | yes | 20 |
+| `lfubm1` | 0.006 |  | log (shown back-transformed) | yes | 20 |
+| `lfubm2` | 0.006 |  | log (shown back-transformed) | yes | 20 |
+| `lfuccsf` | 0.289 |  | log (shown back-transformed) | yes | 20 |
+| `lfuvcsf` | 0.289 |  | log (shown back-transformed) | yes | 20 |
+| `llamT1` | 0.0676 |  | log (shown back-transformed) | yes | 20 |
+| `llamT2` | 0.035 |  | log (shown back-transformed) | yes | 20 |
+| `llamT3` | 0.0114 |  | log (shown back-transformed) | yes | 20 |
+| `llambb` | 0.2238 |  | log (shown back-transformed) | yes | 20 |
+| `llambm1` | 0.154 |  | log (shown back-transformed) | yes | 20 |
+| `llambm2` | 0.154 |  | log (shown back-transformed) | yes | 20 |
+| `llamccsf` | 0.1864 |  | log (shown back-transformed) | yes | 20 |
+| `llamvcsf` | 0.1864 |  | log (shown back-transformed) | yes | 20 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +138,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states brain_vascular, brain_csf_adjacent, brain_deep, tumor_rim, tumor_bulk, tumor_core, brain_csf_ventricular, brain_csf_sas_cranial … (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states brain_vascular, brain_csf_adjacent, brain_deep, tumor_rim, tumor_bulk, tumor_core, brain_csf_ventricular, brain_csf_sas_cranial …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates CP_ABEMACICLIB_UM), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +151,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +191,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Babemaciclib%5D%20Abemaciclib_Wickramasinghe2025_nlmixr2lib_cns_pbpk&amp;body=Drug%3A%20abemaciclib%0ARecord%3A%20Abemaciclib_Wickramasinghe2025_nlmixr2lib_cns_pbpk%0APaper%3A%20Wickramasinghe_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_abemaciclib%2FAbemaciclib_Wickramasinghe2025_nlmixr2lib_cns_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Babemaciclib%5D%20Abemaciclib_Wickramasinghe2025_nlmixr2lib_cns_pbpk&amp;body=Drug%3A%20abemaciclib%0ARecord%3A%20Abemaciclib_Wickramasinghe2025_nlmixr2lib_cns_pbpk%0APaper%3A%20Wickramasinghe_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_abemaciclib%2FAbemaciclib_Wickramasinghe2025_nlmixr2lib_cns_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

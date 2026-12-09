@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: modelled infusion duration or rate.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="capivasertib" model-id="Capivasertib_Fernandez2025_nlmixr2lib" status="needs_review" stale="false" population="patients with cancer from six Phase I–III trials" measured-compound="capivasertib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="capivasertib" model-id="Capivasertib_Fernandez2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="capivasertib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Fernandez Teruel C, Cullberg M, González-García I, Schiavon G, Zhang L, Zhou D. Population Pharmacokinetics and Exposure-Response Analyses for Capivasertib in Combination With Fulvestrant in Patients With Breast Cancer. Clinical and translational science 18(7):e70286 (2025).
   ·  DOI: [10.1111/cts.70286](https://doi.org/10.1111/cts.70286)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`FernandezTeruel_2025_capivasertib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/FernandezTeruel_2025_capivasertib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 57, CONMED_PACLITAXEL = 0, DOSE_CAPIVASERTIB_MG = 480, FASTED_STRICT = 0, FORM_CAPSULE = 0, WT = 67, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`FernandezTeruel_2025_capivasertib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/FernandezTeruel_2025_capivasertib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 57, CONMED_PACLITAXEL = 0, DOSE_CAPIVASERTIB_MG = 480, FASTED_STRICT = 0, FORM_CAPSULE = 0, WT = 67, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,44 @@ Fernandez Teruel C, Cullberg M, González-García I, Schiavon G, Zhang L, Zhou D
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 19 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `FernandezTeruel_2025_capivasertib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `cl_time_hill` | 5 |  | as estimated | yes |  |
+| `e_age_cl` | -0.314 |  | as estimated |  |  |
+| `e_dose_cl_time_emax` | -0.00213 | 1/mg | as estimated |  |  |
+| `e_pacl_cl_time_emax` | 1.15 |  | as estimated | yes |  |
+| `e_wt_cl` | 0.302 |  | as estimated |  |  |
+| `e_wt_logitffo` | -1.27 |  | as estimated |  |  |
+| `lcl` | 59.6 | L/h | log (shown back-transformed) |  | 39.64 |
+| `lcl_t50` | 126 | h | log (shown back-transformed) |  |  |
+| `lcl_time_emax` | -1.87 |  | as estimated |  | 121.7 |
+| `ld1` | 45 | h | log (shown back-transformed) |  |  |
+| `lka` | 0.441 | 1/h | log (shown back-transformed) |  |  |
+| `logitffo` | 1.6 |  | as estimated |  | 81.4 |
+| `lq` | 2.52 | L/h | log (shown back-transformed) |  |  |
+| `lq2` | 23.4 | L/h | log (shown back-transformed) |  |  |
+| `ltlag_cap` | 0.468 | h | log (shown back-transformed) |  |  |
+| `ltlag_tab` | 0.287 | h | log (shown back-transformed) |  |  |
+| `lvc` | 49 | L | log (shown back-transformed) |  | 137.4 |
+| `lvp` | 113 | L | log (shown back-transformed) |  |  |
+| `lvp2` | 103 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by qwen3.8-27b (partly confirmed, agreement 0.88). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,72 +73,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: modelled infusion duration or rate.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of duration of zero‐order absorption; hours: this record has 45, the second reading none; it also differs on 2 more fields. That field does not shape the model.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model FernandezTeruel_2025_capivasertib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell cts70286-tbl-0002:row1:col3 = '0.441 (0.358, 0.538)'
-- unparsed cell cts70286-tbl-0002:row2:col3 = '59.3 (56.8, 62)'
-- unparsed cell cts70286-tbl-0002:row3:col3 = '49.7 (36.7, 68.9)'
-- unparsed cell cts70286-tbl-0002:row4:col3 = '116 (95.7, 137)'
-- unparsed cell cts70286-tbl-0002:row5:col3 = '2.36 (1.43, 3.38)'
-- unparsed cell cts70286-tbl-0002:row6:col3 = '−1.81 (−2.53, −1.44)'
-- unparsed cell cts70286-tbl-0002:row7:col3 = '0.461 (0.405, 0.505)'
-- unparsed cell cts70286-tbl-0002:row8:col3 = '1.47 (1.16, 2.18)'
-- unparsed cell cts70286-tbl-0002:row9:col3 = '127 (63.3, 144)'
-- unparsed cell cts70286-tbl-0002:row10:col3 = '23 (16.5, 31.6)'
-- unparsed cell cts70286-tbl-0002:row11:col3 = '98.7 (74, 159)'
-- unparsed cell cts70286-tbl-0002:row12:col3 = '45 (43.6, 45.6)'
-- unparsed cell cts70286-tbl-0002:row13:col3 = '0.928 (0.516, 1.58)'
-- unparsed cell cts70286-tbl-0002:row14:col3 = '44.9 (40.4, 49.2)'
-- unparsed cell cts70286-tbl-0002:row15:col3 = '−0.00209 (−0.00253, −0.00133)'
-- unparsed cell cts70286-tbl-0002:row16:col3 = '0.287 (0.223, 0.334)'
-- unparsed cell cts70286-tbl-0002:row17:col3 = '0.334 (0.189, 0.492)'
-- unparsed cell cts70286-tbl-0002:row18:col3 = '−1.2 (−1.62, −0.811)'
-- unparsed cell cts70286-tbl-0002:row19:col3 = '−0.319 (−0.476, −0.151)'
-- unparsed cell cts70286-tbl-0002:row20:col3 = '37.5 (32.4, 42.4)'
-- unparsed cell cts70286-tbl-0002:row21:col3 = '103 (75.7, 143)'
-- unparsed cell cts70286-tbl-0002:row22:col3 = '89.1 (54.5, 132)'
-- unparsed cell cts70286-tbl-0002:row23:col3 = '73.2 (60.2, 95.5)'
-- unparsed cell cts70286-tbl-0002:row24:col3 = '66.4 (51.2, 78.3)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | partly confirmed | 0.88 (22/25 fields) | 3 |
-
-<details><summary>3 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[duration of zero‐order absorption; hours]` | 45 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[logit of fraction of dose absorbed as first‐order]` | 1.6 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[time (h) at which inhibition of cl/f is reduced by half]` | 126 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -153,5 +127,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcapivasertib%5D%20Capivasertib_Fernandez2025_nlmixr2lib&amp;body=Drug%3A%20capivasertib%0ARecord%3A%20Capivasertib_Fernandez2025_nlmixr2lib%0APaper%3A%20Fernandez_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_capivasertib%2FCapivasertib_Fernandez2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 22:20 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcapivasertib%5D%20Capivasertib_Fernandez2025_nlmixr2lib&amp;body=Drug%3A%20capivasertib%0ARecord%3A%20Capivasertib_Fernandez2025_nlmixr2lib%0APaper%3A%20Fernandez_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_capivasertib%2FCapivasertib_Fernandez2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

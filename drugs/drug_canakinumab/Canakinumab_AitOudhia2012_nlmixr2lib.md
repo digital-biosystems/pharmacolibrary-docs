@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_il1b, crp1, crp2, crp3, acrl.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="canakinumab" model-id="Canakinumab_AitOudhia2012_nlmixr2lib" status="needs_review" stale="false" population="patients with rheumatoid arthritis" measured-compound="canakinumab" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="canakinumab" model-id="Canakinumab_AitOudhia2012_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="canakinumab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Ait-Oudhia S, Lowe PJ, Mager DE. Bridging Clinical Outcomes of Canakinumab Treatment in Patients With Rheumatoid Arthritis With a Population Model of IL-1β Kinetics. CPT: pharmacometrics & systems pharmacology 1(9):e5 (2012).
   ·  DOI: [10.1038/psp.2012.6](https://doi.org/10.1038/psp.2012.6)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`AitOudhia_2012_canakinumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/AitOudhia_2012_canakinumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`AitOudhia_2012_canakinumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/AitOudhia_2012_canakinumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,46 @@ Ait-Oudhia S, Lowe PJ, Mager DE. Bridging Clinical Outcomes of Canakinumab Treat
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 21 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `AitOudhia_2012_canakinumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `acrshift` | 0 |  | as estimated | yes |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |  |
+| `lbeta` | 0.25 |  | log (shown back-transformed) |  | 75.3 |
+| `lcl` | 0.104 | L/day | log (shown back-transformed) |  | 11.8 |
+| `lcl_ligand` | 13.7 | L/day | log (shown back-transformed) |  | 32.4 |
+| `lcrp0` | 8.44 | mg/L | log (shown back-transformed) |  | 66.9 |
+| `lec50` | 0.204 | pg/mL | log (shown back-transformed) |  |  |
+| `lemax` | 0.741 |  | log (shown back-transformed) |  |  |
+| `lfdepot` | 0.667 |  | log (shown back-transformed) |  | 3.68 |
+| `lgamma` | 1.92 |  | log (shown back-transformed) |  | 63.6 |
+| `lka` | 0.266 | 1/day | log (shown back-transformed) |  | 5 |
+| `lkd` | 0.38 | nmol/L | log (shown back-transformed) |  | 34 |
+| `lkout` | 1.06 | 1/day | log (shown back-transformed) |  | 32.4 |
+| `lkplb` | 0.0524 | 1/day | log (shown back-transformed) |  |  |
+| `lksyn` | 7.4 | ng/day | log (shown back-transformed) |  |  |
+| `lq` | 0.165 | L/day | log (shown back-transformed) |  | 13.2 |
+| `ltau` | 55.9 | day | log (shown back-transformed) |  |  |
+| `lvc` | 3.71 | L | log (shown back-transformed) |  | 37 |
+| `lvp` | 2.24 | L | log (shown back-transformed) |  | 39.9 |
+| `plbmax` | 0.259 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.536). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,65 +75,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_il1b, crp1, crp2, crp3, acrl.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_il1b, crp1, crp2, crp3, acrl), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has canakinumab, the second reading unknown; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model AitOudhia_2012_canakinumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- final table tbl1: grid unusable → re-running vision table extraction for Ait-Oudhia_2012
-- unparsed cell Ait-Oudhia_2012_table_p4_1:row4:col1 = 'Free IL-1β clearance'
-- unparsed cell Ait-Oudhia_2012_table_p4_1:row11:col1 = 'Total IL-1β proportional error'
-- unparsed cell Ait-Oudhia_2012_table_p4_1:row12:col1 = 'Total IL-1β additive error'
-- unparsed cell Ait-Oudhia_2012_table_p4_2:row6:col1 = 'Maximum effect of free IL-1β'
-- unparsed cell Ait-Oudhia_2012_table_p4_2:row7:col1 = 'Free IL-1β concentration inducing 50% of Emax'
-- companion parameter table p4_2 transcribed (13 record(s))
-- no LLM table selection; kept 2 deterministically-scored parameter table(s)
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.536 (15/28 fields) | 13 |
-
-<details><summary>13 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cld]` | 0.174 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 0.38 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp]` | 2.71 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ_crpo]` |  | 8.44 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ_f]` |  | 0.667 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ_ka].parameter_id` | Q95 | Q49 | mismatch |
-| `gpt-oss-120b` | `parameters[θ_kd].parameter_id` | Q1 | Q331 | mismatch |
-| `gpt-oss-120b` | `parameters[θ_q]` |  | 0.165 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ_t]` |  | 55.9 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ_vp].parameter_id` | Q61 | Q64 | mismatch |
-| `gpt-oss-120b` | `parameters[θ_β].parameter_id` | Q900 | Q47 | mismatch |
-| `gpt-oss-120b` | `parameters[θ_γ]` | 1.92 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.primary_analyte` | canakinumab | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -146,5 +129,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcanakinumab%5D%20Canakinumab_AitOudhia2012_nlmixr2lib&amp;body=Drug%3A%20canakinumab%0ARecord%3A%20Canakinumab_AitOudhia2012_nlmixr2lib%0APaper%3A%20Ait-Oudhia_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_canakinumab%2FCanakinumab_AitOudhia2012_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 23:49 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcanakinumab%5D%20Canakinumab_AitOudhia2012_nlmixr2lib&amp;body=Drug%3A%20canakinumab%0ARecord%3A%20Canakinumab_AitOudhia2012_nlmixr2lib%0APaper%3A%20Ait-Oudhia_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_canakinumab%2FCanakinumab_AitOudhia2012_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

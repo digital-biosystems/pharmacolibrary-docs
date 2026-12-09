@@ -15,7 +15,7 @@
 Carrothers TJ, Lagraauw HM, Lindbom L, Riccobene TA. Population Pharmacokinetic and Pharmacokinetic/Pharmacodynamic Target Attainment Analyses for Dalbavancin in Pediatric Patients. The Pediatric infectious disease journal 42(2):99–105 (2023).
   ·  DOI: [10.1097/INF.0000000000003764](https://doi.org/10.1097/INF.0000000000003764)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Carrothers_2023_dalbavancin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Carrothers_2023_dalbavancin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 8.5, ALB = 4.2, CRCL = 74.06, STUDY_PHASE3 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Carrothers_2023_dalbavancin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Carrothers_2023_dalbavancin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 8.5, ALB = 4.2, CRCL = 74.06, STUDY_PHASE3 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Carrothers TJ, Lagraauw HM, Lindbom L, Riccobene TA. Population Pharmacokinetic 
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_dalbavancin v1_dalbavancin q_dalbavancin v2_dalbavancin q2_dalbavancin v3_dalbavancin"></div>
 
@@ -45,6 +45,28 @@ Carrothers TJ, Lagraauw HM, Lindbom L, Riccobene TA. Population Pharmacokinetic 
 | vp2 | V3 | 5.57 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dalbavancin/Dalbavancin_Carrothers2023_nlmixr2lib/Dalbavancin_Carrothers2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Carrothers_2023_dalbavancin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_alb_fcentral` | 0.385 |  | as estimated |  |
+| `e_crcl_cl` | 0.0681 |  | as estimated |  |
+| `e_crcl_cl_lt2y` | 0.167 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `lcl` | 0.0578 | L/h | log (shown back-transformed) |  |
+| `lfcentral` | 1 |  | log (shown back-transformed) | yes |
+| `lq` | 0.794 | L/h | log (shown back-transformed) |  |
+| `lq2` | 0.00996 | L/h | log (shown back-transformed) |  |
+| `lvc` | 4.58 | L | log (shown back-transformed) |  |
+| `lvp` | 6.1 | L | log (shown back-transformed) |  |
+| `lvp2` | 5.57 | L | log (shown back-transformed) |  |
+| `propSd_Cc_phase1` | 0.123 |  | as estimated |  |
+| `propSd_Cc_phase3` | 0.173 |  | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -87,7 +109,7 @@ Extracted — dalbavancin: CL 0.0566 L/h, V1 4.58 L, Q 0.794 L/h, V2 6.1 L, Q2 0
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -138,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdalbavancin%5D%20Dalbavancin_Carrothers2023_nlmixr2lib&amp;body=Drug%3A%20dalbavancin%0ARecord%3A%20Dalbavancin_Carrothers2023_nlmixr2lib%0APaper%3A%20Carrothers_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dalbavancin%2FDalbavancin_Carrothers2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 11:55 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdalbavancin%5D%20Dalbavancin_Carrothers2023_nlmixr2lib&amp;body=Drug%3A%20dalbavancin%0ARecord%3A%20Dalbavancin_Carrothers2023_nlmixr2lib%0APaper%3A%20Carrothers_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dalbavancin%2FDalbavancin_Carrothers2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

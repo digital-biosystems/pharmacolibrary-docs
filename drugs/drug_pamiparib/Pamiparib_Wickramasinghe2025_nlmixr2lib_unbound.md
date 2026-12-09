@@ -5,15 +5,15 @@
 
 # pamiparib — `Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="pamiparib" model-id="Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound" status="accepted_with_caveats" stale="false" population="glioblastoma patients" measured-compound="pamiparib" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="pamiparib" model-id="Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound" status="accepted_with_caveats" stale="false" population="" measured-compound="pamiparib" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Wickramasinghe C, Kim S, Jiang Y, Bao X, Yue Y, Jiang J et al. Population Pharmacokinetic Modeling of Total and Unbound Pamiparib in Glioblastoma Patients: Insights into Drug Disposition and Dosing Optimization. Pharmaceutics 17(4) (2025).
   ·  DOI: [10.3390/pharmaceutics17040524](https://doi.org/10.3390/pharmaceutics17040524)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wickramasinghe_2025_pamiparib_unbound`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wickramasinghe_2025_pamiparib_unbound.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 60, CRCL = 100, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wickramasinghe_2025_pamiparib_unbound`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wickramasinghe_2025_pamiparib_unbound.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 60, CRCL = 100, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Wickramasinghe C, Kim S, Jiang Y, Bao X, Yue Y, Jiang J et al. Population Pharma
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 6 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound/Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound.svg" alt="Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -40,6 +40,20 @@ Wickramasinghe C, Kim S, Jiang Y, Bao X, Yue Y, Jiang J et al. Population Pharma
 | ka | kabs | 1.7 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pamiparib/Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound/Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wickramasinghe_2025_pamiparib_unbound` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_age_cl` | -0.016 | 1/year | as estimated |  |
+| `e_crcl_vc` | 0.0087 |  | as estimated |  |
+| `lcl` | 163 | L/h | log (shown back-transformed) |  |
+| `lfu` | 0.042 |  | log (shown back-transformed) | 11.03 |
+| `lka` | 1.7 | 1/h | log (shown back-transformed) |  |
+| `lvc` | 402 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -85,34 +99,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Wickramasinghe_2025_pamiparib_unbound (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell pharmaceutics-17-00524-t003:row2:col3 = '(0.64, 4.15)'
-- unparsed cell pharmaceutics-17-00524-t003:row2:col6 = '(0.67, 4.07)'
-- unparsed cell pharmaceutics-17-00524-t003:row3:col3 = '(8, 30)'
-- unparsed cell pharmaceutics-17-00524-t003:row3:col6 = '(219, 787)'
-- unparsed cell pharmaceutics-17-00524-t003:row4:col3 = '(3.6, 15.9)'
-- unparsed cell pharmaceutics-17-00524-t003:row4:col6 = '(83, 454)'
-- unparsed cell pharmaceutics-17-00524-t003:row5:col3 = '(0.039, 0.044)'
-- unparsed cell pharmaceutics-17-00524-t003:row5:col6 = '(0.039, 0.044)'
-- unparsed cell pharmaceutics-17-00524-t003:row6:col3 = '(0.0035, 0.015)'
-- unparsed cell pharmaceutics-17-00524-t003:row6:col6 = '(0.0027, 0.014)'
-- unparsed cell pharmaceutics-17-00524-t003:row7:col3 = '(−0.03, −0.0054)'
-- unparsed cell pharmaceutics-17-00524-t003:row7:col6 = '(−0.032, −0.0053)'
-- unparsed cell pharmaceutics-17-00524-t003:row8:col3 = '(1.0, 2.3)'
-- unparsed cell pharmaceutics-17-00524-t003:row8:col6 = '(1.1, 2.34)'
-- unparsed cell pharmaceutics-17-00524-t003:row9:col3 = '(0.16, 0.5)'
-- unparsed cell pharmaceutics-17-00524-t003:row9:col6 = '(0.16, 0.5)'
-- unparsed cell pharmaceutics-17-00524-t003:row10:col3 = '(0.35, 0.56)'
-- unparsed cell pharmaceutics-17-00524-t003:row10:col6 = '(0.37, 0.37)'
-- unparsed cell pharmaceutics-17-00524-t003:row11:col3 = '(0.06, 0.16)'
-- unparsed cell pharmaceutics-17-00524-t003:row11:col6 = '(0.059, 0.15)'
-- companion parameter table 2 transcribed (56 record(s), model stage 'final')
-- LLM selected parameter table(s) 2
-- dropped sensitivity-analysis table(s) 3 from the LLM selection — perturbations of a model, not a model
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -224,5 +213,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpamiparib%5D%20Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound&amp;body=Drug%3A%20pamiparib%0ARecord%3A%20Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound%0APaper%3A%20Wickramasinghe_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pamiparib%2FPamiparib_Wickramasinghe2025_nlmixr2lib_unbound%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 22:35 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpamiparib%5D%20Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound&amp;body=Drug%3A%20pamiparib%0ARecord%3A%20Pamiparib_Wickramasinghe2025_nlmixr2lib_unbound%0APaper%3A%20Wickramasinghe_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pamiparib%2FPamiparib_Wickramasinghe2025_nlmixr2lib_unbound%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

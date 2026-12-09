@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: modelled infusion duration or rate (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="atogepant" model-id="Atogepant_Schlachter2026_nlmixr2lib" status="needs_review" stale="false" population="healthy participants and patients with migraine" measured-compound="atogepant" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="atogepant" model-id="Atogepant_Schlachter2026_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="atogepant" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Schlachter L, Stodtmann S, Voelkner A, Jonsson F, Lagraauw HM, Boinpally RR. Population Pharmacokinetics of Atogepant for the Prevention of Migraine. Clinical pharmacokinetics 65(1):149–164 (2026).
   ·  DOI: [10.1007/s40262-025-01566-5](https://doi.org/10.1007/s40262-025-01566-5)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Schlachter_2026_atogepant`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Schlachter_2026_atogepant.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_ITRACONAZOLE = 0, CONMED_QUINIDINE = 0, CONMED_RIFAMPICIN_MD = 0, CONMED_RIFAMPICIN_SD = 0, DIS_HEALTHY = 0, DOSE_ATOGEPANT_MG = None, FED_HIGHFAT = 0, FORM_ATOGEPANT_EARLYTAB = 0, HEPIMP_SEV = 0, OCC = 0, STUDY_ATOGEPANT_PHASE3 = 0, STUDY_CGP_MD_01 = 0, STUDY_CGP_PK_02 = 0, WT = 76.8, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Schlachter_2026_atogepant`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Schlachter_2026_atogepant.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_ITRACONAZOLE = 0, CONMED_QUINIDINE = 0, CONMED_RIFAMPICIN_MD = 0, CONMED_RIFAMPICIN_SD = 0, DIS_HEALTHY = 0, DOSE_ATOGEPANT_MG = None, FED_HIGHFAT = 0, FORM_ATOGEPANT_EARLYTAB = 0, HEPIMP_SEV = 0, OCC = 0, STUDY_ATOGEPANT_PHASE3 = 0, STUDY_CGP_MD_01 = 0, STUDY_CGP_PK_02 = 0, WT = 76.8, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,50 @@ Schlachter L, Stodtmann S, Voelkner A, Jonsson F, Lagraauw HM, Boinpally RR. Pop
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 29 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Schlachter_2026_atogepant` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `bpr` | 0.573 |  | as estimated |  |  |
+| `e_conmed_itraconazole_cl` | -0.662 |  | as estimated |  |  |
+| `e_conmed_itraconazole_fdepot` | 0.949 |  | as estimated |  |  |
+| `e_conmed_quinidine_cl` | -0.285 |  | as estimated |  |  |
+| `e_conmed_rifampicin_md_cl` | 0.818 |  | as estimated |  |  |
+| `e_conmed_rifampicin_md_fdepot` | -0.248 |  | as estimated |  |  |
+| `e_conmed_rifampicin_sd_cl` | -0.128 |  | as estimated |  |  |
+| `e_conmed_rifampicin_sd_fdepot` | 1.42 |  | as estimated |  |  |
+| `e_dis_healthy_cl` | 0.3161 |  | as estimated |  |  |
+| `e_dose_atogepant_mg_d1` | 0.199 |  | as estimated |  |  |
+| `e_dose_atogepant_mg_fdepot` | 0.119 |  | as estimated |  |  |
+| `e_fed_highfat_tlag` | 0.672 |  | as estimated |  |  |
+| `e_form_atogepant_earlytab_d1` | -0.353 |  | as estimated |  |  |
+| `e_hepimp_sev_cl` | -0.366 |  | as estimated |  |  |
+| `e_wt_vc` | 0.411 |  | as estimated |  |  |
+| `fzo` | 0.693 |  | as estimated |  |  |
+| `lcl` | 17.4 | L/h | log (shown back-transformed) |  | 15.68 |
+| `ld1` | 0.908 | h | log (shown back-transformed) |  | 42.08 |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 51.35 |
+| `lq` | 1.43 | L/h | log (shown back-transformed) |  | 77.56 |
+| `lq2` | 1.68 | L/h | log (shown back-transformed) |  |  |
+| `ltlag` | 0.276 | h | log (shown back-transformed) |  |  |
+| `lvc` | 86.1 | L | log (shown back-transformed) |  |  |
+| `lvp` | 40.5 | L | log (shown back-transformed) |  | 90.77 |
+| `lvp2` | 13 | L | log (shown back-transformed) |  |  |
+| `propSdCgpMd01` | 0.585 |  | as estimated |  |  |
+| `propSdCgpPk02` | 0.228 |  | as estimated |  |  |
+| `propSdPhase1` | 0.307 |  | as estimated |  |  |
+| `propSdPhase3` | 0.491 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,31 +83,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: modelled infusion duration or rate (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates DOSE_ATOGEPANT_MG), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Schlachter_2026_atogepant (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row18:col5 = '(−0.669 to −0.654)'
-- unparsed cell Tab2:row19:col5 = '(−0.164 to −0.0924)'
-- unparsed cell Tab2:row25:col5 = '(−0.305 to −0.266)'
-- unparsed cell Tab2:row27:col5 = '(−0.325 to −0.172)'
-- unparsed cell Tab2:row29:col5 = '(−0.503 to −0.230)'
-- unparsed cell Tab2:row32:col1 = '−0.44/−0.42'
-- unparsed cell Tab2:row32:col5 = '(−0.507 to −0.198)'
-- LLM selected parameter table(s) 2
-- captured model equation F = 86.1 * (bodyweight/76.8)^
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -112,5 +137,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batogepant%5D%20Atogepant_Schlachter2026_nlmixr2lib&amp;body=Drug%3A%20atogepant%0ARecord%3A%20Atogepant_Schlachter2026_nlmixr2lib%0APaper%3A%20Schlachter_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_atogepant%2FAtogepant_Schlachter2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 06:23 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batogepant%5D%20Atogepant_Schlachter2026_nlmixr2lib&amp;body=Drug%3A%20atogepant%0ARecord%3A%20Atogepant_Schlachter2026_nlmixr2lib%0APaper%3A%20Schlachter_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_atogepant%2FAtogepant_Schlachter2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

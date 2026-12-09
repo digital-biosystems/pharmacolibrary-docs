@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states complex_ttr1, complex_ttr2, ttr_free, ttr_monomer, complex_albumin, albumin (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="tafamidis" model-id="Tafamidis_Ulaszek2026_nlmixr2lib_qsp" status="needs_review" stale="false" population="virtual healthy male subjects aged 30-40 years" measured-compound="tafamidis" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="tafamidis" model-id="Tafamidis_Ulaszek2026_nlmixr2lib_qsp" status="needs_review" stale="false" population="" measured-compound="tafamidis" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Ulaszek S, Lisowski B, Wiśniowska B, Polak S. Exploring Tafamidis Effects Through PBPK-QSP Modelling. Pharmaceutics 18(3) (2026).
   ·  DOI: [10.3390/pharmaceutics18030367](https://doi.org/10.3390/pharmaceutics18030367)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ulaszek_2026_tafamidis_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ulaszek_2026_tafamidis_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, CP_TAFAMIDIS_UM = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ulaszek_2026_tafamidis_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ulaszek_2026_tafamidis_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, CP_TAFAMIDIS_UM = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -22,19 +22,36 @@ Ulaszek S, Lisowski B, Wiśniowska B, Polak S. Exploring Tafamidis Effects Throu
 
 **Dosing:** iv.
 
-**Dosed compound ≠ measured compound:** dosed tafamidis meglumine, measured tafamidis.
-
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ulaszek_2026_tafamidis_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `f_kdeg_bound` | 0.735 |  | as estimated | yes |
+| `kdeg` | 0.01512 | 1/h | as estimated | yes |
+| `kdeg_monomer` | 0.016 | 1/h | as estimated | yes |
+| `kdiss` | 0.0024 | 1/h | as estimated | yes |
+| `koff1` | 50.2 | 1/h | as estimated | yes |
+| `koff2` | 2999 | 1/h | as estimated | yes |
+| `koff_alb` | 1800 | 1/h | as estimated | yes |
+| `kon1` | 1.62e+04 |  | as estimated | yes |
+| `kon2` | 1.26e+04 |  | as estimated | yes |
+| `kon_alb` | 1000 |  | as estimated | yes |
+| `kreassoc` | 3.6e+05 |  | as estimated | yes |
+| `ksyn` | 0.09256 | uM/h | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -48,50 +65,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states complex_ttr1, complex_ttr2, ttr_free, ttr_monomer, complex_albumin, albumin (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states complex_ttr1, complex_ttr2, ttr_free, ttr_monomer, complex_albumin, albumin), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates CP_TAFAMIDIS_UM), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Ulaszek_2026_tafamidis_qsp (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell pharmaceutics-18-00367-t002:row2:col2 = '171,000 (125,000–258,000)'
-- unparsed cell pharmaceutics-18-00367-t002:row2:col3 = '179,721 (127,744–254,519)'
-- unparsed cell pharmaceutics-18-00367-t002:row5:col2 = '8950 (6580–14,600)'
-- unparsed cell pharmaceutics-18-00367-t002:row5:col3 = '9085 (6819.28–12,840.15)'
-- unparsed cell pharmaceutics-18-00367-t002:row7:col2 = '2.0 (0.5–6.0)'
-- unparsed cell pharmaceutics-18-00367-t002:row7:col3 = '1.90 (1.18–3.84)'
-- unparsed cell pharmaceutics-18-00367-t002:row10:col3 = '1.5 (0.5–4.05)'
-- unparsed cell pharmaceutics-18-00367-t002:row10:col4 = '2.26 (1.33–4.53)'
-- unparsed cell pharmaceutics-18-00367-t002:row15:col3 = '2.0 (1–6)'
-- unparsed cell pharmaceutics-18-00367-t002:row15:col4 = '2.3 (1.37–5.07)'
-- unparsed cell Ulaszek_2026_table_2:row1:col3 = 'Based on Ingenbleek et al. dataset, as explained in “Population-level sampling of TTR concentrations” section [9,14,42].'
-- unparsed cell Ulaszek_2026_table_2:row2:col3 = '[8]'
-- unparsed cell Ulaszek_2026_table_2:row3:col2 = '1μM3·h'
-- unparsed cell Ulaszek_2026_table_2:row3:col3 = '[46]'
-- unparsed cell Ulaszek_2026_table_2:row4:col3 = 'There are no data on this parameter available in the literature. We assume that for healthy volunteers it is the same as the average degradation rate of TTR [14].'
-- unparsed cell Ulaszek_2026_table_2:row5:col2 = '1μM·h'
-- unparsed cell Ulaszek_2026_table_2:row5:col3 = '[37]'
-- unparsed cell Ulaszek_2026_table_2:row6:col1 = '50.2OR28.8'
-- unparsed cell Ulaszek_2026_table_2:row6:col3 = 'Two alternative values presented: one fitted using KD from Nelson et al. (2020) combined with kon from Corazza et al. (2019); the other directly using koff from Corazza et al. (2019) [37,39].'
-- unparsed cell Ulaszek_2026_table_2:row7:col2 = '1μM·h'
-- unparsed cell Ulaszek_2026_table_2:row7:col3 = '[37]'
-- unparsed cell Ulaszek_2026_table_2:row8:col1 = '2998.8OR216'
-- unparsed cell Ulaszek_2026_table_2:row8:col3 = 'Two alternative values presented: one fitted using KD from Nelson et al. (2020) combined with kon from Corazza et al. (2019); the other directly using koff from Corazza et al. (2019) [37,39].'
-- unparsed cell Ulaszek_2026_table_2:row9:col2 = '1μM·h'
-- unparsed cell Ulaszek_2026_table_2:row12:col1 = 'Tdeg × 0.75'
-- unparsed cell Ulaszek_2026_table_2:row12:col3 = 'Analytically solved for ~33% increase in total TTR concentration.'
-- companion parameter table 2 transcribed (17 record(s))
-- LLM selected parameter table(s) 2, 4
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -131,5 +118,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btafamidis%5D%20Tafamidis_Ulaszek2026_nlmixr2lib_qsp&amp;body=Drug%3A%20tafamidis%0ARecord%3A%20Tafamidis_Ulaszek2026_nlmixr2lib_qsp%0APaper%3A%20Ulaszek_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tafamidis%2FTafamidis_Ulaszek2026_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 04:51 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btafamidis%5D%20Tafamidis_Ulaszek2026_nlmixr2lib_qsp&amp;body=Drug%3A%20tafamidis%0ARecord%3A%20Tafamidis_Ulaszek2026_nlmixr2lib_qsp%0APaper%3A%20Ulaszek_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tafamidis%2FTafamidis_Ulaszek2026_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

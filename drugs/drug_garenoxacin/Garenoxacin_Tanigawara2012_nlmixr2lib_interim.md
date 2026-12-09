@@ -5,15 +5,15 @@
 
 # garenoxacin — `Garenoxacin_Tanigawara2012_nlmixr2lib_interim`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="garenoxacin" model-id="Garenoxacin_Tanigawara2012_nlmixr2lib_interim" status="accepted_with_caveats" stale="false" population="patients with mild or moderate chronic respiratory diseases" measured-compound="garenoxacin" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="garenoxacin" model-id="Garenoxacin_Tanigawara2012_nlmixr2lib_interim" status="accepted_with_caveats" stale="false" population="" measured-compound="garenoxacin" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Tanigawara Y, Nozawa K, Tsuda H. Optimal dose finding of garenoxacin based on population pharmacokinetics/pharmacodynamics and Monte Carlo simulation. European journal of clinical pharmacology 68(1):39–53 (2012).
   ·  DOI: [10.1007/s00228-011-1095-3](https://doi.org/10.1007/s00228-011-1095-3)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tanigawara_2012_garenoxacin_interim`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tanigawara_2012_garenoxacin_interim.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 102, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tanigawara_2012_garenoxacin_interim`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tanigawara_2012_garenoxacin_interim.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 102, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Tanigawara Y, Nozawa K, Tsuda H. Optimal dose finding of garenoxacin based on po
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 4 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_garenoxacin/Garenoxacin_Tanigawara2012_nlmixr2lib_interim/Garenoxacin_Tanigawara2012_nlmixr2lib_interim.svg" alt="Garenoxacin_Tanigawara2012_nlmixr2lib_interim diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -40,6 +40,18 @@ Tanigawara Y, Nozawa K, Tsuda H. Optimal dose finding of garenoxacin based on po
 | ka | kabs | 4.72 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_garenoxacin/Garenoxacin_Tanigawara2012_nlmixr2lib_interim/Garenoxacin_Tanigawara2012_nlmixr2lib_interim_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Tanigawara_2012_garenoxacin_interim` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_crcl_cl` | 0.167 |  | as estimated |
+| `lcl` | 66.7 | mL/min | log (shown back-transformed) |
+| `lka` | 4.72 | 1/h | log (shown back-transformed) |
+| `lvc` | 61.8 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -85,33 +97,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Tanigawara_2012_garenoxacin_interim (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab4:row3:col5 = '65.3 (62.2 –76.3)'
-- unparsed cell Tab4:row4:col5 = '0.184 (0.109 –0.261)'
-- unparsed cell Tab4:row5:col5 = '0.328 (0.090–0.540)'
-- unparsed cell Tab4:row7:col5 = '55.4 (49.8–68.4)'
-- unparsed cell Tab4:row8:col5 = '0.502 (0.195 –0.873)'
-- unparsed cell Tab4:row9:col5 = '8.02 (3.85–10.56)'
-- unparsed cell Tab4:row10:col5 = '2.16 (1.69–2.99)'
-- unparsed cell Tab4:row13:col2 = '20.6%'
-- unparsed cell Tab4:row13:col4 = '20.1%'
-- unparsed cell Tab4:row13:col5 = '0.0374 (0.0149–0.0673)'
-- unparsed cell Tab4:row14:col2 = '21.0%'
-- unparsed cell Tab4:row14:col4 = '15.8%'
-- unparsed cell Tab4:row14:col5 = '0.156 (0.0181–0.3915)'
-- unparsed cell Tab4:row15:col5 = '0.0096 (0.0036–0.0385)'
-- unparsed cell Tab4:row17:col2 = '162%'
-- unparsed cell Tab4:row17:col4 = '64.1%'
-- unparsed cell Tab4:row17:col5 = '0.470 (0.269–1.073)'
-- unparsed cell Tab4:row19:col2 = '25.4%'
-- unparsed cell Tab4:row19:col4 = '32.4%'
-- unparsed cell Tab4:row19:col5 = '0.113 (0.095–0.162)'
-- LLM selected parameter table(s) 4
-- captured model equation V/F = θ3 * (WT/55)^θ4
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -222,5 +210,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgarenoxacin%5D%20Garenoxacin_Tanigawara2012_nlmixr2lib_interim&amp;body=Drug%3A%20garenoxacin%0ARecord%3A%20Garenoxacin_Tanigawara2012_nlmixr2lib_interim%0APaper%3A%20Tanigawara_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_garenoxacin%2FGarenoxacin_Tanigawara2012_nlmixr2lib_interim%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-13 11:44 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgarenoxacin%5D%20Garenoxacin_Tanigawara2012_nlmixr2lib_interim&amp;body=Drug%3A%20garenoxacin%0ARecord%3A%20Garenoxacin_Tanigawara2012_nlmixr2lib_interim%0APaper%3A%20Tanigawara_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_garenoxacin%2FGarenoxacin_Tanigawara2012_nlmixr2lib_interim%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

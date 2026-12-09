@@ -2,11 +2,20 @@
  "dose_source": "WHO ATC DDD 10 mg oral (M01AH03)",
  "model_id": "Valdecoxib_Tan2016_reference",
  "molar_masses": {
-  "central.C": 0.314359
+  "central.C": 0.314359,
+  "peripheral.C": 0.314359,
+  "peripheral2.C": 0.314359
  },
  "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment",
+  "peripheral2.C": "second peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C",
+  "peripheral2.C"
  ],
  "parameters": {
   "Cl": 0.00018530555555555555,

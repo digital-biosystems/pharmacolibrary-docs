@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_ndmsel, peripheral1_ndmsel (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="selumetinib" model-id="Selumetinib_Patel2017_nlmixr2lib" status="needs_review" stale="false" population="adults with advanced solid tumors and children with recurrent low-grade gliomas" measured-compound="selumetinib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="selumetinib" model-id="Selumetinib_Patel2017_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="selumetinib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Patel YT, Daryani VM, Patel P, Zhou D, Fangusaro J, Carlile DJ et al. Population Pharmacokinetics of Selumetinib and Its Metabolite N-desmethyl-selumetinib in Adult Patients With Advanced Solid Tumors and Children With Low-Grade Gliomas. CPT: pharmacometrics & systems pharmacology 6(5):305–314 (2017).
   ·  DOI: [10.1002/psp4.12175](https://doi.org/10.1002/psp4.12175)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Patel_2017_selumetinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Patel_2017_selumetinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 53, ALT = 25, BSA = 1.81, FED = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Patel_2017_selumetinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Patel_2017_selumetinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 53, ALT = 25, BSA = 1.81, FED = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,45 @@ Patel YT, Daryani VM, Patel P, Zhou D, Fangusaro J, Carlile DJ et al. Population
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 20 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Patel_2017_selumetinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_age_vc` | 0.327 |  | as estimated |  |  |
+| `e_alt_cl` | 0.187 |  | as estimated |  |  |
+| `e_bsa_cl` | 0.923 |  | as estimated |  |  |
+| `e_bsa_fm` | 0.908 |  | as estimated |  |  |
+| `e_bsa_vc` | 1.24 |  | as estimated |  |  |
+| `e_fed_d1` | 4.09 | h | as estimated |  |  |
+| `e_fed_f` | 0.117 |  | as estimated |  |  |
+| `e_fed_tlag` | 0.348 | h | as estimated |  |  |
+| `lcl` | 13.5 | L/h | log (shown back-transformed) |  | 26.93 |
+| `lcl_ndmsel` | 240 | L/h | log (shown back-transformed) |  | 40.52 |
+| `ld1` | 0.622 | h | log (shown back-transformed) |  | 43.18 |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |  |
+| `lfm` | 1.37 |  | log (shown back-transformed) |  | 41.94 |
+| `lka` | 3.7 | 1/h | log (shown back-transformed) |  |  |
+| `lq` | 8.2 | L/h | log (shown back-transformed) |  | 58.58 |
+| `lq_ndmsel` | 49.5 | L/h | log (shown back-transformed) |  |  |
+| `ltlag` | 0.319 | h | log (shown back-transformed) |  | 42.35 |
+| `lvc` | 32.6 | L | log (shown back-transformed) |  | 47.18 |
+| `lvp` | 55 | L | log (shown back-transformed) |  | 68.85 |
+| `lvp_ndmsel` | 413 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.138). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,119 +74,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_ndmsel, peripheral1_ndmsel (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_ndmsel, peripheral1_ndmsel), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which compound was dosed: this record has selumetinib, the second reading unknown; it also differs on 24 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Patel_2017_selumetinib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp412175-tbl-0002:row2:col1 = 'Duration of zero‐order drug input in the gut (D1)'
-- unparsed cell psp412175-tbl-0002:row2:col4 = '0.612 (0.493–0.756)'
-- unparsed cell psp412175-tbl-0002:row3:col1 = 'Lag‐time for drug appearance in the gut (ALAG1)'
-- unparsed cell psp412175-tbl-0002:row3:col4 = '0.331 (0.293–0.376)'
-- unparsed cell psp412175-tbl-0002:row4:col4 = '13.6 (12.7–14.7)'
-- unparsed cell psp412175-tbl-0002:row5:col4 = '31.7 (16.9–37.9)'
-- unparsed cell psp412175-tbl-0002:row6:col4 = '53.8 (43.7–67.0)'
-- unparsed cell psp412175-tbl-0002:row7:col4 = '8.1 (6.3–10.4)'
-- unparsed cell psp412175-tbl-0002:row8:col4 = '3.7 (1.1–5.1)'
-- unparsed cell psp412175-tbl-0002:row9:col4 = '0.119 (0.024–0.209)'
-- unparsed cell psp412175-tbl-0002:row10:col4 = '4.05 (2.46–4.57)'
-- unparsed cell psp412175-tbl-0002:row11:col4 = '0.349 (0.303–0.475)'
-- unparsed cell psp412175-tbl-0002:row12:col4 = '0.892 (0.615–1.251)'
-- unparsed cell psp412175-tbl-0002:row13:col4 = '1.04 (0.22–2.08)'
-- unparsed cell psp412175-tbl-0002:row14:col4 = '0.357 (0.137–0.596)'
-- unparsed cell psp412175-tbl-0002:row15:col4 = '0.212 (0.110–0.316)'
-- unparsed cell psp412175-tbl-0002:row17:col1 = 'Interindividual variance for D1'
-- unparsed cell psp412175-tbl-0002:row17:col4 = '0.217 (0.084–0.495)'
-- unparsed cell psp412175-tbl-0002:row18:col1 = 'Interindividual variance for ALAG1'
-- unparsed cell psp412175-tbl-0002:row18:col4 = '0.168 (0.084–0.285)'
-- unparsed cell psp412175-tbl-0002:row19:col4 = '0.076 (0.042–0.118)'
-- unparsed cell psp412175-tbl-0002:row20:col1 = 'Interindividual variance for V2'
-- unparsed cell psp412175-tbl-0002:row20:col4 = '0.173 (0.074–0.478)'
-- unparsed cell psp412175-tbl-0002:row21:col1 = 'Interindividual variance for V3'
-- unparsed cell psp412175-tbl-0002:row21:col4 = '0.340 (0.193–0.552)'
-- unparsed cell psp412175-tbl-0002:row22:col4 = '0.279 (0.116–0.619)'
-- unparsed cell psp412175-tbl-0002:row23:col1 = 'Correlation between ηD1 and ηALAG1'
-- unparsed cell psp412175-tbl-0002:row24:col1 = 'Correlation between ηD1 and ηV2'
-- unparsed cell psp412175-tbl-0002:row25:col1 = 'Correlation between ηALAG1 and ηV2'
-- unparsed cell psp412175-tbl-0002:row26:col1 = 'Correlation between ηCL and ηV2'
-- unparsed cell psp412175-tbl-0002:row27:col1 = 'Correlation between ηV3 and ηQ'
-- unparsed cell psp412175-tbl-0002:row29:col1 = 'Inter‐occasion variance for D1'
-- unparsed cell psp412175-tbl-0002:row29:col4 = '0.257 (0.109–0.566)'
-- unparsed cell psp412175-tbl-0002:row30:col1 = 'Inter‐occasion variance for ALAG1'
-- unparsed cell psp412175-tbl-0002:row30:col4 = '0.297 (0.196–0.409)'
-- unparsed cell psp412175-tbl-0002:row31:col4 = '0.027 (0.013–0.042)'
-- unparsed cell psp412175-tbl-0002:row32:col1 = 'Inter‐occasion variance for V2'
-- unparsed cell psp412175-tbl-0002:row32:col4 = '0.235 (0.115–0.655)'
-- unparsed cell psp412175-tbl-0002:row34:col4 = '0.119 (0.102–0.137)'
-- unparsed cell psp412175-tbl-0002:row37:col4 = '1.37 (1.28–1.44)'
-- unparsed cell psp412175-tbl-0002:row38:col4 = '246 (232–275)'
-- unparsed cell psp412175-tbl-0002:row39:col4 = '50.0 (43.7–58.9)'
-- unparsed cell psp412175-tbl-0002:row40:col4 = '413 (349–505)'
-- unparsed cell psp412175-tbl-0002:row41:col4 = '0.274 (0.244–0.318)'
-- unparsed cell psp412175-tbl-0002:row42:col4 = '0.909 (0.792–1.095)'
-- unparsed cell psp412175-tbl-0002:row44:col4 = '0.215 (0.121–1.542)'
-- unparsed cell psp412175-tbl-0002:row45:col4 = '0.226 (0.109–1.326)'
-- unparsed cell psp412175-tbl-0002:row48:col4 = '0.138 (0.089–0.747)'
-- unparsed cell psp412175-tbl-0002:row50:col4 = '0.294 (0.278–0.322)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | not confirmed | 0.138 (4/29 fields) | 25 |
-
-<details><summary>25 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[θ10]` |  | 0.348 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ11]` |  | 0.923 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ12]` |  | 1.24 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ15].parameter_id` | Q63 | Q305 | mismatch |
-| `qwen3.8-27b` | `parameters[θ16]` | 240 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ17]` | 49.5 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ18]` | 413 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ19]` | 0.274 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ1]` | 0.622 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ1]` |  | 0.622 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ20]` | 0.908 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ2]` | 0.319 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ2]` |  | 0.319 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ3]` | 13.5 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ3]` |  | 13.5 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ4]` | 32.6 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ4]` |  | 32.6 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ5]` | 55 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ5]` |  | 55 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ6]` | 8.2 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ6]` |  | 8.2 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ8]` | 0.117 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ9]` |  | 4.09 | only_one_extracted |
-| `qwen3.8-27b` | `screen.dose_compound` | selumetinib | unknown | mismatch |
-| `qwen3.8-27b` | `screen.primary_analyte` | selumetinib | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -200,5 +128,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bselumetinib%5D%20Selumetinib_Patel2017_nlmixr2lib&amp;body=Drug%3A%20selumetinib%0ARecord%3A%20Selumetinib_Patel2017_nlmixr2lib%0APaper%3A%20Patel_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_selumetinib%2FSelumetinib_Patel2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 06:49 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bselumetinib%5D%20Selumetinib_Patel2017_nlmixr2lib&amp;body=Drug%3A%20selumetinib%0ARecord%3A%20Selumetinib_Patel2017_nlmixr2lib%0APaper%3A%20Patel_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_selumetinib%2FSelumetinib_Patel2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

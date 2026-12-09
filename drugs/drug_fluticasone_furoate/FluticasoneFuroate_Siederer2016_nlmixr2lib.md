@@ -5,15 +5,15 @@
 
 # fluticasone furoate — `FluticasoneFuroate_Siederer2016_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="fluticasone furoate" model-id="FluticasoneFuroate_Siederer2016_nlmixr2lib" status="accepted_with_caveats" stale="false" population="subjects with COPD and healthy subjects" measured-compound="fluticasone furoate" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="fluticasone furoate" model-id="FluticasoneFuroate_Siederer2016_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="fluticasone furoate" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Siederer S, Allen A, Yang S. Population Pharmacokinetics of Inhaled Fluticasone Furoate and Vilanterol in Subjects with Chronic Obstructive Pulmonary Disease. European journal of drug metabolism and pharmacokinetics 41(6):743–758 (2016).
   ·  DOI: [10.1007/s13318-015-0303-4](https://doi.org/10.1007/s13318-015-0303-4)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Siederer_2016_fluticasoneFuroate`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Siederer_2016_fluticasoneFuroate.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at RACE_ASIAN_CENTRAL_ARABIC_AMIND_OTH = 0, RACE_ASIAN_EAST_SE = 0, RACE_BLACK = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Siederer_2016_fluticasoneFuroate`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Siederer_2016_fluticasoneFuroate.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at RACE_ASIAN_CENTRAL_ARABIC_AMIND_OTH = 0, RACE_ASIAN_EAST_SE = 0, RACE_BLACK = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -21,13 +21,11 @@ Siederer S, Allen A, Yang S. Population Pharmacokinetics of Inhaled Fluticasone 
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed fluticasone furoate / vilanterol (inhaled), measured fluticasone furoate.
-
 ## Model
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_fluticasone_furoate/FluticasoneFuroate_Siederer2016_nlmixr2lib/FluticasoneFuroate_Siederer2016_nlmixr2lib.svg" alt="FluticasoneFuroate_Siederer2016_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -45,13 +43,29 @@ Siederer S, Allen A, Yang S. Population Pharmacokinetics of Inhaled Fluticasone 
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluticasone_furoate/FluticasoneFuroate_Siederer2016_nlmixr2lib/FluticasoneFuroate_Siederer2016_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Siederer_2016_fluticasoneFuroate` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_race_asian_central_arabic_amind_oth_cl` | -0.265 |  | as estimated |  |
+| `e_race_asian_east_se_cl` | -0.211 |  | as estimated |  |
+| `e_race_black_cl` | 0.0602 |  | as estimated |  |
+| `lcl` | 230 | L/h | log (shown back-transformed) |  |
+| `lka` | 0.0523 | 1/h | log (shown back-transformed) |  |
+| `lq` | 268 | L/h | log (shown back-transformed) |  |
+| `lvc` | 1.36 | L | log (shown back-transformed) | yes |
+| `lvp` | 111 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.273). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,8 +78,6 @@ Siederer S, Allen A, Yang S. Population Pharmacokinetics of Inhaled Fluticasone 
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has fluticasone furoate / vilanterol (inhaled), the second reading fluticasone_furoate; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -93,123 +105,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Siederer_2016_fluticasoneFuroate (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab1:row1:col1 = '5.44 (5.39, 5.49)'
-- unparsed cell Tab1:row1:col2 = '230 (219, 242)'
-- unparsed cell Tab1:row3:col1 = '5.59 (5.40, 5.78)'
-- unparsed cell Tab1:row3:col2 = '268 (221, 324)'
-- unparsed cell Tab1:row4:col1 = '4.71 (4.51, 4.91)'
-- unparsed cell Tab1:row4:col2 = '111 (90.9, 136)'
-- unparsed cell Tab1:row5:col1 = '−2.95 (−3.01, −2.89)'
-- unparsed cell Tab1:row5:col2 = '0.0523 (0.0493, 0.0556)'
-- unparsed cell Tab1:row6:col1 = '−0.211 (−0.329, −0.0930)'
-- unparsed cell Tab1:row6:col2 = '0.810 (0.720, 0.911)'
-- unparsed cell Tab1:row7:col1 = '0.0602 (−0.175, 0.295)'
-- unparsed cell Tab1:row7:col2 = '1.062 (0.839, 1.343)'
-- unparsed cell Tab1:row8:col1 = '−0.265 (−0.528, −0.002)'
-- unparsed cell Tab1:row8:col2 = '0.767 (0.590, 0.998)'
-- unparsed cell Siederer_2016_table_2:row0:col1 = '4.91 (4.81, 5.01)'
-- unparsed cell Siederer_2016_table_2:row0:col2 = '135.6 (122.7, 149.9)'
-- unparsed cell Siederer_2016_table_2:row1:col1 = '4.55 (4.51, 4.59)'
-- unparsed cell Siederer_2016_table_2:row1:col2 = '94.6 (90.9, 98.5)'
-- unparsed cell Siederer_2016_table_2:row2:col1 = '−0.465 (−0.633, −0.297)'
-- unparsed cell Siederer_2016_table_2:row2:col2 = '0.628 (0.531, 0.743)'
-- unparsed cell Siederer_2016_table_2:row3:col1 = '−0.433 (−0.660, −0.206)'
-- unparsed cell Siederer_2016_table_2:row3:col2 = '0.649 (0.517, 0.814)'
-- unparsed cell Siederer_2016_table_2:row4:col1 = '0.421 (0.286, 0.556)'
-- unparsed cell Siederer_2016_table_2:row4:col2 = '1.52 (1.33, 1.74)'
-- unparsed cell Siederer_2016_table_2:row5:col1 = '5.07 (4.97, 5.17)'
-- unparsed cell Siederer_2016_table_2:row5:col2 = '159.2 (144.0, 175.9)'
-- unparsed cell Siederer_2016_table_2:row6:col1 = '6.46 (6.37, 6.55)'
-- unparsed cell Siederer_2016_table_2:row6:col2 = '639.0 (584.1, 699.2)'
-- unparsed cell Siederer_2016_table_2:row7:col1 = '−1.24 (−1.51, −0.968)'
-- unparsed cell Siederer_2016_table_2:row8:col1 = '−0.499 (−0.911, −0.087)'
-- unparsed cell Siederer_2016_table_2:row8:col2 = '0.607 (0.402, 0.917)'
-- unparsed cell Siederer_2016_table_2:row9:col1 = '0.295 (0.179, 0.411)'
-- unparsed cell Siederer_2016_table_2:row9:col2 = '1.34 (1.20, 1.51)'
-- unparsed cell Siederer_2016_table_2:row10:col1 = '−0.128 (−0.25, −0.006)'
-- unparsed cell Siederer_2016_table_2:row10:col2 = '0.880 (0.779, 0.994)'
-- unparsed cell Siederer_2016_table_2:row11:col1 = '−0.358 (−0.601, −0.115)'
-- unparsed cell Siederer_2016_table_2:row11:col2 = '0.699 (0.548, 0.891)'
-- unparsed cell Siederer_2016_table_2:row12:col1 = '5.49 (5.39, 5.59)'
-- unparsed cell Siederer_2016_table_2:row12:col2 = '242.3 (219.2, 267.7)'
-- unparsed cell Siederer_2016_table_2:row13:col1 = '6.23 (6.03, 6.43)'
-- unparsed cell Siederer_2016_table_2:row13:col2 = '507.8 (415.7, 620.2)'
-- unparsed cell Siederer_2016_table_2:row14:col1 = '5.18 (5.03, 5.33)'
-- unparsed cell Siederer_2016_table_2:row14:col2 = '177.7 (152.9, 206.4)'
-- unparsed cell Siederer_2016_table_2:row15:col1 = '4.95 (4.83, 5.07)'
-- unparsed cell Siederer_2016_table_2:row15:col2 = '141.2 (125.2, 159.2)'
-- unparsed cell Siederer_2016_table_2:row16:col1 = '7.65 (7.58, 7.72)'
-- unparsed cell Siederer_2016_table_2:row16:col2 = '2100.6 (1958.6, 2253.0)'
-- unparsed cell Siederer_2016_table_2:row17:col1 = '−2.32 (−2.39, −2.25)'
-- unparsed cell Siederer_2016_table_2:row17:col2 = '0.098 (0.092, 0.105)'
-- companion parameter table 2 transcribed (19 record(s), model stage 'final')
-- unparsed cell Siederer_2016_table_3:row0:col3 = '11.96 (10.94, 12.99)'
-- unparsed cell Siederer_2016_table_3:row0:col4 = '182.15 (169.61, 194.69)'
-- unparsed cell Siederer_2016_table_3:row1:col3 = '11.46 (10.54, 12.38)'
-- unparsed cell Siederer_2016_table_3:row1:col4 = '181.44 (167.01, 195.87)'
-- unparsed cell Siederer_2016_table_3:row2:col3 = '20.30 (18.41, 22.18)'
-- unparsed cell Siederer_2016_table_3:row2:col4 = '288.02 (260.78, 315.27)'
-- unparsed cell Siederer_2016_table_3:row3:col3 = '23.60 (20.83, 26.37)'
-- unparsed cell Siederer_2016_table_3:row3:col4 = '309.58 (284.51, 334.65)'
-- unparsed cell Siederer_2016_table_3:row5:col3 = '7.52 (6.52, 8.52)'
-- unparsed cell Siederer_2016_table_3:row5:col4 = '82.92 (75.57, 90.28)'
-- unparsed cell Siederer_2016_table_3:row6:col3 = '11.73 (11.03, 12.43)'
-- unparsed cell Siederer_2016_table_3:row6:col4 = '181.82 (172.61, 191.04)'
-- unparsed cell Siederer_2016_table_3:row7:col3 = '21.62 (20.02, 23.22)'
-- unparsed cell Siederer_2016_table_3:row7:col4 = '319.69 (301.42, 337.96)'
-- unparsed cell Siederer_2016_table_3:row9:col4 = '79.05 (71.61, 86.49)'
-- unparsed cell Siederer_2016_table_3:row13:col4 = '176.04 (165.98, 186.10)'
-- unparsed cell Siederer_2016_table_3:row17:col4 = '319.68 (299.78, 339.58)'
-- companion parameter table 3 transcribed (17 record(s))
-- unparsed cell Siederer_2016_table_4:row0:col2 = '43.2 (41.8, 44.6)'
-- unparsed cell Siederer_2016_table_4:row0:col3 = '265.7 (259.5, 271.9)'
-- unparsed cell Siederer_2016_table_4:row1:col2 = '43.2 (41.4, 45.1)'
-- unparsed cell Siederer_2016_table_4:row1:col3 = '273.7 (264.5, 283.3)'
-- unparsed cell Siederer_2016_table_4:row2:col2 = '39.3 (37.5, 41.3)'
-- unparsed cell Siederer_2016_table_4:row2:col3 = '251.1 (243.2, 259.4)'
-- unparsed cell Siederer_2016_table_4:row3:col2 = '49.7 (43.4, 57.1)'
-- unparsed cell Siederer_2016_table_4:row3:col3 = '249.2 (219.6, 282.8)'
-- unparsed cell Siederer_2016_table_4:row4:col2 = '120.5 (103.8, 139.8)'
-- unparsed cell Siederer_2016_table_4:row4:col3 = '408.2 (365.3, 456.1)'
-- unparsed cell Siederer_2016_table_4:row12:col2 = '42.3 (40.7, 44.0)'
-- unparsed cell Siederer_2016_table_4:row12:col3 = '261.6 (254.1, 269.0)'
-- unparsed cell Siederer_2016_table_4:row13:col2 = '40.1 (37.9, 42.4)'
-- unparsed cell Siederer_2016_table_4:row13:col3 = '261.2 (250.6, 272.3)'
-- companion parameter table 4 transcribed (7 record(s))
-- LLM selected parameter table(s) 1, 2, 3, 4
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.273 (3/11 fields) | 8 |
-
-<details><summary>8 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
-| `gpt-oss-120b` | `parameters[100]` |  | 1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[200]` | 1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[50].parameter_id` | Q57 | Q49 | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f]` | 94.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ff dosea/race1b].parameter_id` | Q189 | Q88 | mismatch |
-| `gpt-oss-120b` | `screen.dose_compound` | fluticasone furoate / vilanterol (inhaled) | fluticasone_furoate | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | fluticasone furoate | fluticasone_furoate | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -323,5 +221,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluticasone_furoate%5D%20FluticasoneFuroate_Siederer2016_nlmixr2lib&amp;body=Drug%3A%20fluticasone_furoate%0ARecord%3A%20FluticasoneFuroate_Siederer2016_nlmixr2lib%0APaper%3A%20Siederer_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fluticasone_furoate%2FFluticasoneFuroate_Siederer2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 12:55 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluticasone_furoate%5D%20FluticasoneFuroate_Siederer2016_nlmixr2lib&amp;body=Drug%3A%20fluticasone_furoate%0ARecord%3A%20FluticasoneFuroate_Siederer2016_nlmixr2lib%0APaper%3A%20Siederer_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fluticasone_furoate%2FFluticasoneFuroate_Siederer2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

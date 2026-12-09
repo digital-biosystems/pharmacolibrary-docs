@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states stomach_thp, transit1_thp, transit2_thp, transit3_thp, transit4_thp, transit5_thp, transit6_thp, transit7_thp … (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="theophylline" model-id="Theophylline_Navid2016_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="theophylline" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Navid_2016)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Navid_2016_theophylline_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Navid_2016_theophylline_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BODYFAT_PCT = None, HEPFUNC_REL = None, RENALFUNC_REL = None, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Navid_2016_theophylline_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Navid_2016_theophylline_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BODYFAT_PCT = None, HEPFUNC_REL = None, RENALFUNC_REL = None, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,169 @@ not matched (stem Navid_2016)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 148 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Navid_2016_theophylline_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `bodyfat_ref_female` | 37.5 | % | as estimated | yes |
+| `bodyfat_ref_male` | 24.93 | % | as estimated | yes |
+| `bp_caf` | 1 |  | as estimated | yes |
+| `bp_cip` | 1 |  | as estimated | yes |
+| `bp_px` | 1 |  | as estimated | yes |
+| `bp_thp` | 1 |  | as estimated | yes |
+| `eren_caf` | 0.008 |  | as estimated | yes |
+| `eren_cip` | 0.39 |  | as estimated | yes |
+| `eren_px` | 0.008 |  | as estimated | yes |
+| `eren_thp` | 0.004 |  | as estimated | yes |
+| `fabs_cip` | 0.7 |  | as estimated | yes |
+| `ka_limit_mult` | 100 |  | as estimated | yes |
+| `km_caf_px_1a2` | 0.00019 | mmol/mL | as estimated | yes |
+| `km_caf_ta_1a2` | 0.00027 | mmol/mL | as estimated | yes |
+| `km_caf_ta_2e1` | 0.001 | mmol/mL | as estimated | yes |
+| `km_caf_ta_3a4` | 0.046 | mmol/mL | as estimated | yes |
+| `km_caf_tb_1a2` | 0.00016 | mmol/mL | as estimated | yes |
+| `km_caf_tb_2e1` | 0.0014 | mmol/mL | as estimated | yes |
+| `km_caf_thp_1a2` | 0.00025 | mmol/mL | as estimated | yes |
+| `km_caf_thp_2e1` | 0.00084 | mmol/mL | as estimated | yes |
+| `km_cip_1a2` | 4.6e-06 | mmol/mL | as estimated | yes |
+| `km_cip_3a4_inhib` | 5.1e-05 | mmol/mL | as estimated | yes |
+| `km_px_1a2` | 0.00017 | mmol/mL | as estimated | yes |
+| `km_thp_13u_1a2` | 0.00062 | mmol/mL | as estimated | yes |
+| `km_thp_13u_2e1` | 0.015 | mmol/mL | as estimated | yes |
+| `km_thp_1mx_1a2` | 2.8e-05 | mmol/mL | as estimated | yes |
+| `km_thp_3mx_1a2` | 1.3e-05 | mmol/mL | as estimated | yes |
+| `lkp_adipose_caf` | 0.13 |  | log (shown back-transformed) | yes |
+| `lkp_adipose_cip` | 0.25 |  | log (shown back-transformed) | yes |
+| `lkp_adipose_px` | 0.22 |  | log (shown back-transformed) | yes |
+| `lkp_adipose_thp` | 0.088 |  | log (shown back-transformed) | yes |
+| `lkp_bone_caf` | 0.29 |  | log (shown back-transformed) | yes |
+| `lkp_bone_cip` | 0.36 |  | log (shown back-transformed) | yes |
+| `lkp_bone_px` | 0.47 |  | log (shown back-transformed) | yes |
+| `lkp_bone_thp` | 0.33 |  | log (shown back-transformed) | yes |
+| `lkp_brain_caf` | 0.49 |  | log (shown back-transformed) | yes |
+| `lkp_brain_cip` | 0.64 |  | log (shown back-transformed) | yes |
+| `lkp_brain_px` | 0.83 |  | log (shown back-transformed) | yes |
+| `lkp_brain_thp` | 0.59 |  | log (shown back-transformed) | yes |
+| `lkp_gut_caf` | 0.44 |  | log (shown back-transformed) | yes |
+| `lkp_gut_cip` | 0.59 |  | log (shown back-transformed) | yes |
+| `lkp_gut_px` | 0.74 |  | log (shown back-transformed) | yes |
+| `lkp_gut_thp` | 0.52 |  | log (shown back-transformed) | yes |
+| `lkp_heart_caf` | 0.44 |  | log (shown back-transformed) | yes |
+| `lkp_heart_cip` | 0.62 |  | log (shown back-transformed) | yes |
+| `lkp_heart_px` | 0.76 |  | log (shown back-transformed) | yes |
+| `lkp_heart_thp` | 0.52 |  | log (shown back-transformed) | yes |
+| `lkp_kidney_caf` | 0.46 |  | log (shown back-transformed) | yes |
+| `lkp_kidney_cip` | 0.64 |  | log (shown back-transformed) | yes |
+| `lkp_kidney_px` | 0.79 |  | log (shown back-transformed) | yes |
+| `lkp_kidney_thp` | 0.55 |  | log (shown back-transformed) | yes |
+| `lkp_liver_caf` | 0.46 |  | log (shown back-transformed) | yes |
+| `lkp_liver_cip` | 0.62 |  | log (shown back-transformed) | yes |
+| `lkp_liver_px` | 0.77 |  | log (shown back-transformed) | yes |
+| `lkp_liver_thp` | 0.53 |  | log (shown back-transformed) | yes |
+| `lkp_lung_caf` | 0.47 |  | log (shown back-transformed) | yes |
+| `lkp_lung_cip` | 0.66 |  | log (shown back-transformed) | yes |
+| `lkp_lung_px` | 0.8 |  | log (shown back-transformed) | yes |
+| `lkp_lung_thp` | 0.55 |  | log (shown back-transformed) | yes |
+| `lkp_muscle_caf` | 0.45 |  | log (shown back-transformed) | yes |
+| `lkp_muscle_cip` | 0.61 |  | log (shown back-transformed) | yes |
+| `lkp_muscle_px` | 0.76 |  | log (shown back-transformed) | yes |
+| `lkp_muscle_thp` | 0.53 |  | log (shown back-transformed) | yes |
+| `lkp_other_caf` | 0.6 |  | log (shown back-transformed) | yes |
+| `lkp_other_cip` | 1 |  | log (shown back-transformed) | yes |
+| `lkp_other_px` | 1 |  | log (shown back-transformed) | yes |
+| `lkp_other_thp` | 0.8 |  | log (shown back-transformed) | yes |
+| `lkp_skin_caf` | 0.43 |  | log (shown back-transformed) | yes |
+| `lkp_skin_cip` | 0.58 |  | log (shown back-transformed) | yes |
+| `lkp_skin_px` | 0.73 |  | log (shown back-transformed) | yes |
+| `lkp_skin_thp` | 0.51 |  | log (shown back-transformed) | yes |
+| `lkp_spleen_caf` | 0.47 |  | log (shown back-transformed) | yes |
+| `lkp_spleen_cip` | 0.64 |  | log (shown back-transformed) | yes |
+| `lkp_spleen_px` | 0.8 |  | log (shown back-transformed) | yes |
+| `lkp_spleen_thp` | 0.55 |  | log (shown back-transformed) | yes |
+| `mw_caf` | 194.2 | g/mol | as estimated | yes |
+| `mw_cip` | 331.3 | g/mol | as estimated | yes |
+| `mw_px` | 180.2 | g/mol | as estimated | yes |
+| `mw_thp` | 180.2 | g/mol | as estimated | yes |
+| `nsi` | 7 | count | as estimated | yes |
+| `q_adipose_female` | 501.5 | mL/min | as estimated | yes |
+| `q_adipose_male` | 325 | mL/min | as estimated | yes |
+| `q_bone_female` | 295 | mL/min | as estimated | yes |
+| `q_bone_male` | 325 | mL/min | as estimated | yes |
+| `q_brain_female` | 708 | mL/min | as estimated | yes |
+| `q_brain_male` | 780 | mL/min | as estimated | yes |
+| `q_gut_female` | 1003 | mL/min | as estimated | yes |
+| `q_gut_male` | 975 | mL/min | as estimated | yes |
+| `q_heart_female` | 295 | mL/min | as estimated | yes |
+| `q_heart_male` | 260 | mL/min | as estimated | yes |
+| `q_kidney_female` | 1003 | mL/min | as estimated | yes |
+| `q_kidney_male` | 1235 | mL/min | as estimated | yes |
+| `q_liver_female` | 1593 | mL/min | as estimated | yes |
+| `q_liver_male` | 1658 | mL/min | as estimated | yes |
+| `q_lung_female` | 5900 | mL/min | as estimated | yes |
+| `q_lung_male` | 6500 | mL/min | as estimated | yes |
+| `q_muscle_female` | 708 | mL/min | as estimated | yes |
+| `q_muscle_male` | 1105 | mL/min | as estimated | yes |
+| `q_other_female` | 501.5 | mL/min | as estimated | yes |
+| `q_other_male` | 487.5 | mL/min | as estimated | yes |
+| `q_skin_female` | 295 | mL/min | as estimated | yes |
+| `q_skin_male` | 325 | mL/min | as estimated | yes |
+| `q_spleen_female` | 177 | mL/min | as estimated | yes |
+| `q_spleen_male` | 195 | mL/min | as estimated | yes |
+| `tge` | 30 | min | as estimated | yes |
+| `tsi` | 199 | min | as estimated | yes |
+| `v_adipose_female` | 2.25e+04 | mL | as estimated | yes |
+| `v_adipose_male` | 1.82e+04 | mL | as estimated | yes |
+| `v_arterial_female` | 1367 | mL | as estimated | yes |
+| `v_arterial_male` | 1867 | mL | as estimated | yes |
+| `v_bone_female` | 4000 | mL | as estimated | yes |
+| `v_bone_male` | 5500 | mL | as estimated | yes |
+| `v_brain_female` | 1300 | mL | as estimated | yes |
+| `v_brain_male` | 1450 | mL | as estimated | yes |
+| `v_gut_female` | 1930 | mL | as estimated | yes |
+| `v_gut_male` | 2070 | mL | as estimated | yes |
+| `v_heart_female` | 250 | mL | as estimated | yes |
+| `v_heart_male` | 330 | mL | as estimated | yes |
+| `v_kidney_female` | 275 | mL | as estimated | yes |
+| `v_kidney_male` | 310 | mL | as estimated | yes |
+| `v_liver_female` | 1400 | mL | as estimated | yes |
+| `v_liver_male` | 1800 | mL | as estimated | yes |
+| `v_lung_female` | 420 | mL | as estimated | yes |
+| `v_lung_male` | 500 | mL | as estimated | yes |
+| `v_muscle_female` | 1.75e+04 | mL | as estimated | yes |
+| `v_muscle_male` | 2.9e+04 | mL | as estimated | yes |
+| `v_other_female` | 3895 | mL | as estimated | yes |
+| `v_other_male` | 4790 | mL | as estimated | yes |
+| `v_skin_female` | 2300 | mL | as estimated | yes |
+| `v_skin_male` | 3300 | mL | as estimated | yes |
+| `v_spleen_female` | 130 | mL | as estimated | yes |
+| `v_spleen_male` | 150 | mL | as estimated | yes |
+| `v_venous_female` | 2733 | mL | as estimated | yes |
+| `v_venous_male` | 3733 | mL | as estimated | yes |
+| `vmax_caf_px_1a2` | 8.4e-06 | M/min | as estimated | yes |
+| `vmax_caf_ta_1a2` | 5.4e-07 | M/min | as estimated | yes |
+| `vmax_caf_ta_2e1` | 4.3e-07 | M/min | as estimated | yes |
+| `vmax_caf_ta_3a4` | 1.7e-05 | M/min | as estimated | yes |
+| `vmax_caf_tb_1a2` | 8.3e-07 | M/min | as estimated | yes |
+| `vmax_caf_tb_2e1` | 7e-08 | M/min | as estimated | yes |
+| `vmax_caf_thp_1a2` | 3.1e-07 | M/min | as estimated | yes |
+| `vmax_caf_thp_2e1` | 5.2e-08 | M/min | as estimated | yes |
+| `vmax_cip_1a2` | 8e-07 | M/min | as estimated | yes |
+| `vmax_px_1a2` | 1.3e-05 | M/min | as estimated | yes |
+| `vmax_thp_13u_1a2` | 5e-06 | M/min | as estimated | yes |
+| `vmax_thp_13u_2e1` | 6e-05 | M/min | as estimated | yes |
+| `vmax_thp_1mx_1a2` | 3.4e-07 | M/min | as estimated | yes |
+| `vmax_thp_3mx_1a2` | 1.6e-07 | M/min | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +201,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states stomach_thp, transit1_thp, transit2_thp, transit3_thp, transit4_thp, transit5_thp, transit6_thp, transit7_thp … (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states stomach_thp, transit1_thp, transit2_thp, transit3_thp, transit4_thp, transit5_thp, transit6_thp, transit7_thp …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates BODYFAT_PCT, HEPFUNC_REL, RENALFUNC_REL), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +214,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +254,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btheophylline%5D%20Theophylline_Navid2016_nlmixr2lib_pbpk&amp;body=Drug%3A%20theophylline%0ARecord%3A%20Theophylline_Navid2016_nlmixr2lib_pbpk%0APaper%3A%20Navid_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_theophylline%2FTheophylline_Navid2016_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btheophylline%5D%20Theophylline_Navid2016_nlmixr2lib_pbpk&amp;body=Drug%3A%20theophylline%0ARecord%3A%20Theophylline_Navid2016_nlmixr2lib_pbpk%0APaper%3A%20Navid_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_theophylline%2FTheophylline_Navid2016_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

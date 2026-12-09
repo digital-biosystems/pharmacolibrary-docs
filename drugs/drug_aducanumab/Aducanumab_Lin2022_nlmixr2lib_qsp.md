@@ -1,5 +1,5 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;N06D&quot;,&quot;href&quot;:&quot;atc/N06D.md&quot;},{&quot;label&quot;:&quot;aducanumab&quot;,&quot;href&quot;:&quot;drugs/drug_aducanumab/&quot;},{&quot;label&quot;:&quot;Lin_2022 \u00b7 nlmixr2lib_qsp&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Aducanumab_Kandadi2018_reference&quot;,&quot;label&quot;:&quot;Kandadi_2018_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aducanumab/Aducanumab_Kandadi2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kandadi_2022_SUVR&quot;,&quot;label&quot;:&quot;Kandadi_2022 \u00b7 SUVR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_aducanumab/pd_Kandadi_2022_SUVR.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Aducanumab_Kandadi2022_nlmixr2lib&quot;,&quot;label&quot;:&quot;Kandadi_2022_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aducanumab/Aducanumab_Kandadi2022_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Aducanumab_Kandadi2018_reference&quot;,&quot;label&quot;:&quot;Kandadi_2018_ACoP_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_aducanumab/Aducanumab_Kandadi2018_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Kandadi_2022_SUVR&quot;,&quot;label&quot;:&quot;Kandadi_2022 \u00b7 SUVR&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_aducanumab/pd_Kandadi_2022_SUVR.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states app_plasma, bace_plasma, app_bace_plasma, ctfb_plasma, gamma_plasma, ctfb_gamma_plasma, baces_plasma, abeta_plasma ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="aducanumab" model-id="Aducanumab_Lin2022_nlmixr2lib_qsp" status="needs_review" stale="false" population="" measured-compound="aducanumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Lin_2022)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lin_2022_aducanumab_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lin_2022_aducanumab_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lin_2022_aducanumab_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lin_2022_aducanumab_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,90 @@ not matched (stem Lin_2022)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 69 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Lin_2022_aducanumab_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `lk12` | 0.216 | 1/day | log (shown back-transformed) |  |
+| `lk13abeta` | 0.0001488 | 1/day | log (shown back-transformed) | yes |
+| `lk13aolig` | 0.0001488 | 1/day | log (shown back-transformed) | yes |
+| `lk13bace` | 0.0001488 | 1/day | log (shown back-transformed) | yes |
+| `lk13mab` | 0.0001488 | 1/day | log (shown back-transformed) | yes |
+| `lk13mix` | 0.0001488 | 1/day | log (shown back-transformed) | yes |
+| `lk14abeta` | 12.8 | 1/day | log (shown back-transformed) | yes |
+| `lk14aolig` | 0.128 | 1/day | log (shown back-transformed) |  |
+| `lk14bace` | 0.001733 | 1/day | log (shown back-transformed) |  |
+| `lk14mab` | 0.1386 | 1/day | log (shown back-transformed) |  |
+| `lk14mix` | 0.1386 | 1/day | log (shown back-transformed) | yes |
+| `lk21` | 0.0864 | 1/day | log (shown back-transformed) |  |
+| `lk31abeta` | 3.6 | 1/day | log (shown back-transformed) | yes |
+| `lk31aolig` | 3.6 | 1/day | log (shown back-transformed) | yes |
+| `lk31bace` | 3.6 | 1/day | log (shown back-transformed) | yes |
+| `lk31mab` | 3.6 | 1/day | log (shown back-transformed) | yes |
+| `lk31mix` | 3.6 | 1/day | log (shown back-transformed) | yes |
+| `lk41abeta` | 1.28 | 1/day | log (shown back-transformed) |  |
+| `lk41aolig` | 0.00128 | 1/day | log (shown back-transformed) |  |
+| `lk41bace` | 6.932 | 1/day | log (shown back-transformed) |  |
+| `lk41mab` | 276.5 | 1/day | log (shown back-transformed) |  |
+| `lk41mix` | 0.00128 | 1/day | log (shown back-transformed) | yes |
+| `lk43abeta` | 1.34 | 1/day | log (shown back-transformed) |  |
+| `lk43aolig` | 0.00201 | 1/day | log (shown back-transformed) |  |
+| `lk43bace` | 1.34 | 1/day | log (shown back-transformed) | yes |
+| `lk43mab` | 1.34 | 1/day | log (shown back-transformed) |  |
+| `lk43mix` | 0.00201 | 1/day | log (shown back-transformed) | yes |
+| `lkcatadcp` | 311 | 1/day | log (shown back-transformed) |  |
+| `lkcatbace` | 622.1 | 1/day | log (shown back-transformed) | yes |
+| `lkcatgamma` | 146.9 | 1/day | log (shown back-transformed) | yes |
+| `lkclearabeta_bisf` | 1.664 | 1/day | log (shown back-transformed) | yes |
+| `lkclearabeta_plasma` | 8.318 | 1/day | log (shown back-transformed) | yes |
+| `lkclearaolig_bisf` | 0.001904 | 1/day | log (shown back-transformed) |  |
+| `lkclearaolig_plasma` | 8.318 | 1/day | log (shown back-transformed) | yes |
+| `lkclearaplaq` | 0.0003809 | 1/day | log (shown back-transformed) | yes |
+| `lkclearapp` | 4.159 | 1/day | log (shown back-transformed) |  |
+| `lkclearbace` | 1.04 | 1/day | log (shown back-transformed) | yes |
+| `lkclearbaces` | 5.545 | 1/day | log (shown back-transformed) |  |
+| `lkclearfcr` | 16.64 | 1/day | log (shown back-transformed) | yes |
+| `lkcleargamma` | 16.64 | 1/day | log (shown back-transformed) |  |
+| `lkclearmab` | 0.126 | 1/day | log (shown back-transformed) |  |
+| `lkcleave` | 0.01728 | 1/day | log (shown back-transformed) |  |
+| `lkg2m_bisf` | 0.00121 | 1/day | log (shown back-transformed) |  |
+| `lkg2m_csf` | 241.9 | 1/day | log (shown back-transformed) |  |
+| `lkg2m_plasma` | 1.21e+10 | 1/day | log (shown back-transformed) | yes |
+| `lkg2p` | 0.006048 | 1/day | log (shown back-transformed) |  |
+| `lkm2g` | 1.21 | 1/day | log (shown back-transformed) | yes |
+| `lkoffbace` | 1.037e+07 | 1/day | log (shown back-transformed) | yes |
+| `lkoffgamma` | 1.866e+07 | 1/day | log (shown back-transformed) | yes |
+| `lkoffma0` | 8.64e+05 | 1/day | log (shown back-transformed) |  |
+| `lkoffma1` | 1728 | 1/day | log (shown back-transformed) | yes |
+| `lkoffma2` | 1728 | 1/day | log (shown back-transformed) |  |
+| `lkoffpf` | 8.64e+05 | 1/day | log (shown back-transformed) | yes |
+| `lkonpd` | 86.4 | 1/nM/day | log (shown back-transformed) | yes |
+| `lkonpf` | 86.4 | 1/nM/day | log (shown back-transformed) | yes |
+| `lkonpp` | 86.4 | 1/nM/day | log (shown back-transformed) | yes |
+| `lkp2g_bisf` | 6.048e-06 | 1/day | log (shown back-transformed) | yes |
+| `lksynthapp_bisf` | 21.71 | nmol/day | log (shown back-transformed) | yes |
+| `lksynthapp_plasma` | 124.8 | nmol/day | log (shown back-transformed) | yes |
+| `lksynthbace_bisf` | 8.955 | nmol/day | log (shown back-transformed) |  |
+| `lksynthbace_plasma` | 93.58 | nmol/day | log (shown back-transformed) |  |
+| `lksynthfcr_bisf` | 4.342 | nmol/day | log (shown back-transformed) | yes |
+| `lksynthgamma_bisf` | 2.171e+05 | nmol/day | log (shown back-transformed) |  |
+| `lksynthgamma_plasma` | 2.495e+06 | nmol/day | log (shown back-transformed) |  |
+| `lvbisf` | 0.261 | L | log (shown back-transformed) | yes |
+| `lvc` | 3 | L | log (shown back-transformed) | yes |
+| `lvcsf` | 0.139 | L | log (shown back-transformed) | yes |
+| `mw_abeta` | 4330 | g/mol | as estimated | yes |
+| `mw_adu` | 1.5e+05 | g/mol | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +122,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states app_plasma, bace_plasma, app_bace_plasma, ctfb_plasma, gamma_plasma, ctfb_gamma_plasma, baces_plasma, abeta_plasma ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states app_plasma, bace_plasma, app_bace_plasma, ctfb_plasma, gamma_plasma, ctfb_gamma_plasma, baces_plasma, abeta_plasma …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +135,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +175,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baducanumab%5D%20Aducanumab_Lin2022_nlmixr2lib_qsp&amp;body=Drug%3A%20aducanumab%0ARecord%3A%20Aducanumab_Lin2022_nlmixr2lib_qsp%0APaper%3A%20Lin_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aducanumab%2FAducanumab_Lin2022_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baducanumab%5D%20Aducanumab_Lin2022_nlmixr2lib_qsp&amp;body=Drug%3A%20aducanumab%0ARecord%3A%20Aducanumab_Lin2022_nlmixr2lib_qsp%0APaper%3A%20Lin_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aducanumab%2FAducanumab_Lin2022_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

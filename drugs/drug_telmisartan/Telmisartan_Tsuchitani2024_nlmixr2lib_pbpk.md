@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states is_liver1, is_liver2, is_liver3, is_liver4, is_liver5, int_liver1, int_liver2, int_liver3 ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="telmisartan" model-id="Telmisartan_Tsuchitani2024_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="telmisartan" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Tsuchitani_2024)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tsuchitani_2024_telmisartan_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tsuchitani_2024_telmisartan_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tsuchitani_2024_telmisartan_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tsuchitani_2024_telmisartan_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,105 @@ not matched (stem Tsuchitani_2024)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 84 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Tsuchitani_2024_telmisartan_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `alpha_transit` | 0.59 |  | as estimated |  |
+| `apical_ratio` | 1 |  | as estimated | yes |
+| `at1_adipose` | 0.2533 |  | as estimated | yes |
+| `at1_central` | 0.572 |  | as estimated | yes |
+| `at1_liver` | 0.05907 |  | as estimated | yes |
+| `at1_muscle` | 0.09957 |  | as estimated | yes |
+| `at1_si` | 0.000731 |  | as estimated | yes |
+| `at1_skin` | 0.01537 |  | as estimated | yes |
+| `beta_hep` | 0.38 |  | as estimated |  |
+| `cl_r` | 0 | L/h | as estimated | yes |
+| `f_bile` | 0.01 |  | as estimated |  |
+| `f_degfeces_caecum` | 0.5 |  | as estimated | yes |
+| `f_degfeces_colon` | 0.5 |  | as estimated | yes |
+| `f_degfeces_duodenum` | 1e-09 |  | as estimated | yes |
+| `f_degfeces_ileum` | 5.5e-05 |  | as estimated | yes |
+| `f_degfeces_jejunum` | 5.5e-08 |  | as estimated | yes |
+| `f_dif_duodenum` | 0.076 |  | as estimated | yes |
+| `f_dif_ileum` | 0.529 |  | as estimated | yes |
+| `f_dif_jejunum` | 0.395 |  | as estimated | yes |
+| `f_ugt_duodenum` | 0.14 |  | as estimated | yes |
+| `f_ugt_ileum` | 0.54 |  | as estimated | yes |
+| `f_ugt_jejunum` | 0.32 |  | as estimated | yes |
+| `fu_b` | 0.00645 |  | as estimated | yes |
+| `fu_gut` | 0.0227 |  | as estimated | yes |
+| `fu_gut_gluc` | 1 |  | as estimated | yes |
+| `fu_h` | 0.00495 |  | as estimated | yes |
+| `fu_h_gluc` | 0.0073 |  | as estimated | yes |
+| `gamma_ent` | 1 |  | as estimated | yes |
+| `lcl_deg_feces` | 5677 | L/h | log (shown back-transformed) |  |
+| `lcl_deg_liver` | 7.99 | L/h | log (shown back-transformed) |  |
+| `lcl_glu_ent` | 1.44 | L/h | log (shown back-transformed) |  |
+| `lcl_int_all` | 3.533e+04 | L/h | log (shown back-transformed) |  |
+| `lk_bile` | 0.605 | 1/h | log (shown back-transformed) | yes |
+| `lkd` | 0.00016 | umol/L | log (shown back-transformed) |  |
+| `lkfeces_caecum` | 0.477 | 1/h | log (shown back-transformed) | yes |
+| `lkfeces_colon` | 0.159 | 1/h | log (shown back-transformed) | yes |
+| `lkfeces_duodenum` | 5.12 | 1/h | log (shown back-transformed) | yes |
+| `lkfeces_ileum` | 1.212 | 1/h | log (shown back-transformed) | yes |
+| `lkfeces_jejunum` | 1.47 | 1/h | log (shown back-transformed) | yes |
+| `lkm_glu_bile` | 100 | umol/L | log (shown back-transformed) | yes |
+| `lkm_oatp1b3` | 0.00351 | umol/L | log (shown back-transformed) |  |
+| `lkm_pgp` | 2.97 | umol/L | log (shown back-transformed) |  |
+| `lkm_ugt` | 0.99 | umol/L | log (shown back-transformed) |  |
+| `lkoff` | 1.87 | 1/h | log (shown back-transformed) |  |
+| `lkp_adipose` | 0.452 |  | log (shown back-transformed) | yes |
+| `lkp_gut` | 0.284 |  | log (shown back-transformed) | yes |
+| `lkp_muscle` | 0.516 |  | log (shown back-transformed) | yes |
+| `lkp_skin` | 0.335 |  | log (shown back-transformed) | yes |
+| `lps_dif_eff` | 230 | L/h | log (shown back-transformed) |  |
+| `lps_dif_ent_be` | 73.9 | L/h | log (shown back-transformed) |  |
+| `lr_dif` | 0.06 |  | log (shown back-transformed) |  |
+| `lr_total` | 13.4 | umol | log (shown back-transformed) |  |
+| `lumen_ratio` | 1 |  | as estimated | yes |
+| `q_adipose` | 17.4 | L/h | as estimated | yes |
+| `q_duodenum_muc` | 1.79 | L/h | as estimated | yes |
+| `q_ha` | 33.8 | L/h | as estimated | yes |
+| `q_hepatic` | 136 | L/h | as estimated | yes |
+| `q_ileum_muc` | 8.69 | L/h | as estimated | yes |
+| `q_jejunum_muc` | 9.83 | L/h | as estimated | yes |
+| `q_muscle` | 50.1 | L/h | as estimated | yes |
+| `q_serosa` | 81.5 | L/h | as estimated | yes |
+| `q_skin` | 20 | L/h | as estimated | yes |
+| `ratio_glubile_pgp` | 9.13 |  | as estimated | yes |
+| `sf_kp` | 1 |  | as estimated | yes |
+| `v_adipose` | 11.1 | L | as estimated | yes |
+| `v_caecum_lumen` | 0.0475 | L | as estimated | yes |
+| `v_central` | 5.8 | L | as estimated | yes |
+| `v_colon_lumen` | 0.0503 | L | as estimated | yes |
+| `v_duodenum_ent` | 0.0655 | L | as estimated | yes |
+| `v_duodenum_lumen` | 0.0725 | L | as estimated | yes |
+| `v_duodenum_muc` | 0.00881 | L | as estimated | yes |
+| `v_ileum_ent` | 0.279 | L | as estimated | yes |
+| `v_ileum_lumen` | 0.308 | L | as estimated | yes |
+| `v_ileum_muc` | 0.0372 | L | as estimated | yes |
+| `v_int_liver` | 1.36 | L | as estimated | yes |
+| `v_is_liver` | 0.522 | L | as estimated | yes |
+| `v_jejunum_ent` | 0.233 | L | as estimated | yes |
+| `v_jejunum_lumen` | 0.258 | L | as estimated | yes |
+| `v_jejunum_muc` | 0.0312 | L | as estimated | yes |
+| `v_muscle` | 33.5 | L | as estimated | yes |
+| `v_serosa` | 0.548 | L | as estimated | yes |
+| `v_skin` | 8.66 | L | as estimated | yes |
+| `vmax_ratio_pgp` | 0 |  | as estimated | yes |
+| `vmax_ratio_ugt` | 0.01 |  | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +137,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states is_liver1, is_liver2, is_liver3, is_liver4, is_liver5, int_liver1, int_liver2, int_liver3 ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states is_liver1, is_liver2, is_liver3, is_liver4, is_liver5, int_liver1, int_liver2, int_liver3 …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +150,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +190,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btelmisartan%5D%20Telmisartan_Tsuchitani2024_nlmixr2lib_pbpk&amp;body=Drug%3A%20telmisartan%0ARecord%3A%20Telmisartan_Tsuchitani2024_nlmixr2lib_pbpk%0APaper%3A%20Tsuchitani_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_telmisartan%2FTelmisartan_Tsuchitani2024_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btelmisartan%5D%20Telmisartan_Tsuchitani2024_nlmixr2lib_pbpk&amp;body=Drug%3A%20telmisartan%0ARecord%3A%20Telmisartan_Tsuchitani2024_nlmixr2lib_pbpk%0APaper%3A%20Tsuchitani_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_telmisartan%2FTelmisartan_Tsuchitani2024_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

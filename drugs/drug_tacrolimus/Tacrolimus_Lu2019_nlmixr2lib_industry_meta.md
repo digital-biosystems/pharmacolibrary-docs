@@ -14,7 +14,7 @@
 ## Citation
 not matched (stem Lu_2019)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lu_2019_tacrolimus_industry_meta`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lu_2019_tacrolimus_industry_meta.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 39, AST = 25, FORM_TAC_IR = 0, RACE_ASIAN = 0, RACE_BLACK = 0, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lu_2019_tacrolimus_industry_meta`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lu_2019_tacrolimus_industry_meta.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 39, AST = 25, FORM_TAC_IR = 0, RACE_ASIAN = 0, RACE_BLACK = 0, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ not matched (stem Lu_2019)
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 18 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_tacrolimus v1_f_tacrolimus q_f_tacrolimus v2_f_tacrolimus kabs_tacrolimus tlag_tacrolimus"></div>
 
@@ -44,6 +44,32 @@ not matched (stem Lu_2019)
 | tlag | tlag | 0.44 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tacrolimus/Tacrolimus_Lu2019_nlmixr2lib_industry_meta/Tacrolimus_Lu2019_nlmixr2lib_industry_meta_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Lu_2019_tacrolimus_industry_meta` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_alb_f` | 1.04 |  | as estimated |  |
+| `e_alb_vc` | 1.03 |  | as estimated |  |
+| `e_ast_cl` | -0.318 |  | as estimated |  |
+| `e_ast_f` | 0.74 |  | as estimated |  |
+| `e_ast_vc` | 1.73 |  | as estimated |  |
+| `e_ast_vp` | -0.945 |  | as estimated |  |
+| `e_form_ka_pr` | 0.499 |  | as estimated |  |
+| `e_race_asian_cl` | 0.59 |  | as estimated |  |
+| `e_race_asian_f` | 0.25 |  | as estimated |  |
+| `e_race_black_f` | -0.433 |  | as estimated |  |
+| `e_sex_vc` | -0.446 |  | as estimated |  |
+| `lcl` | 44.3 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1.51 |  | log (shown back-transformed) | 30.5 |
+| `lka` | 0.375 | 1/h | log (shown back-transformed) |  |
+| `lq` | 131 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.44 | h | log (shown back-transformed) |  |
+| `lvc` | 110 | L | log (shown back-transformed) |  |
+| `lvp` | 3180 | L | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -86,7 +112,7 @@ Extracted — tacrolimus: CL/F 43.3 L/h, V1/F 124 L, Q/F 131 L/h, V2/F 2.98e+03 
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -137,5 +163,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btacrolimus%5D%20Tacrolimus_Lu2019_nlmixr2lib_industry_meta&amp;body=Drug%3A%20tacrolimus%0ARecord%3A%20Tacrolimus_Lu2019_nlmixr2lib_industry_meta%0APaper%3A%20Lu_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tacrolimus%2FTacrolimus_Lu2019_nlmixr2lib_industry_meta%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btacrolimus%5D%20Tacrolimus_Lu2019_nlmixr2lib_industry_meta&amp;body=Drug%3A%20tacrolimus%0ARecord%3A%20Tacrolimus_Lu2019_nlmixr2lib_industry_meta%0APaper%3A%20Lu_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tacrolimus%2FTacrolimus_Lu2019_nlmixr2lib_industry_meta%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

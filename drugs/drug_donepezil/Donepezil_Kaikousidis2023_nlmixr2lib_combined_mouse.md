@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_nasal, depot_brain, brain.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="donepezil" model-id="Donepezil_Kaikousidis2023_nlmixr2lib_combined_mouse" status="needs_review" stale="false" population="mice (brain and blood PK)" measured-compound="donepezil" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="donepezil" model-id="Donepezil_Kaikousidis2023_nlmixr2lib_combined_mouse" status="needs_review" stale="false" population="" measured-compound="donepezil" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Kaikousidis C, Papakyriakopoulou P, Dokoumetzidis A, Valsami G. Donepezil Brain and Blood Pharmacokinetic Modeling after Nasal Film and Oral Solution Administration in Mice. Pharmaceutics 15(5) (2023).
   ·  DOI: [10.3390/pharmaceutics15051409](https://doi.org/10.3390/pharmaceutics15051409)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kaikousidis_2023_donepezil_combined_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kaikousidis_2023_donepezil_combined_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ROUTE_ORAL = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kaikousidis_2023_donepezil_combined_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kaikousidis_2023_donepezil_combined_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ROUTE_ORAL = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -28,14 +28,42 @@ Kaikousidis C, Papakyriakopoulou P, Dokoumetzidis A, Valsami G. Donepezil Brain 
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 21 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kaikousidis_2023_donepezil_combined_mouse` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `addSd_Cbrain_oral` | 0.06325 | ug/mL | as estimated |  |
+| `addSd_Cc_intranasal` | 0.2898 | ug/mL | as estimated |  |
+| `addSd_Cc_oral` | 0.1304 | ug/mL | as estimated |  |
+| `ld1` | 11.4 | min | log (shown back-transformed) |  |
+| `lk12` | 0.018 | 1/min | log (shown back-transformed) |  |
+| `lk21` | 0.031 | 1/min | log (shown back-transformed) |  |
+| `lk_central_brain` | 0.011 | 1/min | log (shown back-transformed) |  |
+| `lka` | 0.065 | 1/min | log (shown back-transformed) |  |
+| `lka_brain` | 0.127 | 1/min | log (shown back-transformed) |  |
+| `lkeff_brain` | 0.276 | 1/min | log (shown back-transformed) |  |
+| `lkel` | 0.039 | 1/min | log (shown back-transformed) |  |
+| `lktr` | 0.205 | 1/min | log (shown back-transformed) |  |
+| `lmtt` | 53.8 | min | log (shown back-transformed) |  |
+| `logitfrel` | 0.557 |  | logit (shown back-transformed) |  |
+| `logitfrel2` | 0.306 |  | logit (shown back-transformed) |  |
+| `ltlag` | 3.59 | min | log (shown back-transformed) |  |
+| `lv_brain_intranasal` | -5.298 | L | as estimated |  |
+| `lv_brain_oral` | -4.2 | L | as estimated |  |
+| `lvc_intranasal` | -3.73 | L | as estimated |  |
+| `lvc_oral` | -1.277 | L | as estimated | yes |
+| `propSd_Cbrain_intranasal` | 0.4858 |  | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -49,93 +77,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_nasal, depot_brain, brain.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot_nasal, depot_brain, brain), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Kaikousidis_2023_donepezil_combined_mouse (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell pharmaceutics-15-01409-t004:row2:col3 = '19.79%'
-- unparsed cell pharmaceutics-15-01409-t004:row3:col3 = '23.66%'
-- unparsed cell pharmaceutics-15-01409-t004:row4:col3 = '70.55%'
-- unparsed cell pharmaceutics-15-01409-t004:row5:col3 = '119.67%'
-- unparsed cell pharmaceutics-15-01409-t004:row6:col3 = '59.03%'
-- unparsed cell pharmaceutics-15-01409-t004:row7:col3 = '33.80%'
-- unparsed cell pharmaceutics-15-01409-t004:row8:col3 = '51.43%'
-- unparsed cell pharmaceutics-15-01409-t004:row9:col3 = '0.11%'
-- unparsed cell pharmaceutics-15-01409-t004:row10:col3 = '0.06%'
-- unparsed cell pharmaceutics-15-01409-t004:row11:col3 = '15.82%'
-- unparsed cell pharmaceutics-15-01409-t004:row12:col3 = '43.12%'
-- unparsed cell pharmaceutics-15-01409-t004:row13:col3 = '12.46%'
-- unparsed cell pharmaceutics-15-01409-t004:row14:col3 = '22.85%'
-- unparsed cell pharmaceutics-15-01409-t004:row15:col3 = '9.95%'
-- unparsed cell pharmaceutics-15-01409-t004:row16:col3 = '18.59%'
-- unparsed cell pharmaceutics-15-01409-t004:row17:col3 = '103.15%'
-- unparsed cell pharmaceutics-15-01409-t004:row20:col3 = '28.32%'
-- unparsed cell pharmaceutics-15-01409-t004:row21:col3 = '30.50%'
-- unparsed cell pharmaceutics-15-01409-t004:row22:col3 = '25.66%'
-- unparsed cell pharmaceutics-15-01409-t004:row23:col3 = '24.24%'
-- unparsed cell Kaikousidis_2023_table_1:row1:col3 = '6.43%'
-- unparsed cell Kaikousidis_2023_table_1:row2:col3 = '9.78%'
-- unparsed cell Kaikousidis_2023_table_1:row3:col3 = '23.64%'
-- unparsed cell Kaikousidis_2023_table_1:row4:col3 = '5.61%'
-- unparsed cell Kaikousidis_2023_table_1:row5:col3 = '5.16%'
-- companion parameter table 1 transcribed (10 record(s))
-- unparsed cell Kaikousidis_2023_table_2:row1:col3 = '3.33%'
-- unparsed cell Kaikousidis_2023_table_2:row2:col3 = '6.88%'
-- unparsed cell Kaikousidis_2023_table_2:row3:col3 = '5.99%'
-- unparsed cell Kaikousidis_2023_table_2:row4:col3 = '13.24%'
-- unparsed cell Kaikousidis_2023_table_2:row5:col3 = '20.93%'
-- unparsed cell Kaikousidis_2023_table_2:row6:col3 = '21.02%'
-- unparsed cell Kaikousidis_2023_table_2:row7:col3 = '16.57%'
-- unparsed cell Kaikousidis_2023_table_2:row10:col3 = '20.37%'
-- unparsed cell Kaikousidis_2023_table_2:row11:col3 = '22.64%'
-- unparsed cell Kaikousidis_2023_table_2:row12:col3 = '19.24%'
-- unparsed cell Kaikousidis_2023_table_2:row13:col3 = '28.30%'
-- unparsed cell Kaikousidis_2023_table_2:row14:col3 = '61.73%'
-- unparsed cell Kaikousidis_2023_table_2:row15:col3 = '59.35%'
-- unparsed cell Kaikousidis_2023_table_2:row16:col3 = '45.94%'
-- unparsed cell Kaikousidis_2023_table_2:row19:col3 = '32.02%'
-- unparsed cell Kaikousidis_2023_table_2:row20:col3 = '62.93%'
-- unparsed cell Kaikousidis_2023_table_2:row23:col3 = '28.48%'
-- unparsed cell Kaikousidis_2023_table_2:row24:col3 = '31.09%'
-- companion parameter table 2 transcribed (36 record(s))
-- unparsed cell Kaikousidis_2023_table_3:row1:col3 = '11.45%'
-- unparsed cell Kaikousidis_2023_table_3:row2:col3 = '31.33%'
-- unparsed cell Kaikousidis_2023_table_3:row3:col3 = '1.80%'
-- unparsed cell Kaikousidis_2023_table_3:row4:col3 = '10.29%'
-- unparsed cell Kaikousidis_2023_table_3:row5:col3 = '56.40%'
-- unparsed cell Kaikousidis_2023_table_3:row6:col3 = '16.33%'
-- unparsed cell Kaikousidis_2023_table_3:row7:col3 = '24.13%'
-- unparsed cell Kaikousidis_2023_table_3:row8:col3 = '38.33%'
-- unparsed cell Kaikousidis_2023_table_3:row9:col3 = '8.44%'
-- unparsed cell Kaikousidis_2023_table_3:row10:col3 = '49.78%'
-- unparsed cell Kaikousidis_2023_table_3:row13:col3 = '9.97%'
-- unparsed cell Kaikousidis_2023_table_3:row14:col3 = '38.53%'
-- unparsed cell Kaikousidis_2023_table_3:row15:col3 = '3.94%'
-- unparsed cell Kaikousidis_2023_table_3:row16:col3 = '13.50%'
-- unparsed cell Kaikousidis_2023_table_3:row17:col3 = '55.15%'
-- unparsed cell Kaikousidis_2023_table_3:row18:col3 = '19.28%'
-- unparsed cell Kaikousidis_2023_table_3:row19:col3 = '10.85%'
-- unparsed cell Kaikousidis_2023_table_3:row20:col3 = '39.13%'
-- unparsed cell Kaikousidis_2023_table_3:row21:col3 = '22.61%'
-- unparsed cell Kaikousidis_2023_table_3:row22:col3 = '42.69%'
-- unparsed cell Kaikousidis_2023_table_3:row25:col3 = '39.81%'
-- unparsed cell Kaikousidis_2023_table_3:row26:col3 = '80.47%'
-- unparsed cell Kaikousidis_2023_table_3:row29:col3 = '26.09%'
-- unparsed cell Kaikousidis_2023_table_3:row30:col3 = '24.41%'
-- companion parameter table 3 transcribed (48 record(s))
-- LLM selected parameter table(s) 1, 2, 3, 4
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -176,5 +131,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdonepezil%5D%20Donepezil_Kaikousidis2023_nlmixr2lib_combined_mouse&amp;body=Drug%3A%20donepezil%0ARecord%3A%20Donepezil_Kaikousidis2023_nlmixr2lib_combined_mouse%0APaper%3A%20Kaikousidis_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_donepezil%2FDonepezil_Kaikousidis2023_nlmixr2lib_combined_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 01:30 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdonepezil%5D%20Donepezil_Kaikousidis2023_nlmixr2lib_combined_mouse&amp;body=Drug%3A%20donepezil%0ARecord%3A%20Donepezil_Kaikousidis2023_nlmixr2lib_combined_mouse%0APaper%3A%20Kaikousidis_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_donepezil%2FDonepezil_Kaikousidis2023_nlmixr2lib_combined_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

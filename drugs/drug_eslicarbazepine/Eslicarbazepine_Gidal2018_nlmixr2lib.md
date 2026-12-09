@@ -5,7 +5,7 @@
 
 # eslicarbazepine — `Eslicarbazepine_Gidal2018_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="eslicarbazepine" model-id="Eslicarbazepine_Gidal2018_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="eslicarbazepine" parameterization="apparent" topology="1C"></div>
 
@@ -13,7 +13,7 @@
 Gidal BE, Jacobson MP, Ben-Menachem E, Carreño M, Blum D, Soares-da-Silva P et al. Exposure-safety and efficacy response relationships and population pharmacokinetics of eslicarbazepine acetate. Acta neurologica Scandinavica 138(3):203–211 (2018).
   ·  DOI: [10.1111/ane.12950](https://doi.org/10.1111/ane.12950)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gidal_2018_eslicarbazepine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gidal_2018_eslicarbazepine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_PB = 0, CONMED_PHT = 0, CONMED_PRM = 0, CRCL = 115.7, DOSE_CBZ_MGD = 800, SEXF = 0, STUDY_PHASE3 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gidal_2018_eslicarbazepine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gidal_2018_eslicarbazepine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_PB = 0, CONMED_PHT = 0, CONMED_PRM = 0, CRCL = 115.7, DOSE_CBZ_MGD = 800, SEXF = 0, STUDY_PHASE3 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Gidal BE, Jacobson MP, Ben-Menachem E, Carreño M, Blum D, Soares-da-Silva P et 
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_eslicarbazepine/Eslicarbazepine_Gidal2018_nlmixr2lib/Eslicarbazepine_Gidal2018_nlmixr2lib.svg" alt="Eslicarbazepine_Gidal2018_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -40,6 +40,29 @@ Gidal BE, Jacobson MP, Ben-Menachem E, Carreño M, Blum D, Soares-da-Silva P et 
 | ka | kabs | 2.34 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eslicarbazepine/Eslicarbazepine_Gidal2018_nlmixr2lib/Eslicarbazepine_Gidal2018_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Gidal_2018_eslicarbazepine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `addSd_Cc_phase1` | 503.2 | ng/mL | as estimated |
+| `addSd_Cc_phase3` | 2300 | ng/mL | as estimated |
+| `e_crcl_cl` | 0.195 |  | as estimated |
+| `e_dose_cbz_mgd_cl` | 1.08 | L/h | as estimated |
+| `e_dose_cbz_mgd_cl_pow` | 0.411 |  | as estimated |
+| `e_pblike_cl` | 1.24 | L/h | as estimated |
+| `e_pblike_vc` | 12 | L | as estimated |
+| `e_sexf_vc` | -9.9 | L | as estimated |
+| `e_wt_cl` | 0.0132 | L/h/kg | as estimated |
+| `e_wt_vc` | 0.617 |  | as estimated |
+| `lcl` | 2.43 | L/h | log (shown back-transformed) |
+| `lka` | 2.34 | 1/h | log (shown back-transformed) |
+| `lvc` | 61.3 | L | log (shown back-transformed) |
+| `propSd_Cc_phase1` | 0.1114 |  | as estimated |
+| `propSd_Cc_phase3` | 0.1454 |  | as estimated |
+
 
 ## Caveats
 
@@ -87,7 +110,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -196,5 +219,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beslicarbazepine%5D%20Eslicarbazepine_Gidal2018_nlmixr2lib&amp;body=Drug%3A%20eslicarbazepine%0ARecord%3A%20Eslicarbazepine_Gidal2018_nlmixr2lib%0APaper%3A%20Gidal_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_eslicarbazepine%2FEslicarbazepine_Gidal2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 07:38 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beslicarbazepine%5D%20Eslicarbazepine_Gidal2018_nlmixr2lib&amp;body=Drug%3A%20eslicarbazepine%0ARecord%3A%20Eslicarbazepine_Gidal2018_nlmixr2lib%0APaper%3A%20Gidal_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_eslicarbazepine%2FEslicarbazepine_Gidal2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

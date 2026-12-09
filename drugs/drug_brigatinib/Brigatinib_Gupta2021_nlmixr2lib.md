@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: depot without a first-order ka.
 
-<div class="pk-model-meta" hidden drug="brigatinib" model-id="Brigatinib_Gupta2021_nlmixr2lib" status="needs_review" stale="false" population="healthy volunteers and patients with cancer" measured-compound="brigatinib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="brigatinib" model-id="Brigatinib_Gupta2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="brigatinib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Gupta N, Wang X, Offman E, Prohn M, Narasimhan N, Kerstein D et al. Population Pharmacokinetics of Brigatinib in Healthy Volunteers and Patients With Cancer. Clinical pharmacokinetics 60(2):235–247 (2021).
   ·  DOI: [10.1007/s40262-020-00929-4](https://doi.org/10.1007/s40262-020-00929-4)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gupta_2021_brigatinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gupta_2021_brigatinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 38, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gupta_2021_brigatinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gupta_2021_brigatinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 38, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Gupta N, Wang X, Offman E, Prohn M, Narasimhan N, Kerstein D et al. Population P
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, Q2/F, V1/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_brigatinib v1_f_brigatinib q_f_brigatinib v2_f_brigatinib q2_f_brigatinib v3_f_brigatinib"></div>
 
@@ -46,9 +46,26 @@ Gupta N, Wang X, Offman E, Prohn M, Narasimhan N, Kerstein D et al. Population P
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brigatinib/Brigatinib_Gupta2021_nlmixr2lib/Brigatinib_Gupta2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Gupta_2021_brigatinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_alb_cl` | 0.661 |  | as estimated |  |  |
+| `lcl` | 10.6 | L/h | log (shown back-transformed) |  |  |
+| `lmtt` | 0.9 | h | log (shown back-transformed) |  | 64.53 |
+| `lntr` | 2.35 |  | log (shown back-transformed) | yes | 137.4 |
+| `lq` | 12.6 | L/h | log (shown back-transformed) |  |  |
+| `lq2` | 2.7 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 207 | L | log (shown back-transformed) |  |  |
+| `lvp` | 114 | L | log (shown back-transformed) |  |  |
+| `lvp2` | 78.5 | L | log (shown back-transformed) |  |  |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.85). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,8 +78,6 @@ Gupta N, Wang X, Offman E, Prohn M, Narasimhan N, Kerstein D et al. Population P
 **nonlinear topology; nlmixr2lib_structure_unsupported: depot without a first-order ka.**
 
 Extracted — brigatinib: CL/F 10.6 L/h, V1/F 207 L, Q/F 12.6 L/h, V2/F 114 L, Q2/F 2.7 L/h, V3/F 78.5 L.
-
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on `parameters[cl/f].covariate_forms`: this record has none, the second reading ['linear_fractional']; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -87,47 +102,9 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on `paramet
 **Interpretation flags:**
 - imported from nlmixr2lib model Gupta_2021_brigatinib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row1:col4 = '10.6 (10.2–11.1)'
-- unparsed cell Tab3:row2:col4 = '208 (193–219)'
-- unparsed cell Tab3:row3:col4 = '12.8 (10.5–16.2)'
-- unparsed cell Tab3:row4:col4 = '118 (83.6–147)'
-- unparsed cell Tab3:row5:col4 = '2.46 (1.09–4.76)'
-- unparsed cell Tab3:row6:col4 = '82.3 (57.6–112)'
-- unparsed cell Tab3:row7:col4 = '2.35 (–)'
-- unparsed cell Tab3:row8:col4 = '0.9 (0.8–1.0)'
-- unparsed cell Tab3:row9:col4 = '0.656 (0.474–0.849)'
-- unparsed cell Tab3:row10:col4 = '0.269 (0.256–0.283)'
-- unparsed cell Tab3:row11:col4 = '0.226 (0.191–0.270)'
-- LLM selected parameter table(s) 3
-- LLM region Gupta_2021:other_prose: no JSON records returned
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | not confirmed | 0.85 (17/20 fields) | 3 |
-
-<details><summary>3 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[cl/f].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `qwen3.8-27b` | `parameters[theta_cl_f_albumin]` |  |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q900_albumin]` |  |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -178,5 +155,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbrigatinib%5D%20Brigatinib_Gupta2021_nlmixr2lib&amp;body=Drug%3A%20brigatinib%0ARecord%3A%20Brigatinib_Gupta2021_nlmixr2lib%0APaper%3A%20Gupta_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_brigatinib%2FBrigatinib_Gupta2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 21:54 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbrigatinib%5D%20Brigatinib_Gupta2021_nlmixr2lib&amp;body=Drug%3A%20brigatinib%0ARecord%3A%20Brigatinib_Gupta2021_nlmixr2lib%0APaper%3A%20Gupta_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_brigatinib%2FBrigatinib_Gupta2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

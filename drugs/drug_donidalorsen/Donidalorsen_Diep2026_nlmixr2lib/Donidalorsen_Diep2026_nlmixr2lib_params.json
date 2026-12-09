@@ -1,0 +1,48 @@
+{
+ "dose_source": "library default",
+ "model_id": "Donidalorsen_Diep2026_nlmixr2lib",
+ "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
+ "observables": [
+  "C_central",
+  "C_peripheral1"
+ ],
+ "paper_reference": {
+  "cmax": [
+   {
+    "source": "Diep_2026:other_prose",
+    "value_si": 0.000277
+   },
+   {
+    "source": "Diep_2026:other_prose",
+    "value_si": 0.000868
+   }
+  ]
+ },
+ "parameters": {
+  "Cl": 3.555555555555556e-06,
+  "F": 1.0,
+  "Tlag": 0.0,
+  "VdPerKg": 0.0009971428571428572,
+  "VdpPerKg": 0.026285714285714287,
+  "adminCount": 1.0,
+  "adminDuration": 600.0,
+  "adminMass": 0.0001,
+  "k12": 7.166666666666668e-07,
+  "k21": 7.166666666666668e-07,
+  "ka": 0.00026444444444444443,
+  "weight": 70.0
+ },
+ "reference_peak_times": {
+  "C_central": 7572.953375913667
+ },
+ "reference_peaks": {
+  "C_central": 0.0009218647341660454
+ },
+ "stop_time": 86400.0,
+ "template": "PK_2C_enteral",
+ "template_fmu": "PK_2C_enteral.fmu"
+}

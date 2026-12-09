@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states arterial, venous, lung, brain, heart, skin, muscle, adipose … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="ciprofloxacin" model-id="Ciprofloxacin_Sadiq2017_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="ciprofloxacin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Sadiq_2017)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sadiq_2017_ciprofloxacin_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sadiq_2017_ciprofloxacin_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sadiq_2017_ciprofloxacin_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sadiq_2017_ciprofloxacin_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,86 @@ not matched (stem Sadiq_2017)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 65 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Sadiq_2017_ciprofloxacin_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `co_coef` | 15 | not stated | as estimated | yes |
+| `co_exp` | 0.74 |  | as estimated | yes |
+| `crcl_cap` | 150 | mL/min | as estimated | yes |
+| `dens_adipose` | 0.916 | kg/L | as estimated | yes |
+| `dens_skin` | 1.18 | kg/L | as estimated | yes |
+| `fq_adipose_f` | 0.085 |  | as estimated | yes |
+| `fq_adipose_m` | 0.05 |  | as estimated | yes |
+| `fq_brain_f` | 0.12 |  | as estimated | yes |
+| `fq_brain_m` | 0.12 |  | as estimated | yes |
+| `fq_gut_f` | 0.16 |  | as estimated | yes |
+| `fq_gut_m` | 0.15 |  | as estimated | yes |
+| `fq_heart_f` | 0.05 |  | as estimated | yes |
+| `fq_heart_m` | 0.04 |  | as estimated | yes |
+| `fq_hepatic_artery_f` | 0.065 |  | as estimated | yes |
+| `fq_hepatic_artery_m` | 0.065 |  | as estimated | yes |
+| `fq_kidney_f` | 0.17 |  | as estimated | yes |
+| `fq_kidney_m` | 0.19 |  | as estimated | yes |
+| `fq_muscle_f` | 0.12 |  | as estimated | yes |
+| `fq_muscle_m` | 0.17 |  | as estimated | yes |
+| `fq_other_f` | 0.15 |  | as estimated | yes |
+| `fq_other_m` | 0.135 |  | as estimated | yes |
+| `fq_skin_f` | 0.05 |  | as estimated | yes |
+| `fq_skin_m` | 0.05 |  | as estimated | yes |
+| `fq_spleen_f` | 0.03 |  | as estimated | yes |
+| `fq_spleen_m` | 0.03 |  | as estimated | yes |
+| `fsec` | 0.674 |  | as estimated |  |
+| `fu` | 0.65 |  | as estimated | yes |
+| `fvol_adipose_f` | 0.3 | kg/kg | as estimated | yes |
+| `fvol_adipose_m` | 0.1712 | kg/kg | as estimated | yes |
+| `fvol_arterial_f` | 0.01708 | L/kg | as estimated | yes |
+| `fvol_arterial_m` | 0.01918 | L/kg | as estimated | yes |
+| `fvol_brain_f` | 0.01918 | L/kg | as estimated | yes |
+| `fvol_brain_m` | 0.01918 | L/kg | as estimated | yes |
+| `fvol_gut_f` | 0.01644 | L/kg | as estimated | yes |
+| `fvol_gut_m` | 0.01644 | L/kg | as estimated | yes |
+| `fvol_heart_f` | 0.004167 | L/kg | as estimated | yes |
+| `fvol_heart_m` | 0.004521 | L/kg | as estimated | yes |
+| `fvol_kidney_f` | 0.004247 | L/kg | as estimated | yes |
+| `fvol_kidney_m` | 0.004247 | L/kg | as estimated | yes |
+| `fvol_liver_f` | 0.02072 | L/kg | as estimated | yes |
+| `fvol_liver_m` | 0.02466 | L/kg | as estimated | yes |
+| `fvol_lung_f` | 0.006438 | L/kg | as estimated | yes |
+| `fvol_lung_m` | 0.006438 | L/kg | as estimated | yes |
+| `fvol_muscle_f` | 0.2916 | L/kg | as estimated | yes |
+| `fvol_muscle_m` | 0.3973 | L/kg | as estimated | yes |
+| `fvol_other_f` | 0.2322 | L/kg | as estimated | yes |
+| `fvol_other_m` | 0.2361 | L/kg | as estimated | yes |
+| `fvol_skin_f` | 0.0383 | kg/kg | as estimated | yes |
+| `fvol_skin_m` | 0.04521 | kg/kg | as estimated | yes |
+| `fvol_spleen_f` | 0.00247 | L/kg | as estimated | yes |
+| `fvol_spleen_m` | 0.00247 | L/kg | as estimated | yes |
+| `fvol_venous_f` | 0.05125 | L/kg | as estimated | yes |
+| `fvol_venous_m` | 0.05753 | L/kg | as estimated | yes |
+| `lcl_nonren` | 13.46 | L/h | log (shown back-transformed) |  |
+| `lkp_adipose` | 0.4127 |  | log (shown back-transformed) |  |
+| `lkp_brain` | 0.7734 |  | log (shown back-transformed) |  |
+| `lkp_gut` | 3.353 |  | log (shown back-transformed) |  |
+| `lkp_heart` | 3.669 |  | log (shown back-transformed) |  |
+| `lkp_kidney` | 8.085 |  | log (shown back-transformed) |  |
+| `lkp_liver` | 3.561 |  | log (shown back-transformed) |  |
+| `lkp_lung` | 3.32 |  | log (shown back-transformed) |  |
+| `lkp_muscle` | 0.9774 |  | log (shown back-transformed) |  |
+| `lkp_other` | 3.857 |  | log (shown back-transformed) |  |
+| `lkp_skin` | 0.7153 |  | log (shown back-transformed) |  |
+| `lkp_spleen` | 1.95 |  | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +118,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states arterial, venous, lung, brain, heart, skin, muscle, adipose … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states arterial, venous, lung, brain, heart, skin, muscle, adipose …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +131,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +171,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bciprofloxacin%5D%20Ciprofloxacin_Sadiq2017_nlmixr2lib_pbpk&amp;body=Drug%3A%20ciprofloxacin%0ARecord%3A%20Ciprofloxacin_Sadiq2017_nlmixr2lib_pbpk%0APaper%3A%20Sadiq_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ciprofloxacin%2FCiprofloxacin_Sadiq2017_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bciprofloxacin%5D%20Ciprofloxacin_Sadiq2017_nlmixr2lib_pbpk&amp;body=Drug%3A%20ciprofloxacin%0ARecord%3A%20Ciprofloxacin_Sadiq2017_nlmixr2lib_pbpk%0APaper%3A%20Sadiq_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ciprofloxacin%2FCiprofloxacin_Sadiq2017_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

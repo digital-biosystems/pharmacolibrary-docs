@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states tumor_size, carrying_capacity (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="pazopanib" model-id="Pazopanib_Ouerdani2015_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="pazopanib" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -15,7 +15,7 @@
 Ouerdani A, Struemper H, Suttle AB, Ouellet D, Ribba B. Preclinical Modeling of Tumor Growth and Angiogenesis Inhibition to Describe Pazopanib Clinical Effects in Renal Cell Carcinoma. CPT: pharmacometrics & systems pharmacology 4(11):660-668 (2015).
   ·  DOI: [10.1002/psp4.12001](https://doi.org/10.1002/psp4.12001)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ouerdani_2015_pazopanib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ouerdani_2015_pazopanib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AUC_PAZO = None, TUM_SLD = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ouerdani_2015_pazopanib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ouerdani_2015_pazopanib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AUC_PAZO = None, TUM_SLD = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -28,14 +28,30 @@ Ouerdani A, Struemper H, Suttle AB, Ouellet D, Ribba B. Preclinical Modeling of 
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ouerdani_2015_pazopanib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_auc_pazo_k_aa` | 0.142 |  | as estimated |  |  |
+| `e_auc_pazo_k_cyto` | 0.125 |  | as estimated |  |  |
+| `lK0` | 329 | mm | log (shown back-transformed) |  |  |
+| `lk_aa0` | 0.0023 | 1/day | log (shown back-transformed) |  | 31.76 |
+| `lk_cap` | 0.0392 | 1/day | log (shown back-transformed) |  |  |
+| `lk_cyto0` | 0.0032 | 1/day | log (shown back-transformed) |  | 68.46 |
+| `lk_res` | 0.0153 | 1/day | log (shown back-transformed) |  | 133.2 |
+| `lk_tumor` | 0.0021 | 1/day | log (shown back-transformed) |  | 97.93 |
+| `n` | 0.5 |  | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -49,11 +65,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states tumor_size, carrying_capacity (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states tumor_size, carrying_capacity), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates AUC_PAZO, TUM_SLD), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -62,7 +78,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -102,5 +118,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpazopanib%5D%20Pazopanib_Ouerdani2015_nlmixr2lib&amp;body=Drug%3A%20pazopanib%0ARecord%3A%20Pazopanib_Ouerdani2015_nlmixr2lib%0APaper%3A%20Ouerdani_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pazopanib%2FPazopanib_Ouerdani2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 15:06 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpazopanib%5D%20Pazopanib_Ouerdani2015_nlmixr2lib&amp;body=Drug%3A%20pazopanib%0ARecord%3A%20Pazopanib_Ouerdani2015_nlmixr2lib%0APaper%3A%20Ouerdani_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pazopanib%2FPazopanib_Ouerdani2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

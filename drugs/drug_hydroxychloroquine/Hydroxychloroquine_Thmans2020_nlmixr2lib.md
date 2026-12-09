@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 34.0%, AUC 34.0%).
 
-<div class="pk-model-meta" hidden drug="hydroxychloroquine" model-id="Hydroxychloroquine_Thmans2020_nlmixr2lib" status="needs_review" stale="false" population="adults with COVID-19" measured-compound="hydroxychloroquine" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="hydroxychloroquine" model-id="Hydroxychloroquine_Thmans2020_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="hydroxychloroquine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Thémans P, Belkhir L, Dauby N, Yombi JC, De Greef J, Delongie KA et al. Population Pharmacokinetics of Hydroxychloroquine in COVID-19 Patients: Implications for Dose Optimization. European journal of drug metabolism and pharmacokinetics 45(6):703–713 (2020).
   ·  DOI: [10.1007/s13318-020-00648-y](https://doi.org/10.1007/s13318-020-00648-y)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Themans_2020_hydroxychloroquine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Themans_2020_hydroxychloroquine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 80, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Themans_2020_hydroxychloroquine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Themans_2020_hydroxychloroquine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 80, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Thémans P, Belkhir L, Dauby N, Yombi JC, De Greef J, Delongie KA et al. Populat
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 5 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_hydroxychloroquine v1_f_hydroxychloroquine kabs_hydroxychloroquine"></div>
 
@@ -43,9 +43,22 @@ Thémans P, Belkhir L, Dauby N, Yombi JC, De Greef J, Delongie KA et al. Populat
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_hydroxychloroquine/Hydroxychloroquine_Thmans2020_nlmixr2lib/Hydroxychloroquine_Thmans2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Themans_2020_hydroxychloroquine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_wt_cl` | 1.38 |  | as estimated |  |
+| `lcl` | 15.7 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 0.746 |  | log (shown back-transformed) | yes |
+| `lka` | 9.3 | 1/h | log (shown back-transformed) |  |
+| `lvc` | 860.8 | L | log (shown back-transformed) |  |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss:120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -58,8 +71,6 @@ Thémans P, Belkhir L, Dauby N, Yombi JC, De Greef J, Delongie KA et al. Populat
 **nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 34.0%, AUC 34.0%).**
 
 Extracted — hydroxychloroquine: CL/F 15.7 L/h, V1/F 861 L, kabs 9.3 1/h.
-
-Independently confirmed by `gpt-oss:120b`.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -81,27 +92,9 @@ Independently confirmed by `gpt-oss:120b`.
 **Interpretation flags:**
 - imported from nlmixr2lib model Themans_2020_hydroxychloroquine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
-Primary extraction: `qwen3.6:27b-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss:120b` | confirmed | 1.0 (11/11 fields) | none |
-
-_All readers agree on the compared fields of this record._
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -148,5 +141,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhydroxychloroquine%5D%20Hydroxychloroquine_Thmans2020_nlmixr2lib&amp;body=Drug%3A%20hydroxychloroquine%0ARecord%3A%20Hydroxychloroquine_Thmans2020_nlmixr2lib%0APaper%3A%20Th%C3%A9mans_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_hydroxychloroquine%2FHydroxychloroquine_Thmans2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 14:12 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhydroxychloroquine%5D%20Hydroxychloroquine_Thmans2020_nlmixr2lib&amp;body=Drug%3A%20hydroxychloroquine%0ARecord%3A%20Hydroxychloroquine_Thmans2020_nlmixr2lib%0APaper%3A%20Th%C3%A9mans_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_hydroxychloroquine%2FHydroxychloroquine_Thmans2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states tsAb, CD8_N, CD8_EM, CD8_A, CD4_N, CD4_EM, CD4_A, MM … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Human interleukin-6" model-id="HumanInterleukin6_Abrams2022_nlmixr2lib_sar442257_qsp" status="needs_review" stale="false" population="" measured-compound="human interleukin-6" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Abrams_2022)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Abrams_2022_sar442257_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Abrams_2022_sar442257_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Abrams_2022_sar442257_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Abrams_2022_sar442257_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,117 @@ not matched (stem Abrams_2022)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 96 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Abrams_2022_sar442257_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `Br_perS` | 14.2 |  | as estimated | yes |
+| `CD28per_CD4` | 1.9e+04 | molecules/cell | as estimated | yes |
+| `CD28per_CD8` | 1.25e+04 | molecules/cell | as estimated | yes |
+| `CD28per_MM` | 5e+04 | molecules/cell | as estimated | yes |
+| `CD28per_TRGT` | 0 | molecules/cell | as estimated | yes |
+| `CD38per_MM` | 2.3e+04 | molecules/cell | as estimated | yes |
+| `CD38per_TRGT` | 3320 | molecules/cell | as estimated | yes |
+| `CD3per_CD4` | 1.24e+05 | molecules/cell | as estimated | yes |
+| `CD3per_CD8` | 1.24e+05 | molecules/cell | as estimated | yes |
+| `CD4_A_0` | 1.049e+04 | cells | as estimated | yes |
+| `CD4_EM_0` | 1.049e+04 | cells | as estimated | yes |
+| `CD4_N_0` | 1.049e+04 | cells | as estimated | yes |
+| `CD8_A_0` | 2.027e+04 | cells | as estimated | yes |
+| `CD8_EM_0` | 2.027e+04 | cells | as estimated | yes |
+| `CD8_N_0` | 2.027e+04 | cells | as estimated | yes |
+| `C_M_MM` | 1e+06 | cells | as estimated | yes |
+| `E` | 1 | molecules | as estimated | yes |
+| `EC50_CD28` | 0.0137 |  | as estimated | yes |
+| `EC50_CD3` | 0.0169 |  | as estimated | yes |
+| `MM_0` | 2.541e+06 | cells | as estimated | yes |
+| `TRGT_0` | 4.96e+06 | cells | as estimated | yes |
+| `Vol` | 0.0002 | L | as estimated | yes |
+| `bl_CD4_A` | 211 | cells | as estimated | yes |
+| `bl_CD4_EM` | 3110 | cells | as estimated | yes |
+| `bl_CD4_N` | 1.2e+04 | cells | as estimated | yes |
+| `bl_CD8_A` | 236 | cells | as estimated | yes |
+| `bl_CD8_EM` | 8120 | cells | as estimated | yes |
+| `bl_CD8_N` | 1.55e+04 | cells | as estimated | yes |
+| `bl_MM` | 3920 | cells | as estimated | yes |
+| `bl_TRGT` | 2.9e+04 | cells | as estimated | yes |
+| `bl_sCD38` | 4.96e+06 | molecules | as estimated | yes |
+| `kDis` | 0.000268 | 1/h | as estimated | yes |
+| `kact_EM` | 2.14 | 1/h | as estimated | yes |
+| `kact_N` | 101 | 1/h | as estimated | yes |
+| `kcoll` | 82.7 |  | as estimated | yes |
+| `kdeg_CD4_A` | 0.01 | 1/h | as estimated | yes |
+| `kdeg_CD4_EM` | 0.0076 | 1/h | as estimated | yes |
+| `kdeg_CD4_N` | 0.0085 | 1/h | as estimated | yes |
+| `kdeg_CD8_A` | 0.051 | 1/h | as estimated | yes |
+| `kdeg_CD8_EM` | 0.0076 | 1/h | as estimated | yes |
+| `kdeg_CD8_N` | 0.0064 | 1/h | as estimated | yes |
+| `kdeg_IFNg` | 0 | 1/h | as estimated | yes |
+| `kdeg_IL10` | 0 | 1/h | as estimated | yes |
+| `kdeg_IL6` | 0 | 1/h | as estimated | yes |
+| `kdeg_MM` | 0.0025 | 1/h | as estimated | yes |
+| `kdeg_TNFa` | 0 | 1/h | as estimated | yes |
+| `kdeg_TRGT` | 0.0036 | 1/h | as estimated | yes |
+| `kdeg_sCD38` | 0 | 1/h | as estimated | yes |
+| `kkillMM_CD4` | 6.427 | 1/h | as estimated | yes |
+| `kkillMM_CD8` | 64.27 | 1/h | as estimated | yes |
+| `kkillTRGT_CD4` | 3.71e-06 | 1/h | as estimated | yes |
+| `kkillTRGT_CD8` | 0.000117 | 1/h | as estimated | yes |
+| `kmut_SYN` | 14.27 | 1/h | as estimated | yes |
+| `koff_CD28` | 0.7344 | 1/h | as estimated | yes |
+| `koff_CD3` | 1.652 | 1/h | as estimated | yes |
+| `koff_CD38` | 7.2 | 1/h | as estimated | yes |
+| `kon_CD28` | 2.8e-12 |  | as estimated | yes |
+| `kon_CD3` | 6.7e-13 |  | as estimated | yes |
+| `kon_CD38` | 1.36e-11 |  | as estimated | yes |
+| `kpr_CD4` | 0.0099 | 1/h | as estimated | yes |
+| `kpr_CD8` | 0.0452 | 1/h | as estimated | yes |
+| `kpr_MM` | 0.0001 | 1/h | as estimated | yes |
+| `kprod_CD4_A_IFNg` | 1.32e+04 | molecules/cell/h | as estimated | yes |
+| `kprod_CD4_A_IL10` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD4_A_IL6` | 566.4 | molecules/cell/h | as estimated | yes |
+| `kprod_CD4_A_TNFa` | 1940 | molecules/cell/h | as estimated | yes |
+| `kprod_CD4_EM_IFNg` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD4_EM_IL10` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD4_EM_IL6` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD4_EM_TNFa` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD4_N_IFNg` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD4_N_IL10` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD4_N_IL6` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD4_N_TNFa` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD8_A_IFNg` | 1560 | molecules/cell/h | as estimated | yes |
+| `kprod_CD8_A_IL10` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD8_A_IL6` | 896.2 | molecules/cell/h | as estimated | yes |
+| `kprod_CD8_A_TNFa` | 147.4 | molecules/cell/h | as estimated | yes |
+| `kprod_CD8_EM_IFNg` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD8_EM_IL10` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD8_EM_IL6` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD8_EM_TNFa` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD8_N_IFNg` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD8_N_IL10` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD8_N_IL6` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_CD8_N_TNFa` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_TRGT_IFNg` | 0 | molecules/cell/h | as estimated | yes |
+| `kprod_TRGT_IL10` | 4.42e+04 | molecules/cell/h | as estimated | yes |
+| `kprod_TRGT_IL6` | 3.07e+04 | molecules/cell/h | as estimated | yes |
+| `kprod_TRGT_TNFa` | 0 | molecules/cell/h | as estimated | yes |
+| `kshedMM_s38` | 0.005 | 1/h | as estimated | yes |
+| `kshedTRGT_s38` | 0 | 1/h | as estimated | yes |
+| `ksyn_CD4_EM` | 0 | cells/h | as estimated | yes |
+| `ksyn_CD4_N` | 0 | cells/h | as estimated | yes |
+| `ksyn_CD8_EM` | 0 | cells/h | as estimated | yes |
+| `ksyn_CD8_N` | 0 | cells/h | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +148,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states tsAb, CD8_N, CD8_EM, CD8_A, CD4_N, CD4_EM, CD4_A, MM … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states tsAb, CD8_N, CD8_EM, CD8_A, CD4_N, CD4_EM, CD4_A, MM …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +161,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +201,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhuman_interleukin_6%5D%20HumanInterleukin6_Abrams2022_nlmixr2lib_sar442257_qsp&amp;body=Drug%3A%20human_interleukin_6%0ARecord%3A%20HumanInterleukin6_Abrams2022_nlmixr2lib_sar442257_qsp%0APaper%3A%20Abrams_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_human_interleukin_6%2FHumanInterleukin6_Abrams2022_nlmixr2lib_sar442257_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhuman_interleukin_6%5D%20HumanInterleukin6_Abrams2022_nlmixr2lib_sar442257_qsp&amp;body=Drug%3A%20human_interleukin_6%0ARecord%3A%20HumanInterleukin6_Abrams2022_nlmixr2lib_sar442257_qsp%0APaper%3A%20Abrams_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_human_interleukin_6%2FHumanInterleukin6_Abrams2022_nlmixr2lib_sar442257_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

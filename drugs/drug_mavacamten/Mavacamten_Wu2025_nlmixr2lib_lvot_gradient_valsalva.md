@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="mavacamten" model-id="Mavacamten_Wu2025_nlmixr2lib_lvot_gradient_valsalva" status="needs_review" stale="false" population="" measured-compound="mavacamten" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -15,7 +15,7 @@
 Wu X, Puli S, Chen N, Tian Z, Hsu P, Sun J et al. Model-Informed Recommendation of Mavacamten Posology for Chinese Adults With Obstructive Hypertrophic Cardiomyopathy. CPT: pharmacometrics & systems pharmacology 14(4):751–758 (2025).
   ·  DOI: [10.1002/psp4.13312](https://doi.org/10.1002/psp4.13312)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wu_2025_mavacamten_lvot_gradient_valsalva`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wu_2025_mavacamten_lvot_gradient_valsalva.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CAV = None, LVOT_GRADIENT_VALSALVA_BL = 74.1, NTPROBNP = 0.674, REGION_CHINA = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wu_2025_mavacamten_lvot_gradient_valsalva`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wu_2025_mavacamten_lvot_gradient_valsalva.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CAV = None, LVOT_GRADIENT_VALSALVA_BL = 74.1, NTPROBNP = 0.674, REGION_CHINA = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,30 @@ Wu X, Puli S, Chen N, Tian Z, Hsu P, Sun J et al. Model-Informed Recommendation 
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wu_2025_mavacamten_lvot_gradient_valsalva` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_lvot_gradient_valsalva_bl_rbase` | 0.365 |  | as estimated |  |  |
+| `e_lvot_gradient_valsalva_bl_slope` | 0.31 |  | as estimated |  |  |
+| `e_ntprobnp_rbase` | 0.12 |  | as estimated |  |  |
+| `e_region_china_rbase` | 0.297 |  | as estimated |  |  |
+| `e_region_china_slope` | -0.351 |  | as estimated |  |  |
+| `lkpbo` | 0.178 | 1/week | log (shown back-transformed) |  |  |
+| `lrbase` | 77.8 | mmHg | log (shown back-transformed) |  | 37 |
+| `lslope` | 0.00291 |  | log (shown back-transformed) |  | 65.8 |
+| `pbomax` | 0.851 |  | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,11 +63,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates CAV), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -60,7 +76,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +116,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmavacamten%5D%20Mavacamten_Wu2025_nlmixr2lib_lvot_gradient_valsalva&amp;body=Drug%3A%20mavacamten%0ARecord%3A%20Mavacamten_Wu2025_nlmixr2lib_lvot_gradient_valsalva%0APaper%3A%20Wu_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mavacamten%2FMavacamten_Wu2025_nlmixr2lib_lvot_gradient_valsalva%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 11:29 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmavacamten%5D%20Mavacamten_Wu2025_nlmixr2lib_lvot_gradient_valsalva&amp;body=Drug%3A%20mavacamten%0ARecord%3A%20Mavacamten_Wu2025_nlmixr2lib_lvot_gradient_valsalva%0APaper%3A%20Wu_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mavacamten%2FMavacamten_Wu2025_nlmixr2lib_lvot_gradient_valsalva%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

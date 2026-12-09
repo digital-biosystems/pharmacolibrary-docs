@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 0.34 mg oral (L04AA40)",
  "model_id": "Cladribine_Lindemalm2005_population_average_estimate",
  "molar_masses": {
-  "central.C": 0.285688
+  "central.C": 0.285688,
+  "peripheral.C": 0.285688
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 1.0916666666666665e-05,

@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_iv, gut_lumen, feces, gut_plasma, gut, pancreas_plasma, pancreas, spleen_plasma … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="dextromethorphan" model-id="Dextromethorphan_Grzegorzewski2022_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="dextromethorphan" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Grzegorzewski_2022)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Grzegorzewski_2022_dextromethorphan_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Grzegorzewski_2022_dextromethorphan_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2D6 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Grzegorzewski_2022_dextromethorphan_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Grzegorzewski_2022_dextromethorphan_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2D6 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,70 @@ not matched (stem Grzegorzewski_2022)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 49 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Grzegorzewski_2022_dextromethorphan_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `cobw` | 1.548 | mL/s/kg | as estimated | yes |  |
+| `cyp2d6_lambda1` | -0.4 |  | as estimated | yes |  |
+| `f_dxm_abs` | 0.55 |  | as estimated | yes |  |
+| `f_shunting_forearm` | 0.2795 |  | as estimated | yes |  |
+| `fblood` | 0.02 |  | as estimated | yes |  |
+| `fqfo` | 0.01462 |  | as estimated | yes |  |
+| `fqgu` | 0.146 |  | as estimated | yes |  |
+| `fqh` | 0.215 |  | as estimated | yes |  |
+| `fqki` | 0.19 |  | as estimated | yes |  |
+| `fqlu` | 1 |  | as estimated | yes |  |
+| `fqpa` | 0.017 |  | as estimated | yes |  |
+| `fqsp` | 0.017 |  | as estimated | yes |  |
+| `ftissue_dxm` | 1000 | L/min | as estimated | yes |  |
+| `ftissue_dxo` | 100 | L/min | as estimated | yes |  |
+| `ftissue_dxoglu` | 3 | L/min | as estimated | yes |  |
+| `fvar` | 0.0257 | L/kg | as estimated | yes |  |
+| `fvfo` | 0.004829 | L/kg | as estimated | yes |  |
+| `fvfov` | 0.001 | L/kg | as estimated | yes |  |
+| `fvgu` | 0.0171 | L/kg | as estimated | yes |  |
+| `fvhv` | 0.001 | L/kg | as estimated | yes |  |
+| `fvki` | 0.0044 | L/kg | as estimated | yes |  |
+| `fvkiv` | 0.001 | L/kg | as estimated | yes |  |
+| `fvli` | 0.021 | L/kg | as estimated | yes |  |
+| `fvlu` | 0.0076 | L/kg | as estimated | yes |  |
+| `fvpa` | 0.01 | L/kg | as estimated | yes |  |
+| `fvpo` | 0.001 | L/kg | as estimated | yes |  |
+| `fvrev` | 0.001 | L/kg | as estimated | yes |  |
+| `fvsp` | 0.0026 | L/kg | as estimated | yes |  |
+| `fvve` | 0.0514 | L/kg | as estimated | yes |  |
+| `gu_cyp3a4_km` | 0.7 | mmol/L | as estimated | yes |  |
+| `gu_cyp3a4_vmax` | 0.0002 | mmol/min/L | as estimated | yes |  |
+| `hct` | 0.51 |  | as estimated | yes |  |
+| `ka_abs_dxm` | 3.429 | 1/h | as estimated | yes |  |
+| `ka_dis_dxm` | 1.304 | 1/h | as estimated | yes |  |
+| `kex_dxm` | 0.017 | 1/min | as estimated | yes |  |
+| `kex_dxo` | 0.3 | 1/min | as estimated | yes |  |
+| `kex_dxoglu` | 10 | 1/min | as estimated | yes |  |
+| `kp_dxm` | 8.735 |  | as estimated | yes |  |
+| `kp_dxo` | 4 |  | as estimated | yes |  |
+| `kp_dxoglu` | 0.08 |  | as estimated | yes |  |
+| `kp_fo_dxm` | 10 |  | as estimated | yes |  |
+| `li_ugt_km` | 0.69 | mmol/L | as estimated | yes |  |
+| `li_ugt_vmax` | 0.8953 | mmol/min/L | as estimated | yes |  |
+| `lkm2d6` | 0.0079 | mmol/L | log (shown back-transformed) | yes | 74.34 |
+| `lkm3a4` | 0.157 | mmol/L | log (shown back-transformed) | yes | 75.39 |
+| `lvmax2d6` | 0.003 | mmol/min/L | log (shown back-transformed) | yes | 115.7 |
+| `lvmax3a4` | 0.0004 | mmol/min/L | log (shown back-transformed) | yes | 99.69 |
+| `mr_dxm` | 271.4 | g/mol | as estimated | yes |  |
+| `ti_dxm` | 10 | s | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +102,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_iv, gut_lumen, feces, gut_plasma, gut, pancreas_plasma, pancreas, spleen_plasma … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot_iv, gut_lumen, feces, gut_plasma, gut, pancreas_plasma, pancreas, spleen_plasma …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +115,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +156,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdextromethorphan%5D%20Dextromethorphan_Grzegorzewski2022_nlmixr2lib_pbpk&amp;body=Drug%3A%20dextromethorphan%0ARecord%3A%20Dextromethorphan_Grzegorzewski2022_nlmixr2lib_pbpk%0APaper%3A%20Grzegorzewski_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dextromethorphan%2FDextromethorphan_Grzegorzewski2022_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdextromethorphan%5D%20Dextromethorphan_Grzegorzewski2022_nlmixr2lib_pbpk&amp;body=Drug%3A%20dextromethorphan%0ARecord%3A%20Dextromethorphan_Grzegorzewski2022_nlmixr2lib_pbpk%0APaper%3A%20Grzegorzewski_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dextromethorphan%2FDextromethorphan_Grzegorzewski2022_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

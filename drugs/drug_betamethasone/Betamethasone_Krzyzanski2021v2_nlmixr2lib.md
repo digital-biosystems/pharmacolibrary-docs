@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot1, depot2, depot3.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="betamethasone" model-id="Betamethasone_Krzyzanski2021v2_nlmixr2lib" status="needs_review" stale="false" population="healthy nonpregnant Indian women" measured-compound="betamethasone" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="betamethasone" model-id="Betamethasone_Krzyzanski2021v2_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="betamethasone" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Krzyzanski W, Milad MA, Jobe AH, Peppard T, Bies RR, Jusko WJ. Population pharmacokinetic modeling of intramuscular and oral dexamethasone and betamethasone in Indian women. Journal of pharmacokinetics and pharmacodynamics 48(2):261–272 (2021).
   ·  DOI: [10.1007/s10928-020-09730-z](https://doi.org/10.1007/s10928-020-09730-z)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Krzyzanski_2021_betamethasone`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Krzyzanski_2021_betamethasone.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Krzyzanski_2021_betamethasone`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Krzyzanski_2021_betamethasone.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,34 @@ Krzyzanski W, Milad MA, Jobe AH, Peppard T, Bies RR, Jusko WJ. Population pharma
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Krzyzanski_2021_betamethasone` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `lcl` | 5.95 | L/h | log (shown back-transformed) | 14.57 |
+| `lfdepot_im_acetate` | 0.819 |  | log (shown back-transformed) | 8.809 |
+| `lfdepot_oral` | 0.935 |  | log (shown back-transformed) | 13.55 |
+| `lka_im` | 0.971 | 1/h | log (shown back-transformed) | 21.23 |
+| `lka_im_acetate` | 0.00638 | 1/h | log (shown back-transformed) | 39.79 |
+| `lka_oral` | 1.21 | 1/h | log (shown back-transformed) | 52.2 |
+| `lq` | 0.173 | L/h | log (shown back-transformed) |  |
+| `lvc` | 67.5 | L | log (shown back-transformed) | 13.78 |
+| `lvp` | 4.94 | L | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,66 +63,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot1, depot2, depot3.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot1, depot2, depot3), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has betamethasone, the second reading betamethasone phosphate; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Krzyzanski_2021_betamethasone (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab4:row1:col3 = '0.0210 (13.9) (14.6)*'
-- unparsed cell Tab4:row2:col3 = '0.0188 (10.7) (13.8)*'
-- unparsed cell Tab4:row3:col3 = '0.0441 (7.9) (21.2)*'
-- unparsed cell Tab4:row4:col3 = '0.147 (2.1) (39.8)*'
-- unparsed cell Tab4:row5:col3 = '0.241 (0.8) (52.2)*'
-- unparsed cell Tab4:row6:col3 = '0.0182 (8.1) (13.6)*'
-- unparsed cell Tab4:row7:col3 = '0.00773 (0.02) (8.8)*'
-- unparsed cell Krzyzanski_2021_2_table_3:row0:col3 = '0.0265 (4.7) (16.4)*'
-- unparsed cell Krzyzanski_2021_2_table_3:row1:col3 = '0**'
-- unparsed cell Krzyzanski_2021_2_table_3:row2:col3 = '0.0633 (29.7) (25.6)*'
-- unparsed cell Krzyzanski_2021_2_table_3:row3:col3 = '0.395 (23.6) (69.6)*'
-- companion parameter table 3 transcribed (8 record(s))
-- LLM selected parameter table(s) 3, 4
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.5 (9/18 fields) | 9 |
-
-<details><summary>9 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl/fim].parameter_id` | Q351 | Q27 | mismatch |
-| `gpt-oss-120b` | `parameters[cl/fim].value` | 9.29 | 5.95 | mismatch |
-| `gpt-oss-120b` | `parameters[cld/fim]` | 0.538 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fr].value` | 1.04 | 0.935 | mismatch |
-| `gpt-oss-120b` | `parameters[kaim].value` | 0.460 | 0.971 | mismatch |
-| `gpt-oss-120b` | `parameters[vp/fim].parameter_id` | Q76 | Q78 | mismatch |
-| `gpt-oss-120b` | `parameters[vp/fim].value` | 51.3 | 67.5 | mismatch |
-| `gpt-oss-120b` | `parameters[vt/fim]` |  | 4.94 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | betamethasone | betamethasone phosphate | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -146,5 +116,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbetamethasone%5D%20Betamethasone_Krzyzanski2021v2_nlmixr2lib&amp;body=Drug%3A%20betamethasone%0ARecord%3A%20Betamethasone_Krzyzanski2021v2_nlmixr2lib%0APaper%3A%20Krzyzanski_2021_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_betamethasone%2FBetamethasone_Krzyzanski2021v2_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-04 19:13 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbetamethasone%5D%20Betamethasone_Krzyzanski2021v2_nlmixr2lib&amp;body=Drug%3A%20betamethasone%0ARecord%3A%20Betamethasone_Krzyzanski2021v2_nlmixr2lib%0APaper%3A%20Krzyzanski_2021_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_betamethasone%2FBetamethasone_Krzyzanski2021v2_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

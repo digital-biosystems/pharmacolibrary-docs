@@ -5,15 +5,15 @@
 
 # dalbavancin — `Dalbavancin_Carrothers2020_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="dalbavancin" model-id="Dalbavancin_Carrothers2020_nlmixr2lib" status="accepted_with_caveats" stale="false" population="adults with acute bacterial skin and skin structure infections" measured-compound="dalbavancin" parameterization="mechanistic" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="dalbavancin" model-id="Dalbavancin_Carrothers2020_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="dalbavancin" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Carrothers TJ, Chittenden JT, Critchley I. Dalbavancin Population Pharmacokinetic Modeling and Target Attainment Analysis. Clinical pharmacology in drug development 9(1):21–31 (2020).
   ·  DOI: [10.1002/cpdd.695](https://doi.org/10.1002/cpdd.695)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Carrothers_2020_dalbavancin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Carrothers_2020_dalbavancin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 47, ALB = 4.2, CRCL = 100, WT = 85.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Carrothers_2020_dalbavancin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Carrothers_2020_dalbavancin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 47, ALB = 4.2, CRCL = 100, WT = 85.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Carrothers TJ, Chittenden JT, Critchley I. Dalbavancin Population Pharmacokineti
 
 **Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 16 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_dalbavancin/Dalbavancin_Carrothers2020_nlmixr2lib/Dalbavancin_Carrothers2020_nlmixr2lib.svg" alt="Dalbavancin_Carrothers2020_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +44,37 @@ Carrothers TJ, Chittenden JT, Critchley I. Dalbavancin Population Pharmacokineti
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dalbavancin/Dalbavancin_Carrothers2020_nlmixr2lib/Dalbavancin_Carrothers2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Carrothers_2020_dalbavancin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_age_vp` | 0.486 |  | as estimated |
+| `e_alb_cl` | -0.477 |  | as estimated |
+| `e_alb_vc` | -0.34 |  | as estimated |
+| `e_alb_vp` | -0.413 |  | as estimated |
+| `e_alb_vp2` | -0.551 |  | as estimated |
+| `e_crcl_cl` | 0.273 |  | as estimated |
+| `e_wt_cl` | 0.391 |  | as estimated |
+| `e_wt_vc` | 0.683 |  | as estimated |
+| `e_wt_vp` | 0.365 |  | as estimated |
+| `e_wt_vp2` | 0.518 |  | as estimated |
+| `lcl` | 0.0531 | L/h | log (shown back-transformed) |
+| `lq` | 0.288 | L/h | log (shown back-transformed) |
+| `lq2` | 2.11 | L/h | log (shown back-transformed) |
+| `lvc` | 3.04 | L | log (shown back-transformed) |
+| `lvp` | 8.78 | L | log (shown back-transformed) |
+| `lvp2` | 3.28 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.364). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +87,6 @@ Carrothers TJ, Chittenden JT, Critchley I. Dalbavancin Population Pharmacokineti
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of clearance: this record has none, the second reading 43; it also differs on 6 more fields. That field does not shape the model.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -89,80 +111,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Carrothers_2020_dalbavancin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell cpdd695-tbl-0003:row1:col4 = '0.0519, 0.0543'
-- unparsed cell cpdd695-tbl-0003:row2:col1 = 'V1 (L)'
-- unparsed cell cpdd695-tbl-0003:row2:col4 = '2.8, 3.28'
-- unparsed cell cpdd695-tbl-0003:row3:col1 = 'V2 (L)'
-- unparsed cell cpdd695-tbl-0003:row3:col4 = '8.11, 9.44'
-- unparsed cell cpdd695-tbl-0003:row4:col1 = 'V3 (L)'
-- unparsed cell cpdd695-tbl-0003:row4:col4 = '2.67, 3.9'
-- unparsed cell cpdd695-tbl-0003:row5:col4 = '0.213, 0.362'
-- unparsed cell cpdd695-tbl-0003:row6:col4 = '1.66, 2.55'
-- unparsed cell cpdd695-tbl-0003:row7:col4 = '−0.587, −0.367'
-- unparsed cell cpdd695-tbl-0003:row8:col4 = '0.208, 0.338'
-- unparsed cell cpdd695-tbl-0003:row9:col4 = '0.291, 0.491'
-- unparsed cell cpdd695-tbl-0003:row10:col1 = 'V1·ALB'
-- unparsed cell cpdd695-tbl-0003:row10:col4 = '−0.53, −0.149'
-- unparsed cell cpdd695-tbl-0003:row11:col1 = 'V1·WT'
-- unparsed cell cpdd695-tbl-0003:row11:col4 = '0.537, 0.83'
-- unparsed cell cpdd695-tbl-0003:row12:col1 = 'V2·AGE'
-- unparsed cell cpdd695-tbl-0003:row12:col4 = '0.371, 0.601'
-- unparsed cell cpdd695-tbl-0003:row13:col1 = 'V2·ALB'
-- unparsed cell cpdd695-tbl-0003:row13:col4 = '−0.633, −0.193'
-- unparsed cell cpdd695-tbl-0003:row14:col1 = 'V2·WT'
-- unparsed cell cpdd695-tbl-0003:row14:col4 = '0.153, 0.577'
-- unparsed cell cpdd695-tbl-0003:row15:col1 = 'V3·ALB'
-- unparsed cell cpdd695-tbl-0003:row15:col4 = '−1.03, −0.0714'
-- unparsed cell cpdd695-tbl-0003:row16:col1 = 'V3·WT'
-- unparsed cell cpdd695-tbl-0003:row16:col4 = '0.0644, 0.972'
-- unparsed cell cpdd695-tbl-0003:row17:col4 = '8.51, 9.02'
-- unparsed cell cpdd695-tbl-0003:row18:col1 = 'ω2CL'
-- unparsed cell cpdd695-tbl-0003:row18:col4 = '0.034, 0.0638'
-- unparsed cell cpdd695-tbl-0003:row19:col1 = 'ωCL,V2'
-- unparsed cell cpdd695-tbl-0003:row19:col4 = '0.0462, 0.118'
-- unparsed cell cpdd695-tbl-0003:row20:col1 = 'ω2V2'
-- unparsed cell cpdd695-tbl-0003:row20:col4 = '0.064, 0.242'
-- unparsed cell cpdd695-tbl-0003:row21:col1 = 'ω2V1'
-- unparsed cell cpdd695-tbl-0003:row21:col4 = '0.0271, 0.0862'
-- unparsed cell cpdd695-tbl-0003:row22:col1 = 'ω2V1,V3'
-- unparsed cell cpdd695-tbl-0003:row22:col4 = '0.0293, 0.192'
-- unparsed cell cpdd695-tbl-0003:row23:col1 = 'ω2v3'
-- unparsed cell cpdd695-tbl-0003:row23:col4 = '0.271, 0.602'
-- unparsed cell cpdd695-tbl-0003:row24:col1 = 'σ2proportional'
-- unparsed cell cpdd695-tbl-0003:row24:col4 = '0.0292, 0.0432'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.364 (4/11 fields) | 7 |
-
-<details><summary>7 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[clearance]` |  | 43 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v1]` |  | 63 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v2]` |  | 24 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ12]` | 0.486 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ14]` | 0.365 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ1]` | 0.0531 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ6]` |  | 2.11 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -277,5 +228,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdalbavancin%5D%20Dalbavancin_Carrothers2020_nlmixr2lib&amp;body=Drug%3A%20dalbavancin%0ARecord%3A%20Dalbavancin_Carrothers2020_nlmixr2lib%0APaper%3A%20Carrothers_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dalbavancin%2FDalbavancin_Carrothers2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 11:56 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdalbavancin%5D%20Dalbavancin_Carrothers2020_nlmixr2lib&amp;body=Drug%3A%20dalbavancin%0ARecord%3A%20Dalbavancin_Carrothers2020_nlmixr2lib%0APaper%3A%20Carrothers_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dalbavancin%2FDalbavancin_Carrothers2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

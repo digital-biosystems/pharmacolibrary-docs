@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states bact_susceptible_susceptible, bact_intermediate_resistant (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="aztreonam;avibactam" model-id="AztreonamAvibactam_Chauzy2019_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="aztreonam;avibactam" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Chauzy_2019)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chauzy_2019_aztreonam_avibactam`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chauzy_2019_aztreonam_avibactam.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BACT = 0, CONC_AVIBACTAM_MGL = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chauzy_2019_aztreonam_avibactam`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chauzy_2019_aztreonam_avibactam.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BACT = 0, CONC_AVIBACTAM_MGL = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,95 @@ not matched (stem Chauzy_2019)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 74 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chauzy_2019_aztreonam_avibactam` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `addSd_log_cfu_s1` | 0.97 | log10 CFU/mL | as estimated |  |
+| `addSd_log_cfu_s12` | 0.708 | log10 CFU/mL | as estimated |  |
+| `addSd_log_cfu_s15` | 0.845 | log10 CFU/mL | as estimated |  |
+| `addSd_log_cfu_s16` | 0.782 | log10 CFU/mL | as estimated |  |
+| `alpha_s1` | 0.42 | L/mg | as estimated |  |
+| `alpha_s12` | 37.2 | L/mg | as estimated |  |
+| `alpha_s15` | 25.9 | L/mg | as estimated |  |
+| `alpha_s16` | 42.3 | L/mg | as estimated |  |
+| `beta_s1` | 0 | L/mg | as estimated | yes |
+| `beta_s12` | 0.548 | L/mg | as estimated |  |
+| `beta_s15` | 0.602 | L/mg | as estimated |  |
+| `beta_s16` | 0.412 | L/mg | as estimated |  |
+| `degmin_s1` | 0 | 1/h | as estimated | yes |
+| `degmin_s12` | 0.00462 | 1/h | as estimated |  |
+| `degmin_s15` | 0.000129 | 1/h | as estimated |  |
+| `degmin_s16` | 0.000166 | 1/h | as estimated |  |
+| `ec50_avi_s1` | 14.5 | mg/L | as estimated |  |
+| `ec50_avi_s12` | 17.3 | mg/L | as estimated |  |
+| `ec50_avi_s15` | 14.8 | mg/L | as estimated |  |
+| `ec50_avi_s16` | 12 | mg/L | as estimated |  |
+| `ec50a_atm_s1` | 31.8 | mg/L | as estimated |  |
+| `ec50a_atm_s12` | 99.1 | mg/L | as estimated |  |
+| `ec50a_atm_s15` | 2.94 | mg/L | as estimated |  |
+| `ec50a_atm_s16` | 67.9 | mg/L | as estimated |  |
+| `ec50b_atm_s1` | 0 | mg/L | as estimated | yes |
+| `ec50b_atm_s12` | 0.494 | mg/L | as estimated |  |
+| `ec50b_atm_s15` | 0.241 | mg/L | as estimated |  |
+| `ec50b_atm_s16` | 0.402 | mg/L | as estimated |  |
+| `emax_atm_s1` | 2.62 | 1/h | as estimated |  |
+| `emax_atm_s12` | 1.76 | 1/h | as estimated |  |
+| `emax_atm_s15` | 1.6 | 1/h | as estimated |  |
+| `emax_atm_s16` | 1.86 | 1/h | as estimated |  |
+| `emax_avi_s1` | 2.28 | 1/h | as estimated |  |
+| `emax_avi_s12` | 1.29 | 1/h | as estimated |  |
+| `emax_avi_s15` | 1.69 | 1/h | as estimated |  |
+| `emax_avi_s16` | 2.14 | 1/h | as estimated |  |
+| `fmut_s1` | 1e-05 |  | as estimated | yes |
+| `fmut_s12` | 1e-05 |  | as estimated | yes |
+| `fmut_s15` | 2e-05 |  | as estimated | yes |
+| `fmut_s16` | 1e-07 |  | as estimated | yes |
+| `hill_atm_s1` | 1.48 |  | as estimated |  |
+| `hill_atm_s12` | 1.42 |  | as estimated |  |
+| `hill_atm_s15` | 2.65 |  | as estimated |  |
+| `hill_atm_s16` | 1.52 |  | as estimated |  |
+| `hill_avi_s1` | 12.9 |  | as estimated |  |
+| `hill_avi_s12` | 4.63 |  | as estimated |  |
+| `hill_avi_s15` | 2.1 |  | as estimated |  |
+| `hill_avi_s16` | 8.91 |  | as estimated |  |
+| `hill_inh_s1` | 1 |  | as estimated | yes |
+| `hill_inh_s12` | 0.207 |  | as estimated |  |
+| `hill_inh_s15` | 0.522 |  | as estimated |  |
+| `hill_inh_s16` | 1.48 |  | as estimated |  |
+| `ic50_avi_s1` | 1 | mg/L | as estimated | yes |
+| `ic50_avi_s12` | 2.13e-05 | mg/L | as estimated |  |
+| `ic50_avi_s15` | 0.000185 | mg/L | as estimated |  |
+| `ic50_avi_s16` | 0.0128 | mg/L | as estimated |  |
+| `kg_s1` | 0.907 | 1/h | as estimated |  |
+| `kg_s12` | 1.1 | 1/h | as estimated |  |
+| `kg_s15` | 1.15 | 1/h | as estimated |  |
+| `kg_s16` | 1.24 | 1/h | as estimated |  |
+| `log10bmax` | 8.44 | log10 CFU/mL | as estimated |  |
+| `log10inoc` | 6.01 | log10 CFU/mL | as estimated |  |
+| `propSd_s1` | 0.101 |  | as estimated |  |
+| `propSd_s12` | 0.494 |  | as estimated |  |
+| `propSd_s15` | 0.244 |  | as estimated |  |
+| `propSd_s16` | 0.333 |  | as estimated |  |
+| `psi_s1` | 1 |  | as estimated | yes |
+| `psi_s12` | 0.563 |  | as estimated |  |
+| `psi_s15` | 1 |  | as estimated | yes |
+| `psi_s16` | 1 |  | as estimated | yes |
+| `resfac_s1` | 8.09 |  | as estimated |  |
+| `resfac_s12` | 9.39 |  | as estimated |  |
+| `resfac_s15` | 18 |  | as estimated |  |
+| `resfac_s16` | 29.1 |  | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +126,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states bact_susceptible_susceptible, bact_intermediate_resistant (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states bact_susceptible_susceptible, bact_intermediate_resistant), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates CONC_AVIBACTAM_MGL), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +139,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +179,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baztreonam_avibactam%5D%20AztreonamAvibactam_Chauzy2019_nlmixr2lib&amp;body=Drug%3A%20aztreonam_avibactam%0ARecord%3A%20AztreonamAvibactam_Chauzy2019_nlmixr2lib%0APaper%3A%20Chauzy_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aztreonam_avibactam%2FAztreonamAvibactam_Chauzy2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baztreonam_avibactam%5D%20AztreonamAvibactam_Chauzy2019_nlmixr2lib&amp;body=Drug%3A%20aztreonam_avibactam%0ARecord%3A%20AztreonamAvibactam_Chauzy2019_nlmixr2lib%0APaper%3A%20Chauzy_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aztreonam_avibactam%2FAztreonamAvibactam_Chauzy2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

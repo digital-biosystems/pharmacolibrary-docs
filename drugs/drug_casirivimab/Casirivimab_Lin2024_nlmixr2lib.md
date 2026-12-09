@@ -7,13 +7,13 @@
 
 > ## <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
 
-<div class="pk-model-meta" hidden drug="Casirivimab" model-id="Casirivimab_Lin2024_nlmixr2lib" status="not_modelled" stale="false" population="pediatric and adult non-infected individuals and SARS-CoV-2 infected patients or household contacts" measured-compound="casirivimab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="Casirivimab" model-id="Casirivimab_Lin2024_nlmixr2lib" status="not_modelled" stale="false" population="" measured-compound="casirivimab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Lin KJ, Turner KC, Rosario M, Harnisch LO, Davis JD, DiCioccio AT. Population Pharmacokinetics of Casirivimab and Imdevimab in Pediatric and Adult Non-Infected Individuals, Pediatric and Adult Ambulatory or Hospitalized Patients or Household Contacts of Patients Infected with SARS-COV-2. Pharmaceutical research 41(10):1933–1949 (2024).
   ·  DOI: [10.1007/s11095-024-03764-5](https://doi.org/10.1007/s11095-024-03764-5)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lin_2024_casirivimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lin_2024_casirivimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 45, ALB = 43, CRP = 5.48, HEPIMP_MILD = 0, NLR = 2.11, OXYSUP_HIGH = 0, OXYSUP_LOW = 0, RACE_WHITE = 0, SARS_SEROPOS = 0, SARS_VLOAD = 6.4, SEXF = 0, WT = 81.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lin_2024_casirivimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lin_2024_casirivimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 45, ALB = 43, CRP = 5.48, HEPIMP_MILD = 0, NLR = 2.11, OXYSUP_HIGH = 0, OXYSUP_LOW = 0, RACE_WHITE = 0, SARS_SEROPOS = 0, SARS_VLOAD = 6.4, SEXF = 0, WT = 81.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -21,19 +21,17 @@ Lin KJ, Turner KC, Rosario M, Harnisch LO, Davis JD, DiCioccio AT. Population Ph
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed casirivimab + imdevimab, measured casirivimab.
-
 ## Model
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 22 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_casirivimab/Casirivimab_Lin2024_nlmixr2lib/Casirivimab_Lin2024_nlmixr2lib.svg" alt="Casirivimab_Lin2024_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Not simulated": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_casirivimab v1_casirivimab q_casirivimab v2_casirivimab kabs_casirivimab fab_casirivimab"></div>
 
@@ -48,13 +46,43 @@ Lin KJ, Turner KC, Rosario M, Harnisch LO, Davis JD, DiCioccio AT. Population Ph
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_casirivimab/Casirivimab_Lin2024_nlmixr2lib/Casirivimab_Lin2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Lin_2024_casirivimab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_age_cl` | 0.07037 |  | as estimated |
+| `e_alb_cl` | -1.078 |  | as estimated |
+| `e_alb_vc` | -0.4167 |  | as estimated |
+| `e_crp_cl` | 0.02252 |  | as estimated |
+| `e_hepimp_cl` | 0.06602 |  | as estimated |
+| `e_nlr_cl` | 0.02883 |  | as estimated |
+| `e_oxyhigh_cl` | 0.3802 |  | as estimated |
+| `e_oxylow_cl` | 0.1064 |  | as estimated |
+| `e_seropos_cl` | 0.07315 |  | as estimated |
+| `e_sexf_cl` | -0.08051 |  | as estimated |
+| `e_sexf_vc` | -0.1092 |  | as estimated |
+| `e_vload_cl` | -0.00754 |  | as estimated |
+| `e_white_cl` | -0.09478 |  | as estimated |
+| `e_wt_cl` | 0.7959 |  | as estimated |
+| `e_wt_vc` | 0.5392 |  | as estimated |
+| `lcl` | 0.1926 | L/day | log (shown back-transformed) |
+| `lfdepot` | 0.72 |  | log (shown back-transformed) |
+| `lfdepot_ped` | 0.8788 |  | log (shown back-transformed) |
+| `lka` | 0.2183 | 1/day | log (shown back-transformed) |
+| `lq` | 0.4131 | L/day | log (shown back-transformed) |
+| `lvc` | 3.917 | L | log (shown back-transformed) |
+| `lvp` | 3.065 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.543). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,8 +95,6 @@ Lin KJ, Turner KC, Rosario M, Harnisch LO, Davis JD, DiCioccio AT. Population Ph
 **No model has been built from this record yet; the covariate scenarios were not simulated.**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which molecule was measured: this record has casirivimab, the second reading casirivimab and imdevimab; it also differs on 15 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -96,100 +122,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which m
 **Interpretation flags:**
 - imported from nlmixr2lib model Lin_2024_casirivimab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row2:col5 = '(0.1869, 0.1983)'
-- unparsed cell Tab2:row2:col6 = '(0.2288, 0.243)'
-- unparsed cell Tab2:row3:col5 = '(3.838, 3.996)'
-- unparsed cell Tab2:row3:col6 = '(3.746, 3.9)'
-- unparsed cell Tab2:row4:col5 = '(0.368, 0.4582)'
-- unparsed cell Tab2:row4:col6 = '(0.3665, 0.4393)'
-- unparsed cell Tab2:row5:col5 = '(2.952, 3.178)'
-- unparsed cell Tab2:row5:col6 = '(3.088, 3.31)'
-- unparsed cell Tab2:row6:col5 = '(0.19, 0.2466)'
-- unparsed cell Tab2:row6:col6 = '(0.2047, 0.2661)'
-- unparsed cell Tab2:row7:col5 = '(0.7035, 0.7365)'
-- unparsed cell Tab2:row7:col6 = '(0.646, 0.6774)'
-- unparsed cell Tab2:row8:col5 = '(0.7557, 0.8361)'
-- unparsed cell Tab2:row8:col6 = '(0.7557, 0.8361)'
-- unparsed cell Tab2:row9:col5 = '(0.4921, 0.5863)'
-- unparsed cell Tab2:row9:col6 = '(0.4921, 0.5863)'
-- unparsed cell Tab2:row10:col5 = '(0.04485, 0.09589)'
-- unparsed cell Tab2:row10:col6 = '(0.04485, 0.09589)'
-- unparsed cell Tab2:row11:col5 = '(–0.09839, –0.06263)'
-- unparsed cell Tab2:row11:col6 = '(–0.08723, –0.05115)'
-- unparsed cell Tab2:row12:col5 = '(-0.1184, -0.07114)'
-- unparsed cell Tab2:row12:col6 = '(-0.1184, -0.07114)'
-- unparsed cell Tab2:row13:col5 = '(–1.179, –0.9774)'
-- unparsed cell Tab2:row13:col6 = '(–1.063, –0.8652)'
-- unparsed cell Tab2:row14:col5 = '(0.04128, 0.09076)'
-- unparsed cell Tab2:row14:col6 = '(0.04128, 0.09076)'
-- unparsed cell Tab2:row15:col5 = '(–0.01133, –0.003745)'
-- unparsed cell Tab2:row15:col6 = '(–0.01133, –0.003745)'
-- unparsed cell Tab2:row16:col5 = '(0.05065, 0.09565)'
-- unparsed cell Tab2:row16:col6 = '(0.05065, 0.09565)'
-- unparsed cell Tab2:row17:col5 = '(0.01254, 0.0325)'
-- unparsed cell Tab2:row17:col6 = '(0.01254, 0.0325)'
-- unparsed cell Tab2:row18:col5 = '(0.01237, 0.04529)'
-- unparsed cell Tab2:row18:col6 = '(0.01237, 0.04529)'
-- unparsed cell Tab2:row19:col5 = '(0.0791, 0.1337)'
-- unparsed cell Tab2:row19:col6 = '(0.0791, 0.1337)'
-- unparsed cell Tab2:row20:col5 = '(0.2666, 0.4938)'
-- unparsed cell Tab2:row20:col6 = '(0.2666, 0.4938)'
-- unparsed cell Tab2:row21:col5 = '(–0.1354, –0.08299)'
-- unparsed cell Tab2:row21:col6 = '(–0.1156, –0.06006)'
-- unparsed cell Tab2:row22:col5 = '(–0.492, –0.3414)'
-- unparsed cell Tab2:row22:col6 = '(–0.492, –0.3414)'
-- unparsed cell Tab2:row23:col5 = '(0.7976,0.96)'
-- unparsed cell Tab2:row23:col6 = '(0.7624,0.9178)'
-- unparsed cell Tab2:row24:col5 = '(23.51, 23.53)'
-- unparsed cell Tab2:row24:col6 = '(23.71, 23.73)'
-- unparsed cell Tab2:row25:col5 = '(30.03, 30.05)'
-- unparsed cell Tab2:row25:col6 = '(30.03, 30.05)'
-- unparsed cell Tab2:row26:col5 = '(34.55, 34.61)'
-- unparsed cell Tab2:row26:col6 = '(34.55, 34.61)'
-- unparsed cell Tab2:row27:col5 = '(78.05, 78.51)'
-- unparsed cell Tab2:row27:col6 = '(78.05, 78.51)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.543 (19/35 fields) | 16 |
-
-<details><summary>16 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [] | [['none', 'none', 'none']] | mismatch |
-| `gpt-oss-120b` | `parameters[bioavailability in pediatrics]` |  | 0.8401 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl: clearance].covariate_forms` | [] | ['linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[objective function]` | -56426.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_age]` |  | 0.07037 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_albumin]` |  | -0.9643 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_hepatic]` |  | 0.06602 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_race]` |  | -0.09478 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_sex]` |  | -0.06919 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_weight]` |  | 0.7959 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q314_race]` | -0.09478 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q314_sex]` | -0.08783 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q314_weight]` | 0.7959 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v1_sex]` |  | -0.08783 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc: central volume of distribution].covariate_forms` | ['linear_fractional', 'linear_fractional'] | ['linear_fractional', 'linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | casirivimab | casirivimab and imdevimab | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -297,5 +232,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcasirivimab%5D%20Casirivimab_Lin2024_nlmixr2lib&amp;body=Drug%3A%20casirivimab%0ARecord%3A%20Casirivimab_Lin2024_nlmixr2lib%0APaper%3A%20Lin_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_casirivimab%2FCasirivimab_Lin2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 16:00 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcasirivimab%5D%20Casirivimab_Lin2024_nlmixr2lib&amp;body=Drug%3A%20casirivimab%0ARecord%3A%20Casirivimab_Lin2024_nlmixr2lib%0APaper%3A%20Lin_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_casirivimab%2FCasirivimab_Lin2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

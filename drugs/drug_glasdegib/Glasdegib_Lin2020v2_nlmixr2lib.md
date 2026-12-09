@@ -5,15 +5,15 @@
 
 # glasdegib — `Glasdegib_Lin2020v2_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="glasdegib" model-id="Glasdegib_Lin2020v2_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients with advanced hematologic malignancies and solid tumors" measured-compound="glasdegib" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="glasdegib" model-id="Glasdegib_Lin2020v2_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="glasdegib" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Lin S, Shaik N, Martinelli G, Wagner AJ, Cortes J, Ruiz-Garcia A. Population Pharmacokinetics of Glasdegib in Patients With Advanced Hematologic Malignancies and Solid Tumors. Journal of clinical pharmacology 60(5):605–616 (2020).
   ·  DOI: [10.1002/jcph.1556](https://doi.org/10.1002/jcph.1556)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lin_2020_glasdegib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lin_2020_glasdegib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BMBLAST_PCT = 38.2, CONMED_CYP3A4_INH_MOD = 0, CONMED_CYP3A4_INH_STRONG = 0, CRCL = 100, TUMTP_SOLID = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lin_2020_glasdegib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lin_2020_glasdegib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BMBLAST_PCT = 38.2, CONMED_CYP3A4_INH_MOD = 0, CONMED_CYP3A4_INH_STRONG = 0, CRCL = 100, TUMTP_SOLID = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Lin S, Shaik N, Martinelli G, Wagner AJ, Cortes J, Ruiz-Garcia A. Population Pha
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_glasdegib/Glasdegib_Lin2020v2_nlmixr2lib/Glasdegib_Lin2020v2_nlmixr2lib.svg" alt="Glasdegib_Lin2020v2_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,6 +42,29 @@ Lin S, Shaik N, Martinelli G, Wagner AJ, Cortes J, Ruiz-Garcia A. Population Pha
 | ka | kabs | 0.06 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_glasdegib/Glasdegib_Lin2020v2_nlmixr2lib/Glasdegib_Lin2020v2_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Lin_2020_glasdegib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_bmblast_pct_cl` | -0.004 | 1/% | as estimated |  |
+| `e_crcl_cl` | 0.406 |  | as estimated |  |
+| `e_cyp3a4_inh_mod_cl` | -0.173 |  | as estimated |  |
+| `e_cyp3a4_inh_strong_cl` | -0.303 |  | as estimated |  |
+| `e_tumtp_solid_q` | -0.653 |  | as estimated |  |
+| `e_tumtp_solid_vp` | -0.825 |  | as estimated |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |
+| `expSdHeme` | 0.658 |  | as estimated |  |
+| `expSdSolid` | 0.595 |  | as estimated |  |
+| `lcl` | 6.27 | L/h | log (shown back-transformed) |  |
+| `lka` | 0.06 | 1/h | log (shown back-transformed) |  |
+| `lq` | 1.29 | L/h | log (shown back-transformed) |  |
+| `lvc` | 3.32 | L | log (shown back-transformed) |  |
+| `lvp` | 279.2 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -89,64 +112,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Lin_2020_glasdegib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell jcph1556-tbl-0003:row3:col5 = '5.56 to 6.81'
-- unparsed cell jcph1556-tbl-0003:row3:col6 = '10.1 (4.1%)'
-- unparsed cell jcph1556-tbl-0003:row4:col5 = '–0.37 to 0.09'
-- unparsed cell jcph1556-tbl-0003:row5:col5 = '–0.53 to –0.06'
-- unparsed cell jcph1556-tbl-0003:row6:col5 = '0.22 to 0.60'
-- unparsed cell jcph1556-tbl-0003:row7:col5 = '–0.006 to –0.001'
-- unparsed cell jcph1556-tbl-0003:row8:col5 = '1.87 to 5.55'
-- unparsed cell jcph1556-tbl-0003:row8:col6 = '112 (4.1%)'
-- unparsed cell jcph1556-tbl-0003:row9:col5 = '80.09 to 1090.45'
-- unparsed cell jcph1556-tbl-0003:row9:col6 = '53.5 (6.9%)'
-- unparsed cell jcph1556-tbl-0003:row10:col5 = '–0.95 to –0.30'
-- unparsed cell jcph1556-tbl-0003:row11:col5 = '0.90 to 2.57'
-- unparsed cell jcph1556-tbl-0003:row11:col6 = '1.92 (11.4%)'
-- unparsed cell jcph1556-tbl-0003:row12:col5 = '–0.91 to –0.27'
-- unparsed cell jcph1556-tbl-0003:row13:col5 = '0.06 to 0.07'
-- unparsed cell jcph1556-tbl-0003:row13:col6 = '0.79 (8.9%)'
-- unparsed cell jcph1556-tbl-0003:row15:col1 = '43.0%'
-- unparsed cell jcph1556-tbl-0003:row15:col4 = '42.3%'
-- unparsed cell jcph1556-tbl-0003:row15:col5 = '36.8% to 49.4%'
-- unparsed cell jcph1556-tbl-0003:row15:col6 = '19.6% (5.8%)'
-- unparsed cell jcph1556-tbl-0003:row16:col1 = '215.3%'
-- unparsed cell jcph1556-tbl-0003:row16:col4 = '215.2%'
-- unparsed cell jcph1556-tbl-0003:row16:col5 = '170.3% to 267.6%'
-- unparsed cell jcph1556-tbl-0003:row16:col6 = '11.0% (52.0%)'
-- unparsed cell jcph1556-tbl-0003:row17:col1 = '112.8%'
-- unparsed cell jcph1556-tbl-0003:row17:col4 = '126.8%'
-- unparsed cell jcph1556-tbl-0003:row17:col5 = '42.4% to 212.8%'
-- unparsed cell jcph1556-tbl-0003:row17:col6 = '3.2% FIXED'
-- unparsed cell jcph1556-tbl-0003:row18:col1 = '65.8%'
-- unparsed cell jcph1556-tbl-0003:row18:col4 = '59.7%'
-- unparsed cell jcph1556-tbl-0003:row18:col5 = '18.0% to 85.8%'
-- unparsed cell jcph1556-tbl-0003:row18:col6 = '3.2% FIXED'
-- unparsed cell jcph1556-tbl-0003:row19:col1 = '13.5%'
-- unparsed cell jcph1556-tbl-0003:row19:col4 = '11.0%'
-- unparsed cell jcph1556-tbl-0003:row19:col5 = '4.1% to 21.1%'
-- unparsed cell jcph1556-tbl-0003:row19:col6 = '53.4% (10.6%)'
-- unparsed cell jcph1556-tbl-0003:row21:col1 = '65.8%'
-- unparsed cell jcph1556-tbl-0003:row21:col4 = '65.7%'
-- unparsed cell jcph1556-tbl-0003:row21:col5 = '59.2 to 73.3'
-- unparsed cell jcph1556-tbl-0003:row21:col6 = '58.6%'
-- unparsed cell jcph1556-tbl-0003:row22:col1 = '59.5%'
-- unparsed cell jcph1556-tbl-0003:row22:col4 = '59.3%'
-- unparsed cell jcph1556-tbl-0003:row22:col5 = '51.4 to 67.9'
-- unparsed cell Lin_2020_2_table_4:row0:col1 = 'Typical 70‐kg hematologic patient with 38.2% BMB and no concomitant use of CYP3A inhibitor'
-- unparsed cell Lin_2020_2_table_4:row4:col1 = '61.24 kg (10th)'
-- unparsed cell Lin_2020_2_table_4:row4:col4 = '↓ 10%'
-- unparsed cell Lin_2020_2_table_4:row8:col1 = '15% (10th)'
-- unparsed cell Lin_2020_2_table_4:row8:col4 = '↑ 9%'
-- unparsed cell Lin_2020_2_table_4:row10:col4 = '↓ 17%'
-- unparsed cell Lin_2020_2_table_4:row16:col4 = '↓ 83%'
-- companion parameter table 4 transcribed (7 record(s))
-- LLM selected parameter table(s) 4
-- dropped sensitivity-analysis table(s) 3 from the LLM selection — perturbations of a model, not a model
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -260,5 +228,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglasdegib%5D%20Glasdegib_Lin2020v2_nlmixr2lib&amp;body=Drug%3A%20glasdegib%0ARecord%3A%20Glasdegib_Lin2020v2_nlmixr2lib%0APaper%3A%20Lin_2020_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glasdegib%2FGlasdegib_Lin2020v2_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 20:43 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bglasdegib%5D%20Glasdegib_Lin2020v2_nlmixr2lib&amp;body=Drug%3A%20glasdegib%0ARecord%3A%20Glasdegib_Lin2020v2_nlmixr2lib%0APaper%3A%20Lin_2020_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_glasdegib%2FGlasdegib_Lin2020v2_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -5,15 +5,15 @@
 
 # venetoclax — `Venetoclax_Yang2025_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="venetoclax" model-id="Venetoclax_Yang2025_nlmixr2lib" status="accepted_with_caveats" stale="false" population="adults with hematologic malignancies" measured-compound="venetoclax" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="venetoclax" model-id="Venetoclax_Yang2025_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="venetoclax" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Yang J, Wang H, Liu D, Cao W, Xing H, Wang P. A Population Pharmacokinetics Study of Venetoclax Concomitant with Voriconazole in Patients with Hematologic Malignancies. Drug design, development and therapy 19:3681–3690 (2025).
   ·  DOI: [10.2147/DDDT.S514173](https://doi.org/10.2147/DDDT.S514173)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yang_2025_venetoclax`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yang_2025_venetoclax.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 38.4, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yang_2025_venetoclax`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yang_2025_venetoclax.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 38.4, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Yang J, Wang H, Liu D, Cao W, Xing H, Wang P. A Population Pharmacokinetics Stud
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_venetoclax/Venetoclax_Yang2025_nlmixr2lib/Venetoclax_Yang2025_nlmixr2lib.svg" alt="Venetoclax_Yang2025_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +44,28 @@ Yang J, Wang H, Liu D, Cao W, Xing H, Wang P. A Population Pharmacokinetics Stud
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_venetoclax/Venetoclax_Yang2025_nlmixr2lib/Venetoclax_Yang2025_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yang_2025_venetoclax` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_alb_cl` | -1.49 |  | as estimated |
+| `lcl` | 1.31 | L/h | log (shown back-transformed) |
+| `lka` | 0.11 | 1/h | log (shown back-transformed) |
+| `lq` | 5.29 | L/h | log (shown back-transformed) |
+| `ltlag` | 3.36 | h | log (shown back-transformed) |
+| `lvc` | 28.02 | L | log (shown back-transformed) |
+| `lvp` | 87.26 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +78,6 @@ Yang J, Wang H, Liu D, Cao W, Xing H, Wang P. A Population Pharmacokinetics Stud
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has venetoclax, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -92,65 +105,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Yang_2025_venetoclax (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell t0002:row2:col3 = '0.04 to 0.18'
-- unparsed cell t0002:row2:col6 = '0.06 to 0.18'
-- unparsed cell t0002:row3:col3 = '11.48 to 44.55'
-- unparsed cell t0002:row3:col6 = '11.48 to 44.55'
-- unparsed cell t0002:row4:col3 = '32.72 to 141.80'
-- unparsed cell t0002:row4:col6 = '32.72 to 141.80'
-- unparsed cell t0002:row5:col3 = '1.15 to 1.46'
-- unparsed cell t0002:row5:col6 = '1.15 to 1.46'
-- unparsed cell t0002:row6:col3 = '−2.15 to −0.84'
-- unparsed cell t0002:row6:col5 = '−1.49 (−41.18)'
-- unparsed cell t0002:row6:col6 = '−2.15 to −0.84'
-- unparsed cell t0002:row7:col3 = '2.42 to 8.16'
-- unparsed cell t0002:row7:col6 = '2.42 to 8.16'
-- unparsed cell t0002:row8:col3 = '3.33 to 3.38'
-- unparsed cell t0002:row8:col6 = '3.33 to 3.38'
-- unparsed cell t0002:row10:col3 = '0.01 to 0.17'
-- unparsed cell t0002:row10:col6 = '0.01 to 0.21'
-- unparsed cell t0002:row11:col3 = '0.02 to 0.50'
-- unparsed cell t0002:row11:col6 = '0.07 to 0.55'
-- unparsed cell t0002:row12:col3 = '0.94 to 3.76'
-- unparsed cell t0002:row12:col6 = '0.24 to 4.94'
-- unparsed cell t0002:row13:col3 = '0.04 to 1.60'
-- unparsed cell t0002:row13:col6 = '0.01 to 0.21'
-- unparsed cell t0002:row14:col3 = '0.01 to 0.17'
-- unparsed cell t0002:row14:col6 = '0.0 to 0.16'
-- unparsed cell t0002:row16:col3 = '0.12 to 0.15'
-- unparsed cell t0002:row16:col6 = '0.11 to 0.15'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.4 (4/10 fields) | 6 |
-
-<details><summary>6 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[tvq/f].value` | 5.29 | 5.21 | mismatch |
-| `gpt-oss-120b` | `parameters[tvtlag].value` | 3.36 | 3.48 | mismatch |
-| `gpt-oss-120b` | `parameters[tvv/f].value` | 28.02 | 27.13 | mismatch |
-| `gpt-oss-120b` | `parameters[tvv2/f].value` | 87.26 | 88.60 | mismatch |
-| `gpt-oss-120b` | `screen.dose_compound` | venetoclax | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | venetoclax | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -267,5 +224,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvenetoclax%5D%20Venetoclax_Yang2025_nlmixr2lib&amp;body=Drug%3A%20venetoclax%0ARecord%3A%20Venetoclax_Yang2025_nlmixr2lib%0APaper%3A%20Yang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_venetoclax%2FVenetoclax_Yang2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 21:52 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvenetoclax%5D%20Venetoclax_Yang2025_nlmixr2lib&amp;body=Drug%3A%20venetoclax%0ARecord%3A%20Venetoclax_Yang2025_nlmixr2lib%0APaper%3A%20Yang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_venetoclax%2FVenetoclax_Yang2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

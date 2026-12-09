@@ -7,13 +7,13 @@
 
 > ## <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
 
-<div class="pk-model-meta" hidden drug="tislelizumab" model-id="Tislelizumab_Budha2023_nlmixr2lib" status="not_modelled" stale="false" population="patients with advanced tumors" measured-compound="tislelizumab" parameterization="mechanistic" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="tislelizumab" model-id="Tislelizumab_Budha2023_nlmixr2lib" status="not_modelled" stale="false" population="" measured-compound="tislelizumab" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Budha N, Wu CY, Tang Z, Yu T, Liu L, Xu F et al. Model-based population pharmacokinetic analysis of tislelizumab in patients with advanced tumors. CPT: pharmacometrics & systems pharmacology 12(1):95–109 (2023).
   ·  DOI: [10.1002/psp4.12880](https://doi.org/10.1002/psp4.12880)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Budha_2023_tislelizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Budha_2023_tislelizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, AGE = 60, ALB = 41, SEXF = 0, TUMSZ = 63, TUMTP_GASTRIC = 0, TUMTP_HODGKIN_CLASSICAL = 0, WT = 65, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Budha_2023_tislelizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Budha_2023_tislelizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, AGE = 60, ALB = 41, SEXF = 0, TUMSZ = 63, TUMTP_GASTRIC = 0, TUMTP_HODGKIN_CLASSICAL = 0, WT = 65, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,13 +25,13 @@ Budha N, Wu CY, Tang Z, Yu T, Liu L, Xu F et al. Model-based population pharmaco
 
 **Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_tislelizumab/Tislelizumab_Budha2023_nlmixr2lib/Tislelizumab_Budha2023_nlmixr2lib.svg" alt="Tislelizumab_Budha2023_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Not simulated": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_tislelizumab v1_tislelizumab q_tislelizumab v2_tislelizumab q2_tislelizumab v3_tislelizumab"></div>
 
@@ -46,13 +46,36 @@ Budha N, Wu CY, Tang Z, Yu T, Liu L, Xu F et al. Model-based population pharmaco
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tislelizumab/Tislelizumab_Budha2023_nlmixr2lib/Tislelizumab_Budha2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Budha_2023_tislelizumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_ada_cl` | 0.111 |  | as estimated |
+| `e_age_vc` | 0.0966 |  | as estimated |
+| `e_alb_cl` | -0.457 |  | as estimated |
+| `e_sexf_vc` | -0.116 |  | as estimated |
+| `e_tumsz_cl` | 0.0735 |  | as estimated |
+| `e_tumtp_chl_cl` | -0.216 |  | as estimated |
+| `e_tumtp_gc_cl` | 0.069 |  | as estimated |
+| `e_wt_cl` | 0.565 |  | as estimated |
+| `e_wt_vc` | 0.397 |  | as estimated |
+| `lcl` | 0.153 | L/day | log (shown back-transformed) |
+| `lq` | 0.74 | L/day | log (shown back-transformed) |
+| `lq2` | 0.092 | L/day | log (shown back-transformed) |
+| `lvc` | 3.05 | L | log (shown back-transformed) |
+| `lvp` | 1.27 | L | log (shown back-transformed) |
+| `lvp2` | 2.1 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.75). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,8 +88,6 @@ Budha N, Wu CY, Tang Z, Yu T, Liu L, Xu F et al. Model-based population pharmaco
 **No model has been built from this record yet; the covariate scenarios were not simulated.**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[exp(θ 1 )*24].parameter_id`: this record has Q900, the second reading Q22; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -91,59 +112,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 **Interpretation flags:**
 - imported from nlmixr2lib model Budha_2023_tislelizumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp412880-tbl-0003:row1:col3 = '0.154 (0.151, 0.157)'
-- unparsed cell psp412880-tbl-0003:row2:col3 = '0.562 (0.491, 0.631)'
-- unparsed cell psp412880-tbl-0003:row3:col3 = '−0.443 (−0.648, −0.229)'
-- unparsed cell psp412880-tbl-0003:row4:col3 = '0.0757 (0.056, 0.0953)'
-- unparsed cell psp412880-tbl-0003:row5:col3 = '0.110 (0.0783, 0.146)'
-- unparsed cell psp412880-tbl-0003:row6:col3 = '0.0778 (−0.00319, 0.161)'
-- unparsed cell psp412880-tbl-0003:row7:col3 = '−0.215 (−0.294, −0.137)'
-- unparsed cell psp412880-tbl-0003:row8:col3 = '3.05 (3.02, 3.08)'
-- unparsed cell psp412880-tbl-0003:row9:col3 = '0.395 (0.354, 0.437)'
-- unparsed cell psp412880-tbl-0003:row10:col3 = '−0.116 (−0.135, −0.0997)'
-- unparsed cell psp412880-tbl-0003:row11:col3 = '0.0957 (0.0602, 0.132)'
-- unparsed cell psp412880-tbl-0003:row12:col3 = '0.746 (0.616, 0.944)'
-- unparsed cell psp412880-tbl-0003:row13:col1 = 'Peripheral volume, V 2 (L)'
-- unparsed cell psp412880-tbl-0003:row13:col3 = '1.27 (1.14, 1.43)'
-- unparsed cell psp412880-tbl-0003:row14:col3 = '0.0923 (0.0796, 0.104)'
-- unparsed cell psp412880-tbl-0003:row15:col1 = 'Peripheral volume, V 3 (L)'
-- unparsed cell psp412880-tbl-0003:row15:col3 = '2.06 (1.81, 2.30)'
-- unparsed cell psp412880-tbl-0003:row16:col3 = '0.0198 (0.0167, 0.0227)'
-- unparsed cell psp412880-tbl-0003:row17:col3 = '26.4 (25.2, 27.7)'
-- unparsed cell psp412880-tbl-0003:row18:col2 = '16.7 (15.8, 17.6)'
-- unparsed cell psp412880-tbl-0003:row19:col2 = '76.3 (65.0, 86.8)'
-- unparsed cell psp412880-tbl-0003:row20:col2 = '97.3 (85.7, 110)'
-- unparsed cell psp412880-tbl-0003:row21:col3 = '12.6 (12.0, 13.2)'
-- unparsed cell psp412880-tbl-0003:row22:col3 = '2.06 (1.79, 2.33)'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.75 (9/12 fields) | 3 |
-
-<details><summary>3 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[exp(θ 1 )*24].parameter_id` | Q900 | Q22 | mismatch |
-| `gpt-oss-120b` | `parameters[θ 12]` | 0.0966 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ 7]` |  | 0.565 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -255,5 +226,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btislelizumab%5D%20Tislelizumab_Budha2023_nlmixr2lib&amp;body=Drug%3A%20tislelizumab%0ARecord%3A%20Tislelizumab_Budha2023_nlmixr2lib%0APaper%3A%20Budha_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tislelizumab%2FTislelizumab_Budha2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 21:11 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btislelizumab%5D%20Tislelizumab_Budha2023_nlmixr2lib&amp;body=Drug%3A%20tislelizumab%0ARecord%3A%20Tislelizumab_Budha2023_nlmixr2lib%0APaper%3A%20Budha_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tislelizumab%2FTislelizumab_Budha2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

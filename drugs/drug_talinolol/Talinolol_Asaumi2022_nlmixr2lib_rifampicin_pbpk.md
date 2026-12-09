@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_rif, is_liver1_rif, is_liver2_rif, is_liver3_rif, is_liver4_rif, is_liver5_rif, int_liver1_rif, int_liver2_rif ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="talinolol" model-id="Talinolol_Asaumi2022_nlmixr2lib_rifampicin_pbpk" status="needs_review" stale="false" population="" measured-compound="talinolol" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Asaumi_2022)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Asaumi_2022_talinolol_rifampicin_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Asaumi_2022_talinolol_rifampicin_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at STUDY_TUBIC2006 = 0, WT = 5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Asaumi_2022_talinolol_rifampicin_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Asaumi_2022_talinolol_rifampicin_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at STUDY_TUBIC2006 = 0, WT = 5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,140 @@ not matched (stem Asaumi_2022)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 119 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Asaumi_2022_talinolol_rifampicin_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `beta_liver` | 0.5 |  | as estimated | yes |
+| `beta_rif` | 0.2 |  | as estimated | yes |
+| `cl_met_ent_rif` | 0.005 | L/h/kg | as estimated | yes |
+| `ec50u_rif` | 0.0639 | umol/L | as estimated | yes |
+| `emax_pgp` | 4.01 |  | as estimated |  |
+| `emax_ugt` | 1.34 |  | as estimated | yes |
+| `f_bile` | 0.914 |  | as estimated | yes |
+| `fb` | 0.478 |  | as estimated | yes |
+| `fb_rif` | 0.0778 |  | as estimated | yes |
+| `fbclint_all` | 0.64 | L/h/kg | as estimated |  |
+| `fbclint_all_rif` | 0.251 | L/h/kg | as estimated | yes |
+| `fbclint_all_tubic2006` | 0.81 | L/h/kg | as estimated |  |
+| `fent` | 0.724 |  | as estimated | yes |
+| `fent_rif` | 0.115 |  | as estimated | yes |
+| `fh` | 0.893 |  | as estimated | yes |
+| `fh_rif` | 0.0814 |  | as estimated | yes |
+| `fm_ugt` | 0.759 |  | as estimated | yes |
+| `fpgp_ent` | 1 |  | as estimated | yes |
+| `fpgp_kidney` | 1 |  | as estimated | yes |
+| `fpgp_liver` | 1 |  | as estimated | yes |
+| `frenal` | 0.881 |  | as estimated | yes |
+| `fsa_duo` | 0.076 |  | as estimated | yes |
+| `fsa_ile` | 0.53 |  | as estimated | yes |
+| `fsa_jej` | 0.394 |  | as estimated | yes |
+| `gamma_eff_cc` | 2.72 |  | as estimated | yes |
+| `gamma_eff_dc` | 5.07 |  | as estimated | yes |
+| `gamma_eff_pc` | 8.04 |  | as estimated | yes |
+| `gamma_ent` | 1 |  | as estimated | yes |
+| `gamma_ent_rif` | 0.778 |  | as estimated | yes |
+| `gamma_inf_cc` | 8.95 |  | as estimated | yes |
+| `gamma_inf_dc` | 7.01 |  | as estimated | yes |
+| `gamma_inf_pc` | 8.95 |  | as estimated | yes |
+| `gamma_liver` | 4.15 |  | as estimated | yes |
+| `gamma_rif` | 0.778 |  | as estimated | yes |
+| `gfr` | 0.107 | L/h/kg | as estimated | yes |
+| `k_bile` | 0.605 | 1/h | as estimated | yes |
+| `k_feces_duo` | 5.13 | 1/h | as estimated | yes |
+| `k_feces_ile` | 1.21 | 1/h | as estimated | yes |
+| `k_feces_jej` | 1.47 | 1/h | as estimated | yes |
+| `kdeg_gut` | 0.0288 | 1/h | as estimated | yes |
+| `kdeg_liver` | 0.0158 | 1/h | as estimated | yes |
+| `kdeg_pgp_kidney` | 0.0158 | 1/h | as estimated | yes |
+| `ki_pgp_rif` | 402 | ng/mL | as estimated |  |
+| `km_oatp_rif` | 146 | ng/mL | as estimated | yes |
+| `km_pgp` | 4071 | ng/mL | as estimated | yes |
+| `lcl_renal_rif` | 0.011 | L/h/kg | log (shown back-transformed) | yes |
+| `lkp_adipose` | 0.383 |  | log (shown back-transformed) | yes |
+| `lkp_adipose_rif` | 0.0629 |  | log (shown back-transformed) | yes |
+| `lkp_muscle` | 0.861 |  | log (shown back-transformed) | yes |
+| `lkp_muscle_rif` | 0.0947 |  | log (shown back-transformed) | yes |
+| `lkp_serosa` | 0.908 |  | log (shown back-transformed) | yes |
+| `lkp_serosa_rif` | 0.2 |  | log (shown back-transformed) | yes |
+| `lkp_skin` | 0.877 |  | log (shown back-transformed) | yes |
+| `lkp_skin_rif` | 0.326 |  | log (shown back-transformed) | yes |
+| `lkstomach` | -1.309 | 1/h | as estimated |  |
+| `lkstomach_tubic2006` | -0.5276 | 1/h | as estimated |  |
+| `ltlag_rif` | 0.255 | h | log (shown back-transformed) | yes |
+| `ps_dif_cc` | 3.43e-05 | L/h/kg | as estimated | yes |
+| `ps_dif_dc` | 0.00016 | L/h/kg | as estimated | yes |
+| `ps_dif_gut` | 0.016 | L/h/kg | as estimated | yes |
+| `ps_dif_gut_rif` | 0.08 | L/h/kg | as estimated | yes |
+| `ps_dif_pc_t` | 0.00464 | L/h/kg | as estimated | yes |
+| `ps_dif_pc_v` | 0.000617 | L/h/kg | as estimated | yes |
+| `q_adipose` | 0.223 | L/h/kg | as estimated | yes |
+| `q_dt_cd` | 1.03 | L/h/kg | as estimated | yes |
+| `q_glom_pt` | 0.956 | L/h/kg | as estimated | yes |
+| `q_hart` | 0.31 | L/h/kg | as estimated | yes |
+| `q_liver` | 1.24 | L/h/kg | as estimated | yes |
+| `q_muc_duo` | 0.0164 | L/h/kg | as estimated | yes |
+| `q_muc_ile` | 0.0796 | L/h/kg | as estimated | yes |
+| `q_muc_jej` | 0.09 | L/h/kg | as estimated | yes |
+| `q_muscle` | 0.642 | L/h/kg | as estimated | yes |
+| `q_pt_dt` | 0.991 | L/h/kg | as estimated | yes |
+| `q_renal` | 1.06 | L/h/kg | as estimated | yes |
+| `q_serosa` | 0.744 | L/h/kg | as estimated | yes |
+| `q_skin` | 0.257 | L/h/kg | as estimated | yes |
+| `qu_cd` | 0.000833 | L/h/kg | as estimated | yes |
+| `qu_dt_cd` | 0.00994 | L/h/kg | as estimated | yes |
+| `qu_pt_dt` | 0.037 | L/h/kg | as estimated | yes |
+| `rb` | 0.941 |  | as estimated | yes |
+| `rdif_eff_duo` | 1.05 |  | as estimated | yes |
+| `rdif_eff_ile` | 0.239 |  | as estimated | yes |
+| `rdif_eff_jej` | 0.292 |  | as estimated | yes |
+| `rdif_eff_kidney` | 1 |  | as estimated | yes |
+| `rdif_inf_gut` | 0.5 |  | as estimated | yes |
+| `rdif_inf_kidney` | 0.012 |  | as estimated | yes |
+| `rdif_liver` | 1 |  | as estimated | yes |
+| `rdif_rif` | 0.129 |  | as estimated | yes |
+| `sf_renal` | 1 |  | as estimated | yes |
+| `sfkp` | 2.3 |  | as estimated |  |
+| `sfkp_rif` | 6.65 |  | as estimated | yes |
+| `sfkp_tubic2006` | 1.7 |  | as estimated |  |
+| `v_adipose` | 0.143 | L/kg | as estimated | yes |
+| `v_blood` | 0.0743 | L/kg | as estimated | yes |
+| `v_cd_b` | 0.000577 | L/kg | as estimated | yes |
+| `v_cd_c` | 0.00048 | L/kg | as estimated | yes |
+| `v_cd_u` | 0.000884 | L/kg | as estimated | yes |
+| `v_dt_b` | 0.000102 | L/kg | as estimated | yes |
+| `v_dt_c` | 8.52e-05 | L/kg | as estimated | yes |
+| `v_dt_u` | 0.000157 | L/kg | as estimated | yes |
+| `v_ent_duo` | 0.000842 | L/kg | as estimated | yes |
+| `v_ent_ile` | 0.00356 | L/kg | as estimated | yes |
+| `v_ent_jej` | 0.00299 | L/kg | as estimated | yes |
+| `v_glom_b` | 4.65e-05 | L/kg | as estimated | yes |
+| `v_glom_u` | 7.13e-05 | L/kg | as estimated | yes |
+| `v_hc` | 0.0174 | L/kg | as estimated | yes |
+| `v_he` | 0.0067 | L/kg | as estimated | yes |
+| `v_lumen_duo` | 0.000935 | L/kg | as estimated | yes |
+| `v_lumen_ile` | 0.00395 | L/kg | as estimated | yes |
+| `v_lumen_jej` | 0.00331 | L/kg | as estimated | yes |
+| `v_muc_duo` | 0.000113 | L/kg | as estimated | yes |
+| `v_muc_ile` | 0.000477 | L/kg | as estimated | yes |
+| `v_muc_jej` | 0.0004 | L/kg | as estimated | yes |
+| `v_muscle` | 0.429 | L/kg | as estimated | yes |
+| `v_pt_b` | 0.000474 | L/kg | as estimated | yes |
+| `v_pt_c` | 0.000395 | L/kg | as estimated | yes |
+| `v_pt_u` | 0.000727 | L/kg | as estimated | yes |
+| `v_serosa` | 0.00702 | L/kg | as estimated | yes |
+| `v_skin` | 0.111 | L/kg | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +171,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_rif, is_liver1_rif, is_liver2_rif, is_liver3_rif, is_liver4_rif, is_liver5_rif, int_liver1_rif, int_liver2_rif ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_rif, is_liver1_rif, is_liver2_rif, is_liver3_rif, is_liver4_rif, is_liver5_rif, int_liver1_rif, int_liver2_rif …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +184,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +224,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btalinolol%5D%20Talinolol_Asaumi2022_nlmixr2lib_rifampicin_pbpk&amp;body=Drug%3A%20talinolol%0ARecord%3A%20Talinolol_Asaumi2022_nlmixr2lib_rifampicin_pbpk%0APaper%3A%20Asaumi_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_talinolol%2FTalinolol_Asaumi2022_nlmixr2lib_rifampicin_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btalinolol%5D%20Talinolol_Asaumi2022_nlmixr2lib_rifampicin_pbpk&amp;body=Drug%3A%20talinolol%0ARecord%3A%20Talinolol_Asaumi2022_nlmixr2lib_rifampicin_pbpk%0APaper%3A%20Asaumi_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_talinolol%2FTalinolol_Asaumi2022_nlmixr2lib_rifampicin_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

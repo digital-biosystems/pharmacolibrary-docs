@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states heart, brain, muscle, skin, other, spleen, stomach, vp_adipose … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Borneol" model-id="Borneol_Zhu2024_nlmixr2lib_human_pbpk" status="needs_review" stale="false" population="" measured-compound="borneol" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Zhu_2024)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhu_2024_borneol_human_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhu_2024_borneol_human_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhu_2024_borneol_human_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhu_2024_borneol_human_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,67 @@ not matched (stem Zhu_2024)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 46 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Zhu_2024_borneol_human_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `BW` | 70 | kg | as estimated | yes |
+| `CLintIntestine` | 0.309 | mL/min/kg | as estimated | yes |
+| `CLintKidney` | 26.5 | mL/min/kg | as estimated | yes |
+| `CLintLiver` | 938 | mL/min/kg | as estimated | yes |
+| `Kpadipose` | 2.84 |  | as estimated | yes |
+| `Kpbrain` | 4.16 |  | as estimated | yes |
+| `Kpheart` | 3.62 |  | as estimated | yes |
+| `Kpintestine` | 1 |  | as estimated | yes |
+| `Kpkidney` | 2.22 |  | as estimated | yes |
+| `Kpliver` | 2.06 |  | as estimated | yes |
+| `Kplung` | 0.76 |  | as estimated | yes |
+| `Kpmuscle` | 1.19 |  | as estimated | yes |
+| `Kpother` | 1 |  | as estimated | yes |
+| `Kpskin` | 8.18 |  | as estimated | yes |
+| `Kpspleen` | 1.27 |  | as estimated | yes |
+| `Kpstomach` | 1 |  | as estimated | yes |
+| `PS` | 140 | mL/min | as estimated | yes |
+| `Qadipose` | 260 | mL/min | as estimated | yes |
+| `Qbrain` | 700 | mL/min | as estimated | yes |
+| `Qheart` | 240 | mL/min | as estimated | yes |
+| `Qhepart` | 300 | mL/min | as estimated | yes |
+| `Qintestine` | 1100 | mL/min | as estimated | yes |
+| `Qkidney` | 1240 | mL/min | as estimated | yes |
+| `Qmuscle` | 750 | mL/min | as estimated | yes |
+| `Qother` | 592 | mL/min | as estimated | yes |
+| `Qskin` | 300 | mL/min | as estimated | yes |
+| `Qspleen` | 80 | mL/min | as estimated | yes |
+| `Qstomach` | 38.33 | mL/min | as estimated | yes |
+| `Qtotal` | 5600 | mL/min | as estimated | yes |
+| `Rb` | 0.92 |  | as estimated | yes |
+| `Vadipose1` | 1800 | mL | as estimated | yes |
+| `Vadipose2` | 8200 | mL | as estimated | yes |
+| `Varterial` | 1730 | mL | as estimated | yes |
+| `Vbrain` | 1450 | mL | as estimated | yes |
+| `Vheart` | 310 | mL | as estimated | yes |
+| `Vintestine` | 1650 | mL | as estimated | yes |
+| `Vkidney` | 280 | mL | as estimated | yes |
+| `Vliver` | 1690 | mL | as estimated | yes |
+| `Vlung` | 1170 | mL | as estimated | yes |
+| `Vmuscle` | 3.5e+04 | mL | as estimated | yes |
+| `Vother` | 5100 | mL | as estimated | yes |
+| `Vskin` | 7800 | mL | as estimated | yes |
+| `Vspleen` | 190 | mL | as estimated | yes |
+| `Vstomach` | 160 | mL | as estimated | yes |
+| `Vvenous` | 3470 | mL | as estimated | yes |
+| `fup` | 0.3264 |  | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +98,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states heart, brain, muscle, skin, other, spleen, stomach, vp_adipose … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states heart, brain, muscle, skin, other, spleen, stomach, vp_adipose …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +111,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +151,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bborneol%5D%20Borneol_Zhu2024_nlmixr2lib_human_pbpk&amp;body=Drug%3A%20borneol%0ARecord%3A%20Borneol_Zhu2024_nlmixr2lib_human_pbpk%0APaper%3A%20Zhu_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_borneol%2FBorneol_Zhu2024_nlmixr2lib_human_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bborneol%5D%20Borneol_Zhu2024_nlmixr2lib_human_pbpk&amp;body=Drug%3A%20borneol%0ARecord%3A%20Borneol_Zhu2024_nlmixr2lib_human_pbpk%0APaper%3A%20Zhu_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_borneol%2FBorneol_Zhu2024_nlmixr2lib_human_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

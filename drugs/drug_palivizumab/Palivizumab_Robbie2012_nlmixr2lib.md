@@ -8,13 +8,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 44.1%, AUC 44.1%).
 
-<div class="pk-model-meta" hidden drug="palivizumab" model-id="Palivizumab_Robbie2012_nlmixr2lib" status="needs_review" stale="false" population="adults and children" measured-compound="palivizumab" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="palivizumab" model-id="Palivizumab_Robbie2012_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="palivizumab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Robbie GJ, Zhao L, Mondick J, Losonsky G, Roskos LK. Population pharmacokinetics of palivizumab, a humanized anti-respiratory syncytial virus monoclonal antibody, in adults and children. Antimicrobial agents and chemotherapy 56(9):4927–4936 (2012).
   ·  DOI: [10.1128/AAC.06446-11](https://doi.org/10.1128/AAC.06446-11)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Robbie_2012_palivizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Robbie_2012_palivizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_TITER = 0, DIS_CLD_PREM = 0, PAGE = 40, RACE_ASIAN = 0, RACE_BLACK = 0, RACE_HISPANIC = 0, RACE_OTHER = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Robbie_2012_palivizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Robbie_2012_palivizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_TITER = 0, DIS_CLD_PREM = 0, PAGE = 40, RACE_ASIAN = 0, RACE_BLACK = 0, RACE_HISPANIC = 0, RACE_OTHER = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ Robbie GJ, Zhao L, Mondick J, Losonsky G, Roskos LK. Population pharmacokinetics
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 20 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_palivizumab v1_f_palivizumab q_f_palivizumab v2_f_palivizumab kabs_palivizumab"></div>
 
@@ -44,9 +44,37 @@ Robbie GJ, Zhao L, Mondick J, Losonsky G, Roskos LK. Population pharmacokinetics
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_palivizumab/Palivizumab_Robbie2012_nlmixr2lib/Palivizumab_Robbie2012_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Robbie_2012_palivizumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `beta_cl` | 0.411 |  | as estimated |  |
+| `e_ada10_cl` | 0.15 |  | as estimated |  |
+| `e_ada20_cl` | 0.06 |  | as estimated |  |
+| `e_ada40_cl` | 0.08 |  | as estimated |  |
+| `e_ada80_cl` | 0.21 |  | as estimated |  |
+| `e_asian_cl` | 0.12 |  | as estimated |  |
+| `e_black_cl` | 0.06 |  | as estimated |  |
+| `e_cld_cl` | 0.2 |  | as estimated |  |
+| `e_hispanic_cl` | 0.05 |  | as estimated |  |
+| `e_hispanic_vc` | 0.06 |  | as estimated |  |
+| `e_other_cl` | 0.1 |  | as estimated |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |
+| `lcl` | 0.198 | L/day | log (shown back-transformed) |  |
+| `lfdepot` | 0.694 |  | log (shown back-transformed) |  |
+| `lka` | 1.01 | 1/day | log (shown back-transformed) |  |
+| `lq` | 0.879 | L/day | log (shown back-transformed) |  |
+| `lvc` | 4.09 | L | log (shown back-transformed) |  |
+| `lvp` | 2.23 | L | log (shown back-transformed) |  |
+| `t50_cl` | 62.3 | month | as estimated |  |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.591). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,8 +87,6 @@ Robbie GJ, Zhao L, Mondick J, Losonsky G, Roskos LK. Population pharmacokinetics
 **nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 44.1%, AUC 44.1%).**
 
 Extracted — palivizumab: CL/F 0.0048 L/h, V1/F 4.09 L, Q/F 0.0366 L/h, V2/F 2.23 L, kabs 0.0421 1/h.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of q_wt_70_0.75: this record has 879, the second reading none; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -84,44 +110,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Robbie_2012_palivizumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table tab_2: ragged_grid
-- table tab_2: unparsed_numeric_cell
-- companion parameter table 3 transcribed (6 record(s), model stage 'final')
-- LLM selected parameter table(s) 2, 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.591 (13/22 fields) | 9 |
-
-<details><summary>9 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[q_wt_70_0.75]` | 879 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t cl].covariate_forms` | [] | ['power'] | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_wt_power]` |  | 198 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q319_wt_power]` | 198 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q352_wt_power]` | 3.83 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q_wt_power]` |  | 879 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v2_wt_power]` |  | 3.83 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp].covariate_forms` | [] | ['power'] | mismatch |
-| `gpt-oss-120b` | `parameters[␤].parameter_id` | Q60 | Q47 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -171,5 +162,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpalivizumab%5D%20Palivizumab_Robbie2012_nlmixr2lib&amp;body=Drug%3A%20palivizumab%0ARecord%3A%20Palivizumab_Robbie2012_nlmixr2lib%0APaper%3A%20Robbie_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_palivizumab%2FPalivizumab_Robbie2012_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-20 11:55 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpalivizumab%5D%20Palivizumab_Robbie2012_nlmixr2lib&amp;body=Drug%3A%20palivizumab%0ARecord%3A%20Palivizumab_Robbie2012_nlmixr2lib%0APaper%3A%20Robbie_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_palivizumab%2FPalivizumab_Robbie2012_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

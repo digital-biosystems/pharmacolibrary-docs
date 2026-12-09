@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_gluc.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="lamotrigine" model-id="Lamotrigine_Milosheska2016_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="lamotrigine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Milosheska_2016)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Milosheska_2016_lamotrigine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Milosheska_2016_lamotrigine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_EIAED = 0, CONMED_UGT_INH = 0, CRCL = 100, SMOKE = 0, UGT2B7_372AG = 0, UGT2B7_372GG = 0, UGT2B7_M161CT = 0, UGT2B7_M161TT = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Milosheska_2016_lamotrigine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Milosheska_2016_lamotrigine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_EIAED = 0, CONMED_UGT_INH = 0, CRCL = 100, SMOKE = 0, UGT2B7_372AG = 0, UGT2B7_372GG = 0, UGT2B7_M161CT = 0, UGT2B7_M161TT = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,38 @@ not matched (stem Milosheska_2016)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 17 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Milosheska_2016_lamotrigine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_conmed_eiaed_cl` | 0.546 |  | as estimated |  |
+| `e_conmed_ugt_inh_cl` | -0.579 |  | as estimated |  |
+| `e_crcl_cl` | 0.00328 |  | as estimated |  |
+| `e_crcl_cl_gluc` | 0.00759 |  | as estimated |  |
+| `e_smoke_cl` | 0.34 |  | as estimated |  |
+| `e_ugt2b7_372ag_cl` | 0.194 |  | as estimated |  |
+| `e_ugt2b7_372gg_cl` | 1.17 |  | as estimated |  |
+| `e_ugt2b7_m161ct_cl` | -0.0358 |  | as estimated |  |
+| `e_ugt2b7_m161tt_cl` | -0.204 |  | as estimated |  |
+| `e_wt_cl` | 0.938 |  | as estimated |  |
+| `e_wt_cl_gluc` | 1.01 |  | as estimated |  |
+| `e_wt_vc` | 0.0181 | 1/kg | as estimated |  |
+| `lcl` | 2.4 | L/h | log (shown back-transformed) | 33.11 |
+| `lcl_gluc` | 3.16 | L/h | log (shown back-transformed) | 41.7 |
+| `lka` | 1.96 | 1/h | log (shown back-transformed) | 71.1 |
+| `lvc` | 76.2 | L | log (shown back-transformed) | 30.09 |
+| `lvc_gluc` | 110 | L | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +70,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_gluc.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_gluc), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +83,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +124,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blamotrigine%5D%20Lamotrigine_Milosheska2016_nlmixr2lib&amp;body=Drug%3A%20lamotrigine%0ARecord%3A%20Lamotrigine_Milosheska2016_nlmixr2lib%0APaper%3A%20Milosheska_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lamotrigine%2FLamotrigine_Milosheska2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blamotrigine%5D%20Lamotrigine_Milosheska2016_nlmixr2lib&amp;body=Drug%3A%20lamotrigine%0ARecord%3A%20Lamotrigine_Milosheska2016_nlmixr2lib%0APaper%3A%20Milosheska_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lamotrigine%2FLamotrigine_Milosheska2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

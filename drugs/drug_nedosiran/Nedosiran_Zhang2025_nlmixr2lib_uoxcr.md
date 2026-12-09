@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, depot2, transit2, transit3, transit4, effect, uoxcr (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="nedosiran" model-id="Nedosiran_Zhang2025_nlmixr2lib_uoxcr" status="needs_review" stale="false" population="patients with primary hyperoxaluria (PH1, PH2, HV)" measured-compound="nedosiran" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="nedosiran" model-id="Nedosiran_Zhang2025_nlmixr2lib_uoxcr" status="needs_review" stale="false" population="" measured-compound="nedosiran" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Zhang S, Gamallo P, Rawson V. Population Pharmacokinetic and Pharmacodynamic Modelling and Simulation for Nedosiran Clinical Development and Dose Guidance in Pediatric Patients with Primary Hyperoxaluria Type 1. Clinical pharmacokinetics 64(9):1395–1411 (2025).
   ·  DOI: [10.1007/s40262-025-01540-1](https://doi.org/10.1007/s40262-025-01540-1)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhang_2025_nedosiran_uoxcr`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhang_2025_nedosiran_uoxcr.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 6, CRCL = 90, DIS_PH1 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhang_2025_nedosiran_uoxcr`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhang_2025_nedosiran_uoxcr.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 6, CRCL = 90, DIS_PH1 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,18 +25,48 @@ Zhang S, Gamallo P, Rawson V. Population Pharmacokinetic and Pharmacodynamic Mod
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 23 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Zhang_2025_nedosiran_uoxcr` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_age_rbase` | -0.45 |  | as estimated |  |  |
+| `e_crcl_cl` | 0.969 |  | as estimated |  |  |
+| `e_crcl_vc` | 0.174 |  | as estimated |  |  |
+| `e_ph1_ka1` | 1.32 |  | as estimated |  |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_ka` | -0.221 |  | as estimated |  |  |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |  |
+| `e_wt_vmax` | 0.492 |  | as estimated |  |  |
+| `lcl` | 6.1 | L/h | log (shown back-transformed) |  |  |
+| `lhill` | 2.56 |  | log (shown back-transformed) | yes |  |
+| `lic50` | 1.68 | ng/mL | log (shown back-transformed) |  | 85.2 |
+| `limax` | 0.687 |  | log (shown back-transformed) |  |  |
+| `lka1` | 0.212 | 1/h | log (shown back-transformed) |  | 49.3 |
+| `lka2` | 14.9 | 1/h | log (shown back-transformed) |  | 53.4 |
+| `lke0` | 0.0001884 | 1/h | log (shown back-transformed) | yes |  |
+| `lkm` | 248 | ng/mL | log (shown back-transformed) |  |  |
+| `lkout` | 0.002012 | 1/h | log (shown back-transformed) | yes |  |
+| `logitffo` | 0.692 |  | logit (shown back-transformed) |  | 35.22 |
+| `lq` | 2.79 | L/h | log (shown back-transformed) |  |  |
+| `lrbase` | 264 | mmol/mol | log (shown back-transformed) |  | 42.2 |
+| `lvc` | 148 | L | log (shown back-transformed) |  | 27.9 |
+| `lvmax` | 3.37 | mg/h | log (shown back-transformed) |  | 35.1 |
+| `lvp` | 6560 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.846). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,74 +76,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, depot2, transit2, transit3, transit4, effect, uoxcr (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, depot2, transit2, transit3, transit4, effect, uoxcr), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has nedosiran, the second reading unknown; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Zhang_2025_nedosiran_uoxcr (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row1:col5 = '[4.74; 7.47]'
-- unparsed cell Tab2:row2:col5 = '[130; 165]'
-- unparsed cell Tab2:row3:col5 = '[0.184; 0.240]'
-- unparsed cell Tab2:row4:col5 = '[13.6; 16.2]'
-- unparsed cell Tab2:row5:col5 = '[0.662; 0.721]'
-- unparsed cell Tab2:row6:col5 = '[3690; 9440]'
-- unparsed cell Tab2:row7:col5 = '[2.08; 3.51]'
-- unparsed cell Tab2:row8:col5 = '[1.99; 4.75]'
-- unparsed cell Tab2:row9:col5 = '[118; 378]'
-- unparsed cell Tab2:row10:col5 = '[0.749; 1.19]'
-- unparsed cell Tab2:row11:col5 = '[0.112; 0.236]'
-- unparsed cell Tab2:row12:col1 = 'BW on ka1 and ka2'
-- unparsed cell Tab2:row12:col5 = '[−0.428; 0.0135]'
-- unparsed cell Tab2:row15:col1 = 'PH Type 1 on ka1'
-- unparsed cell Tab2:row15:col5 = '[1.07; 1.57]'
-- unparsed cell Tab2:row16:col5 = '[0.355; 0.629]'
-- unparsed cell Tab2:row18:col1 = 'IIV on ka1 (CV%)'
-- unparsed cell Tab2:row19:col1 = 'IIV on ka2 (CV%)'
-- unparsed cell Tab2:row21:col1 = 'IIV on FR1 (additive on logit) (SD)'
-- unparsed cell Zhang_2025_table_3:row1:col5 = '[202; 325]'
-- unparsed cell Zhang_2025_table_3:row2:col5 = '[0.640; 0.734]'
-- unparsed cell Zhang_2025_table_3:row3:col5 = '[0.992; 2.38]'
-- unparsed cell Zhang_2025_table_3:row6:col5 = '[−0.578; −0.321]'
-- unparsed cell Zhang_2025_table_3:row8:col1 = 'IIV on IC50 (CV%)'
-- companion parameter table 3 transcribed (21 record(s))
-- LLM selected parameter table(s) 2, 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.846 (22/26 fields) | 4 |
-
-<details><summary>4 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[v.bw]` |  | 1.00 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc.egfr].parameter_id` | Q61 | Q63 | mismatch |
-| `gpt-oss-120b` | `screen.dose_compound` | nedosiran | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | nedosiran | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -154,5 +130,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnedosiran%5D%20Nedosiran_Zhang2025_nlmixr2lib_uoxcr&amp;body=Drug%3A%20nedosiran%0ARecord%3A%20Nedosiran_Zhang2025_nlmixr2lib_uoxcr%0APaper%3A%20Zhang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nedosiran%2FNedosiran_Zhang2025_nlmixr2lib_uoxcr%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 17:53 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnedosiran%5D%20Nedosiran_Zhang2025_nlmixr2lib_uoxcr&amp;body=Drug%3A%20nedosiran%0ARecord%3A%20Nedosiran_Zhang2025_nlmixr2lib_uoxcr%0APaper%3A%20Zhang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nedosiran%2FNedosiran_Zhang2025_nlmixr2lib_uoxcr%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

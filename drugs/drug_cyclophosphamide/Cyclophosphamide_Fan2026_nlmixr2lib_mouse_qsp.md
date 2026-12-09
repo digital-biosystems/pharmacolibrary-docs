@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states ecf, central_4ohctx, peripheral1_4ohctx, ecf_4ohctx, central_cepm, peripheral1_cepm, ecf_cepm, transit1 ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="cyclophosphamide" model-id="Cyclophosphamide_Fan2026_nlmixr2lib_mouse_qsp" status="needs_review" stale="false" population="" measured-compound="cyclophosphamide" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Fan_2026)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Fan_2026_cyclophosphamide_mouse_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Fan_2026_cyclophosphamide_mouse_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Fan_2026_cyclophosphamide_mouse_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Fan_2026_cyclophosphamide_mouse_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,85 @@ not matched (stem Fan_2026)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 64 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Fan_2026_cyclophosphamide_mouse_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `cap_liver_tc` | 3.974e+06 | cells | as estimated | yes |
+| `cap_liver_th` | 2.727e+06 | cells | as estimated | yes |
+| `cap_liver_treg` | 7.299e+04 | cells | as estimated | yes |
+| `cap_lnode_tc` | 8.111e+05 | cells | as estimated | yes |
+| `cap_lnode_th` | 1.412e+06 | cells | as estimated | yes |
+| `cap_lnode_treg` | 1.051e+05 | cells | as estimated | yes |
+| `cap_spleen_tc` | 3.313e+06 | cells | as estimated | yes |
+| `cap_spleen_th` | 7.367e+06 | cells | as estimated | yes |
+| `cap_spleen_treg` | 6.761e+04 | cells | as estimated | yes |
+| `frac_tcell_graft` | 0.343 |  | as estimated | yes |
+| `frac_treg_cd4` | 0.004 |  | as estimated | yes |
+| `fu` | 0.26 |  | as estimated | yes |
+| `fu_4ohctx` | 0.39 |  | as estimated | yes |
+| `fu_cepm` | 0.31 |  | as estimated | yes |
+| `graft_splenocytes` | 4e+07 | cells | as estimated | yes |
+| `hill_cap` | 6 |  | as estimated | yes |
+| `lcl` | 4.4 | L/h/kg | log (shown back-transformed) | yes |
+| `lcl_4ohctx` | 11 | L/h/kg | log (shown back-transformed) | yes |
+| `lcl_cepm` | 6.4 | L/h/kg | log (shown back-transformed) | yes |
+| `lclef` | 0.0024 | L/h/kg | log (shown back-transformed) | yes |
+| `lclef_4ohctx` | 0.0033 | L/h/kg | log (shown back-transformed) | yes |
+| `lclef_cepm` | 0.0015 | L/h/kg | log (shown back-transformed) | yes |
+| `lclin` | 0.00043 | L/h/kg | log (shown back-transformed) | yes |
+| `lclin_4ohctx` | 0.00023 | L/h/kg | log (shown back-transformed) | yes |
+| `lclin_cepm` | 8.8e-05 | L/h/kg | log (shown back-transformed) | yes |
+| `lec50` | 85 | umol/L | log (shown back-transformed) | yes |
+| `lemax` | 350 | 1/day | log (shown back-transformed) | yes |
+| `lh50_tc` | 3e+04 | cells | log (shown back-transformed) | yes |
+| `lh50_th` | 2.4e+04 | cells | log (shown back-transformed) | yes |
+| `lh50_treg` | 4289 | cells | log (shown back-transformed) |  |
+| `lhill` | 4 |  | log (shown back-transformed) | yes |
+| `lk_blood_gut` | 5.5 | 1/h | log (shown back-transformed) | yes |
+| `lk_blood_liver` | 8.61 | 1/h | log (shown back-transformed) | yes |
+| `lk_blood_lnode` | 0.7 | 1/h | log (shown back-transformed) | yes |
+| `lk_blood_lung` | 23.64 | 1/h | log (shown back-transformed) | yes |
+| `lk_blood_spleen` | 5.4 | 1/h | log (shown back-transformed) | yes |
+| `lk_gut_blood` | 0.1 | 1/h | log (shown back-transformed) | yes |
+| `lk_liver_blood` | 0.2369 | 1/h | log (shown back-transformed) |  |
+| `lk_lnode_blood` | 0.8827 | 1/h | log (shown back-transformed) |  |
+| `lk_lung_blood` | 1.7 | 1/h | log (shown back-transformed) | yes |
+| `lk_spleen_blood` | 0.5307 | 1/h | log (shown back-transformed) |  |
+| `lkdeath_tc` | 0.018 | 1/day | log (shown back-transformed) | yes |
+| `lkdeath_th` | 0.023 | 1/day | log (shown back-transformed) | yes |
+| `lkdeath_treg` | 0.014 | 1/day | log (shown back-transformed) | yes |
+| `lkprol_tc` | 1 | 1/day | log (shown back-transformed) | yes |
+| `lkprol_th` | 1 | 1/day | log (shown back-transformed) | yes |
+| `lkprol_treg` | 1 | 1/day | log (shown back-transformed) | yes |
+| `llambda0_tc` | 4.652e+09 | cells/day | log (shown back-transformed) |  |
+| `llambda0_treg` | 6.866e+07 | cells/day | log (shown back-transformed) |  |
+| `llambda_b` | 28.7 | day | log (shown back-transformed) |  |
+| `llambda_r` | 20 |  | log (shown back-transformed) | yes |
+| `lq` | 0.18 | L/h/kg | log (shown back-transformed) | yes |
+| `lq_4ohctx` | 0.075 | L/h/kg | log (shown back-transformed) | yes |
+| `lq_cepm` | 1.6 | L/h/kg | log (shown back-transformed) | yes |
+| `ltau` | 0.4 | day | log (shown back-transformed) | yes |
+| `lvc` | 0.65 | L/kg | log (shown back-transformed) | yes |
+| `lvc_4ohctx` | 2.4 | L/kg | log (shown back-transformed) | yes |
+| `lvc_cepm` | 1.1 | L/kg | log (shown back-transformed) | yes |
+| `lvecf` | 0.001 | L/kg | log (shown back-transformed) | yes |
+| `lvp` | 0.062 | L/kg | log (shown back-transformed) | yes |
+| `lvp_4ohctx` | 0.22 | L/kg | log (shown back-transformed) | yes |
+| `lvp_cepm` | 1.7 | L/kg | log (shown back-transformed) | yes |
+| `ratio_cd4_cd8` | 0.598 |  | as estimated | yes |
+| `vblood_per_wt` | 77 | uL/g | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +117,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states ecf, central_4ohctx, peripheral1_4ohctx, ecf_4ohctx, central_cepm, peripheral1_cepm, ecf_cepm, transit1 ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states ecf, central_4ohctx, peripheral1_4ohctx, ecf_4ohctx, central_cepm, peripheral1_cepm, ecf_cepm, transit1 …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +130,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +170,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcyclophosphamide%5D%20Cyclophosphamide_Fan2026_nlmixr2lib_mouse_qsp&amp;body=Drug%3A%20cyclophosphamide%0ARecord%3A%20Cyclophosphamide_Fan2026_nlmixr2lib_mouse_qsp%0APaper%3A%20Fan_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cyclophosphamide%2FCyclophosphamide_Fan2026_nlmixr2lib_mouse_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcyclophosphamide%5D%20Cyclophosphamide_Fan2026_nlmixr2lib_mouse_qsp&amp;body=Drug%3A%20cyclophosphamide%0ARecord%3A%20Cyclophosphamide_Fan2026_nlmixr2lib_mouse_qsp%0APaper%3A%20Fan_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cyclophosphamide%2FCyclophosphamide_Fan2026_nlmixr2lib_mouse_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

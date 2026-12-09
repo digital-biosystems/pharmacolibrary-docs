@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="felodipine" model-id="Felodipine_Fuhr2022_nlmixr2lib" status="needs_review" stale="false" population="healthy and hypertensive adults" measured-compound="felodipine" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="felodipine" model-id="Felodipine_Fuhr2022_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="felodipine" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Fuhr LM, Marok FZ, Mees M, Mahfoud F, Selzer D, Lehr T. A Physiologically Based Pharmacokinetic and Pharmacodynamic Model of the CYP3A4 Substrate Felodipine for Drug-Drug Interaction Modeling. Pharmaceutics 14(7) (2022).
   ·  DOI: [10.3390/pharmaceutics14071474](https://doi.org/10.3390/pharmaceutics14071474)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Fuhr_2022_felodipine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Fuhr_2022_felodipine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CEFFECT = None, DIS_HYPERT = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Fuhr_2022_felodipine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Fuhr_2022_felodipine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CEFFECT = None, DIS_HYPERT = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,18 +25,40 @@ Fuhr LM, Marok FZ, Mees M, Mahfoud F, Selzer D, Lehr T. A Physiologically Based 
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Fuhr_2022_felodipine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `amp12_dbp` | 0.0593 |  | as estimated | yes |
+| `amp24_dbp` | 0.0214 |  | as estimated | yes |
+| `amp_hr` | 0.063 |  | as estimated | yes |
+| `e_hypert_e0_dbp` | 0.2665 |  | as estimated |  |
+| `e_hypert_e0_hr` | 0.06534 |  | as estimated |  |
+| `le0_dbp` | 70.4 | mmHg | log (shown back-transformed) |  |
+| `le0_hr` | 62.2 | beats/min | log (shown back-transformed) |  |
+| `lec50_dbp` | 0.04 | umol/L | log (shown back-transformed) |  |
+| `lec50_hr` | 0.05 | umol/L | log (shown back-transformed) |  |
+| `lemax_dbp` | 56.18 | mmHg | log (shown back-transformed) |  |
+| `lemax_hr` | 39.71 | beats/min | log (shown back-transformed) |  |
+| `lhill_hr` | 1.4 |  | log (shown back-transformed) |  |
+| `phase12_dbp` | 0.16 | h | as estimated |  |
+| `phase24_dbp` | 5.28 | h | as estimated |  |
+| `phase_hr` | 11.8 | h | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.438). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,69 +68,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates CEFFECT), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of cellular permeability: this record has none, the second reading 0.42; it also differs on 8 more fields. That field does not shape the model.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Fuhr_2022_felodipine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell pharmaceutics-14-01474-t002:row2:col4 = '[78]'
-- unparsed cell pharmaceutics-14-01474-t002:row3:col4 = '[79]'
-- unparsed cell pharmaceutics-14-01474-t002:row4:col3 = '1.2 (7)7.15 (6.5)14.3 (7.1)19.7 (7)'
-- unparsed cell pharmaceutics-14-01474-t002:row4:col4 = '[80,81,82]'
-- unparsed cell pharmaceutics-14-01474-t002:row6:col4 = '[78,81,82,83]'
-- unparsed cell pharmaceutics-14-01474-t002:row9:col4 = '[9,81,85]'
-- unparsed cell pharmaceutics-14-01474-t002:row9:col5 = 'CYP3A4 Michaelis–Menten constant'
-- unparsed cell pharmaceutics-14-01474-t002:row10:col5 = 'CYP3A4 catalytic rate constant'
-- unparsed cell pharmaceutics-14-01474-t002:row12:col5 = 'Tablet dissolution time (50% dissolved)'
-- unparsed cell pharmaceutics-14-01474-t002:row14:col5 = 'Extended-release tablet dissolution time (50% dissolved)'
-- unparsed cell pharmaceutics-14-01474-t002:row18:col4 = '[86]'
-- unparsed cell pharmaceutics-14-01474-t002:row19:col4 = '[86]'
-- unparsed cell pharmaceutics-14-01474-t002:row21:col4 = '[86]'
-- unparsed cell pharmaceutics-14-01474-t002:row22:col4 = '[86]'
-- unparsed cell pharmaceutics-14-01474-t002:row25:col5 = 'CYP3A4-mediated clearance'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.438 (7/16 fields) | 9 |
-
-<details><summary>9 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cellular permeability]` |  | 0.42 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl-hepatic]` |  | 2.76 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl-hepatic]` | 2.76 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[gfr fraction]` |  | 1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[kcat_cyp3a4]` | 250.44 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_cyp3a4]` | 35.74 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q22_cyp3a4]` |  | 35.74 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q305_cyp3a4]` |  | 250.44 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tlag]` | 0.4 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -148,5 +121,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfelodipine%5D%20Felodipine_Fuhr2022_nlmixr2lib&amp;body=Drug%3A%20felodipine%0ARecord%3A%20Felodipine_Fuhr2022_nlmixr2lib%0APaper%3A%20Fuhr_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_felodipine%2FFelodipine_Fuhr2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 03:12 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfelodipine%5D%20Felodipine_Fuhr2022_nlmixr2lib&amp;body=Drug%3A%20felodipine%0ARecord%3A%20Felodipine_Fuhr2022_nlmixr2lib%0APaper%3A%20Fuhr_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_felodipine%2FFelodipine_Fuhr2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

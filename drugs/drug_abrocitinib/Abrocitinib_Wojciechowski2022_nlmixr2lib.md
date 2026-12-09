@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: modelled infusion duration or rate (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="abrocitinib" model-id="Abrocitinib_Wojciechowski2022_nlmixr2lib" status="needs_review" stale="false" population="healthy individuals and patients with psoriasis or atopic dermatitis" measured-compound="abrocitinib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="abrocitinib" model-id="Abrocitinib_Wojciechowski2022_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="abrocitinib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Wojciechowski J, Malhotra BK, Wang X, Fostvedt L, Valdez H, Nicholas T. Population Pharmacokinetics of Abrocitinib in Healthy Individuals and Patients with Psoriasis or Atopic Dermatitis. Clinical pharmacokinetics 61(5):709–723 (2022).
   ·  DOI: [10.1007/s40262-021-01104-z](https://doi.org/10.1007/s40262-021-01104-z)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wojciechowski_2022_abrocitinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wojciechowski_2022_abrocitinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADOLESCENT = 0, CONMED_FLUCONAZOLE = 0, CONMED_FLUVOXAMINE = 0, CONMED_RIFAMPICIN = 0, DIS_ATOPIC_DERMATITIS = 0, DIS_PSORIASIS = 0, DOSE_ABROCITINIB_MG = None, DOSE_ABROCITINIB_MGD = 200, FED_HIGHFAT = 0, FORM_ABROCITINIB_SUSP = 0, FORM_ABROCITINIB_TAB_PH2B = 0, FORM_ABROCITINIB_TAB_PH3 = 0, HEPIMP_MILD = 0, HEPIMP_MOD = 0, MULTI_DOSE = 0, RACE_ASIAN = 0, RACE_OTHER = 0, SEXF = 0, STUDY_B7451005 = 0, STUDY_B7451006 = 0, STUDY_B7451012 = 0, STUDY_B7451043 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wojciechowski_2022_abrocitinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wojciechowski_2022_abrocitinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADOLESCENT = 0, CONMED_FLUCONAZOLE = 0, CONMED_FLUVOXAMINE = 0, CONMED_RIFAMPICIN = 0, DIS_ATOPIC_DERMATITIS = 0, DIS_PSORIASIS = 0, DOSE_ABROCITINIB_MG = None, DOSE_ABROCITINIB_MGD = 200, FED_HIGHFAT = 0, FORM_ABROCITINIB_SUSP = 0, FORM_ABROCITINIB_TAB_PH2B = 0, FORM_ABROCITINIB_TAB_PH3 = 0, HEPIMP_MILD = 0, HEPIMP_MOD = 0, MULTI_DOSE = 0, RACE_ASIAN = 0, RACE_OTHER = 0, SEXF = 0, STUDY_B7451005 = 0, STUDY_B7451006 = 0, STUDY_B7451012 = 0, STUDY_B7451043 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,59 @@ Wojciechowski J, Malhotra BK, Wang X, Fostvedt L, Valdez H, Nicholas T. Populati
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 34 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wojciechowski_2022_abrocitinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `cl_exp_famp` | -0.186 |  | as estimated |  |  |
+| `e_adol_f` | -0.589 |  | as estimated |  |  |
+| `e_cypinh_f` | 1.31 |  | as estimated |  |  |
+| `e_dis_f` | 0.489 |  | as estimated |  |  |
+| `e_dose800_f` | -0.778 |  | as estimated |  |  |
+| `e_dose_cl` | -0.169 |  | as estimated |  |  |
+| `e_fluco_cl` | -0.541 |  | as estimated |  |  |
+| `e_fluvox_cl` | -0.234 |  | as estimated |  |  |
+| `e_hepimp_f` | 1.3 |  | as estimated |  |  |
+| `e_highfat_amt_fo` | -1 |  | as estimated | yes |  |
+| `e_multidose_f` | 0.241 |  | as estimated |  |  |
+| `e_ph2b_amt_fo` | -0.68 |  | as estimated |  |  |
+| `e_ph2b_f` | -1.02 |  | as estimated |  |  |
+| `e_ph3_f` | -0.766 |  | as estimated |  |  |
+| `e_race_f` | 0.815 |  | as estimated |  |  |
+| `e_rif_cl` | 0.264 |  | as estimated |  |  |
+| `e_rif_f` | -2.08 |  | as estimated |  |  |
+| `e_sexf_f` | 0.353 |  | as estimated |  |  |
+| `e_studyhi_propSd` | 1.16 |  | as estimated |  |  |
+| `e_studymod_propSd` | 0.495 |  | as estimated |  |  |
+| `e_susp_amt_fo` | 1.17 |  | as estimated |  |  |
+| `e_wt_cl` | 0.453 |  | as estimated |  |  |
+| `e_wt_vc` | 0.52 |  | as estimated |  |  |
+| `lamt_fo` | 121 | mg | log (shown back-transformed) |  |  |
+| `lcl` | 22 | L/h | log (shown back-transformed) |  | 62.85 |
+| `lcl_exp_kdes` | 0.03209 | 1/h | log (shown back-transformed) |  |  |
+| `lka` | 4.01 | 1/h | log (shown back-transformed) |  |  |
+| `logitfdepot` | 0.3959 |  | logit; inverse logit 0.5977 | yes |  |
+| `lq` | 1.16 | L/h | log (shown back-transformed) |  |  |
+| `lr_central` | 75.3 | mg/h | log (shown back-transformed) |  |  |
+| `ltlag` | 0.183 | h | log (shown back-transformed) |  |  |
+| `lvc` | 87.8 | L | log (shown back-transformed) |  | 43.24 |
+| `lvp` | 8.25 | L | log (shown back-transformed) |  |  |
+| `propSd` | 0.437 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.393). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,114 +88,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: modelled infusion duration or rate (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates DOSE_ABROCITINIB_MG), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].covariate_forms`: this record has ['linear_fractional', 'linear_fractional'], the second reading ['linear_fractional']; it also differs on 16 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Wojciechowski_2022_abrocitinib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row4:col2 = '20.2, 23.8'
-- unparsed cell Tab2:row4:col4 = '17.9, 27.1'
-- unparsed cell Tab2:row5:col2 = '81.1, 94.5'
-- unparsed cell Tab2:row5:col4 = '73.7, 102'
-- unparsed cell Tab2:row6:col2 = '0.994, 1.33'
-- unparsed cell Tab2:row6:col4 = '0.718, 1.67'
-- unparsed cell Tab2:row7:col2 = '7.6, 8.9'
-- unparsed cell Tab2:row7:col4 = '5.41, 11.5'
-- unparsed cell Tab2:row8:col2 = '71.2, 79.4'
-- unparsed cell Tab2:row8:col4 = '55.1, 93.9'
-- unparsed cell Tab2:row9:col2 = '109, 133'
-- unparsed cell Tab2:row9:col4 = '102, 146'
-- unparsed cell Tab2:row10:col2 = '3.48, 4.54'
-- unparsed cell Tab2:row10:col4 = '3.02, 5.41'
-- unparsed cell Tab2:row11:col2 = '0.429, 0.445'
-- unparsed cell Tab2:row11:col4 = '0.406, 0.46'
-- unparsed cell Tab2:row12:col2 = '0.48, 0.538'
-- unparsed cell Tab2:row12:col4 = '0.416, 0.599'
-- unparsed cell Tab2:row13:col2 = '0.434, 0.556'
-- unparsed cell Tab2:row13:col4 = '0.382, 0.636'
-- unparsed cell Tab2:row14:col2 = '1.05, 1.27'
-- unparsed cell Tab2:row14:col4 = '0.921, 1.54'
-- unparsed cell Tab2:row15:col2 = '0.167, 0.199'
-- unparsed cell Tab2:row15:col4 = '0.141, 0.212'
-- unparsed cell Tab2:row16:col2 = '0.169, 0.359'
-- unparsed cell Tab2:row16:col4 = '− 0.0167, 1.19'
-- unparsed cell Tab2:row20:col2 = '1.01, 1.61'
-- unparsed cell Tab2:row20:col4 = '0.795, 2.13'
-- unparsed cell Tab2:row24:col2 = '0.858, 1.48'
-- unparsed cell Tab2:row24:col4 = '0.773, 2.34'
-- unparsed cell Tab2:row26:col2 = '0.131, 0.351'
-- unparsed cell Tab2:row26:col4 = '− 0.0216, 0.698'
-- unparsed cell Tab2:row28:col2 = '14.5, 28.7'
-- unparsed cell Tab2:row28:col4 = '8.31, 1189'
-- unparsed cell Tab2:row30:col2 = '0.692, 0.938'
-- unparsed cell Tab2:row30:col4 = '0.337, 1.92'
-- unparsed cell Tab2:row31:col2 = '0.256, 0.722'
-- unparsed cell Tab2:row31:col4 = '0.0678, 0.852'
-- unparsed cell Tab2:row32:col2 = '0.783, 1.82'
-- unparsed cell Tab2:row32:col4 = '0.489, 2.3'
-- unparsed cell Tab2:row33:col2 = '0.278, 0.628'
-- unparsed cell Tab2:row33:col4 = '0.238, 0.702'
-- unparsed cell Tab2:row34:col2 = '0.379, 0.661'
-- unparsed cell Tab2:row34:col4 = '0.341, 0.705'
-- unparsed cell Tab2:row37:col2 = '0.24, 0.466'
-- unparsed cell Tab2:row37:col4 = '0.103, 0.666'
-- unparsed cell Tab2:row39:col2 = '51.8, 63.6'
-- unparsed cell Tab2:row39:col4 = '54, 63.2'
-- unparsed cell Tab2:row40:col2 = '34.8, 48'
-- unparsed cell Tab2:row40:col4 = '37.4, 46.3'
-- unparsed cell Tab2:row42:col2 = '0.22, 0.432'
-- unparsed cell Tab2:row42:col4 = '0.211, 0.454'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.393 (11/28 fields) | 17 |
-
-<details><summary>17 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl].covariate_forms` | ['linear_fractional', 'linear_fractional'] | ['linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[combined_effect_of_mild_and_moderate_hepatic_impairment_on_f]` | 1.36 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[effect of fluconazole or fluvoxamine on f].covariate_forms` | [] | ['linear_fractional', 'linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[effect of fluconazole or fluvoxamine on f].parameter_id` | Q40 | Q87 | mismatch |
-| `gpt-oss-120b` | `parameters[effect of tablet formulations on alag1]` |  | 0.184 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[effect_of_female_sex_on_f]` | 0.348 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[f]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[rate of change in cl with respect to time (half-life)]` |  | 23.1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_weight]` |  | 0.472 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_frel_hepatic]` |  | 1.36 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_frel_race]` |  | 0.737 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_frel_sex]` |  | 0.348 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q1_weight]` | 0.472 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q43_race]` | 0.737 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q61_weight]` | 0.524 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v1_weight]` |  | 0.524 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -195,5 +142,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Babrocitinib%5D%20Abrocitinib_Wojciechowski2022_nlmixr2lib&amp;body=Drug%3A%20abrocitinib%0ARecord%3A%20Abrocitinib_Wojciechowski2022_nlmixr2lib%0APaper%3A%20Wojciechowski_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_abrocitinib%2FAbrocitinib_Wojciechowski2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 07:43 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Babrocitinib%5D%20Abrocitinib_Wojciechowski2022_nlmixr2lib&amp;body=Drug%3A%20abrocitinib%0ARecord%3A%20Abrocitinib_Wojciechowski2022_nlmixr2lib%0APaper%3A%20Wojciechowski_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_abrocitinib%2FAbrocitinib_Wojciechowski2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

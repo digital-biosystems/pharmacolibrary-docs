@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 0.0%, AUC 95.3%).
 
-<div class="pk-model-meta" hidden drug="tacrolimus" model-id="Tacrolimus_Xiang2025_nlmixr2lib_fpg" status="needs_review" stale="false" population="renal transplant recipients" measured-compound="tacrolimus" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="tacrolimus" model-id="Tacrolimus_Xiang2025_nlmixr2lib_fpg" status="needs_review" stale="false" population="" measured-compound="tacrolimus" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Xiang Q, Yang Y, Li G, Chen S, Yang Y, Liu L et al. Population Pharmacokinetic/Pharmacodynamic Modeling of Tacrolimus in Renal Transplant Recipients: Impact of CYP3A5 Genotype and Wuzhi Capsule Co-Medication. Drug design, development and therapy 19:8375–8389 (2025).
   ·  DOI: [10.2147/DDDT.S542786](https://doi.org/10.2147/DDDT.S542786)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Xiang_2025_tacrolimus_fpg`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Xiang_2025_tacrolimus_fpg.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 38, CONMED_WUZHI = 0, CYP3A5_EXPR = 0, POD = 34, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Xiang_2025_tacrolimus_fpg`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Xiang_2025_tacrolimus_fpg.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 38, CONMED_WUZHI = 0, CYP3A5_EXPR = 0, POD = 34, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Xiang Q, Yang Y, Li G, Chen S, Yang Y, Liu L et al. Population Pharmacokinetic/P
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_tacrolimus v1_f_tacrolimus kabs_tacrolimus"></div>
 
@@ -42,6 +42,23 @@ Xiang Q, Yang Y, Li G, Chen S, Yang Y, Liu L et al. Population Pharmacokinetic/P
 | ka | kabs | 3.09 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tacrolimus/Tacrolimus_Xiang2025_nlmixr2lib_fpg/Tacrolimus_Xiang2025_nlmixr2lib_fpg_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Xiang_2025_tacrolimus_fpg` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_age_rbase_fpg` | 0.232 |  | as estimated |  |  |
+| `e_conmed_wuzhi_cl` | -0.211 |  | as estimated | yes |  |
+| `e_cyp3a5_expr_cl` | -0.381 |  | as estimated | yes |  |
+| `e_pod_cl` | 0.109 |  | as estimated | yes |  |
+| `lcl` | 33.7 | L/h | log (shown back-transformed) | yes |  |
+| `lka` | 3.09 | 1/h | log (shown back-transformed) | yes |  |
+| `lrbase_fpg` | 4.2 | mmol/L | log (shown back-transformed) |  | 17 |
+| `lslope` | 0.264 |  | log (shown back-transformed) | yes |  |
+| `lvc` | 2248 | L | log (shown back-transformed) | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -79,15 +96,9 @@ Extracted — tacrolimus: CL/F 2.33 L/h, V1/F 227 L, kabs 3.09 1/h.
 **Interpretation flags:**
 - imported from nlmixr2lib model Xiang_2025_tacrolimus_fpg (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell t0002:row7:col7 = '(−0.433 to −0.047)'
-- unparsed cell t0002:row8:col7 = '(−0.554 to −0.188)'
-- unparsed cell t0002:row22:col7 = '(−0.525 to −0.254)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -134,5 +145,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btacrolimus%5D%20Tacrolimus_Xiang2025_nlmixr2lib_fpg&amp;body=Drug%3A%20tacrolimus%0ARecord%3A%20Tacrolimus_Xiang2025_nlmixr2lib_fpg%0APaper%3A%20Xiang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tacrolimus%2FTacrolimus_Xiang2025_nlmixr2lib_fpg%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 15:37 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btacrolimus%5D%20Tacrolimus_Xiang2025_nlmixr2lib_fpg&amp;body=Drug%3A%20tacrolimus%0ARecord%3A%20Tacrolimus_Xiang2025_nlmixr2lib_fpg%0APaper%3A%20Xiang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tacrolimus%2FTacrolimus_Xiang2025_nlmixr2lib_fpg%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

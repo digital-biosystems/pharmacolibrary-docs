@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates PNA.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="aminocaproic acid" model-id="AminocaproicAcid_Stricker2015_nlmixr2lib" status="needs_review" stale="false" population="adolescents undergoing posterior spinal fusion surgery" measured-compound="aminocaproic acid" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="aminocaproic acid" model-id="AminocaproicAcid_Stricker2015_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="aminocaproic acid" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Stricker PA, Gastonguay MR, Singh D, Fiadjoe JE, Sussman EM, Pruitt EY et al. Population pharmacokinetics of ϵ-aminocaproic acid in adolescents undergoing posterior spinal fusion surgery. British journal of anaesthesia 114(4):689–699 (2015).
   ·  DOI: [10.1093/bja/aeu459](https://doi.org/10.1093/bja/aeu459)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Stricker_2015_aminocaproic_acid`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Stricker_2015_aminocaproic_acid.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_SCOL_IDIO = 0, DIS_SCOL_NONIDIO = 0, PNA = None, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Stricker_2015_aminocaproic_acid`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Stricker_2015_aminocaproic_acid.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_SCOL_IDIO = 0, DIS_SCOL_NONIDIO = 0, PNA = None, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -23,23 +23,37 @@ Stricker PA, Gastonguay MR, Singh D, Fiadjoe JE, Sussman EM, Pruitt EY et al. Po
 
 **Dosing:** iv.
 
-**Dosed compound ≠ measured compound:** dosed aminocaproic_acid, measured aminocaproic acid.
-
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Stricker_2015_aminocaproic_acid` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_dis_scol_idio_cl` | 1.1 |  | as estimated |  |  |
+| `e_dis_scol_nonidio_cl` | 0.97 |  | as estimated |  |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |  |
+| `lcl` | 9.18 | L/h | log (shown back-transformed) |  | 24.15 |
+| `lq` | 11.94 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 8.78 | L | log (shown back-transformed) |  | 53.17 |
+| `lvp` | 15.8 | L | log (shown back-transformed) |  | 29.25 |
+| `tm50_cl` | 1.53 | month | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.167). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,55 +63,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates PNA.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates PNA), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has aminocaproic_acid, the second reading ε-aminocaproic acid; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Stricker_2015_aminocaproic_acid (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- no GROBID TEI available — transcribed from abstract in Stricker_2015_metadata.yaml (4 record(s)); values are summary statistics, not a fitted model
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.167 (2/12 fields) | 10 |
-
-<details><summary>10 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[central volume of distribution]` | 8.78 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[central volume of distribution]` |  | 8.78 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[intercompartmental clearance]` | 200 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[intercompartmental clearance]` |  | 200 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[peripheral volume of distribution]` | 15.8 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[peripheral volume of distribution]` |  | 15.8 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[plasma clearance]` | 153 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[plasma clearance]` |  | 153 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | aminocaproic_acid | ε-aminocaproic acid | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | aminocaproic_acid | ε-aminocaproic acid | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -137,5 +116,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baminocaproic_acid%5D%20AminocaproicAcid_Stricker2015_nlmixr2lib&amp;body=Drug%3A%20aminocaproic_acid%0ARecord%3A%20AminocaproicAcid_Stricker2015_nlmixr2lib%0APaper%3A%20Stricker_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aminocaproic_acid%2FAminocaproicAcid_Stricker2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-05 16:29 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baminocaproic_acid%5D%20AminocaproicAcid_Stricker2015_nlmixr2lib&amp;body=Drug%3A%20aminocaproic_acid%0ARecord%3A%20AminocaproicAcid_Stricker2015_nlmixr2lib%0APaper%3A%20Stricker_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aminocaproic_acid%2FAminocaproicAcid_Stricker2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

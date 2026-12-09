@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).
 
-<div class="pk-model-meta" hidden drug="cemiplimab" model-id="Cemiplimab_Nguyen2022_nlmixr2lib" status="needs_review" stale="false" population="patients with solid tumors, including recurrent or metastatic cervical cancer" measured-compound="cemiplimab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="cemiplimab" model-id="Cemiplimab_Nguyen2022_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="cemiplimab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Nguyen JH, Epling D, Dolphin N, Paccaly A, Conrado D, Davis JD et al. Population pharmacokinetics modeling and exposure-response analyses of cemiplimab in patients with recurrent or metastatic cervical cancer. CPT: pharmacometrics & systems pharmacology 11(11):1458–1471 (2022).
   ·  DOI: [10.1002/psp4.12855](https://doi.org/10.1002/psp4.12855)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Nguyen_2022_cemiplimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Nguyen_2022_cemiplimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 38.6, ALB_BASE = 38.6, ALT = 19, SEXF = 0, TUMTP_BCC = 0, TUMTP_CSCC = 0, TUMTP_OTHER = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Nguyen_2022_cemiplimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Nguyen_2022_cemiplimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 38.6, ALB_BASE = 38.6, ALT = 19, SEXF = 0, TUMTP_BCC = 0, TUMTP_CSCC = 0, TUMTP_OTHER = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Nguyen JH, Epling D, Dolphin N, Paccaly A, Conrado D, Davis JD et al. Population
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 18 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_cemiplimab v1_cemiplimab q_cemiplimab v2_cemiplimab"></div>
 
@@ -43,6 +43,32 @@ Nguyen JH, Epling D, Dolphin N, Paccaly A, Conrado D, Davis JD et al. Population
 | vp | V2 | 2.52 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cemiplimab/Cemiplimab_Nguyen2022_nlmixr2lib/Cemiplimab_Nguyen2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Nguyen_2022_cemiplimab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `cl_time_hill` | 2.5 |  | as estimated | yes |
+| `cl_time_max` | -0.174 |  | as estimated |  |
+| `e_alb_base_vc` | -0.217 |  | as estimated |  |
+| `e_alb_cl` | -1.11 |  | as estimated |  |
+| `e_alt_cl` | -0.0729 |  | as estimated |  |
+| `e_sexf_cl` | -0.137 |  | as estimated |  |
+| `e_sexf_vc` | -0.0801 |  | as estimated |  |
+| `e_tumtp_bcc_cl` | -0.211 |  | as estimated |  |
+| `e_tumtp_bcc_cl_time_max` | -0.872 |  | as estimated |  |
+| `e_tumtp_cscc_cl` | -0.216 |  | as estimated |  |
+| `e_tumtp_other_cl_t50` | -0.491 |  | as estimated |  |
+| `e_wt_cl_q` | 0.539 |  | as estimated |  |
+| `e_wt_vc_vp` | 0.499 |  | as estimated |  |
+| `lcl` | 0.254 | L/day | log (shown back-transformed) |  |
+| `lcl_t50` | 73.7 | day | log (shown back-transformed) |  |
+| `lq` | 0.652 | L/day | log (shown back-transformed) |  |
+| `lvc` | 3.35 | L | log (shown back-transformed) |  |
+| `lvp` | 2.52 | L | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -81,54 +107,9 @@ Extracted — cemiplimab: CL 0.0106 L/h, V1 3.35 L, Q 0.0272 L/h, V2 2.52 L.
 **Interpretation flags:**
 - imported from nlmixr2lib model Nguyen_2022_cemiplimab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp412855-tbl-0001:row3:col4 = '0.246, 0.262'
-- unparsed cell psp412855-tbl-0001:row3:col7 = '0.241, 0.269'
-- unparsed cell psp412855-tbl-0001:row4:col4 = '0.606, 0.699'
-- unparsed cell psp412855-tbl-0001:row4:col7 = '0.581, 0.728'
-- unparsed cell psp412855-tbl-0001:row5:col4 = '3.27, 3.44'
-- unparsed cell psp412855-tbl-0001:row5:col7 = '3.27, 3.44'
-- unparsed cell psp412855-tbl-0001:row6:col4 = '2.44, 2.60'
-- unparsed cell psp412855-tbl-0001:row6:col7 = '2.29, 2.81'
-- unparsed cell psp412855-tbl-0001:row7:col4 = '−0.190, −0.157'
-- unparsed cell psp412855-tbl-0001:row7:col7 = '−0.232, −0.136'
-- unparsed cell psp412855-tbl-0001:row8:col4 = '62.8, 84.7'
-- unparsed cell psp412855-tbl-0001:row8:col7 = '46.2, 245'
-- unparsed cell psp412855-tbl-0001:row10:col4 = '0.442, 0.637'
-- unparsed cell psp412855-tbl-0001:row10:col7 = '0.443, 0.639'
-- unparsed cell psp412855-tbl-0001:row11:col4 = '0.401, 0.597'
-- unparsed cell psp412855-tbl-0001:row11:col7 = '0.412, 0.569'
-- unparsed cell psp412855-tbl-0001:row12:col4 = '−0.172, −0.101'
-- unparsed cell psp412855-tbl-0001:row12:col7 = '−0.167, −0.0925'
-- unparsed cell psp412855-tbl-0001:row13:col4 = '−0.117, −0.0435'
-- unparsed cell psp412855-tbl-0001:row13:col7 = '−0.115, −0.0471'
-- unparsed cell psp412855-tbl-0001:row14:col4 = '−0.338, −0.0961'
-- unparsed cell psp412855-tbl-0001:row14:col7 = '−0.361, −0.0870'
-- unparsed cell psp412855-tbl-0001:row15:col4 = '−1.16, −1.06'
-- unparsed cell psp412855-tbl-0001:row15:col7 = '−1.24, −0.984'
-- unparsed cell psp412855-tbl-0001:row16:col4 = '−0.105, −0.0411'
-- unparsed cell psp412855-tbl-0001:row16:col7 = '−0.108, −0.0370'
-- unparsed cell psp412855-tbl-0001:row17:col4 = '−0.256, −0.176'
-- unparsed cell psp412855-tbl-0001:row17:col7 = '−0.257, −0.181'
-- unparsed cell psp412855-tbl-0001:row18:col4 = '−0.261, −0.160'
-- unparsed cell psp412855-tbl-0001:row18:col7 = '−0.261, −0.158'
-- unparsed cell psp412855-tbl-0001:row19:col4 = '−1.09, −0.657'
-- unparsed cell psp412855-tbl-0001:row19:col7 = '−1.00, −0.517'
-- unparsed cell psp412855-tbl-0001:row20:col4 = '−0.608, −0.374'
-- unparsed cell psp412855-tbl-0001:row20:col7 = '−0.987, −0.169'
-- unparsed cell psp412855-tbl-0001:row22:col4 = '0.240, 0.242 d'
-- unparsed cell psp412855-tbl-0001:row22:col7 = '0.227, 0.258 d'
-- unparsed cell psp412855-tbl-0001:row24:col4 = '0.0822, 0.0963'
-- unparsed cell psp412855-tbl-0001:row24:col7 = '0.0759, 0.101'
-- unparsed cell psp412855-tbl-0001:row25:col4 = '0.0681, 0.0737'
-- unparsed cell psp412855-tbl-0001:row25:col7 = '0.0459, 0.105'
-- companion parameter table 2 transcribed (120 record(s), model stage 'final')
-- LLM selected parameter table(s) 2
-- dropped sensitivity-analysis table(s) 1 from the LLM selection — perturbations of a model, not a model
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -177,5 +158,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcemiplimab%5D%20Cemiplimab_Nguyen2022_nlmixr2lib&amp;body=Drug%3A%20cemiplimab%0ARecord%3A%20Cemiplimab_Nguyen2022_nlmixr2lib%0APaper%3A%20Nguyen_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cemiplimab%2FCemiplimab_Nguyen2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 10:52 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcemiplimab%5D%20Cemiplimab_Nguyen2022_nlmixr2lib&amp;body=Drug%3A%20cemiplimab%0ARecord%3A%20Cemiplimab_Nguyen2022_nlmixr2lib%0APaper%3A%20Nguyen_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cemiplimab%2FCemiplimab_Nguyen2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

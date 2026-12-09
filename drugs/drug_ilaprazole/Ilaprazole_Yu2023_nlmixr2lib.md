@@ -5,15 +5,15 @@
 
 # ilaprazole — `Ilaprazole_Yu2023_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="ilaprazole" model-id="Ilaprazole_Yu2023_nlmixr2lib" status="accepted_with_caveats" stale="false" population="healthy subjects and patients with duodenal ulcer" measured-compound="ilaprazole" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="ilaprazole" model-id="Ilaprazole_Yu2023_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="ilaprazole" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Yu M, Liu S, Wu X, Wang H. Population pharmacokinetic modeling of ilaprazole in healthy subjects and patients with duodenal ulcer in China. Frontiers in pharmacology 14:1306222 (2023).
   ·  DOI: [10.3389/fphar.2023.1306222](https://doi.org/10.3389/fphar.2023.1306222)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yu_2024_ilaprazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yu_2024_ilaprazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_DUOD_ULCER = 0, SEXF = 0, WT = 60.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yu_2024_ilaprazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yu_2024_ilaprazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_DUOD_ULCER = 0, SEXF = 0, WT = 60.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Yu M, Liu S, Wu X, Wang H. Population pharmacokinetic modeling of ilaprazole in 
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_ilaprazole/Ilaprazole_Yu2023_nlmixr2lib/Ilaprazole_Yu2023_nlmixr2lib.svg" alt="Ilaprazole_Yu2023_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,13 +42,29 @@ Yu M, Liu S, Wu X, Wang H. Population pharmacokinetic modeling of ilaprazole in 
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ilaprazole/Ilaprazole_Yu2023_nlmixr2lib/Ilaprazole_Yu2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yu_2024_ilaprazole` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_dis_duod_ulcer_cl` | 0.29 |  | as estimated |
+| `e_dis_duod_ulcer_vp` | 0.356 |  | as estimated |
+| `e_sexf_cl` | -0.213 |  | as estimated |
+| `e_wt_vp` | 1.545 |  | as estimated |
+| `lcl` | 3.394 | L/h | log (shown back-transformed) |
+| `lq` | 13.09 | L/h | log (shown back-transformed) |
+| `lvc` | 6.795 | L | log (shown back-transformed) |
+| `lvp` | 5.544 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,8 +77,6 @@ Yu M, Liu S, Wu X, Wang H. Population pharmacokinetic modeling of ilaprazole in 
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].rse_percent`: this record has none, the second reading 3.225; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -85,43 +99,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 **Interpretation flags:**
 - imported from nlmixr2lib model Yu_2024_ilaprazole (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell T3:row13:col1 = '0.013 (34.0%)'
-- unparsed cell T3:row14:col1 = '0.032 (1.82%)'
-- unparsed cell T3:row15:col1 = '0.059 (24.4%)'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.5 (8/16 fields) | 8 |
-
-<details><summary>8 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl].covariate_forms` | ['linear_fractional', 'linear_fractional'] | ['linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[cl].rse_percent` |  | 3.225 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_sex].rse_percent` |  | -23.398 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_v2_wt]` |  | 1.545 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v].rse_percent` |  | 5.230 | mismatch |
-| `gpt-oss-120b` | `parameters[vp].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[vp].rse_percent` |  | 7.182 | mismatch |
-| `gpt-oss-120b` | `parameters[wt_effect_on_vp]` | 1.545 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -231,5 +211,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bilaprazole%5D%20Ilaprazole_Yu2023_nlmixr2lib&amp;body=Drug%3A%20ilaprazole%0ARecord%3A%20Ilaprazole_Yu2023_nlmixr2lib%0APaper%3A%20Yu_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ilaprazole%2FIlaprazole_Yu2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 19:29 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bilaprazole%5D%20Ilaprazole_Yu2023_nlmixr2lib&amp;body=Drug%3A%20ilaprazole%0ARecord%3A%20Ilaprazole_Yu2023_nlmixr2lib%0APaper%3A%20Yu_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ilaprazole%2FIlaprazole_Yu2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

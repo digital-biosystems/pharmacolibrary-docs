@@ -2,11 +2,20 @@
  "dose_source": "WHO ATC DDD 40 mg oral (J05AX25)",
  "model_id": "BaloxavirMarboxil_Koshimichi2020_nlmixr2lib",
  "molar_masses": {
-  "C_central": 0.57155
+  "C_central": 0.57155,
+  "C_peripheral1": 0.57155,
+  "C_peripheral2": 0.57155
  },
  "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment",
+  "C_peripheral2": "second peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1",
+  "C_peripheral2"
  ],
  "paper_reference": {
   "cmax": [

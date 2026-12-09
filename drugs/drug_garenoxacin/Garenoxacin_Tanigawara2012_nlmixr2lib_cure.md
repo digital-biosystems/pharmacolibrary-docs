@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="garenoxacin" model-id="Garenoxacin_Tanigawara2012_nlmixr2lib_cure" status="needs_review" stale="false" population="patients with mild or moderate chronic respiratory diseases" measured-compound="garenoxacin" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="garenoxacin" model-id="Garenoxacin_Tanigawara2012_nlmixr2lib_cure" status="needs_review" stale="false" population="" measured-compound="garenoxacin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Tanigawara Y, Nozawa K, Tsuda H. Optimal dose finding of garenoxacin based on population pharmacokinetics/pharmacodynamics and Monte Carlo simulation. European journal of clinical pharmacology 68(1):39–53 (2012).
   ·  DOI: [10.1007/s00228-011-1095-3](https://doi.org/10.1007/s00228-011-1095-3)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tanigawara_2012_garenoxacin_cure`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tanigawara_2012_garenoxacin_cure.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AUC_GARENOXACIN = None, MIC = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tanigawara_2012_garenoxacin_cure`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tanigawara_2012_garenoxacin_cure.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AUC_GARENOXACIN = None, MIC = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,24 @@ Tanigawara Y, Nozawa K, Tsuda H. Optimal dose finding of garenoxacin based on po
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 3 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Tanigawara_2012_garenoxacin_cure` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_log10faucmic_success` | 1.087 |  | as estimated |  |
+| `fu` | 0.25 |  | as estimated | yes |
+| `logit_ref` | -0.4565 |  | logit; inverse logit 0.3878 |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,44 +57,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates AUC_GARENOXACIN, MIC), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Tanigawara_2012_garenoxacin_cure (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab4:row3:col5 = '65.3 (62.2 –76.3)'
-- unparsed cell Tab4:row4:col5 = '0.184 (0.109 –0.261)'
-- unparsed cell Tab4:row5:col5 = '0.328 (0.090–0.540)'
-- unparsed cell Tab4:row7:col5 = '55.4 (49.8–68.4)'
-- unparsed cell Tab4:row8:col5 = '0.502 (0.195 –0.873)'
-- unparsed cell Tab4:row9:col5 = '8.02 (3.85–10.56)'
-- unparsed cell Tab4:row10:col5 = '2.16 (1.69–2.99)'
-- unparsed cell Tab4:row13:col2 = '20.6%'
-- unparsed cell Tab4:row13:col4 = '20.1%'
-- unparsed cell Tab4:row13:col5 = '0.0374 (0.0149–0.0673)'
-- unparsed cell Tab4:row14:col2 = '21.0%'
-- unparsed cell Tab4:row14:col4 = '15.8%'
-- unparsed cell Tab4:row14:col5 = '0.156 (0.0181–0.3915)'
-- unparsed cell Tab4:row15:col5 = '0.0096 (0.0036–0.0385)'
-- unparsed cell Tab4:row17:col2 = '162%'
-- unparsed cell Tab4:row17:col4 = '64.1%'
-- unparsed cell Tab4:row17:col5 = '0.470 (0.269–1.073)'
-- unparsed cell Tab4:row19:col2 = '25.4%'
-- unparsed cell Tab4:row19:col4 = '32.4%'
-- unparsed cell Tab4:row19:col5 = '0.113 (0.095–0.162)'
-- LLM selected parameter table(s) 4
-- captured model equation V/F = θ3 * (WT/55)^θ4
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -124,5 +110,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgarenoxacin%5D%20Garenoxacin_Tanigawara2012_nlmixr2lib_cure&amp;body=Drug%3A%20garenoxacin%0ARecord%3A%20Garenoxacin_Tanigawara2012_nlmixr2lib_cure%0APaper%3A%20Tanigawara_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_garenoxacin%2FGarenoxacin_Tanigawara2012_nlmixr2lib_cure%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-13 11:44 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgarenoxacin%5D%20Garenoxacin_Tanigawara2012_nlmixr2lib_cure&amp;body=Drug%3A%20garenoxacin%0ARecord%3A%20Garenoxacin_Tanigawara2012_nlmixr2lib_cure%0APaper%3A%20Tanigawara_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_garenoxacin%2FGarenoxacin_Tanigawara2012_nlmixr2lib_cure%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -2,11 +2,20 @@
  "dose_source": "WHO ATC DDD 1200 mg oral (C01BA01)",
  "model_id": "Quinidine_Kuroda2024_nlmixr2lib_horse",
  "molar_masses": {
-  "C_central": 0.3244168
+  "C_central": 0.3244168,
+  "C_peripheral1": 0.3244168,
+  "C_peripheral2": 0.3244168
  },
  "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment",
+  "C_peripheral2": "second peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1",
+  "C_peripheral2"
  ],
  "parameters": {
   "Cl": 9.527777777777778e-06,

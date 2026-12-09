@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states precursor1, precursor2, precursor3, precursor4, circ.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="eribulin" model-id="Eribulin_van2013_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="eribulin" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -14,7 +14,7 @@
 van Hasselt JG, Gupta A, Hussein Z, Beijnen JH, Schellens JH, Huitema AD. Population pharmacokinetic-pharmacodynamic analysis for eribulin mesilate-associated neutropenia. British journal of clinical pharmacology 76(3):412–424 (2013).
   ·  DOI: [10.1111/bcp.12143](https://doi.org/10.1111/bcp.12143)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`vanHasselt_2013_eribulin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/vanHasselt_2013_eribulin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, ALP = 132, AST = 30, CONMED_GCSF = 0, LDH = 238, TBILI = 17.1, WT = 68.7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`vanHasselt_2013_eribulin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/vanHasselt_2013_eribulin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, ALP = 132, AST = 30, CONMED_GCSF = 0, LDH = 238, TBILI = 17.1, WT = 68.7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,48 @@ van Hasselt JG, Gupta A, Hussein Z, Beijnen JH, Schellens JH, Huitema AD. Popula
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 27 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `vanHasselt_2013_eribulin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_alb_cl` | 0.946 |  | as estimated | yes |  |
+| `e_alb_mtt` | 0.374 |  | as estimated |  |  |
+| `e_alb_slope` | 0.763 |  | as estimated |  |  |
+| `e_alp_cl` | -0.209 |  | as estimated | yes |  |
+| `e_alp_mtt` | -0.0337 |  | as estimated |  |  |
+| `e_ast_slope` | 0.119 |  | as estimated |  |  |
+| `e_gcsf_mtt` | 0.883 |  | as estimated |  |  |
+| `e_gcsf_slope` | 1.3 |  | as estimated |  |  |
+| `e_ldh_mtt` | -0.0561 |  | as estimated |  |  |
+| `e_tbili_cl` | -0.18 |  | as estimated | yes |  |
+| `e_tbili_mtt` | -0.046 |  | as estimated |  |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |  |
+| `e_wt_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_q2` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc` | 1 |  | as estimated | yes |  |
+| `e_wt_vp` | 1 |  | as estimated | yes |  |
+| `e_wt_vp2` | 1 |  | as estimated | yes |  |
+| `lcirc0` | 4030 | cells/uL | log (shown back-transformed) |  | 37.3 |
+| `lcl` | 3.11 | L/h | log (shown back-transformed) | yes |  |
+| `lgamma` | 0.216 |  | log (shown back-transformed) |  | 12.2 |
+| `lmtt` | 109 | h | log (shown back-transformed) |  | 13.9 |
+| `lq` | 2.64 | L/h | log (shown back-transformed) | yes |  |
+| `lq2` | 6.6 | L/h | log (shown back-transformed) | yes |  |
+| `lslope` | 0.0451 | L/ug | log (shown back-transformed) |  | 54 |
+| `lvc` | 4.06 | L | log (shown back-transformed) | yes |  |
+| `lvp` | 2.42 | L | log (shown back-transformed) | yes |  |
+| `lvp2` | 121 | L | log (shown back-transformed) | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +80,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states precursor1, precursor2, precursor3, precursor4, circ.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states precursor1, precursor2, precursor3, precursor4, circ), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +93,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +133,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beribulin%5D%20Eribulin_van2013_nlmixr2lib&amp;body=Drug%3A%20eribulin%0ARecord%3A%20Eribulin_van2013_nlmixr2lib%0APaper%3A%20van_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_eribulin%2FEribulin_van2013_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 20:43 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beribulin%5D%20Eribulin_van2013_nlmixr2lib&amp;body=Drug%3A%20eribulin%0ARecord%3A%20Eribulin_van2013_nlmixr2lib%0APaper%3A%20van_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_eribulin%2FEribulin_van2013_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

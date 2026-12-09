@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's time of the peak (tmax) (paper 2.5, model 1.31); the covariate scenarios were not simulated (+1 more).
 
-<div class="pk-model-meta" hidden drug="veliparib" model-id="Veliparib_Stodtmann2021_nlmixr2lib" status="needs_review" stale="false" population="adult subjects with ovarian cancer, breast cancer, or other solid tumors" measured-compound="veliparib" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="veliparib" model-id="Veliparib_Stodtmann2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="veliparib" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Stodtmann S, Nuthalapati S, Eckert D, Kasichayanula S, Joshi R, Bach BA et al. A Population Pharmacokinetic Meta-Analysis of Veliparib, a PARP Inhibitor, Across Phase 1/2/3 Trials in Cancer Patients. Journal of clinical pharmacology 61(9):1195–1205 (2021).
   ·  DOI: [10.1002/jcph.1875](https://doi.org/10.1002/jcph.1875)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Stodtmann_2021_veliparib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Stodtmann_2021_veliparib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 40, CONMED_CYP2D6_INH = 0, CRCL = 100, FED = 0, FED_MISSING = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Stodtmann_2021_veliparib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Stodtmann_2021_veliparib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 40, CONMED_CYP2D6_INH = 0, CRCL = 100, FED = 0, FED_MISSING = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Stodtmann S, Nuthalapati S, Eckert D, Kasichayanula S, Joshi R, Bach BA et al. A
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 16 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_veliparib/Veliparib_Stodtmann2021_nlmixr2lib/Veliparib_Stodtmann2021_nlmixr2lib.svg" alt="Veliparib_Stodtmann2021_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_veliparib v1_f_veliparib kabs_veliparib"></div>
 
@@ -45,13 +45,37 @@ Stodtmann S, Nuthalapati S, Eckert D, Kasichayanula S, Joshi R, Bach BA et al. A
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_veliparib/Veliparib_Stodtmann2021_nlmixr2lib/Veliparib_Stodtmann2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Stodtmann_2021_veliparib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `addSd_abs` | 0.004 | ug/mL | as estimated |
+| `addSd_elim` | 2.96e-07 | ug/mL | as estimated |
+| `e_alb_cl` | 0.427 |  | as estimated |
+| `e_alb_vc` | 0.26 |  | as estimated |
+| `e_crcl_cl` | 0.513 |  | as estimated |
+| `e_cyp2d6inh_cl` | 0.885 |  | as estimated |
+| `e_fast_ka` | 1.11 |  | as estimated |
+| `e_fed_ka` | 0.356 |  | as estimated |
+| `e_male_cl` | 1.2 |  | as estimated |
+| `e_male_vc` | 1.25 |  | as estimated |
+| `e_wt_vc` | 0.505 |  | as estimated |
+| `lcl` | 479 | L/day | log (shown back-transformed) |
+| `lka` | 59.4 | 1/day | log (shown back-transformed) |
+| `lvc` | 152 | L | log (shown back-transformed) |
+| `propSd_abs` | 0.208 |  | as estimated |
+| `propSd_elim` | 0.078 |  | as estimated |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.45). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,8 +88,6 @@ Stodtmann S, Nuthalapati S, Eckert D, Kasichayanula S, Joshi R, Bach BA et al. A
 **The model does not reproduce the paper's time of the peak (tmax) (paper 2.5, model 1.31); the covariate scenarios were not simulated (+1 more).**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — veliparib: CL/F 21.8 L/h, V1/F 190 L, kabs 2.75 1/h.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of albumin_on_cl_f: this record has 0.427, the second reading none; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -91,55 +113,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Stodtmann_2021_veliparib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell jcph1875-tbl-0004:row2:col3 = '466‐490'
-- unparsed cell jcph1875-tbl-0004:row3:col3 = '148‐155'
-- unparsed cell jcph1875-tbl-0004:row4:col3 = '50.5‐77.4'
-- unparsed cell jcph1875-tbl-0004:row5:col3 = '0.257‐0.447'
-- unparsed cell jcph1875-tbl-0004:row6:col3 = '0.726‐1.55'
-- unparsed cell jcph1875-tbl-0004:row7:col3 = '0.290‐0.565'
-- unparsed cell jcph1875-tbl-0004:row8:col3 = '0.453‐0.571'
-- unparsed cell jcph1875-tbl-0004:row9:col3 = '0.817‐0.953'
-- unparsed cell jcph1875-tbl-0004:row10:col3 = '0.104‐0.417'
-- unparsed cell jcph1875-tbl-0004:row11:col3 = '1.14‐1.38'
-- unparsed cell jcph1875-tbl-0004:row12:col3 = '0.430‐0.585'
-- unparsed cell jcph1875-tbl-0004:row13:col3 = '1.09‐1.32'
-- LLM selected parameter table(s) 4
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.45 (9/20 fields) | 11 |
-
-<details><summary>11 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[albumin_on_cl_f]` | 0.427 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[albumin_on_vc_f]` | 0.260 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[body_weight_on_vc_f]` | 0.505 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f].covariate_forms` | ['linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional'] | ['linear_fractional', 'linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[strong_inhibitors_of_cyp2d6_on_cl_f]` | 0.885 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_f_albumin]` |  | 0.426 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_f_cyp2d6]` |  | 0.887 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_kabs_fed].value` | 0.356 | 0.350 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_v1_f_albumin]` |  | 0.259 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v1_f_body_weight]` |  | 0.506 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc/f].covariate_forms` | [] | ['linear_fractional', 'linear_fractional'] | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -249,5 +225,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bveliparib%5D%20Veliparib_Stodtmann2021_nlmixr2lib&amp;body=Drug%3A%20veliparib%0ARecord%3A%20Veliparib_Stodtmann2021_nlmixr2lib%0APaper%3A%20Stodtmann_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_veliparib%2FVeliparib_Stodtmann2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 21:50 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bveliparib%5D%20Veliparib_Stodtmann2021_nlmixr2lib&amp;body=Drug%3A%20veliparib%0ARecord%3A%20Veliparib_Stodtmann2021_nlmixr2lib%0APaper%3A%20Stodtmann_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_veliparib%2FVeliparib_Stodtmann2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

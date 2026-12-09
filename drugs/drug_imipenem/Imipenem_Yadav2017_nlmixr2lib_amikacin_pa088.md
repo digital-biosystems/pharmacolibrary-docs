@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states bact_susceptible_susceptible1, bact_susceptible_susceptible2, bact_resistant_intermediate1, bact_resistant_intermediate2, bact_intermediate_resistant1, bact_intermediate_resistant2, csig, cipm … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Imipenem" model-id="Imipenem_Yadav2017_nlmixr2lib_amikacin_pa088" status="needs_review" stale="false" population="" measured-compound="imipenem" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Yadav_2017)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yadav_2017_imipenem_amikacin_PA088`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yadav_2017_imipenem_amikacin_PA088.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yadav_2017_imipenem_amikacin_PA088`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yadav_2017_imipenem_amikacin_PA088.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,46 @@ not matched (stem Yadav_2017)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 25 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yadav_2017_imipenem_amikacin_PA088` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `hill_ags` | 1.11 |  | as estimated |  |
+| `hill_ipm` | 3 |  | as estimated |  |
+| `ic50_om` | 1.13 | mg/L | as estimated |  |
+| `imax_om` | 0.678 |  | as estimated |  |
+| `imax_sig12` | 0.997 |  | as estimated |  |
+| `kc50_ir_ags` | 329 | mg/L | as estimated |  |
+| `kc50_ir_ipm` | 23.5 | mg/L | as estimated |  |
+| `kc50_ri_ags` | 280 | mg/L | as estimated |  |
+| `kc50_ri_ipm` | 264 | mg/L | as estimated |  |
+| `kc50_ss_ags` | 4.88 | mg/L | as estimated |  |
+| `kc50_ss_ipm` | 0.992 | mg/L | as estimated |  |
+| `kmax_ipm` | 3.34 | 1/h | as estimated |  |
+| `kmax_ir_ags` | 11.8 | 1/h | as estimated |  |
+| `kmax_ri_ags` | 3.28 | 1/h | as estimated |  |
+| `kmax_ss_ags` | 11.8 | 1/h | as estimated |  |
+| `lk21` | 50 | 1/h | log (shown back-transformed) | yes |
+| `log10cfu0` | 7.46 | log10 CFU/mL | as estimated |  |
+| `log10cfumax` | 9.56 | log10 CFU/mL | as estimated |  |
+| `log10ic50sig` | 10.2 | log10 CFU/mL | as estimated |  |
+| `log10mf_ags` | -6.68 |  | as estimated |  |
+| `log10mf_ipm` | -4.73 |  | as estimated |  |
+| `mgt_ir` | 26.9 | min | as estimated |  |
+| `mgt_ri` | 873 | min | as estimated |  |
+| `mgt_ss` | 26.9 | min | as estimated |  |
+| `mtt_sig` | 1 | h | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +78,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states bact_susceptible_susceptible1, bact_susceptible_susceptible2, bact_resistant_intermediate1, bact_resistant_intermediate2, bact_intermediate_resistant1, bact_intermediate_resistant2, csig, cipm … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states bact_susceptible_susceptible1, bact_susceptible_susceptible2, bact_resistant_intermediate1, bact_resistant_intermediate2, bact_intermediate_resistant1, bact_intermediate_resistant2, csig, cipm …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +91,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +131,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bimipenem%5D%20Imipenem_Yadav2017_nlmixr2lib_amikacin_pa088&amp;body=Drug%3A%20imipenem%0ARecord%3A%20Imipenem_Yadav2017_nlmixr2lib_amikacin_pa088%0APaper%3A%20Yadav_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_imipenem%2FImipenem_Yadav2017_nlmixr2lib_amikacin_pa088%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bimipenem%5D%20Imipenem_Yadav2017_nlmixr2lib_amikacin_pa088&amp;body=Drug%3A%20imipenem%0ARecord%3A%20Imipenem_Yadav2017_nlmixr2lib_amikacin_pa088%0APaper%3A%20Yadav_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_imipenem%2FImipenem_Yadav2017_nlmixr2lib_amikacin_pa088%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

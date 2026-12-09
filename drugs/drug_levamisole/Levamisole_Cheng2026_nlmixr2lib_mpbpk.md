@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: peripheral clearance and volume do not pair.
 
-<div class="pk-model-meta" hidden drug="levamisole" model-id="Levamisole_Cheng2026_nlmixr2lib_mpbpk" status="needs_review" stale="false" population="multiple animal species (2 bird and 6 mammalian species) with joint interspecies PK modeling" measured-compound="levamisole" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="levamisole" model-id="Levamisole_Cheng2026_nlmixr2lib_mpbpk" status="needs_review" stale="false" population="" measured-compound="levamisole" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Cheng C, Jeong YS, Jusko WJ. Meta-analysis of levamisole absorption and disposition across diverse species using a minimal physiologically-based pharmacokinetic model. Journal of pharmaceutical investigation 56(1):171–183 (2026).
   ·  DOI: [10.1007/s40005-025-00770-6](https://doi.org/10.1007/s40005-025-00770-6)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Cheng_2026_levamisole_mpbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Cheng_2026_levamisole_mpbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at SPECIES_CHICKEN = 0, SPECIES_DOG = 0, SPECIES_DUCK = 0, SPECIES_GOAT = 0, SPECIES_PIG = 0, SPECIES_RABBIT = 0, SPECIES_SHEEP = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Cheng_2026_levamisole_mpbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Cheng_2026_levamisole_mpbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at SPECIES_CHICKEN = 0, SPECIES_DOG = 0, SPECIES_DUCK = 0, SPECIES_GOAT = 0, SPECIES_PIG = 0, SPECIES_RABBIT = 0, SPECIES_SHEEP = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -29,11 +29,11 @@ Cheng C, Jeong YS, Jusko WJ. Meta-analysis of levamisole absorption and disposit
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 27 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_levamisole v1_f_levamisole v2_f_levamisole kabs_levamisole"></div>
 
@@ -45,6 +45,41 @@ Cheng C, Jeong YS, Jusko WJ. Meta-analysis of levamisole absorption and disposit
 | ka | kabs | 1.156 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levamisole/Levamisole_Cheng2026_nlmixr2lib_mpbpk/Levamisole_Cheng2026_nlmixr2lib_mpbpk_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Cheng_2026_levamisole_mpbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_wt_qco` | 0.75 |  | as estimated | yes |
+| `fd_total` | 1 |  | as estimated | yes |
+| `frac_qco_tissue1` | 0.038 |  | as estimated |  |
+| `frac_tissue1` | 0.497 |  | as estimated |  |
+| `fvb` | 0.0714 | L/kg | as estimated | yes |
+| `fvb_chicken` | 0.1 | L/kg | as estimated | yes |
+| `fvb_dog` | 0.084 | L/kg | as estimated | yes |
+| `fvb_duck` | 0.0863 | L/kg | as estimated | yes |
+| `fvb_goat` | 0.07 | L/kg | as estimated | yes |
+| `fvb_pig` | 0.06 | L/kg | as estimated | yes |
+| `fvb_rabbit` | 0.0509 | L/kg | as estimated | yes |
+| `fvb_sheep` | 0.059 | L/kg | as estimated | yes |
+| `lcl` | 0.249 | L/h/kg | log (shown back-transformed) |  |
+| `lcl_chicken` | 2.59 | L/h/kg | log (shown back-transformed) |  |
+| `lcl_dog` | 0.464 | L/h/kg | log (shown back-transformed) |  |
+| `lcl_duck` | 0.216 | L/h/kg | log (shown back-transformed) |  |
+| `lcl_goat` | 0.359 | L/h/kg | log (shown back-transformed) |  |
+| `lcl_pig` | 0.371 | L/h/kg | log (shown back-transformed) |  |
+| `lcl_rabbit` | 1.46 | L/h/kg | log (shown back-transformed) |  |
+| `lcl_sheep` | 0.994 | L/h/kg | log (shown back-transformed) |  |
+| `lfdepot` | 0.66 |  | log (shown back-transformed) | yes |
+| `lka` | 1.156 | 1/h | log (shown back-transformed) |  |
+| `lkp` | 1.41 |  | log (shown back-transformed) |  |
+| `lkp_chicken` | 3.38 |  | log (shown back-transformed) |  |
+| `lkp_pig` | 5.62 |  | log (shown back-transformed) |  |
+| `lrb` | 1 |  | log (shown back-transformed) | yes |
+| `qco_ref` | 14.1 | L/h | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -83,16 +118,9 @@ Extracted — levamisole: CL/F 2.7 L/h, V1/F 5 L, V2/F 5.06 L, kabs 1.16 1/h.
 **Interpretation flags:**
 - imported from nlmixr2lib model Cheng_2026_levamisole_mpbpk (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- transposed table Cheng_2026_table_1: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- companion parameter table 1 transcribed (62 record(s))
-- companion parameter table 2 transcribed (0 record(s))
-- companion parameter table S9 transcribed (32 record(s))
-- LLM selected parameter table(s) 1, 2, 3, S9
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -141,5 +169,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevamisole%5D%20Levamisole_Cheng2026_nlmixr2lib_mpbpk&amp;body=Drug%3A%20levamisole%0ARecord%3A%20Levamisole_Cheng2026_nlmixr2lib_mpbpk%0APaper%3A%20Cheng_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levamisole%2FLevamisole_Cheng2026_nlmixr2lib_mpbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 10:28 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevamisole%5D%20Levamisole_Cheng2026_nlmixr2lib_mpbpk&amp;body=Drug%3A%20levamisole%0ARecord%3A%20Levamisole_Cheng2026_nlmixr2lib_mpbpk%0APaper%3A%20Cheng_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levamisole%2FLevamisole_Cheng2026_nlmixr2lib_mpbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

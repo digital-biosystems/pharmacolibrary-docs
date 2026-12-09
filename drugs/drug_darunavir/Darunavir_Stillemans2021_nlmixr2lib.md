@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates AAG.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="darunavir" model-id="Darunavir_Stillemans2021_nlmixr2lib" status="needs_review" stale="false" population="adults with HIV-1 infection" measured-compound="darunavir" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="darunavir" model-id="Darunavir_Stillemans2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="darunavir" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Stillemans G, Belkhir L, Vandercam B, Vincent A, Haufroid V, Elens L. Exploration of Reduced Doses and Short-Cycle Therapy for Darunavir/Cobicistat in Patients with HIV Using Population Pharmacokinetic Modeling and Simulations. Clinical pharmacokinetics 60(2):177–189 (2021).
   ·  DOI: [10.1007/s40262-020-00920-z](https://doi.org/10.1007/s40262-020-00920-z)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Stillemans_2021_darunavir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Stillemans_2021_darunavir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AAG = None, CYP3A5_EXPR = 0, SEXF = 0, SNP_SLCO3A1_RS8027174 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Stillemans_2021_darunavir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Stillemans_2021_darunavir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AAG = None, CYP3A5_EXPR = 0, SEXF = 0, SNP_SLCO3A1_RS8027174 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,33 @@ Stillemans G, Belkhir L, Vandercam B, Vincent A, Haufroid V, Elens L. Exploratio
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Stillemans_2021_darunavir` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_aag_cl` | -0.61 |  | as estimated |  |
+| `e_aag_vc` | -0.68 |  | as estimated |  |
+| `e_cyp3a5_cl` | -0.16 |  | as estimated |  |
+| `e_sexf_cl` | -0.21 |  | as estimated |  |
+| `e_snp_slco3a1_rs8027174_vc` | 0.81 |  | as estimated |  |
+| `lcl` | 12.9 | L/h | log (shown back-transformed) | 22.27 |
+| `lka` | 0.68 | 1/h | log (shown back-transformed) | 65.83 |
+| `lvc` | 152 | L | log (shown back-transformed) | 33.92 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.769). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,65 +62,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates AAG.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates AAG), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl/f].covariate_forms`: this record has ['linear_fractional'], the second reading none; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Stillemans_2021_darunavir (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row2:col3 = '11.3, 14.4'
-- unparsed cell Tab3:row3:col3 = '0.08, 0.28'
-- unparsed cell Tab3:row4:col3 = '107, 170'
-- unparsed cell Tab3:row5:col3 = '0.05, 0.39'
-- unparsed cell Tab3:row6:col3 = '0.3, 1.2'
-- unparsed cell Tab3:row7:col3 = '0.52, 1.86'
-- unparsed cell Tab3:row9:col1 = '− 0.61'
-- unparsed cell Tab3:row9:col3 = '− 0.72, − 0.43'
-- unparsed cell Tab3:row10:col1 = '− 0.68'
-- unparsed cell Tab3:row10:col3 = '− 0.74, − 0.31'
-- unparsed cell Tab3:row11:col1 = '− 0.21'
-- unparsed cell Tab3:row11:col3 = '− 0.31, − 0.08'
-- unparsed cell Tab3:row12:col3 = '0.34, 2.23'
-- unparsed cell Tab3:row13:col1 = '− 0.16'
-- unparsed cell Tab3:row13:col3 = '− 0.28, − 0.05'
-- unparsed cell Tab3:row15:col3 = '0.15, 0.32'
-- unparsed cell Tab3:row16:col3 = '0.45, 0.97'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.769 (10/13 fields) | 3 |
-
-<details><summary>3 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl/f].covariate_forms` | ['linear_fractional'] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[slco3a1_g_gt_t_on_v]` | 0.81 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q61_slco3a1]` |  | 0.81 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -146,5 +116,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdarunavir%5D%20Darunavir_Stillemans2021_nlmixr2lib&amp;body=Drug%3A%20darunavir%0ARecord%3A%20Darunavir_Stillemans2021_nlmixr2lib%0APaper%3A%20Stillemans_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_darunavir%2FDarunavir_Stillemans2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 15:42 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdarunavir%5D%20Darunavir_Stillemans2021_nlmixr2lib&amp;body=Drug%3A%20darunavir%0ARecord%3A%20Darunavir_Stillemans2021_nlmixr2lib%0APaper%3A%20Stillemans_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_darunavir%2FDarunavir_Stillemans2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

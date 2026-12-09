@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states blood_pho, blood_iso, depot_im, depot_im_pho, depot_im_iso, depot_oral_solid, depot_oral_liquid, joint_pho … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="dexamethasone" model-id="Dexamethasone_Yu2026_nlmixr2lib_horse_mpbpk" status="needs_review" stale="false" population="horses" measured-compound="dexamethasone" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="dexamethasone" model-id="Dexamethasone_Yu2026_nlmixr2lib_horse_mpbpk" status="needs_review" stale="false" population="" measured-compound="dexamethasone" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Yu R, Toutain PL, Ekstrand C, Jusko WJ. Meta-Analysis and Physiologically-Based Modeling of the Pharmacokinetics and Pharmacodynamics of Dexamethasone in Horses. Pharmaceutical research (2026).
   ·  DOI: [10.1007/s11095-026-04120-5](https://doi.org/10.1007/s11095-026-04120-5)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yu_2026_dexamethasone_horse_mpbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yu_2026_dexamethasone_horse_mpbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yu_2026_dexamethasone_horse_mpbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yu_2026_dexamethasone_horse_mpbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -28,18 +28,73 @@ Yu R, Toutain PL, Ekstrand C, Jusko WJ. Meta-Analysis and Physiologically-Based 
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 48 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yu_2026_dexamethasone_horse_mpbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `bpr` | 0.6945 |  | as estimated | yes |
+| `ffrac_sf1` | 0.9783 |  | as estimated |  |
+| `ffrac_sf2` | 0.02098 |  | as estimated |  |
+| `ffrac_sf3` | 0.0007512 |  | as estimated |  |
+| `imax_cortisol` | 1 |  | as estimated | yes |
+| `lalpha_sf` | 6.354 | 1/h | log (shown back-transformed) |  |
+| `lamp_cortisol` | 22.01 | ng/mL | log (shown back-transformed) |  |
+| `lbeta_sf` | 0.5977 | 1/h | log (shown back-transformed) |  |
+| `lbmax_liver` | 140.1 | ng/mL | log (shown back-transformed) |  |
+| `lclint` | 473.6 | mL/h/kg | log (shown back-transformed) |  |
+| `lclr` | 5.69 | mL/h/kg | log (shown back-transformed) |  |
+| `lec50_glucose` | 1.187 | ng/mL | log (shown back-transformed) |  |
+| `lemax_glucose` | 0.799 |  | log (shown back-transformed) |  |
+| `lfconv_iso` | 0.695 |  | log (shown back-transformed) |  |
+| `lfconv_pho` | 1 |  | log (shown back-transformed) | yes |
+| `lfdepot_im` | 1 |  | log (shown back-transformed) | yes |
+| `lfgi_liquid` | 0.682 |  | log (shown back-transformed) |  |
+| `lfgi_solid` | 0.521 |  | log (shown back-transformed) |  |
+| `lfia` | 0.83 |  | log (shown back-transformed) |  |
+| `lfia_inflamed` | 1 |  | log (shown back-transformed) | yes |
+| `lgamma_sf` | 0.07056 | 1/h | log (shown back-transformed) |  |
+| `lic50_cortisol` | 0.0383 | ng/mL | log (shown back-transformed) |  |
+| `lka_ia` | 2.61 | 1/h | log (shown back-transformed) |  |
+| `lka_ia_inflamed` | 5.13 | 1/h | log (shown back-transformed) |  |
+| `lka_im` | 0.131 | 1/h | log (shown back-transformed) |  |
+| `lka_im_iso` | 0.0105 | 1/h | log (shown back-transformed) |  |
+| `lka_im_pho` | 2.95 | 1/h | log (shown back-transformed) |  |
+| `lka_oral_liquid` | 0.529 | 1/h | log (shown back-transformed) |  |
+| `lka_oral_solid` | 0.421 | 1/h | log (shown back-transformed) |  |
+| `lkd_liver` | 0.269 | ng/mL | log (shown back-transformed) |  |
+| `lkf_ia_pho` | 30 | 1/h | log (shown back-transformed) | yes |
+| `lkf_iso` | 20.59 | 1/h | log (shown back-transformed) |  |
+| `lkf_pho` | 16.67 | 1/h | log (shown back-transformed) |  |
+| `lkout_cortisol` | 0.405 | 1/h | log (shown back-transformed) |  |
+| `lkout_glucose` | 0.0485 | 1/h | log (shown back-transformed) |  |
+| `lkp_remainder` | 1.09 |  | log (shown back-transformed) |  |
+| `lqliver` | 651.5 | L/h | log (shown back-transformed) | yes |
+| `lqremainder` | 1312 | L/h | log (shown back-transformed) | yes |
+| `lqurine` | 0.494 | L/h | log (shown back-transformed) | yes |
+| `lrbase_cortisol` | 62.25 | ng/mL | log (shown back-transformed) |  |
+| `lrbase_glucose` | 5.14 | mmol/L | log (shown back-transformed) |  |
+| `lrmax_stress` | 50.53 | ng/mL | log (shown back-transformed) |  |
+| `ltau_stress` | 0.34 | h | log (shown back-transformed) | yes |
+| `lvblood` | 38.9 | L | log (shown back-transformed) | yes |
+| `lvliver` | 7.15 | L | log (shown back-transformed) | yes |
+| `lvremainder` | 504 | L | log (shown back-transformed) | yes |
+| `lvsf` | 0.0169 | L | log (shown back-transformed) | yes |
+| `tacro_cortisol` | 8.94 | h | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.308). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (horse), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">horse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,13 +104,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states blood_pho, blood_iso, depot_im, depot_im_pho, depot_im_iso, depot_oral_solid, depot_oral_liquid, joint_pho … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states blood_pho, blood_iso, depot_im, depot_im_pho, depot_im_iso, depot_oral_solid, depot_oral_liquid, joint_pho …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q22: this record has 768, the second reading 494; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -64,36 +117,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.308 (4/13 fields) | 9 |
-
-<details><summary>9 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
-| `gpt-oss-120b` | `values[Q22]` | 768 | 494 | mismatch |
-| `gpt-oss-120b` | `values[Q24]` | 494 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q305]` | 16 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q40]` | 37.2 | 68.2 | mismatch |
-| `gpt-oss-120b` | `values[Q57]` | 2.6 | 14 | mismatch |
-| `gpt-oss-120b` | `values[Q61]` | 16.9 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q65]` |  | 16.9 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q87]` |  | 48.7 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -133,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdexamethasone%5D%20Dexamethasone_Yu2026_nlmixr2lib_horse_mpbpk&amp;body=Drug%3A%20dexamethasone%0ARecord%3A%20Dexamethasone_Yu2026_nlmixr2lib_horse_mpbpk%0APaper%3A%20Yu_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dexamethasone%2FDexamethasone_Yu2026_nlmixr2lib_horse_mpbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-04 00:15 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdexamethasone%5D%20Dexamethasone_Yu2026_nlmixr2lib_horse_mpbpk&amp;body=Drug%3A%20dexamethasone%0ARecord%3A%20Dexamethasone_Yu2026_nlmixr2lib_horse_mpbpk%0APaper%3A%20Yu_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dexamethasone%2FDexamethasone_Yu2026_nlmixr2lib_horse_mpbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

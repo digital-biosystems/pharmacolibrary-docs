@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states pcsk9, ldl, ldlr, lpa, depot_aliro, central_aliro, complex_aliro, depot_evolo … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="alirocumab" model-id="Alirocumab_Sokolov2019_nlmixr2lib_antipcsk9_qsp" status="needs_review" stale="false" population="" measured-compound="alirocumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Sokolov_2019)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sokolov_2019_antipcsk9_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sokolov_2019_antipcsk9_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at TRT_ANTIPCSK9_SIRNA = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sokolov_2019_antipcsk9_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sokolov_2019_antipcsk9_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at TRT_ANTIPCSK9_SIRNA = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,67 @@ not matched (stem Sokolov_2019)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 46 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Sokolov_2019_antipcsk9_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `BaselineHDLc` | 50 | mg/dL | as estimated | yes |
+| `BaselineLDLc` | 100 | mg/dL | as estimated | yes |
+| `BaselineLpA` | 30 | mg/dL | as estimated | yes |
+| `BaselinePCSK9` | 6.383 | nmol | as estimated | yes |
+| `BaselineVLDLc` | 23.17 | mg/dL | as estimated | yes |
+| `CLaliro` | 0.52 | L/day | as estimated |  |
+| `CLevolo` | 0.454 | L/day | as estimated |  |
+| `CLrg` | 0.35 | L/day | as estimated |  |
+| `ID50aln` | 2.55 | mg | as estimated |  |
+| `ID50inc` | 21.74 | mg | as estimated |  |
+| `Imaxaln` | 0.78 |  | as estimated |  |
+| `Imaxinc` | 0.77 |  | as estimated |  |
+| `Kdaliro` | 0.52 | nmol/L | as estimated |  |
+| `Kdevolo` | 0.016 | nmol/L | as estimated | yes |
+| `Kdrg` | 0.52 | nmol/L | as estimated | yes |
+| `MWaliro` | 1.46e+05 | g/mol | as estimated | yes |
+| `MWevolo` | 1.418e+05 | g/mol | as estimated | yes |
+| `MWrg` | 1.418e+05 | g/mol | as estimated | yes |
+| `Vdaliro` | 1.37 | L | as estimated |  |
+| `Vdevolo` | 1.34 | L | as estimated |  |
+| `Vdrg` | 0.71 | L | as estimated |  |
+| `Vpl` | 2.75 | L | as estimated | yes |
+| `kLDLcdeg` | 0.231 | 1/day | as estimated | yes |
+| `kLDLrturn` | 3.37 | 1/day | as estimated |  |
+| `kLpAdeg` | 0.09 | 1/day | as estimated |  |
+| `kLpAdeg2` | 0.04 | 1/day | as estimated |  |
+| `kPCSK9deg` | 1.5 | 1/day | as estimated |  |
+| `kabsaliro` | 0.1 | 1/day | as estimated |  |
+| `kabsaln` | 2.59 | 1/day | as estimated |  |
+| `kabsevolo` | 0.095 | 1/day | as estimated |  |
+| `kabsinc` | 0.04 | 1/day | as estimated |  |
+| `kabsrg` | 0.05 | 1/day | as estimated |  |
+| `kelaln` | 0.13 | 1/day | as estimated |  |
+| `kelinc` | 0.01 | 1/day | as estimated |  |
+| `konaliro` | 0.94 | L/nmol/day | as estimated |  |
+| `konevolo` | 0.94 | L/nmol/day | as estimated | yes |
+| `konrg` | 0.94 | L/nmol/day | as estimated | yes |
+| `lamapoB` | 0.654 |  | as estimated | yes |
+| `lamapoBLDL` | 0.9 |  | as estimated | yes |
+| `lamapoBVLDL` | 0.1 |  | as estimated | yes |
+| `lamtg` | 0.34 |  | as estimated |  |
+| `lamtgLDL` | 0.22 |  | as estimated | yes |
+| `lamtgVLDL` | 0.78 |  | as estimated | yes |
+| `n1mab` | 0.14 |  | as estimated |  |
+| `n1sirna` | 0.26 |  | as estimated |  |
+| `n2` | 0.52 |  | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +99,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states pcsk9, ldl, ldlr, lpa, depot_aliro, central_aliro, complex_aliro, depot_evolo … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states pcsk9, ldl, ldlr, lpa, depot_aliro, central_aliro, complex_aliro, depot_evolo …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +112,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +152,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balirocumab%5D%20Alirocumab_Sokolov2019_nlmixr2lib_antipcsk9_qsp&amp;body=Drug%3A%20alirocumab%0ARecord%3A%20Alirocumab_Sokolov2019_nlmixr2lib_antipcsk9_qsp%0APaper%3A%20Sokolov_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_alirocumab%2FAlirocumab_Sokolov2019_nlmixr2lib_antipcsk9_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balirocumab%5D%20Alirocumab_Sokolov2019_nlmixr2lib_antipcsk9_qsp&amp;body=Drug%3A%20alirocumab%0ARecord%3A%20Alirocumab_Sokolov2019_nlmixr2lib_antipcsk9_qsp%0APaper%3A%20Sokolov_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_alirocumab%2FAlirocumab_Sokolov2019_nlmixr2lib_antipcsk9_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

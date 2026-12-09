@@ -5,15 +5,15 @@
 
 # rupatadine — `Rupatadine_Santamara2017_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="rupatadine" model-id="Rupatadine_Santamara2017_nlmixr2lib" status="accepted_with_caveats" stale="false" population="6-11 year olds with allergic rhinitis" measured-compound="rupatadine" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="rupatadine" model-id="Rupatadine_Santamara2017_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="rupatadine" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Santamaría E, Estévez JA, Riba J, Izquierdo I, Valle M. Population pharmacokinetic modelling of rupatadine solution in 6-11 year olds and optimisation of the experimental design in younger children. PloS one 12(4):e0176091 (2017).
   ·  DOI: [10.1371/journal.pone.0176091](https://doi.org/10.1371/journal.pone.0176091)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Santamaria_2017_rupatadine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Santamaria_2017_rupatadine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 38.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Santamaria_2017_rupatadine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Santamaria_2017_rupatadine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 38.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Santamaría E, Estévez JA, Riba J, Izquierdo I, Valle M. Population pharmacokin
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib.svg" alt="Rupatadine_Santamara2017_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,6 +43,21 @@ Santamaría E, Estévez JA, Riba J, Izquierdo I, Valle M. Population pharmacokin
 | tlag | tlag | 0.22 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rupatadine/Rupatadine_Santamara2017_nlmixr2lib/Rupatadine_Santamara2017_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Santamaria_2017_rupatadine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_wt_cl` | 333 | L/h | as estimated |
+| `lcl` | 225 | L/h | log (shown back-transformed) |
+| `lka` | 0.53 | 1/h | log (shown back-transformed) |
+| `lq` | 209 | L/h | log (shown back-transformed) |
+| `ltlag` | 0.22 | h | log (shown back-transformed) |
+| `lvc` | 108 | L | log (shown back-transformed) |
+| `lvp` | 1430 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -90,13 +105,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Santamaria_2017_rupatadine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell pone.0176091.t003:row4:col2 = 'θ1 = 225 (63)'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -211,5 +222,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brupatadine%5D%20Rupatadine_Santamara2017_nlmixr2lib&amp;body=Drug%3A%20rupatadine%0ARecord%3A%20Rupatadine_Santamara2017_nlmixr2lib%0APaper%3A%20Santamar%C3%ADa_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rupatadine%2FRupatadine_Santamara2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 21:35 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brupatadine%5D%20Rupatadine_Santamara2017_nlmixr2lib&amp;body=Drug%3A%20rupatadine%0ARecord%3A%20Rupatadine_Santamara2017_nlmixr2lib%0APaper%3A%20Santamar%C3%ADa_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rupatadine%2FRupatadine_Santamara2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

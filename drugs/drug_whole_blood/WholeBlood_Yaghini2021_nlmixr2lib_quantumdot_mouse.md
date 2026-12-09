@@ -13,7 +13,7 @@
 ## Citation
 not matched (stem Yaghini_2021)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yaghini_2021_quantumDot_blood_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yaghini_2021_quantumDot_blood_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yaghini_2021_quantumDot_blood_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yaghini_2021_quantumDot_blood_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,11 +25,11 @@ not matched (stem Yaghini_2021)
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 4 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_whole_blood v1_whole_blood q_whole_blood v2_whole_blood"></div>
 
@@ -41,6 +41,18 @@ not matched (stem Yaghini_2021)
 | vp | V2 | 0.068 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_whole_blood/WholeBlood_Yaghini2021_nlmixr2lib_quantumdot_mouse/WholeBlood_Yaghini2021_nlmixr2lib_quantumdot_mouse_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yaghini_2021_quantumDot_blood_mouse` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `lcl` | 0.0416 | L/h | log (shown back-transformed) |
+| `lq` | 0.498 | L/h | log (shown back-transformed) |
+| `lvc` | 0.0027 | L | log (shown back-transformed) |
+| `lvp` | 0.068 | L | log (shown back-transformed) |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -81,7 +93,7 @@ Extracted — whole blood: CL 0.0416 L/h, V1 0.0027 L, Q 0.498 L/h, V2 0.068 L.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -119,5 +131,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bwhole_blood%5D%20WholeBlood_Yaghini2021_nlmixr2lib_quantumdot_mouse&amp;body=Drug%3A%20whole_blood%0ARecord%3A%20WholeBlood_Yaghini2021_nlmixr2lib_quantumdot_mouse%0APaper%3A%20Yaghini_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_whole_blood%2FWholeBlood_Yaghini2021_nlmixr2lib_quantumdot_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bwhole_blood%5D%20WholeBlood_Yaghini2021_nlmixr2lib_quantumdot_mouse&amp;body=Drug%3A%20whole_blood%0ARecord%3A%20WholeBlood_Yaghini2021_nlmixr2lib_quantumdot_mouse%0APaper%3A%20Yaghini_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_whole_blood%2FWholeBlood_Yaghini2021_nlmixr2lib_quantumdot_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

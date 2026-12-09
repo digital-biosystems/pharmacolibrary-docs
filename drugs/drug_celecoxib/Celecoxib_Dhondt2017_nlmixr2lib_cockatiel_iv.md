@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's terminal half-life.
 
-<div class="pk-model-meta" hidden drug="celecoxib" model-id="Celecoxib_Dhondt2017_nlmixr2lib_cockatiel_iv" status="needs_review" stale="false" population="cockatiels" measured-compound="celecoxib" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="celecoxib" model-id="Celecoxib_Dhondt2017_nlmixr2lib_cockatiel_iv" status="needs_review" stale="false" population="" measured-compound="celecoxib" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Dhondt L, Devreese M, Croubels S, De Baere S, Haesendonck R, Goessens T et al. Comparative population pharmacokinetics and absolute oral bioavailability of COX-2 selective inhibitors celecoxib, mavacoxib and meloxicam in cockatiels (Nymphicus hollandicus). Scientific reports 7(1):12043 (2017).
   ·  DOI: [10.1038/s41598-017-12159-z](https://doi.org/10.1038/s41598-017-12159-z)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Dhondt_2017_celecoxib_cockatiel_iv`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Dhondt_2017_celecoxib_cockatiel_iv.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Dhondt_2017_celecoxib_cockatiel_iv`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Dhondt_2017_celecoxib_cockatiel_iv.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -29,13 +29,13 @@ Dhondt L, Devreese M, Croubels S, De Baere S, Haesendonck R, Goessens T et al. C
 
 **Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 2 mapped to a Modelica template; the nlmixr2lib model has 2 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_celecoxib/Celecoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Celecoxib_Dhondt2017_nlmixr2lib_cockatiel_iv.svg" alt="Celecoxib_Dhondt2017_nlmixr2lib_cockatiel_iv diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_celecoxib v1_celecoxib"></div>
 
@@ -46,9 +46,19 @@ Dhondt L, Devreese M, Croubels S, De Baere S, Haesendonck R, Goessens T et al. C
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_celecoxib/Celecoxib_Dhondt2017_nlmixr2lib_cockatiel_iv/Celecoxib_Dhondt2017_nlmixr2lib_cockatiel_iv_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Dhondt_2017_celecoxib_cockatiel_iv` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `lcl` | 2.42 | L/h/kg | log (shown back-transformed) |
+| `lvc` | 4.67 | L/kg | log (shown back-transformed) |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.238). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">bird</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (bird), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">bird</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,8 +71,6 @@ Dhondt L, Devreese M, Croubels S, De Baere S, Haesendonck R, Goessens T et al. C
 **The model does not reproduce the paper's terminal half-life.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. Extracted — celecoxib: CL 2.42 L/h, V1 4.67 L.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[auc0-inf].value`: this record has 18.81, the second reading 11.67; it also differs on 15 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -83,58 +91,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 **Interpretation flags:**
 - imported from nlmixr2lib model Dhondt_2017_celecoxib_cockatiel_iv (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab1:row1:col4 = '&lt;0.001'
-- unparsed cell Tab1:row18:col4 = '&lt;0.001'
-- unparsed cell Tab1:row21:col3 = '&lt;0.001'
-- companion parameter table 2 transcribed (62 record(s))
-- unparsed cell Dhondt_2017_table_3:row0:col4 = '&lt;0.001'
-- unparsed cell Dhondt_2017_table_3:row7:col4 = '&lt;0.001'
-- unparsed cell Dhondt_2017_table_3:row11:col3 = '&lt;0.001'
-- unparsed cell Dhondt_2017_table_3:row15:col4 = '&lt;0.001'
-- unparsed cell Dhondt_2017_table_3:row17:col3 = '&lt;0.001'
-- companion parameter table 3 transcribed (58 record(s))
-- LLM selected parameter table(s) 1, 2, 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.238 (5/21 fields) | 16 |
-
-<details><summary>16 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[auc0-inf].value` | 18.81 | 11.67 | mismatch |
-| `gpt-oss-120b` | `parameters[c0].value` | 10.15 | 8.06 | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f].rse_percent` | 0.122 | 0.055 | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f].value` | 18.82 | 11.67 | mismatch |
-| `gpt-oss-120b` | `parameters[cl].rse_percent` | 0.113 | 0.0418 | mismatch |
-| `gpt-oss-120b` | `parameters[cl].value` | 9.81 | 7.93 | mismatch |
-| `gpt-oss-120b` | `parameters[cmax].value` | 19.12 | 14.27 | mismatch |
-| `gpt-oss-120b` | `parameters[ka].rse_percent` | 1.075 | 0.063 | mismatch |
-| `gpt-oss-120b` | `parameters[ka].value` | 55.88 | 17.37 | mismatch |
-| `gpt-oss-120b` | `parameters[ke].value` | 32.34 | 29.30 | mismatch |
-| `gpt-oss-120b` | `parameters[po std]` |  | 0.948 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t1/2a].parameter_id` | Q59 | Q95 | mismatch |
-| `gpt-oss-120b` | `parameters[t1/2a].value` | 55.88 | 17.37 | mismatch |
-| `gpt-oss-120b` | `parameters[t1/2el].value` | 32.34 | 29.31 | mismatch |
-| `gpt-oss-120b` | `parameters[tlag].value` | 8.60 | 39.55 | mismatch |
-| `gpt-oss-120b` | `parameters[tmax].value` | 17.32 | 8.97 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -246,5 +205,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcelecoxib%5D%20Celecoxib_Dhondt2017_nlmixr2lib_cockatiel_iv&amp;body=Drug%3A%20celecoxib%0ARecord%3A%20Celecoxib_Dhondt2017_nlmixr2lib_cockatiel_iv%0APaper%3A%20Dhondt_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_celecoxib%2FCelecoxib_Dhondt2017_nlmixr2lib_cockatiel_iv%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 02:19 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcelecoxib%5D%20Celecoxib_Dhondt2017_nlmixr2lib_cockatiel_iv&amp;body=Drug%3A%20celecoxib%0ARecord%3A%20Celecoxib_Dhondt2017_nlmixr2lib_cockatiel_iv%0APaper%3A%20Dhondt_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_celecoxib%2FCelecoxib_Dhondt2017_nlmixr2lib_cockatiel_iv%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

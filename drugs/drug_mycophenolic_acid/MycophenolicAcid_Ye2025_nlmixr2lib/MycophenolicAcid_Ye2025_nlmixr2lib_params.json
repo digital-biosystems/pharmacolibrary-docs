@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 2000 mg oral (L04AA06)",
  "model_id": "MycophenolicAcid_Ye2025_nlmixr2lib",
  "molar_masses": {
-  "C_central": 0.32033710000000004
+  "C_central": 0.32033710000000004,
+  "C_peripheral1": 0.32033710000000004
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 4.230555555555556e-06,

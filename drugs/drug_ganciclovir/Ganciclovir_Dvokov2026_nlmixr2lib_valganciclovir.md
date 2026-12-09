@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 38.8%, AUC 38.8%).
 
-<div class="pk-model-meta" hidden drug="ganciclovir" model-id="Ganciclovir_Dvokov2026_nlmixr2lib_valganciclovir" status="needs_review" stale="false" population="lung transplant recipients" measured-compound="ganciclovir" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="ganciclovir" model-id="Ganciclovir_Dvokov2026_nlmixr2lib_valganciclovir" status="needs_review" stale="false" population="" measured-compound="ganciclovir" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Dvořáčková E, Michaličková D, Petrus J, Klapková E, Dutková A, Kotowski T et al. Population Pharmacokinetics and Dose Optimization of Valganciclovir and Ganciclovir in Lung Transplant Recipients. Medical principles and practice : international journal of the Kuwait University, Health Science Centre 35(2):169–180 (2026).
   ·  DOI: [10.1159/000548942](https://doi.org/10.1159/000548942)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Dvorackova_2026_valganciclovir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Dvorackova_2026_valganciclovir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 85.2, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Dvorackova_2026_valganciclovir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Dvorackova_2026_valganciclovir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 85.2, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -23,17 +23,15 @@ Dvořáčková E, Michaličková D, Petrus J, Klapková E, Dutková A, Kotowski 
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed valganciclovir and ganciclovir, measured ganciclovir.
-
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_ganciclovir v1_ganciclovir q_ganciclovir v2_ganciclovir kabs_ganciclovir tlag_ganciclovir fab_ganciclovir"></div>
 
@@ -49,9 +47,25 @@ Dvořáčková E, Michaličková D, Petrus J, Klapková E, Dutková A, Kotowski 
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ganciclovir/Ganciclovir_Dvokov2026_nlmixr2lib_valganciclovir/Ganciclovir_Dvokov2026_nlmixr2lib_valganciclovir_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Dvorackova_2026_valganciclovir` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_crcl_cl` | 4.96 | L/h | as estimated |  |
+| `lcl` | 2.05 | L/h | log (shown back-transformed) |  |
+| `lka` | 0.334 | 1/h | log (shown back-transformed) |  |
+| `logitfdepot` | 0.5754 |  | logit (shown back-transformed) | 358.8 |
+| `lq` | 2.1 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.563 | h | log (shown back-transformed) |  |
+| `lvc` | 43.1 | L | log (shown back-transformed) |  |
+| `lvp` | 140 | L | log (shown back-transformed) |  |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.565). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -64,8 +78,6 @@ Dvořáčková E, Michaličková D, Petrus J, Klapková E, Dutková A, Kotowski 
 **nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 38.8%, AUC 38.8%).**
 
 Extracted — ganciclovir: CL 7.01 L/h, V1 43.1 L, Q 2.1 L/h, V2 140 L, kabs 0.334 1/h, tlag 0.563 h, Fab 0.575.
-
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which compound was dosed: this record has valganciclovir and ganciclovir, the second reading valganciclovir; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -91,54 +103,9 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which co
 **Interpretation flags:**
 - imported from nlmixr2lib model Dvorackova_2026_valganciclovir (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell T3:row2:col2 = '42.5 (10.9 to 57.8)'
-- unparsed cell T3:row4:col2 = '2.017 (0.760 to 3.882)'
-- unparsed cell T3:row5:col2 = '4.93 (2.70 to 6.78)'
-- unparsed cell T3:row6:col2 = '118 (12 to 960)'
-- unparsed cell T3:row7:col2 = '0.337 (0.202 to 0.502)'
-- unparsed cell T3:row8:col2 = '2.11 (0.77 to 4.17)'
-- unparsed cell T3:row9:col2 = '0.615 (0.105 to 0.881)'
-- unparsed cell T3:row10:col2 = '0.334 (−0.438 to 1.111)'
-- unparsed cell T3:row13:col2 = '0.152 (0.076 to 0.233)'
-- unparsed cell T3:row14:col2 = '0.391 (0.103 to 2.301)'
-- unparsed cell T3:row15:col2 = '2.53 (0.70 to 4.85)'
-- unparsed cell T3:row17:col2 = '0.229 (0.172 to 0.297)'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | not confirmed | 0.565 (13/23 fields) | 10 |
-
-<details><summary>10 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `model.links` | [] | [['valganciclovir', 'ganciclovir', 'metabolism']] | mismatch |
-| `qwen3.8-27b` | `model.parameterization` | mechanistic | apparent | mismatch |
-| `qwen3.8-27b` | `parameters[clp].covariate_forms` | ['power'] | [] | mismatch |
-| `qwen3.8-27b` | `parameters[clp].parameter_id` | Q22 | Q351 | mismatch |
-| `qwen3.8-27b` | `parameters[ka]` |  | 0.334 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[ka]` | 0.334 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[tlag]` |  | 0.563 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[tlag]` | 0.563 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θf].parameter_id` | Q87 | Q900 | mismatch |
-| `qwen3.8-27b` | `screen.dose_compound` | valganciclovir and ganciclovir | valganciclovir | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -189,5 +156,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bganciclovir%5D%20Ganciclovir_Dvokov2026_nlmixr2lib_valganciclovir&amp;body=Drug%3A%20ganciclovir%0ARecord%3A%20Ganciclovir_Dvokov2026_nlmixr2lib_valganciclovir%0APaper%3A%20Dvo%C5%99%C3%A1%C4%8Dkov%C3%A1_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ganciclovir%2FGanciclovir_Dvokov2026_nlmixr2lib_valganciclovir%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 17:42 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bganciclovir%5D%20Ganciclovir_Dvokov2026_nlmixr2lib_valganciclovir&amp;body=Drug%3A%20ganciclovir%0ARecord%3A%20Ganciclovir_Dvokov2026_nlmixr2lib_valganciclovir%0APaper%3A%20Dvo%C5%99%C3%A1%C4%8Dkov%C3%A1_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ganciclovir%2FGanciclovir_Dvokov2026_nlmixr2lib_valganciclovir%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

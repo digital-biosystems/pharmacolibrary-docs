@@ -14,7 +14,7 @@
 ## Citation
 not matched (stem Sinnollareddy_2026)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sinnollareddy_2026_epcoritamab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sinnollareddy_2026_epcoritamab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 65, BMI = 25, TUMSZ = 30, TUMTP_INHL = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sinnollareddy_2026_epcoritamab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sinnollareddy_2026_epcoritamab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 65, BMI = 25, TUMSZ = 30, TUMTP_INHL = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ not matched (stem Sinnollareddy_2026)
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 18 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_epcoritamab v1_f_epcoritamab q_f_epcoritamab v2_f_epcoritamab kabs_epcoritamab"></div>
 
@@ -43,6 +43,32 @@ not matched (stem Sinnollareddy_2026)
 | ka | kabs | 0.02225 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_epcoritamab/Epcoritamab_Sinnollareddy2026_nlmixr2lib/Epcoritamab_Sinnollareddy2026_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Sinnollareddy_2026_epcoritamab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `addSd` | 0.0151 | ug/mL | as estimated |  |  |
+| `e_age_ka` | -0.381 |  | as estimated |  |  |
+| `e_bmi_ka` | -0.689 |  | as estimated |  |  |
+| `e_tumsz_kint` | 0.312 |  | as estimated |  |  |
+| `e_tumtp_inhl_kint` | 0.484 |  | as estimated |  |  |
+| `e_wt_cl` | 0.949 |  | as estimated |  |  |
+| `e_wt_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc` | 0.641 |  | as estimated |  |  |
+| `e_wt_vp` | 1 |  | as estimated | yes |  |
+| `lcl` | 0.526 | L/day | log (shown back-transformed) |  |  |
+| `lka` | 0.534 | 1/day | log (shown back-transformed) |  |  |
+| `lkint` | 0.0253 | 1/day | log (shown back-transformed) |  | 75.5 |
+| `lkss` | 0.277 | ug/mL | log (shown back-transformed) |  | 84.7 |
+| `lq` | 0.527 | L/day | log (shown back-transformed) |  |  |
+| `lrbase_target` | 2.37 | ug/mL | log (shown back-transformed) |  | 62.4 |
+| `lvc` | 9.42 | L | log (shown back-transformed) |  |  |
+| `lvp` | 10.7 | L | log (shown back-transformed) |  |  |
+| `propSd` | 0.164 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -84,7 +110,7 @@ Extracted — epcoritamab: CL/F 0.203 L/h, V1/F 87.3 L, Q/F 0.204 L/h, V2/F 99.2
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -134,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bepcoritamab%5D%20Epcoritamab_Sinnollareddy2026_nlmixr2lib&amp;body=Drug%3A%20epcoritamab%0ARecord%3A%20Epcoritamab_Sinnollareddy2026_nlmixr2lib%0APaper%3A%20Sinnollareddy_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_epcoritamab%2FEpcoritamab_Sinnollareddy2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bepcoritamab%5D%20Epcoritamab_Sinnollareddy2026_nlmixr2lib&amp;body=Drug%3A%20epcoritamab%0ARecord%3A%20Epcoritamab_Sinnollareddy2026_nlmixr2lib%0APaper%3A%20Sinnollareddy_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_epcoritamab%2FEpcoritamab_Sinnollareddy2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

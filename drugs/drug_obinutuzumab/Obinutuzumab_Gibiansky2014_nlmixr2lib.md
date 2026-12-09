@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates TUMSZ.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="obinutuzumab" model-id="Obinutuzumab_Gibiansky2014_nlmixr2lib" status="needs_review" stale="false" population="patients with CLL and NHL" measured-compound="obinutuzumab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="obinutuzumab" model-id="Obinutuzumab_Gibiansky2014_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="obinutuzumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Gibiansky E, Gibiansky L, Carlile DJ, Jamois C, Buchheit V, Frey N. Population Pharmacokinetics of Obinutuzumab (GA101) in Chronic Lymphocytic Leukemia (CLL) and Non-Hodgkin's Lymphoma and Exposure-Response in CLL. CPT: pharmacometrics & systems pharmacology 3(10):e144 (2014).
   ·  DOI: [10.1038/psp.2014.42](https://doi.org/10.1038/psp.2014.42)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gibiansky_2014_obinutuzumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gibiansky_2014_obinutuzumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at SEXF = 0, TUMSZ = None, TUMTP_BCL = 0, TUMTP_DLBCL = 0, TUMTP_MCL = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gibiansky_2014_obinutuzumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gibiansky_2014_obinutuzumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at SEXF = 0, TUMSZ = None, TUMTP_BCL = 0, TUMTP_DLBCL = 0, TUMTP_MCL = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,42 @@ Gibiansky E, Gibiansky L, Carlile DJ, Jamois C, Buchheit V, Frey N. Population P
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 17 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Gibiansky_2014_obinutuzumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_bcldlbcl_cl` | -0.1815 |  | as estimated |  |  |
+| `e_bsizlow_cl_exp_kdes` | 0.9746 |  | as estimated |  |  |
+| `e_mcl_cl` | 0.5596 |  | as estimated |  |  |
+| `e_nhl_cl_exp_kdes` | 0.7324 |  | as estimated |  |  |
+| `e_sex_cl_exp_component` | 0.3988 |  | as estimated |  |  |
+| `e_sex_cl_exp_inf` | 0.1989 |  | as estimated |  |  |
+| `e_sex_vc` | 0.1655 |  | as estimated |  |  |
+| `e_wt_cl` | 0.615 |  | as estimated |  |  |
+| `e_wt_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc` | 0.383 |  | as estimated |  |  |
+| `e_wt_vp` | 1 |  | as estimated | yes |  |
+| `lcl_exp_component` | 0.231 | L/day | log (shown back-transformed) |  | 121.5 |
+| `lcl_exp_inf` | 0.0828 | L/day | log (shown back-transformed) |  | 41.51 |
+| `lcl_exp_kdes` | 0.0359 | 1/day | log (shown back-transformed) |  | 201.3 |
+| `lq` | 1.29 | L/day | log (shown back-transformed) |  | 119.8 |
+| `lvc` | 2.76 | L | log (shown back-transformed) |  | 18.6 |
+| `lvp` | 1.01 | L | log (shown back-transformed) |  | 65.94 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.964). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,78 +71,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates TUMSZ.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates TUMSZ), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of kdes: this record has none, the second reading 0.0291. That field does not shape the model.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Gibiansky_2014_obinutuzumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- final table tbl3: grid unusable → re-running vision table extraction for Gibiansky_2014
-- unparsed cell Gibiansky_2014_table_p4_1:row0:col1 = 'exp(θ1)'
-- unparsed cell Gibiansky_2014_table_p4_1:row1:col1 = 'exp(θ12)'
-- unparsed cell Gibiansky_2014_table_p4_1:row2:col1 = 'exp(θ13)'
-- unparsed cell Gibiansky_2014_table_p4_1:row3:col1 = 'exp(θ2)'
-- unparsed cell Gibiansky_2014_table_p4_1:row4:col1 = 'exp(θ3)'
-- unparsed cell Gibiansky_2014_table_p4_1:row5:col1 = 'exp(θ4)'
-- unparsed cell Gibiansky_2014_table_p4_1:row6:col1 = 'exp(θ5)'
-- unparsed cell Gibiansky_2014_table_p4_1:row7:col1 = 'θ7'
-- unparsed cell Gibiansky_2014_table_p4_1:row8:col1 = 'exp(θ13)'
-- unparsed cell Gibiansky_2014_table_p4_1:row9:col1 = 'exp(θ14)'
-- unparsed cell Gibiansky_2014_table_p4_1:row10:col1 = 'exp(θ6)'
-- unparsed cell Gibiansky_2014_table_p4_1:row11:col1 = 'exp(θ11)'
-- unparsed cell Gibiansky_2014_table_p4_1:row12:col1 = 'θ8'
-- unparsed cell Gibiansky_2014_table_p4_1:row13:col1 = 'exp(θ9)'
-- unparsed cell Gibiansky_2014_table_p4_1:row14:col1 = 'exp(θ10)'
-- unparsed cell Gibiansky_2014_table_p4_1:row15:col1 = 'Ω(1,1)'
-- unparsed cell Gibiansky_2014_table_p4_1:row15:col6 = '15.4%'
-- unparsed cell Gibiansky_2014_table_p4_1:row16:col1 = 'Ω(2,2)'
-- unparsed cell Gibiansky_2014_table_p4_1:row16:col6 = '21.6%'
-- unparsed cell Gibiansky_2014_table_p4_1:row17:col1 = 'Ω(3,3)'
-- unparsed cell Gibiansky_2014_table_p4_1:row17:col6 = '11%'
-- unparsed cell Gibiansky_2014_table_p4_1:row18:col1 = 'Ω(4,4)'
-- unparsed cell Gibiansky_2014_table_p4_1:row18:col6 = '10.8%'
-- unparsed cell Gibiansky_2014_table_p4_1:row19:col1 = 'Ω(5,5)'
-- unparsed cell Gibiansky_2014_table_p4_1:row19:col6 = '32.6%'
-- unparsed cell Gibiansky_2014_table_p4_1:row20:col1 = 'Ω(6,6)'
-- unparsed cell Gibiansky_2014_table_p4_1:row20:col6 = '52.2%'
-- unparsed cell Gibiansky_2014_table_p4_1:row21:col1 = 'Ω(7,7)'
-- unparsed cell Gibiansky_2014_table_p4_1:row21:col6 = '0.1%'
-- unparsed cell Gibiansky_2014_table_p4_1:row22:col1 = 'Σ(1,1)'
-- unparsed cell Gibiansky_2014_table_p4_1:row22:col6 = '1.8%'
-- unparsed cell Gibiansky_2014_table_p4_1:row23:col1 = 'Σ(2,2)'
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.964 (27/28 fields) | 1 |
-
-<details><summary>1 field discrepancy</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[kdes]` |  | 0.0291 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -158,5 +124,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bobinutuzumab%5D%20Obinutuzumab_Gibiansky2014_nlmixr2lib&amp;body=Drug%3A%20obinutuzumab%0ARecord%3A%20Obinutuzumab_Gibiansky2014_nlmixr2lib%0APaper%3A%20Gibiansky_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_obinutuzumab%2FObinutuzumab_Gibiansky2014_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 18:08 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bobinutuzumab%5D%20Obinutuzumab_Gibiansky2014_nlmixr2lib&amp;body=Drug%3A%20obinutuzumab%0ARecord%3A%20Obinutuzumab_Gibiansky2014_nlmixr2lib%0APaper%3A%20Gibiansky_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_obinutuzumab%2FObinutuzumab_Gibiansky2014_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

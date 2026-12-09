@@ -5,7 +5,7 @@
 
 # Brepocitinib — `Brepocitinib_Maleki2024_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="Brepocitinib" model-id="Brepocitinib_Maleki2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="brepocitinib" parameterization="mechanistic" topology="2C"></div>
 
@@ -13,7 +13,7 @@
 Maleki F, Clark E, Banfield C, Byon W, Nicholas T. Population pharmacokinetic modeling of oral brepocitinib in healthy volunteers and patients with immuno-inflammatory diseases. CPT: pharmacometrics & systems pharmacology (2024).
   ·  DOI: [10.1002/psp4.13100](https://doi.org/10.1002/psp4.13100)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Maleki_2024_brepocitinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Maleki_2024_brepocitinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AST = 22, DIS_HEALTHY = 0, DIS_UC = 0, DOSE_HIGH = 0, FORM_TABLET = 0, RACE_ASIAN = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Maleki_2024_brepocitinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Maleki_2024_brepocitinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AST = 22, DIS_HEALTHY = 0, DIS_UC = 0, DOSE_HIGH = 0, FORM_TABLET = 0, RACE_ASIAN = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Maleki F, Clark E, Banfield C, Byon W, Nicholas T. Population pharmacokinetic mo
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 22 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib.svg" alt="Brepocitinib_Maleki2024_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,6 +43,36 @@ Maleki F, Clark E, Banfield C, Byon W, Nicholas T. Population pharmacokinetic mo
 | fdepot | Fab | 1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brepocitinib/Brepocitinib_Maleki2024_nlmixr2lib/Brepocitinib_Maleki2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Maleki_2024_brepocitinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `addSd_Cc_hv` | 0.89 | ng/mL | as estimated |  |
+| `addSd_Cc_patient` | 0.45 | ng/mL | as estimated |  |
+| `boxcox_cl` | 0.26 |  | as estimated |  |
+| `boxcox_vc` | 5.86 |  | as estimated |  |
+| `e_ast_cl` | -0.17 |  | as estimated |  |
+| `e_dis_healthy_etalcl` | 0.44 |  | as estimated |  |
+| `e_dis_healthy_etalvc` | 0.29 |  | as estimated |  |
+| `e_dis_uc_ka` | -1.16 | 1/h | as estimated |  |
+| `e_dose_high_fdepot` | 0.3 |  | as estimated |  |
+| `e_race_asian_cl` | -0.11 |  | as estimated |  |
+| `e_sexf_vc` | 0.12 |  | as estimated |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |
+| `lcl` | 17.49 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 2.66 | 1/h | log (shown back-transformed) |  |
+| `lq` | 0.55 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.26 | h | log (shown back-transformed) |  |
+| `lvc` | 88.52 | L | log (shown back-transformed) |  |
+| `lvp` | 232.5 | L | log (shown back-transformed) |  |
+| `propSd_Cc_hv` | 0.1 |  | as estimated |  |
+| `propSd_Cc_patient` | 0.05 |  | as estimated |  |
+
 
 ## Caveats
 
@@ -92,7 +122,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -205,5 +235,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbrepocitinib%5D%20Brepocitinib_Maleki2024_nlmixr2lib&amp;body=Drug%3A%20brepocitinib%0ARecord%3A%20Brepocitinib_Maleki2024_nlmixr2lib%0APaper%3A%20Maleki_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_brepocitinib%2FBrepocitinib_Maleki2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbrepocitinib%5D%20Brepocitinib_Maleki2024_nlmixr2lib&amp;body=Drug%3A%20brepocitinib%0ARecord%3A%20Brepocitinib_Maleki2024_nlmixr2lib%0APaper%3A%20Maleki_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_brepocitinib%2FBrepocitinib_Maleki2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

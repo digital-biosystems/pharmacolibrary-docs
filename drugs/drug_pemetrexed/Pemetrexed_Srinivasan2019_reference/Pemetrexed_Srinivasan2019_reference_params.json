@@ -2,11 +2,17 @@
  "dose_source": "library default",
  "model_id": "Pemetrexed_Srinivasan2019_reference",
  "molar_masses": {
-  "central.C": 0.4274106
+  "central.C": 0.4274106,
+  "peripheral.C": 0.4274106
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 9.166666666666666e-07,

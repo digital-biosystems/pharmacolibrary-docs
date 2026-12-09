@@ -5,15 +5,15 @@
 
 # docetaxel — `Docetaxel_Wang2024_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="docetaxel" model-id="Docetaxel_Wang2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients" measured-compound="docetaxel" parameterization="mechanistic" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="docetaxel" model-id="Docetaxel_Wang2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="docetaxel" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Wang D, Jackson C, Hung N, Hung T, Kwan R, Chan WK et al. Oral docetaxel plus encequidar - A pharmacokinetic model and evaluation against IV docetaxel. Journal of pharmacokinetics and pharmacodynamics 51(4):335–352 (2024).
   ·  DOI: [10.1007/s10928-024-09913-y](https://doi.org/10.1007/s10928-024-09913-y)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2024_docetaxel`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2024_docetaxel.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ROUTE_IV = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2024_docetaxel`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2024_docetaxel.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ROUTE_IV = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Wang D, Jackson C, Hung N, Hung T, Kwan R, Chan WK et al. Oral docetaxel plus en
 
 **Structure:** 3-compartment, oral mammillary model — template `PK_3C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 9 extracted.  
+**Parameters:** 9 mapped to a Modelica template; the nlmixr2lib model has 19 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_docetaxel/Docetaxel_Wang2024_nlmixr2lib/Docetaxel_Wang2024_nlmixr2lib.svg" alt="Docetaxel_Wang2024_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -47,13 +47,40 @@ Wang D, Jackson C, Hung N, Hung T, Kwan R, Chan WK et al. Oral docetaxel plus en
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_docetaxel/Docetaxel_Wang2024_nlmixr2lib/Docetaxel_Wang2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wang_2024_docetaxel` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `addSd_Cc_iv` | 0.001 | ng/mL | as estimated |  |
+| `addSd_Cc_oral` | 0.199 | ng/mL | as estimated |  |
+| `addSd_Cunbound_iv` | 0.005 | ng/mL | as estimated |  |
+| `addSd_Cunbound_oral` | 0.003 | ng/mL | as estimated |  |
+| `lcl` | 8570 | L/h | log (shown back-transformed) |  |
+| `lfu_iv` | 0.0067 |  | log (shown back-transformed) | 28.56 |
+| `lfu_oral` | 0.0102 |  | log (shown back-transformed) | 82.42 |
+| `lka` | 0.223 | 1/h | log (shown back-transformed) |  |
+| `logitfdepot` | 0.25 |  | logit (shown back-transformed) | 80.96 |
+| `lq` | 1250 | L/h | log (shown back-transformed) |  |
+| `lq2` | 2810 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.242 | h | log (shown back-transformed) |  |
+| `lvc` | 3500 | L | log (shown back-transformed) |  |
+| `lvp` | 9450 | L | log (shown back-transformed) |  |
+| `lvp2` | 6.19e+04 | L | log (shown back-transformed) |  |
+| `propSd_Cc_iv` | 0.143 |  | as estimated |  |
+| `propSd_Cc_oral` | 0.322 |  | as estimated |  |
+| `propSd_Cunbound_iv` | 0.538 |  | as estimated |  |
+| `propSd_Cunbound_oral` | 0.337 |  | as estimated |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,8 +93,6 @@ Wang D, Jackson C, Hung N, Hung T, Kwan R, Chan WK et al. Oral docetaxel plus en
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has docetaxel, the second reading unknown; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -95,38 +120,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Wang_2024_docetaxel (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- text-pointer recovery found no readable extracted parameter table
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.25 (2/8 fields) | 6 |
-
-<details><summary>6 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.bioavailability.theta` | 8 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[bioavailability]` | 8 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clearance of unbound docetaxel]` |  | 8570 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[pta]` | 80 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | docetaxel | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | docetaxel | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -245,5 +241,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdocetaxel%5D%20Docetaxel_Wang2024_nlmixr2lib&amp;body=Drug%3A%20docetaxel%0ARecord%3A%20Docetaxel_Wang2024_nlmixr2lib%0APaper%3A%20Wang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_docetaxel%2FDocetaxel_Wang2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 17:51 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdocetaxel%5D%20Docetaxel_Wang2024_nlmixr2lib&amp;body=Drug%3A%20docetaxel%0ARecord%3A%20Docetaxel_Wang2024_nlmixr2lib%0APaper%3A%20Wang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_docetaxel%2FDocetaxel_Wang2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

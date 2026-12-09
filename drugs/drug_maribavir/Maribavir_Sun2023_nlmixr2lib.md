@@ -5,7 +5,7 @@
 
 # maribavir — `Maribavir_Sun2023_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="maribavir" model-id="Maribavir_Sun2023_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="maribavir" parameterization="apparent" topology="2C"></div>
 
@@ -13,7 +13,7 @@
 Sun K, Hayes S, Farrell C, Song IH. Population pharmacokinetic modeling and simulation of maribavir to support dose selection and regulatory approval in adolescents with posttransplant refractory cytomegalovirus. CPT: pharmacometrics & systems pharmacology 12(5):719–723 (2023).
   ·  DOI: [10.1002/psp4.12943](https://doi.org/10.1002/psp4.12943)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sun_2023_maribavir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sun_2023_maribavir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_CYP3A4_IND = 0, CONMED_CYP3A4_INH = 0, DIS_CMV = 0, DOSE = 800, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sun_2023_maribavir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sun_2023_maribavir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_CYP3A4_IND = 0, CONMED_CYP3A4_INH = 0, DIS_CMV = 0, DOSE = 800, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Sun K, Hayes S, Farrell C, Song IH. Population pharmacokinetic modeling and simu
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_maribavir/Maribavir_Sun2023_nlmixr2lib/Maribavir_Sun2023_nlmixr2lib.svg" alt="Maribavir_Sun2023_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,6 +43,28 @@ Sun K, Hayes S, Farrell C, Song IH. Population pharmacokinetic modeling and simu
 | tlag | tlag | 0.270991 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_maribavir/Maribavir_Sun2023_nlmixr2lib/Maribavir_Sun2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Sun_2023_maribavir` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_cyp3a4_ind_cl` | 0.8073 |  | as estimated |  |
+| `e_cyp3a4_inh_cl` | -0.3563 |  | as estimated |  |
+| `e_dis_cmv_cl` | -0.2803 |  | as estimated |  |
+| `e_dose_ka` | -1.944 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `e_wt_vp` | 1 |  | as estimated | yes |
+| `lcl` | 3.773 | L/h | log (shown back-transformed) |  |
+| `lka` | 0.3355 | 1/h | log (shown back-transformed) |  |
+| `lq` | 0.9078 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.271 | h | log (shown back-transformed) |  |
+| `lvc` | 18.55 | L | log (shown back-transformed) |  |
+| `lvp` | 8.657 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -92,7 +114,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -208,5 +230,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmaribavir%5D%20Maribavir_Sun2023_nlmixr2lib&amp;body=Drug%3A%20maribavir%0ARecord%3A%20Maribavir_Sun2023_nlmixr2lib%0APaper%3A%20Sun_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_maribavir%2FMaribavir_Sun2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 17:07 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmaribavir%5D%20Maribavir_Sun2023_nlmixr2lib&amp;body=Drug%3A%20maribavir%0ARecord%3A%20Maribavir_Sun2023_nlmixr2lib%0APaper%3A%20Sun_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_maribavir%2FMaribavir_Sun2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

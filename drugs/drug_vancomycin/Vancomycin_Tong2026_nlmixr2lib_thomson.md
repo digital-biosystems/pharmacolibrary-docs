@@ -5,14 +5,14 @@
 
 # vancomycin — `Vancomycin_Tong2026_nlmixr2lib_thomson`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="vancomycin" model-id="Vancomycin_Tong2026_nlmixr2lib_thomson" status="accepted_with_caveats" stale="false" population="" measured-compound="vancomycin" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 not matched (stem Tong_2026)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tong_2026_vancomycin_thomson`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tong_2026_vancomycin_thomson.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, WT = 79, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tong_2026_vancomycin_thomson`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tong_2026_vancomycin_thomson.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, WT = 79, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Tong_2026)
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_vancomycin/Vancomycin_Tong2026_nlmixr2lib_thomson/Vancomycin_Tong2026_nlmixr2lib_thomson.svg" alt="Vancomycin_Tong2026_nlmixr2lib_thomson diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -40,6 +40,22 @@ not matched (stem Tong_2026)
 | vp | V2 | 57.828 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vancomycin/Vancomycin_Tong2026_nlmixr2lib_thomson/Vancomycin_Tong2026_nlmixr2lib_thomson_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Tong_2026_vancomycin_thomson` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `cl_hemo` | 0 | L/h | as estimated | yes |
+| `crcl_cap` | 150 | mL/min | as estimated | yes |
+| `crcl_ref` | 66 | mL/min | as estimated | yes |
+| `e_crcl_cl` | 0.0154 |  | as estimated | yes |
+| `lcl` | 2.99 | L/h | log (shown back-transformed) | yes |
+| `lq` | 2.28 | L/h | log (shown back-transformed) | yes |
+| `lvc` | 0.675 | L/kg | log (shown back-transformed) | yes |
+| `lvp` | 0.732 | L/kg | log (shown back-transformed) | yes |
+
 
 ## Caveats
 
@@ -84,7 +100,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -191,5 +207,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvancomycin%5D%20Vancomycin_Tong2026_nlmixr2lib_thomson&amp;body=Drug%3A%20vancomycin%0ARecord%3A%20Vancomycin_Tong2026_nlmixr2lib_thomson%0APaper%3A%20Tong_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vancomycin%2FVancomycin_Tong2026_nlmixr2lib_thomson%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvancomycin%5D%20Vancomycin_Tong2026_nlmixr2lib_thomson&amp;body=Drug%3A%20vancomycin%0ARecord%3A%20Vancomycin_Tong2026_nlmixr2lib_thomson%0APaper%3A%20Tong_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vancomycin%2FVancomycin_Tong2026_nlmixr2lib_thomson%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

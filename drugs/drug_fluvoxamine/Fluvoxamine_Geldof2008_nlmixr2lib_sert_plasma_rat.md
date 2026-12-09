@@ -15,7 +15,7 @@
 Geldof M, Freijer JI, van Beijsterveldt L, Langlois X, Danhof M. Pharmacokinetic-pharmacodynamic modelling of fluvoxamine 5-HT transporter occupancy in rat frontal cortex. British journal of pharmacology 154(6):1369–1378 (2008).
   ·  DOI: [10.1038/bjp.2008.179](https://doi.org/10.1038/bjp.2008.179)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Geldof_2008_fluvoxamine_sert_plasma_rat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Geldof_2008_fluvoxamine_sert_plasma_rat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Geldof_2008_fluvoxamine_sert_plasma_rat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Geldof_2008_fluvoxamine_sert_plasma_rat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -29,11 +29,11 @@ Geldof M, Freijer JI, van Beijsterveldt L, Langlois X, Danhof M. Pharmacokinetic
 
 **Structure:** 3-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_fluvoxamine v1_fluvoxamine q_fluvoxamine v2_fluvoxamine q2_fluvoxamine v3_fluvoxamine"></div>
 
@@ -47,6 +47,22 @@ Geldof M, Freijer JI, van Beijsterveldt L, Langlois X, Danhof M. Pharmacokinetic
 | vp2 | V3 | 0.000697217 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluvoxamine/Fluvoxamine_Geldof2008_nlmixr2lib_sert_plasma_rat/Fluvoxamine_Geldof2008_nlmixr2lib_sert_plasma_rat_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Geldof_2008_fluvoxamine_sert_plasma_rat` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `lcl` | 29.6 | mL/min | log (shown back-transformed) | yes |  |
+| `lec50` | 0.48 | ng/mL | log (shown back-transformed) |  | 63.64 |
+| `lemax` | 94.5 | % | log (shown back-transformed) |  |  |
+| `lq` | 31.8 | mL/min | log (shown back-transformed) | yes |  |
+| `lq2` | 1 | mL/min | log (shown back-transformed) | yes |  |
+| `lvc` | 294.4 | mL | log (shown back-transformed) | yes |  |
+| `lvp` | 858.1 | mL | log (shown back-transformed) | yes |  |
+| `lvp2` | 136.3 | mL | log (shown back-transformed) | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -89,7 +105,7 @@ Extracted — fluvoxamine: CL 0.00908 L/h, V1 0.00151 L, Q 0.00976 L/h, V2 0.004
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -129,5 +145,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluvoxamine%5D%20Fluvoxamine_Geldof2008_nlmixr2lib_sert_plasma_rat&amp;body=Drug%3A%20fluvoxamine%0ARecord%3A%20Fluvoxamine_Geldof2008_nlmixr2lib_sert_plasma_rat%0APaper%3A%20Geldof_2008%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fluvoxamine%2FFluvoxamine_Geldof2008_nlmixr2lib_sert_plasma_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 13:33 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluvoxamine%5D%20Fluvoxamine_Geldof2008_nlmixr2lib_sert_plasma_rat&amp;body=Drug%3A%20fluvoxamine%0ARecord%3A%20Fluvoxamine_Geldof2008_nlmixr2lib_sert_plasma_rat%0APaper%3A%20Geldof_2008%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fluvoxamine%2FFluvoxamine_Geldof2008_nlmixr2lib_sert_plasma_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: units not convertible (time 'h', dosing 'mg', concentration 'ng/mL (alogliptin plasma concentration); % (DPP-4 inhibition)').
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="alogliptin" model-id="Alogliptin_Dudkowski2017_nlmixr2lib" status="needs_review" stale="false" population="children, adolescents, and adults with type 2 diabetes mellitus" measured-compound="alogliptin" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="alogliptin" model-id="Alogliptin_Dudkowski2017_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="alogliptin" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Dudkowski C, Tsai M, Liu J, Zhao Z, Schmidt E, Xie J. The pharmacokinetics and pharmacodynamics of alogliptin in children, adolescents, and adults with type 2 diabetes mellitus. European journal of clinical pharmacology 73(3):279–288 (2017).
   ·  DOI: [10.1007/s00228-016-2175-1](https://doi.org/10.1007/s00228-016-2175-1)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Dudkowski_2017_alogliptin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Dudkowski_2017_alogliptin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CHILD = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Dudkowski_2017_alogliptin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Dudkowski_2017_alogliptin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CHILD = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,35 @@ Dudkowski C, Tsai M, Liu J, Zhao Z, Schmidt E, Xie J. The pharmacokinetics and p
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Dudkowski_2017_alogliptin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e0` | 0 | % | as estimated | yes |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |  |
+| `emax` | 99.3 | % | as estimated |  |  |
+| `lcl` | 2.565 | L/h | as estimated |  |  |
+| `lcl_ped` | 2.667 | L/h | as estimated |  |  |
+| `lec50` | 1.696 | ng/mL | as estimated |  | 24.98 |
+| `lec50_ped` | 1.853 | ng/mL | as estimated |  |  |
+| `lhill` | 0.857 |  | log (shown back-transformed) |  |  |
+| `lka` | 0.5068 | 1/h | as estimated |  |  |
+| `lka_ped` | -0.5276 | 1/h | as estimated |  |  |
+| `lq` | 11.7 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 125 | L | log (shown back-transformed) |  |  |
+| `lvp` | 117 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,59 +68,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: units not convertible (time 'h', dosing 'mg', concentration 'ng/mL (alogliptin plasma concentration); % (DPP-4 inhibition)').**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (units not convertible (time 'h', dosing 'mg', concentration 'ng/mL (alogliptin plasma concentration); % (DPP-4 inhibition)')), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Dudkowski_2017_alogliptin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- transposed table Tab3: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- unparsed cell Tab3:row0:col3 = '10 to &lt;14 years'
-- unparsed cell Tab3:row0:col5 = '10 to &lt;14 years'
-- unparsed cell Tab3:row0:col7 = '22a'
-- unparsed cell Tab3:row1:col4 = '4.00 (2.00, 4.03)'
-- unparsed cell Tab3:row1:col6 = '4.00 (3.97, 4.12)'
-- unparsed cell Tab3:row1:col7 = '2.00 (2.00, 4.07)'
-- unparsed cell Tab3:row2:col3 = '4.05 (2.00, 4.08)'
-- unparsed cell Tab3:row2:col5 = '2.08 (2.00, 4.00)'
-- unparsed cell Tab3:row4:col1 = 'AUEC0–24 (%·hr)'
-- unparsed cell Tab3:row5:col1 = 'E24 (%)'
-- transposed table Dudkowski_2017_table_2: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- unparsed cell Dudkowski_2017_table_2:row0:col1 = '10 to &lt;14 years'
-- unparsed cell Dudkowski_2017_table_2:row0:col3 = '10 to &lt;14 years'
-- unparsed cell Dudkowski_2017_table_2:row1:col1 = '5a'
-- unparsed cell Dudkowski_2017_table_2:row3:col2 = '3.001.00, 23.97'
-- unparsed cell Dudkowski_2017_table_2:row3:col4 = '3.971.00, 4.08'
-- unparsed cell Dudkowski_2017_table_2:row3:col5 = '2.001.00, 4.07'
-- unparsed cell Dudkowski_2017_table_2:row4:col1 = '4.002.00, 4.08'
-- unparsed cell Dudkowski_2017_table_2:row4:col3 = '2.042.00, 2.08'
-- companion parameter table 2 transcribed (39 record(s))
-- companion parameter table 4 transcribed (14 record(s))
-- unparsed cell Dudkowski_2017_table_S1:row2:col3 = '18.5 %CV'
-- unparsed cell Dudkowski_2017_table_S1:row3:col3 = '30.1 %CV'
-- unparsed cell Dudkowski_2017_table_S1:row4:col3 = '0 %CV'
-- unparsed cell Dudkowski_2017_table_S1:row5:col3 = '0 %CV'
-- unparsed cell Dudkowski_2017_table_S1:row6:col3 = '0 %CV'
-- unparsed cell Dudkowski_2017_table_S1:row7:col3 = '0 %CV'
-- unparsed cell Dudkowski_2017_table_S1:row8:col3 = '24.6 %CV'
-- unparsed cell Dudkowski_2017_table_S1:row9:col3 = '0 %CV'
-- unparsed cell Dudkowski_2017_table_S1:row10:col3 = '24.6 %CV'
-- unparsed cell Dudkowski_2017_table_S1:row11:col3 = '18.5 %CV'
-- unparsed cell Dudkowski_2017_table_S1:row13:col3 = '28.6 %CV'
-- unparsed cell Dudkowski_2017_table_S1:row14:col3 = '0.100 SD'
-- unparsed cell Dudkowski_2017_table_S1:row15:col3 = '1.92 SD'
-- companion parameter table S1 transcribed (33 record(s))
-- LLM selected parameter table(s) 2, 4, S1
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -140,5 +122,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balogliptin%5D%20Alogliptin_Dudkowski2017_nlmixr2lib&amp;body=Drug%3A%20alogliptin%0ARecord%3A%20Alogliptin_Dudkowski2017_nlmixr2lib%0APaper%3A%20Dudkowski_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_alogliptin%2FAlogliptin_Dudkowski2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-04 22:10 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Balogliptin%5D%20Alogliptin_Dudkowski2017_nlmixr2lib&amp;body=Drug%3A%20alogliptin%0ARecord%3A%20Alogliptin_Dudkowski2017_nlmixr2lib%0APaper%3A%20Dudkowski_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_alogliptin%2FAlogliptin_Dudkowski2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

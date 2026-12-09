@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 180 mg oral (A04AD14)",
  "model_id": "Rolapitant_Wang2019_reference",
  "molar_masses": {
-  "central.C": 0.5004850000000001
+  "central.C": 0.5004850000000001,
+  "peripheral.C": 0.5004850000000001
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 2.672222222222222e-07,

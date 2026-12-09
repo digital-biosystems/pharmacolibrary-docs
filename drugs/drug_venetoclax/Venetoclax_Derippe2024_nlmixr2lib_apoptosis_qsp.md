@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states Veneto_gut, Veneto_central, A15, Bcl2_I, Bclxl_I, Mcl1_I, Bcl2, Bclxl … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="venetoclax" model-id="Venetoclax_Derippe2024_nlmixr2lib_apoptosis_qsp" status="needs_review" stale="false" population="" measured-compound="venetoclax" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Derippe_2024)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Derippe_2024_venetoclax_apoptosis_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Derippe_2024_venetoclax_apoptosis_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Derippe_2024_venetoclax_apoptosis_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Derippe_2024_venetoclax_apoptosis_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,95 @@ not matched (stem Derippe_2024)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 74 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Derippe_2024_venetoclax_apoptosis_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `BAK0` | 29.62 | nM | as estimated |  |
+| `BAXc0` | 652.5 | nM | as estimated |  |
+| `BIM0` | 303.7 | nM | as estimated |  |
+| `Bcl20` | 1356 | nM | as estimated |  |
+| `Bcl2_I0` | 0 | uM | as estimated |  |
+| `Bclxl0` | 688.2 | nM | as estimated |  |
+| `Bclxl_I0` | 0 | uM | as estimated |  |
+| `Cl_Veneto` | 0.449 | L/h/kg | as estimated | yes |
+| `EC50A15` | 1e-06 | mg/kg | as estimated | yes |
+| `Mcl10` | 424.6 | nM | as estimated |  |
+| `Mcl1_I0` | 0 | uM | as estimated |  |
+| `NOXA0` | 141.2 | nM | as estimated |  |
+| `PUMA0` | 133.8 | nM | as estimated |  |
+| `Vd_Veneto` | 3.54 | L/kg | as estimated | yes |
+| `hillA15` | 5 |  | as estimated | yes |
+| `k2_Bcl2_I` | 10 | 1/uM/h | as estimated | yes |
+| `k2_Bclxl_I` | 10 | 1/uM/h | as estimated | yes |
+| `k2_Mcl1_I` | 10 | 1/uM/h | as estimated | yes |
+| `k_activation` | 418 | 1/h | as estimated | yes |
+| `ka_Veneto` | 0.856 | 1/h | as estimated | yes |
+| `kbackward_BAK_VDAC2` | 8.32 | 1/h | as estimated | yes |
+| `kbackward_Bcl2` | 0.504 | 1/h | as estimated | yes |
+| `kbackward_Bclxl` | 1.58 | 1/h | as estimated | yes |
+| `kbackward_Mcl1` | 0.936 | 1/h | as estimated | yes |
+| `kbackward_act` | 0.925 | 1/h | as estimated | yes |
+| `kbackward_olig` | 0.695 | 1/h | as estimated | yes |
+| `kdeg_BIM` | 0.173 | 1/h | as estimated | yes |
+| `kdeg_Bcl2` | 0.139 | 1/h | as estimated | yes |
+| `kdeg_Bcl2_BIM` | 0.554 | 1/h | as estimated | yes |
+| `kdeg_Bcl2_NOXA` | 0.554 | 1/h | as estimated | yes |
+| `kdeg_Bcl2_PUMA` | 0.554 | 1/h | as estimated | yes |
+| `kdeg_Bcl2_tBID` | 0.554 | 1/h | as estimated | yes |
+| `kdeg_Bclxl` | 0.139 | 1/h | as estimated | yes |
+| `kdeg_Bclxl_BIM` | 0.554 | 1/h | as estimated | yes |
+| `kdeg_Bclxl_NOXA` | 0.554 | 1/h | as estimated | yes |
+| `kdeg_Bclxl_PUMA` | 0.554 | 1/h | as estimated | yes |
+| `kdeg_Bclxl_tBID` | 0.554 | 1/h | as estimated | yes |
+| `kdeg_Mcl1` | 2.448 | 1/h | as estimated | yes |
+| `kdeg_Mcl1_BIM` | 0.277 | 1/h | as estimated | yes |
+| `kdeg_Mcl1_NOXA` | 0.925 | 1/h | as estimated | yes |
+| `kdeg_Mcl1_PUMA` | 0.277 | 1/h | as estimated | yes |
+| `kdeg_Mcl1_tBID` | 0.554 | 1/h | as estimated | yes |
+| `kdeg_NOXA` | 0.695 | 1/h | as estimated | yes |
+| `kdeg_PUMA` | 0.204 | 1/h | as estimated | yes |
+| `kdeg_tBID` | 0.554 | 1/h | as estimated | yes |
+| `ke_BCl2_I` | 0 | 1/h | as estimated | yes |
+| `ke_BClxl_I` | 0 | 1/h | as estimated | yes |
+| `ke_Mcl1_I` | 0 | 1/h | as estimated | yes |
+| `kelimBAXBAK` | 0.014 | 1/h | as estimated | yes |
+| `kforward_BAK_VDAC2` | 0.00832 | 1/nM/h | as estimated | yes |
+| `kforward_Bcl2_BAKa` | 5.04e-05 | 1/nM/h | as estimated | yes |
+| `kforward_Bcl2_BAXma` | 0.0336 | 1/nM/h | as estimated | yes |
+| `kforward_Bcl2_BIM` | 0.108 | 1/nM/h | as estimated | yes |
+| `kforward_Bcl2_NOXA` | 0.00262 | 1/nM/h | as estimated | yes |
+| `kforward_Bcl2_PUMA` | 0.028 | 1/nM/h | as estimated | yes |
+| `kforward_Bcl2_tBID` | 0.126 | 1/nM/h | as estimated | yes |
+| `kforward_Bclxl_BAKa` | 0.0198 | 1/nM/h | as estimated | yes |
+| `kforward_Bclxl_BAXma` | 0.00186 | 1/nM/h | as estimated | yes |
+| `kforward_Bclxl_BIM` | 1.98 | 1/nM/h | as estimated | yes |
+| `kforward_Bclxl_NOXA` | 0.000158 | 1/nM/h | as estimated | yes |
+| `kforward_Bclxl_PUMA` | 0.311 | 1/nM/h | as estimated | yes |
+| `kforward_Bclxl_tBID` | 0.0583 | 1/nM/h | as estimated | yes |
+| `kforward_Mcl1_BAKa` | 0.117 | 1/nM/h | as estimated | yes |
+| `kforward_Mcl1_BAXma` | 9.36e-05 | 1/nM/h | as estimated | yes |
+| `kforward_Mcl1_BIM` | 4.68 | 1/nM/h | as estimated | yes |
+| `kforward_Mcl1_NOXA` | 0.0237 | 1/nM/h | as estimated | yes |
+| `kforward_Mcl1_PUMA` | 0.493 | 1/nM/h | as estimated | yes |
+| `kforward_Mcl1_tBID` | 0.0947 | 1/nM/h | as estimated | yes |
+| `kforward_act` | 0.00925 | 1/nM/h | as estimated | yes |
+| `kforward_olig` | 0.0461 | 1/nM/h | as estimated | yes |
+| `poreThreshold` | 10 | % | as estimated | yes |
+| `ratioTumor` | 1 |  | as estimated | yes |
+| `switchE` | 1 |  | as estimated | yes |
+| `tburn` | 700 | h | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +127,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states Veneto_gut, Veneto_central, A15, Bcl2_I, Bclxl_I, Mcl1_I, Bcl2, Bclxl … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states Veneto_gut, Veneto_central, A15, Bcl2_I, Bclxl_I, Mcl1_I, Bcl2, Bclxl …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +140,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +180,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvenetoclax%5D%20Venetoclax_Derippe2024_nlmixr2lib_apoptosis_qsp&amp;body=Drug%3A%20venetoclax%0ARecord%3A%20Venetoclax_Derippe2024_nlmixr2lib_apoptosis_qsp%0APaper%3A%20Derippe_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_venetoclax%2FVenetoclax_Derippe2024_nlmixr2lib_apoptosis_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvenetoclax%5D%20Venetoclax_Derippe2024_nlmixr2lib_apoptosis_qsp&amp;body=Drug%3A%20venetoclax%0ARecord%3A%20Venetoclax_Derippe2024_nlmixr2lib_apoptosis_qsp%0APaper%3A%20Derippe_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_venetoclax%2FVenetoclax_Derippe2024_nlmixr2lib_apoptosis_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -5,15 +5,15 @@
 
 # umeclidinium — `Umeclidinium_Mehta2018_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="umeclidinium" model-id="Umeclidinium_Mehta2018_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients with symptomatic COPD" measured-compound="umeclidinium" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="umeclidinium" model-id="Umeclidinium_Mehta2018_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="umeclidinium" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Mehta R, Pefani E, Beerahee M, Brealey N, Barnacle H, Birk R et al. Population Pharmacokinetic Analysis of Fluticasone Furoate/Umeclidinium/Vilanterol via a Single Inhaler in Patients with COPD. Journal of clinical pharmacology 58(11):1461–1467 (2018).
   ·  DOI: [10.1002/jcph.1253](https://doi.org/10.1002/jcph.1253)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mehta_2018_umeclidinium`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Mehta_2018_umeclidinium.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 64, CRCL = 110, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mehta_2018_umeclidinium`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Mehta_2018_umeclidinium.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 64, CRCL = 110, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -21,13 +21,11 @@ Mehta R, Pefani E, Beerahee M, Brealey N, Barnacle H, Birk R et al. Population P
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed fluticasone furoate/umeclidinium/vilanterol, measured umeclidinium.
-
 ## Model
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_umeclidinium/Umeclidinium_Mehta2018_nlmixr2lib/Umeclidinium_Mehta2018_nlmixr2lib.svg" alt="Umeclidinium_Mehta2018_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,6 +42,23 @@ Mehta R, Pefani E, Beerahee M, Brealey N, Barnacle H, Birk R et al. Population P
 | ka | kabs | 40.3 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_umeclidinium/Umeclidinium_Mehta2018_nlmixr2lib/Umeclidinium_Mehta2018_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Mehta_2018_umeclidinium` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_cl` | 0 |  | as estimated | yes |
+| `e_crcl_cl` | 0 |  | as estimated | yes |
+| `e_wt_cl` | 0 |  | as estimated | yes |
+| `e_wt_vc` | 0 |  | as estimated | yes |
+| `lcl` | 210 | L/h | log (shown back-transformed) |  |
+| `lka` | 40.3 | 1/h | log (shown back-transformed) |  |
+| `lq` | 854 | L/h | log (shown back-transformed) |  |
+| `lvc` | 1170 | L | log (shown back-transformed) |  |
+| `lvp` | 1.62e+04 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -91,13 +106,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Mehta_2018_umeclidinium (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- companion parameter table 1 transcribed (20 record(s), model stage 'final')
-- LLM selected parameter table(s) 1, 2
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -211,5 +222,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bumeclidinium%5D%20Umeclidinium_Mehta2018_nlmixr2lib&amp;body=Drug%3A%20umeclidinium%0ARecord%3A%20Umeclidinium_Mehta2018_nlmixr2lib%0APaper%3A%20Mehta_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_umeclidinium%2FUmeclidinium_Mehta2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 15:13 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bumeclidinium%5D%20Umeclidinium_Mehta2018_nlmixr2lib&amp;body=Drug%3A%20umeclidinium%0ARecord%3A%20Umeclidinium_Mehta2018_nlmixr2lib%0APaper%3A%20Mehta_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_umeclidinium%2FUmeclidinium_Mehta2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

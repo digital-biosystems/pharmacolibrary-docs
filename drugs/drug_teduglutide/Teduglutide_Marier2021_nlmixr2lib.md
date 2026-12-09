@@ -5,15 +5,15 @@
 
 # teduglutide — `Teduglutide_Marier2021_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="teduglutide" model-id="Teduglutide_Marier2021_nlmixr2lib" status="accepted_with_caveats" stale="false" population="adult and pediatric patients with short bowel syndrome" measured-compound="teduglutide" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="teduglutide" model-id="Teduglutide_Marier2021_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="teduglutide" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Marier JF, Jomphe C, Peyret T, Wang Y. Population pharmacokinetics and exposure-response analyses of teduglutide in adult and pediatric patients with short bowel syndrome. Clinical and translational science 14(6):2497–2509 (2021).
   ·  DOI: [10.1111/cts.13117](https://doi.org/10.1111/cts.13117)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Marier_2021_teduglutide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Marier_2021_teduglutide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 34, CRCL = 100, DIS_SBS = 0, DOSE_HIGH = 0, FORM_TEDUGLUTIDE_GE10MGVIAL = 0, INJSITE_ARM = 0, INJSITE_THIGH = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Marier_2021_teduglutide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Marier_2021_teduglutide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 34, CRCL = 100, DIS_SBS = 0, DOSE_HIGH = 0, FORM_TEDUGLUTIDE_GE10MGVIAL = 0, INJSITE_ARM = 0, INJSITE_THIGH = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Marier JF, Jomphe C, Peyret T, Wang Y. Population pharmacokinetics and exposure-
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 17 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_teduglutide/Teduglutide_Marier2021_nlmixr2lib/Teduglutide_Marier2021_nlmixr2lib.svg" alt="Teduglutide_Marier2021_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,6 +42,31 @@ Marier JF, Jomphe C, Peyret T, Wang Y. Population pharmacokinetics and exposure-
 | fdepot | Fab | 1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_teduglutide/Teduglutide_Marier2021_nlmixr2lib/Teduglutide_Marier2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Marier_2021_teduglutide` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_vc` | -0.312 |  | as estimated |  |
+| `e_crcl_cl` | 0.341 |  | as estimated |  |
+| `e_dosehigh_tlag` | 1.783 |  | as estimated |  |
+| `e_form_tlag` | 0.476 |  | as estimated |  |
+| `e_injsite_fdepot` | 0.936 |  | as estimated |  |
+| `e_injsite_ka` | 0.766 |  | as estimated |  |
+| `e_injsite_tlag` | 1.458 |  | as estimated |  |
+| `e_nonsbs_cl` | 0.668 |  | as estimated |  |
+| `e_sexf_cl` | 0.932 |  | as estimated |  |
+| `e_wt_cl` | 0.488 |  | as estimated |  |
+| `e_wt_ka` | -0.798 |  | as estimated |  |
+| `e_wt_vc` | 1.35 |  | as estimated |  |
+| `lcl` | 16 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 0.33 | 1/h | log (shown back-transformed) |  |
+| `ltlag` | 0.299 | h | log (shown back-transformed) |  |
+| `lvc` | 33.9 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -85,17 +110,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Marier_2021_teduglutide (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Marier_2021_table_S8:row0:col3 = '16.0%'
-- unparsed cell Marier_2021_table_S8:row4:col3 = '9.8%'
-- unparsed cell Marier_2021_table_S8:row6:col3 = '13.2%'
-- unparsed cell Marier_2021_table_S8:row8:col2 = '0, fixed'
-- companion parameter table S8 transcribed (9 record(s))
-- LLM selected parameter table(s) 1, S8
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -203,5 +220,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bteduglutide%5D%20Teduglutide_Marier2021_nlmixr2lib&amp;body=Drug%3A%20teduglutide%0ARecord%3A%20Teduglutide_Marier2021_nlmixr2lib%0APaper%3A%20Marier_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_teduglutide%2FTeduglutide_Marier2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 17:55 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bteduglutide%5D%20Teduglutide_Marier2021_nlmixr2lib&amp;body=Drug%3A%20teduglutide%0ARecord%3A%20Teduglutide_Marier2021_nlmixr2lib%0APaper%3A%20Marier_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_teduglutide%2FTeduglutide_Marier2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

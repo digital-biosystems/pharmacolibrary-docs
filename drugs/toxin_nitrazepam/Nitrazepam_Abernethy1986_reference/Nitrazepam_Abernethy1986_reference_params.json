@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 5 mg oral (N05CD02)",
  "model_id": "Nitrazepam_Abernethy1986_reference",
  "molar_masses": {
-  "central.C": 0.281271
+  "central.C": 0.281271,
+  "peripheral.C": 0.281271
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 1.6833333333333335e-06,

@@ -7,13 +7,13 @@
 
 > ## <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
 
-<div class="pk-model-meta" hidden drug="pantoprazole" model-id="Pantoprazole_Pettersen2009_nlmixr2lib" status="not_modelled" stale="false" population="paediatric intensive care patients" measured-compound="pantoprazole" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="pantoprazole" model-id="Pantoprazole_Pettersen2009_nlmixr2lib" status="not_modelled" stale="false" population="" measured-compound="pantoprazole" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Pettersen G, Mouksassi MS, Théorêt Y, Labbé L, Faure C, Nguyen B et al. Population pharmacokinetics of intravenous pantoprazole in paediatric intensive care patients. British journal of clinical pharmacology 67(2):216–227 (2009).
   ·  DOI: [10.1111/j.1365-2125.2008.03328.x](https://doi.org/10.1111/j.1365-2125.2008.03328.x)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Pettersen_2009_pantoprazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Pettersen_2009_pantoprazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 5, CONMED_CYP2C19_INH = 0, DIS_SIRS = 0, HEPIMP = 0, WT = 20, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Pettersen_2009_pantoprazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Pettersen_2009_pantoprazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 5, CONMED_CYP2C19_INH = 0, DIS_SIRS = 0, HEPIMP = 0, WT = 20, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,13 +25,13 @@ Pettersen G, Mouksassi MS, Théorêt Y, Labbé L, Faure C, Nguyen B et al. Popul
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_pantoprazole/Pantoprazole_Pettersen2009_nlmixr2lib/Pantoprazole_Pettersen2009_nlmixr2lib.svg" alt="Pantoprazole_Pettersen2009_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Not simulated": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_pantoprazole v1_pantoprazole q_pantoprazole v2_pantoprazole"></div>
 
@@ -44,13 +44,33 @@ Pettersen G, Mouksassi MS, Théorêt Y, Labbé L, Faure C, Nguyen B et al. Popul
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_pantoprazole/Pantoprazole_Pettersen2009_nlmixr2lib/Pantoprazole_Pettersen2009_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Pettersen_2009_pantoprazole` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_cl` | 0.316 |  | as estimated |  |
+| `e_conmed_cyp2c19_inh_cl` | 0.342 |  | as estimated |  |
+| `e_dis_sirs_cl` | 0.377 |  | as estimated |  |
+| `e_hepimp_cl` | 0.495 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `e_wt_vp` | 1 |  | as estimated | yes |
+| `lcl` | 5.28 | L/h | log (shown back-transformed) |  |
+| `lq` | 1.1 | L/h | log (shown back-transformed) |  |
+| `lvc` | 2.22 | L | log (shown back-transformed) |  |
+| `lvp` | 2.73 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.316), gpt-oss-120b (not confirmed, agreement 0.316). Primary extraction retained.">cross-check: disputed 0/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +83,6 @@ Pettersen G, Mouksassi MS, Théorêt Y, Labbé L, Faure C, Nguyen B et al. Popul
 **No model has been built from this record yet; the covariate scenarios were not simulated.**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on the value of age_covariate_effect: this record has 0.320, the second reading none; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -87,72 +105,9 @@ A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on the va
 **Interpretation flags:**
 - imported from nlmixr2lib model Pettersen_2009_pantoprazole (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell tab_1:row3:col3 = '3.88, 6.90'
-- unparsed cell tab_1:row4:col3 = '1.54, 2.83'
-- unparsed cell tab_1:row5:col3 = '0.7, 1.6'
-- unparsed cell tab_1:row6:col3 = '1.76, 6.04'
-- unparsed cell tab_1:row8:col3 = '10.5, 37.8'
-- unparsed cell tab_1:row9:col3 = '21.3, 68.6'
-- unparsed cell tab_1:row10:col3 = '7.7, 62.1'
-- unparsed cell tab_1:row11:col3 = '52.6, 169.9'
-- unparsed cell tab_1:row14:col3 = '13.1, 23.6'
-- unparsed cell tab_1:row16:col3 = '0.160, 0.784'
-- unparsed cell tab_1:row17:col3 = '0.206, 0.407'
-- unparsed cell tab_1:row18:col3 = '0.125, 0.800'
-- unparsed cell tab_1:row19:col3 = '0.291, 0.904'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `kimi-k3.1-pro` | not confirmed | 0.316 (6/19 fields) | 13 |
-| `gpt-oss-120b` | not confirmed | 0.316 (6/19 fields) | 13 |
-
-<details><summary>26 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[age_covariate_effect].rse_percent` |  | 12.4 | mismatch |
-| `gpt-oss-120b` | `parameters[age_covariate_effect].value` | 0.320 | 0.316 | mismatch |
-| `gpt-oss-120b` | `parameters[cl].covariate_forms` | ['linear_fractional', 'linear_fractional', 'linear_fractional'] | ['linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[cl].rse_percent` |  | 10.9 | mismatch |
-| `gpt-oss-120b` | `parameters[cl].value` | 5.08 | 5.28 | mismatch |
-| `gpt-oss-120b` | `parameters[cyp2c19_inhibitor_covariate_effect]` | 0.342 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[hepatic_dysfunction_covariate_effect]` | 0.501 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q].rse_percent` |  | 19.0 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_hepatic]` |  | 0.495 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q31_cyp2c19]` |  | 0.342 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v2].rse_percent` |  | 25.3 | mismatch |
-| `gpt-oss-120b` | `parameters[v2].value` | 2.69 | 2.73 | mismatch |
-| `gpt-oss-120b` | `parameters[vc].rse_percent` |  | 12.3 | mismatch |
-| `kimi-k3.1-pro` | `parameters[age_covariate_effect]` | 0.320 |  | only_one_extracted |
-| `kimi-k3.1-pro` | `parameters[cl].covariate_forms` | ['linear_fractional', 'linear_fractional', 'linear_fractional'] | ['linear_fractional'] | mismatch |
-| `kimi-k3.1-pro` | `parameters[cl].rse_percent` |  | 10.9 | mismatch |
-| `kimi-k3.1-pro` | `parameters[cl].value` | 5.08 | 5.28 | mismatch |
-| `kimi-k3.1-pro` | `parameters[cyp2c19_inhibitor_covariate_effect]` | 0.342 |  | only_one_extracted |
-| `kimi-k3.1-pro` | `parameters[hepatic_dysfunction_covariate_effect]` | 0.501 |  | only_one_extracted |
-| `kimi-k3.1-pro` | `parameters[q].rse_percent` |  | 19.0 | mismatch |
-| `kimi-k3.1-pro` | `parameters[theta_cl_cyp2c19]` |  | 0.342 | only_one_extracted |
-| `kimi-k3.1-pro` | `parameters[theta_q314_age]` |  | 0.316 | only_one_extracted |
-| `kimi-k3.1-pro` | `parameters[theta_q314_hepatic]` |  | 0.495 | only_one_extracted |
-| `kimi-k3.1-pro` | `parameters[v2].rse_percent` |  | 25.3 | mismatch |
-| `kimi-k3.1-pro` | `parameters[v2].value` | 2.69 | 2.73 | mismatch |
-| `kimi-k3.1-pro` | `parameters[vc].rse_percent` |  | 12.3 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -216,5 +171,5 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpantoprazole%5D%20Pantoprazole_Pettersen2009_nlmixr2lib&amp;body=Drug%3A%20pantoprazole%0ARecord%3A%20Pantoprazole_Pettersen2009_nlmixr2lib%0APaper%3A%20Pettersen_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pantoprazole%2FPantoprazole_Pettersen2009_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-04 11:01 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpantoprazole%5D%20Pantoprazole_Pettersen2009_nlmixr2lib&amp;body=Drug%3A%20pantoprazole%0ARecord%3A%20Pantoprazole_Pettersen2009_nlmixr2lib%0APaper%3A%20Pettersen_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pantoprazole%2FPantoprazole_Pettersen2009_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

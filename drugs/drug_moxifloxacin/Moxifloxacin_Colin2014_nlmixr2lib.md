@@ -5,14 +5,14 @@
 
 # moxifloxacin — `Moxifloxacin_Colin2014_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="moxifloxacin" model-id="Moxifloxacin_Colin2014_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="moxifloxacin" parameterization="apparent" topology="3C"></div>
 
 ## Citation
 not matched (stem Colin_2014)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Colin_2014_moxifloxacin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Colin_2014_moxifloxacin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at LBM = 56, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Colin_2014_moxifloxacin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Colin_2014_moxifloxacin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at LBM = 56, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Colin_2014)
 
 **Structure:** 3-compartment, oral mammillary model — template `PK_3C_enteral`.  
 **Parameterization:** CL/F, Q/F, Q2/F, V1/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_moxifloxacin/Moxifloxacin_Colin2014_nlmixr2lib/Moxifloxacin_Colin2014_nlmixr2lib.svg" alt="Moxifloxacin_Colin2014_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,6 +43,23 @@ not matched (stem Colin_2014)
 | ka | kabs | 0.95 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_moxifloxacin/Moxifloxacin_Colin2014_nlmixr2lib/Moxifloxacin_Colin2014_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Colin_2014_moxifloxacin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_lbm_vc_vp` | 1 |  | as estimated | yes |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `lcl` | 8.6 | L/h | log (shown back-transformed) |  |
+| `lka` | 0.95 | 1/h | log (shown back-transformed) |  |
+| `lq` | 105.3 | L/h | log (shown back-transformed) |  |
+| `lq2` | 1.35 | L/h | log (shown back-transformed) |  |
+| `lvc` | 47.7 | L | log (shown back-transformed) |  |
+| `lvp` | 61.5 | L | log (shown back-transformed) |  |
+| `lvp2` | 48.4 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -94,7 +111,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -211,5 +228,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmoxifloxacin%5D%20Moxifloxacin_Colin2014_nlmixr2lib&amp;body=Drug%3A%20moxifloxacin%0ARecord%3A%20Moxifloxacin_Colin2014_nlmixr2lib%0APaper%3A%20Colin_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_moxifloxacin%2FMoxifloxacin_Colin2014_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmoxifloxacin%5D%20Moxifloxacin_Colin2014_nlmixr2lib&amp;body=Drug%3A%20moxifloxacin%0ARecord%3A%20Moxifloxacin_Colin2014_nlmixr2lib%0APaper%3A%20Colin_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_moxifloxacin%2FMoxifloxacin_Colin2014_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

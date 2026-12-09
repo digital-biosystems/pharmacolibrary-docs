@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's peak concentration (Cmax) (paper 0.00136, model 0.000997); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="belzutifan" model-id="Belzutifan_Marathe2023_nlmixr2lib" status="needs_review" stale="false" population="patients with VHL disease-associated RCC, CNS hemangioblastomas, and pancreatic neuroendocrine tumors" measured-compound="belzutifan" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="belzutifan" model-id="Belzutifan_Marathe2023_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="belzutifan" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Marathe DD, Jauslin PM, Kleijn HJ, de Miranda Silva C, Chain A, Bateman T et al. Population pharmacokinetic analyses for belzutifan to inform dosing considerations and labeling. CPT: pharmacometrics & systems pharmacology 12(10):1499–1510 (2023).
   ·  DOI: [10.1002/psp4.13028](https://doi.org/10.1002/psp4.13028)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Marathe_2023_belzutifan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Marathe_2023_belzutifan.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 55, CYP2C19_PM = 0, DIS_HEALTHY = 0, FED = 0, FORM_BELZ_FMF = 0, UGT2B17_EM = 0, UGT2B17_PM = 0, WT = 73.64, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Marathe_2023_belzutifan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Marathe_2023_belzutifan.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 55, CYP2C19_PM = 0, DIS_HEALTHY = 0, FED = 0, FORM_BELZ_FMF = 0, UGT2B17_EM = 0, UGT2B17_PM = 0, WT = 73.64, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Marathe DD, Jauslin PM, Kleijn HJ, de Miranda Silva C, Chain A, Bateman T et al.
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 19 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_belzutifan/Belzutifan_Marathe2023_nlmixr2lib/Belzutifan_Marathe2023_nlmixr2lib.svg" alt="Belzutifan_Marathe2023_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_belzutifan v1_f_belzutifan q_f_belzutifan v2_f_belzutifan kabs_belzutifan"></div>
 
@@ -46,6 +46,33 @@ Marathe DD, Jauslin PM, Kleijn HJ, de Miranda Silva C, Chain A, Bateman T et al.
 | ka | kabs | 2.4 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belzutifan/Belzutifan_Marathe2023_nlmixr2lib/Belzutifan_Marathe2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Marathe_2023_belzutifan` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_cl` | -0.36 |  | as estimated |  |
+| `e_age_vc` | -0.2 |  | as estimated |  |
+| `e_cyp2c19_pm_cl` | -0.36 |  | as estimated |  |
+| `e_fed_ka` | -0.88 |  | as estimated |  |
+| `e_form_belz_fmf_ka` | -0.47 |  | as estimated |  |
+| `e_ugt2b17_em_cl` | 0.39 |  | as estimated |  |
+| `e_ugt2b17_pm_cl` | -0.24 |  | as estimated |  |
+| `e_ugt2b17_pm_fdepot` | 0.11 |  | as estimated |  |
+| `e_wt_cl_q` | 0.65 |  | as estimated |  |
+| `e_wt_vc_vp` | 1.06 |  | as estimated |  |
+| `lcl` | 5.63 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 2.4 | 1/h | log (shown back-transformed) |  |
+| `lq` | 5.37 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.16 | h | log (shown back-transformed) |  |
+| `lvc` | 85.4 | L | log (shown back-transformed) |  |
+| `lvp` | 30.38 | L | log (shown back-transformed) |  |
+| `propSd_Cc_hv` | 0.26 |  | as estimated |  |
+| `propSd_Cc_patient` | 0.29 |  | as estimated |  |
+
 
 ## Caveats
 
@@ -93,50 +120,9 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 **Interpretation flags:**
 - imported from nlmixr2lib model Marathe_2023_belzutifan (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp413028-tbl-0002:row2:col3 = '5.25; 6.00'
-- unparsed cell psp413028-tbl-0002:row3:col3 = '80.55; 90.26'
-- unparsed cell psp413028-tbl-0002:row4:col3 = '3.89; 6.85'
-- unparsed cell psp413028-tbl-0002:row5:col3 = '26.42; 34.34'
-- unparsed cell psp413028-tbl-0002:row6:col3 = '2.04; 2.76'
-- unparsed cell psp413028-tbl-0002:row7:col3 = '0.16; 0.17'
-- unparsed cell psp413028-tbl-0002:row8:col3 = '−1.00; −0.75'
-- unparsed cell psp413028-tbl-0002:row9:col3 = '0.45; 0.84'
-- unparsed cell psp413028-tbl-0002:row10:col3 = '0.98; 1.14'
-- unparsed cell psp413028-tbl-0002:row11:col3 = '0.24; 0.54'
-- unparsed cell psp413028-tbl-0002:row12:col3 = '−0.34; −0.15'
-- unparsed cell psp413028-tbl-0002:row13:col3 = '−0.47; −0.25'
-- unparsed cell psp413028-tbl-0002:row14:col3 = '0.061;0.16'
-- unparsed cell psp413028-tbl-0002:row15:col3 = '−0.79; −0.15'
-- unparsed cell psp413028-tbl-0002:row16:col3 = '−0.30; −0.11'
-- unparsed cell psp413028-tbl-0002:row17:col3 = '−0.52; −0.20'
-- unparsed cell psp413028-tbl-0002:row19:col3 = '0.11; 0.18'
-- unparsed cell psp413028-tbl-0002:row20:col3 = '0.0064; 0.019'
-- unparsed cell psp413028-tbl-0002:row21:col3 = '0.052; 0.33'
-- unparsed cell psp413028-tbl-0002:row22:col3 = '0.78; 1.52'
-- unparsed cell psp413028-tbl-0002:row24:col3 = '0.24; 0.28'
-- unparsed cell psp413028-tbl-0002:row25:col3 = '0.27; 0.31'
-- unparsed cell Marathe_2023_table_3:row0:col3 = '0 (reference)'
-- unparsed cell Marathe_2023_table_3:row2:col3 = '0 (reference)'
-- unparsed cell Marathe_2023_table_3:row4:col1 = 'UGT2B17 (intermediate)'
-- unparsed cell Marathe_2023_table_3:row4:col3 = '0 (reference)'
-- unparsed cell Marathe_2023_table_3:row5:col1 = 'UGT2B17 (extensive)'
-- unparsed cell Marathe_2023_table_3:row6:col1 = 'UGT2B17 (poor)'
-- unparsed cell Marathe_2023_table_3:row7:col1 = 'CYP2C19 (extensive)'
-- unparsed cell Marathe_2023_table_3:row7:col3 = '0 (reference)'
-- unparsed cell Marathe_2023_table_3:row8:col1 = 'CYP2C19 (poor)'
-- unparsed cell Marathe_2023_table_3:row9:col3 = '0 (reference)'
-- unparsed cell Marathe_2023_table_3:row10:col1 = 'UGT2B17 (poor)'
-- companion parameter table 3 transcribed (18 record(s))
-- transposed table Marathe_2023_table_4: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- companion parameter table 4 transcribed (5 record(s))
-- companion parameter table 5 transcribed (64 record(s))
-- LLM selected parameter table(s) 2, 3, 4, 5
-- captured model equation F = CL/Fpop * (WT/73.64)^
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -252,5 +238,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbelzutifan%5D%20Belzutifan_Marathe2023_nlmixr2lib&amp;body=Drug%3A%20belzutifan%0ARecord%3A%20Belzutifan_Marathe2023_nlmixr2lib%0APaper%3A%20Marathe_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_belzutifan%2FBelzutifan_Marathe2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 23:24 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbelzutifan%5D%20Belzutifan_Marathe2023_nlmixr2lib&amp;body=Drug%3A%20belzutifan%0ARecord%3A%20Belzutifan_Marathe2023_nlmixr2lib%0APaper%3A%20Marathe_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_belzutifan%2FBelzutifan_Marathe2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

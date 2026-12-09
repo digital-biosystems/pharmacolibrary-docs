@@ -2,11 +2,17 @@
  "dose_source": "library default",
  "model_id": "Tenofovir_Lu2016_nlmixr2lib_prdi",
  "molar_masses": {
-  "C_central": 0.28721230000000003
+  "C_central": 0.28721230000000003,
+  "C_peripheral1": 0.28721230000000003
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 1.5833333333333333e-05,

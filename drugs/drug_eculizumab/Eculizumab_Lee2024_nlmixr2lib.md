@@ -5,15 +5,15 @@
 
 # eculizumab — `Eculizumab_Lee2024_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="eculizumab" model-id="Eculizumab_Lee2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="healthy subjects and PNH patients" measured-compound="eculizumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="eculizumab" model-id="Eculizumab_Lee2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="eculizumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Lee H, Park J, Jang H, Lee SJ, Kim J. Population pharmacokinetic, pharmacodynamic and efficacy modeling of SB12 (proposed eculizumab biosimilar) and reference eculizumab. European journal of clinical pharmacology 80(9):1325–1338 (2024).
   ·  DOI: [10.1007/s00228-024-03703-8](https://doi.org/10.1007/s00228-024-03703-8)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lee_2024_eculizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lee_2024_eculizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_PNH = 0, WT = 82.4, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lee_2024_eculizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lee_2024_eculizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_PNH = 0, WT = 82.4, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Lee H, Park J, Jang H, Lee SJ, Kim J. Population pharmacokinetic, pharmacodynami
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 17 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_eculizumab/Eculizumab_Lee2024_nlmixr2lib/Eculizumab_Lee2024_nlmixr2lib.svg" alt="Eculizumab_Lee2024_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -41,6 +41,31 @@ Lee H, Park J, Jang H, Lee SJ, Kim J. Population pharmacokinetic, pharmacodynami
 | vp | V2 | 0.79 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_eculizumab/Eculizumab_Lee2024_nlmixr2lib/Eculizumab_Lee2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Lee_2024_eculizumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_pnh_imax_tca` | -0.05526 |  | as estimated |  |
+| `e_pnh_rbase_tca` | 0.1619 |  | as estimated |  |
+| `e_pnh_vc` | 0.4928 |  | as estimated |  |
+| `e_wt_cl` | 1.14 |  | as estimated |  |
+| `e_wt_vc` | 0.863 |  | as estimated |  |
+| `lcl` | 0.0174 | L/h | log (shown back-transformed) |  |
+| `lec50_ldh` | 39 | % | log (shown back-transformed) |  |
+| `lec50_tca` | 36.6 | ug/mL | log (shown back-transformed) | 22.74 |
+| `lemax_ldh` | 1680 | U/L | log (shown back-transformed) | 81.57 |
+| `lhill_ldh` | 4.3 |  | log (shown back-transformed) | 55.91 |
+| `lhill_tca` | 4.56 |  | log (shown back-transformed) |  |
+| `limax_tca` | 0.93 |  | log (shown back-transformed) | 2.65 |
+| `lq` | 0.0134 | L/h | log (shown back-transformed) |  |
+| `lrbase_ldh` | 206 | U/L | log (shown back-transformed) | 28.97 |
+| `lrbase_tca` | 85.9 | % | log (shown back-transformed) | 15.29 |
+| `lvc` | 3.47 | L | log (shown back-transformed) |  |
+| `lvp` | 0.79 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -85,7 +110,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -194,5 +219,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beculizumab%5D%20Eculizumab_Lee2024_nlmixr2lib&amp;body=Drug%3A%20eculizumab%0ARecord%3A%20Eculizumab_Lee2024_nlmixr2lib%0APaper%3A%20Lee_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_eculizumab%2FEculizumab_Lee2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 23:51 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Beculizumab%5D%20Eculizumab_Lee2024_nlmixr2lib&amp;body=Drug%3A%20eculizumab%0ARecord%3A%20Eculizumab_Lee2024_nlmixr2lib%0APaper%3A%20Lee_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_eculizumab%2FEculizumab_Lee2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

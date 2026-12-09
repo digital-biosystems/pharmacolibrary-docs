@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: Michaelis-Menten elimination.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="dupilumab" model-id="Dupilumab_Zhang2025_nlmixr2lib_fev1" status="needs_review" stale="false" population="" measured-compound="dupilumab" parameterization="apparent" topology="manual_model_class"></div>
 
@@ -15,7 +15,7 @@
 Zhang L, Davis JD, Kanamaluru V, Xu C. Semi-Mechanistic Population Pharmacokinetic/Pharmacodynamic (PK/PD) Modeling of Dupilumab on Pre-Bronchodilator Forced Expiratory Volume in 1 Second (FEV. CPT: pharmacometrics & systems pharmacology 14(8):1370–1380 (2025).
   ·  DOI: [10.1002/psp4.70057](https://doi.org/10.1002/psp4.70057)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhang_2025_dupilumab_fev1`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhang_2025_dupilumab_fev1.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, AGE = 50, ALB = 44, CRCL = 111, EOS = 260, FENO = 25, NEXAC12M = 1, SEXF = 0, WT = 78, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhang_2025_dupilumab_fev1`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhang_2025_dupilumab_fev1.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, AGE = 50, ALB = 44, CRCL = 111, EOS = 260, FENO = 25, NEXAC12M = 1, SEXF = 0, WT = 78, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,46 @@ Zhang L, Davis JD, Kanamaluru V, Xu C. Semi-Mechanistic Population Pharmacokinet
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 25 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Zhang_2025_dupilumab_fev1` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_ada_kel` | 0.191 |  | as estimated | yes |  |
+| `e_age_rbase` | -0.423 |  | as estimated |  |  |
+| `e_alb_vc` | -0.484 |  | as estimated | yes |  |
+| `e_crcl_kel` | 0.217 |  | as estimated | yes |  |
+| `e_eos_emax` | 0.334 |  | as estimated |  |  |
+| `e_feno_emax` | 0.682 |  | as estimated |  |  |
+| `e_nexac12m_rbase` | -0.0411 |  | as estimated |  |  |
+| `e_wt_kel` | 0.222 |  | as estimated | yes |  |
+| `e_wt_rbase` | 0.259 |  | as estimated |  |  |
+| `e_wt_vc` | 0.667 |  | as estimated | yes |  |
+| `e_wt_vmax` | 0.224 |  | as estimated | yes |  |
+| `lec50` | 0.713 | mg/L | log (shown back-transformed) |  | 634.5 |
+| `lemax` | 0.104 | L | log (shown back-transformed) |  | 101.7 |
+| `lfdepot` | 0.609 |  | log (shown back-transformed) | yes | 37.56 |
+| `lk12` | 0.0952 | 1/day | log (shown back-transformed) | yes |  |
+| `lk21` | 0.163 | 1/day | log (shown back-transformed) | yes |  |
+| `lka` | 0.263 | 1/day | log (shown back-transformed) | yes | 52.45 |
+| `lkel` | 0.0418 | 1/day | log (shown back-transformed) | yes | 19.81 |
+| `lkm` | 2.08 | mg/L | log (shown back-transformed) | yes |  |
+| `lkplb` | 0.0322 | 1/day | log (shown back-transformed) |  | 203.8 |
+| `lrbase_female` | 1.54 | L | log (shown back-transformed) |  |  |
+| `lrbase_male` | 1.93 | L | log (shown back-transformed) |  |  |
+| `lvc` | 2.76 | L | log (shown back-transformed) | yes | 9.151 |
+| `lvmax` | 1.39 | mg/L/day | log (shown back-transformed) | yes | 24.63 |
+| `plbmax` | 0.172 | L | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,11 +79,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: Michaelis-Menten elimination.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -60,7 +92,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -101,5 +133,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdupilumab%5D%20Dupilumab_Zhang2025_nlmixr2lib_fev1&amp;body=Drug%3A%20dupilumab%0ARecord%3A%20Dupilumab_Zhang2025_nlmixr2lib_fev1%0APaper%3A%20Zhang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dupilumab%2FDupilumab_Zhang2025_nlmixr2lib_fev1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 08:12 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdupilumab%5D%20Dupilumab_Zhang2025_nlmixr2lib_fev1&amp;body=Drug%3A%20dupilumab%0ARecord%3A%20Dupilumab_Zhang2025_nlmixr2lib_fev1%0APaper%3A%20Zhang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dupilumab%2FDupilumab_Zhang2025_nlmixr2lib_fev1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

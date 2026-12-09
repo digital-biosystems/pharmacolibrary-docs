@@ -5,15 +5,15 @@
 
 # febuxostat — `Febuxostat_Iwama2024_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="febuxostat" model-id="Febuxostat_Iwama2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="pediatric patients with hyperuricemia and adult subjects" measured-compound="febuxostat" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="febuxostat" model-id="Febuxostat_Iwama2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="febuxostat" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Iwama R, Nishida K, Ishii D, Iijima T. An integrated population pharmacokinetic model of febuxostat in pediatric patients with hyperuricemia including gout and adult population of healthy subjects and patients with renal dysfunction. Pharmacology research & perspectives 12(6):e70032 (2024).
   ·  DOI: [10.1002/prp2.70032](https://doi.org/10.1002/prp2.70032)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Iwama_2024_febuxostat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Iwama_2024_febuxostat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 98.6, FED = 0, WT = 60.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Iwama_2024_febuxostat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Iwama_2024_febuxostat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 98.6, FED = 0, WT = 60.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Iwama R, Nishida K, Ishii D, Iijima T. An integrated population pharmacokinetic 
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_febuxostat/Febuxostat_Iwama2024_nlmixr2lib/Febuxostat_Iwama2024_nlmixr2lib.svg" alt="Febuxostat_Iwama2024_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,6 +44,24 @@ Iwama R, Nishida K, Ishii D, Iijima T. An integrated population pharmacokinetic 
 | fdepot | Fab | 1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_febuxostat/Febuxostat_Iwama2024_nlmixr2lib/Febuxostat_Iwama2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Iwama_2024_febuxostat` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_crcl_cl` | 0.324 |  | as estimated |  |
+| `e_fed_fdepot` | 0.838 |  | as estimated |  |
+| `e_wt_cl` | 0.584 |  | as estimated |  |
+| `lcl` | 6.53 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 3.43 | 1/h | log (shown back-transformed) |  |
+| `lq` | 1.8 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.437 | h | log (shown back-transformed) |  |
+| `lvc` | 19.4 | L | log (shown back-transformed) |  |
+| `lvp` | 15.6 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -89,46 +107,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Iwama_2024_febuxostat (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell prp270032-tbl-0002:row2:col5 = '6.14, 6.92'
-- unparsed cell prp270032-tbl-0002:row2:col8 = '6.13, 6.93'
-- unparsed cell prp270032-tbl-0002:row3:col5 = '17.8, 21.0'
-- unparsed cell prp270032-tbl-0002:row3:col8 = '17.9, 21.1'
-- unparsed cell prp270032-tbl-0002:row4:col5 = '1.55, 2.05'
-- unparsed cell prp270032-tbl-0002:row4:col8 = '1.52, 2.06'
-- unparsed cell prp270032-tbl-0002:row5:col5 = '14.0, 17.2'
-- unparsed cell prp270032-tbl-0002:row5:col8 = '13.8, 17.3'
-- unparsed cell prp270032-tbl-0002:row6:col5 = '1.78, 5.08'
-- unparsed cell prp270032-tbl-0002:row6:col8 = '2.47, 14.5'
-- unparsed cell prp270032-tbl-0002:row7:col5 = '0.398, 0.476'
-- unparsed cell prp270032-tbl-0002:row7:col8 = '0.406, 0.492'
-- unparsed cell prp270032-tbl-0002:row8:col5 = '0.773, 0.903'
-- unparsed cell prp270032-tbl-0002:row8:col8 = '0.780, 0.906'
-- unparsed cell prp270032-tbl-0002:row9:col5 = '0.351, 0.817'
-- unparsed cell prp270032-tbl-0002:row9:col8 = '0.347, 0.853'
-- unparsed cell prp270032-tbl-0002:row10:col5 = '0.214, 0.434'
-- unparsed cell prp270032-tbl-0002:row10:col8 = '0.207, 0.441'
-- unparsed cell prp270032-tbl-0002:row12:col5 = '0.0435, 0.0889'
-- unparsed cell prp270032-tbl-0002:row12:col8 = '0.0430, 0.0894'
-- unparsed cell prp270032-tbl-0002:row13:col5 = '0.0279, 0.0687'
-- unparsed cell prp270032-tbl-0002:row13:col8 = '0.0274, 0.0719'
-- unparsed cell prp270032-tbl-0002:row15:col5 = '0.0258, 0.102'
-- unparsed cell prp270032-tbl-0002:row15:col8 = '0.0312, 0.107'
-- unparsed cell prp270032-tbl-0002:row16:col5 = '0.268, 0.554'
-- unparsed cell prp270032-tbl-0002:row16:col8 = '0.281, 0.575'
-- unparsed cell prp270032-tbl-0002:row17:col5 = '0.196, 0.418'
-- unparsed cell prp270032-tbl-0002:row17:col8 = '0.209, 0.418'
-- unparsed cell prp270032-tbl-0002:row19:col5 = '0.155, 0.363'
-- unparsed cell prp270032-tbl-0002:row19:col8 = '0.165, 0.364'
-- unparsed cell prp270032-tbl-0002:row20:col5 = '1.34, 3.34'
-- unparsed cell prp270032-tbl-0002:row20:col8 = '1.60, 5.80'
-- unparsed cell prp270032-tbl-0002:row24:col5 = '0.120, 0.152'
-- unparsed cell prp270032-tbl-0002:row24:col8 = '0.120, 0.153'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -242,5 +223,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfebuxostat%5D%20Febuxostat_Iwama2024_nlmixr2lib&amp;body=Drug%3A%20febuxostat%0ARecord%3A%20Febuxostat_Iwama2024_nlmixr2lib%0APaper%3A%20Iwama_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_febuxostat%2FFebuxostat_Iwama2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 03:23 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfebuxostat%5D%20Febuxostat_Iwama2024_nlmixr2lib&amp;body=Drug%3A%20febuxostat%0ARecord%3A%20Febuxostat_Iwama2024_nlmixr2lib%0APaper%3A%20Iwama_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_febuxostat%2FFebuxostat_Iwama2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

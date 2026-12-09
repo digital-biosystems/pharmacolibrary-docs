@@ -5,7 +5,7 @@
 
 # AT9283 — `At9283_Duong2017_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="AT9283" model-id="At9283_Duong2017_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="at9283" parameterization="mechanistic" topology="2C"></div>
 
@@ -13,7 +13,7 @@
 Duong JK, Griffin MJ, Hargrave D, Vormoor J, Edwards D, Boddy AV. A population pharmacokinetic model of AT9283 in adults and children to predict the maximum tolerated dose in children with leukaemia. British journal of clinical pharmacology (2017).
   ·  DOI: [10.1111/bcp.13260](https://doi.org/10.1111/bcp.13260)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Duong_2017_AT9283`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Duong_2017_AT9283.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CHILD = 0, CRCL = 100, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Duong_2017_AT9283`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Duong_2017_AT9283.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CHILD = 0, CRCL = 100, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Duong JK, Griffin MJ, Hargrave D, Vormoor J, Edwards D, Boddy AV. A population p
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 11 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_at9283/At9283_Duong2017_nlmixr2lib/At9283_Duong2017_nlmixr2lib.svg" alt="At9283_Duong2017_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -41,6 +41,25 @@ Duong JK, Griffin MJ, Hargrave D, Vormoor J, Edwards D, Boddy AV. A population p
 | vp | V2 | 162 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_at9283/At9283_Duong2017_nlmixr2lib/At9283_Duong2017_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Duong_2017_AT9283` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `addSdAdult` | 0.166 | ng/mL | as estimated |  |
+| `addSdChild` | 0.359 | ng/mL | as estimated |  |
+| `crcl_ref_cl` | 100 | mL/min/1.73 m^2 | as estimated |  |
+| `e_crcl_cl` | 0.453 |  | as estimated |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |
+| `lcl` | 32.3 | L/h | log (shown back-transformed) |  |
+| `lq` | 38.5 | L/h | log (shown back-transformed) |  |
+| `lvc` | 58.6 | L | log (shown back-transformed) |  |
+| `lvp` | 162 | L | log (shown back-transformed) |  |
+| `propSdAdult` | 0.499 |  | as estimated |  |
+
 
 ## Caveats
 
@@ -85,7 +104,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -195,5 +214,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bat9283%5D%20At9283_Duong2017_nlmixr2lib&amp;body=Drug%3A%20at9283%0ARecord%3A%20At9283_Duong2017_nlmixr2lib%0APaper%3A%20Duong_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_at9283%2FAt9283_Duong2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bat9283%5D%20At9283_Duong2017_nlmixr2lib&amp;body=Drug%3A%20at9283%0ARecord%3A%20At9283_Duong2017_nlmixr2lib%0APaper%3A%20Duong_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_at9283%2FAt9283_Duong2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

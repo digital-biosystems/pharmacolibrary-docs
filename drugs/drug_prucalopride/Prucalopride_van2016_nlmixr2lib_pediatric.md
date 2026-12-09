@@ -8,13 +8,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: ka (ka).
 
-<div class="pk-model-meta" hidden drug="prucalopride" model-id="Prucalopride_van2016_nlmixr2lib_pediatric" status="needs_review" stale="false" population="children with functional constipation" measured-compound="prucalopride" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="prucalopride" model-id="Prucalopride_van2016_nlmixr2lib_pediatric" status="needs_review" stale="false" population="" measured-compound="prucalopride" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 van Schaick E, Benninga MA, Levine A, Magnusson M, Troy S. Development of a population pharmacokinetic model of prucalopride in children with functional constipation. Pharmacology research & perspectives 4(4):e00236 (2016).
   ·  DOI: [10.1002/prp2.236](https://doi.org/10.1002/prp2.236)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`vanSchaick_2016_prucalopride_pediatric`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/vanSchaick_2016_prucalopride_pediatric.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at PAGE = 102, STUDY_SPD555303 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`vanSchaick_2016_prucalopride_pediatric`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/vanSchaick_2016_prucalopride_pediatric.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at PAGE = 102, STUDY_SPD555303 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ van Schaick E, Benninga MA, Levine A, Magnusson M, Troy S. Development of a popu
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_prucalopride v1_f_prucalopride q_f_prucalopride v2_f_prucalopride kabs_prucalopride"></div>
 
@@ -43,6 +43,29 @@ van Schaick E, Benninga MA, Levine A, Magnusson M, Troy S. Development of a popu
 | ka | kabs | 0.792 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_prucalopride/Prucalopride_van2016_nlmixr2lib_pediatric/Prucalopride_van2016_nlmixr2lib_pediatric_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `vanSchaick_2016_prucalopride_pediatric` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |  |
+| `expSdPRU` | 0.142 |  | as estimated |  |  |
+| `expSdSPD` | 0.35 |  | as estimated |  |  |
+| `hill_mat` | 3.4 |  | as estimated | yes |  |
+| `lcl_pru` | 22.9 | L/h | log (shown back-transformed) |  | 12.33 |
+| `lcl_spd` | 20.1 | L/h | log (shown back-transformed) |  | 35.56 |
+| `lfdepot` | 0.858 |  | log (shown back-transformed) | yes |  |
+| `lka_early` | 0.792 | 1/h | log (shown back-transformed) | yes | 110.1 |
+| `lka_late` | 3.87 | 1/h | log (shown back-transformed) | yes | 81.26 |
+| `lq` | 16.9 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 446 | L | log (shown back-transformed) |  |  |
+| `lvp` | 248 | L | log (shown back-transformed) |  |  |
+| `tkacut` | 0.734 | h | as estimated | yes |  |
+| `tmat50` | 47.7 | week | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -82,13 +105,9 @@ Extracted — prucalopride: CL/F 22.9 L/h, V1/F 446 L, Q/F 16.9 L/h, V2/F 248 L,
 **Interpretation flags:**
 - imported from nlmixr2lib model vanSchaick_2016_prucalopride_pediatric (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- companion parameter table 4 transcribed (29 record(s))
-- LLM selected parameter table(s) 3, 4
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -138,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bprucalopride%5D%20Prucalopride_van2016_nlmixr2lib_pediatric&amp;body=Drug%3A%20prucalopride%0ARecord%3A%20Prucalopride_van2016_nlmixr2lib_pediatric%0APaper%3A%20van_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_prucalopride%2FPrucalopride_van2016_nlmixr2lib_pediatric%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-04 16:44 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bprucalopride%5D%20Prucalopride_van2016_nlmixr2lib_pediatric&amp;body=Drug%3A%20prucalopride%0ARecord%3A%20Prucalopride_van2016_nlmixr2lib_pediatric%0APaper%3A%20van_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_prucalopride%2FPrucalopride_van2016_nlmixr2lib_pediatric%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

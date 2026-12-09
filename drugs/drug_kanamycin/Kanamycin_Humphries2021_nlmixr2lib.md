@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states lung_rt_fluid, lung_rt_mass, lung_rt_blood, lung_rm_fluid, lung_rm_mass, lung_rm_blood, lung_rl_fluid, lung_rl_mass ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="kanamycin" model-id="Kanamycin_Humphries2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="kanamycin" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Humphries_2021)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Humphries_2021_kanamycin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Humphries_2021_kanamycin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Humphries_2021_kanamycin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Humphries_2021_kanamycin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,71 @@ not matched (stem Humphries_2021)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 50 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Humphries_2021_kanamycin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `bp` | 0.644 |  | as estimated | yes |
+| `clEffluxFm` | 0 | L/h | as estimated | yes |
+| `clEffluxMb` | 0 | L/h | as estimated | yes |
+| `clMet` | 0 | L/h | as estimated | yes |
+| `clUptakeFm` | 0 | L/h | as estimated | yes |
+| `clUptakeMb` | 0 | L/h | as estimated | yes |
+| `fAlvLl` | 0.2632 |  | as estimated | yes |
+| `fAlvLt` | 0.2105 |  | as estimated | yes |
+| `fAlvRl` | 0.2632 |  | as estimated | yes |
+| `fAlvRm` | 0.1053 |  | as estimated | yes |
+| `fAlvRt` | 0.1579 |  | as estimated | yes |
+| `fSegAirway` | 0.08333 |  | as estimated | yes |
+| `fSegLobe` | 0.1667 |  | as estimated | yes |
+| `fqLa` | 0.05 |  | as estimated | yes |
+| `fqLl` | 0.349 |  | as estimated | yes |
+| `fqLt` | 0.086 |  | as estimated | yes |
+| `fqRl` | 0.31 |  | as estimated | yes |
+| `fqRm` | 0.118 |  | as estimated | yes |
+| `fqRt` | 0.086 |  | as estimated | yes |
+| `fqUa` | 0.025 |  | as estimated | yes |
+| `fuFluid` | 1 |  | as estimated | yes |
+| `fuMass` | 0.999 |  | as estimated | yes |
+| `fup` | 0.99 |  | as estimated | yes |
+| `fvLl` | 0.32 |  | as estimated | yes |
+| `fvLt` | 0.148 |  | as estimated | yes |
+| `fvRl` | 0.259 |  | as estimated | yes |
+| `fvRm` | 0.124 |  | as estimated | yes |
+| `fvRt` | 0.149 |  | as estimated | yes |
+| `henry` | 2.95e-33 | Pa*m^3/mol | as estimated | yes |
+| `lcl_renal` | 4.74 | L/h | log (shown back-transformed) | yes |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 2 | 1/h | log (shown back-transformed) | yes |
+| `lvc` | 0.236 | L/kg | log (shown back-transformed) | yes |
+| `peffLung` | 6.17e-07 | cm/s | as estimated | yes |
+| `phBlood` | 7.4 |  | as estimated | yes |
+| `phFluid` | 6.6 |  | as estimated | yes |
+| `phMass` | 6.69 |  | as estimated | yes |
+| `pka1` | 9.5 |  | as estimated | yes |
+| `qc` | 356 | L/h | as estimated | yes |
+| `ratioPdBasal` | 1 |  | as estimated | yes |
+| `saAirway` | 1.5 | m^2 | as estimated | yes |
+| `saDeep` | 140 | m^2 | as estimated | yes |
+| `tempK` | 310.1 | K | as estimated | yes |
+| `vAirwayAir` | 0.05 | L | as estimated | yes |
+| `vAlvTotal` | 5.6 | L | as estimated | yes |
+| `vArterial` | 1.955 | L | as estimated | yes |
+| `vElfTotal` | 0.025 | L | as estimated | yes |
+| `vLungTotal` | 0.53 | L | as estimated | yes |
+| `vPbrTotal` | 0.089 | L | as estimated | yes |
+| `vqRatio` | 1 |  | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +103,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states lung_rt_fluid, lung_rt_mass, lung_rt_blood, lung_rm_fluid, lung_rm_mass, lung_rm_blood, lung_rl_fluid, lung_rl_mass ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states lung_rt_fluid, lung_rt_mass, lung_rt_blood, lung_rm_fluid, lung_rm_mass, lung_rm_blood, lung_rl_fluid, lung_rl_mass …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +116,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bkanamycin%5D%20Kanamycin_Humphries2021_nlmixr2lib&amp;body=Drug%3A%20kanamycin%0ARecord%3A%20Kanamycin_Humphries2021_nlmixr2lib%0APaper%3A%20Humphries_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_kanamycin%2FKanamycin_Humphries2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bkanamycin%5D%20Kanamycin_Humphries2021_nlmixr2lib&amp;body=Drug%3A%20kanamycin%0ARecord%3A%20Kanamycin_Humphries2021_nlmixr2lib%0APaper%3A%20Humphries_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_kanamycin%2FKanamycin_Humphries2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

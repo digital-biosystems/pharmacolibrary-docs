@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states enzyme, ohif, decloro3, decloro2, bmg, precursor1, precursor2, precursor3 ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="ifosfamide" model-id="Ifosfamide_Brain2008_nlmixr2lib" status="needs_review" stale="false" population="patients with advanced solid tumours" measured-compound="ifosfamide" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="ifosfamide" model-id="Ifosfamide_Brain2008_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="ifosfamide" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Brain EG, Rezai K, Lokiec F, Gutierrez M, Urien S. Population pharmacokinetics and exploratory pharmacodynamics of ifosfamide according to continuous or short infusion schedules: an n = 1 randomized study. British journal of clinical pharmacology 65(4):607–610 (2008).
   ·  DOI: [10.1111/j.1365-2125.2007.03095.x](https://doi.org/10.1111/j.1365-2125.2007.03095.x)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Brain_2008_ifosfamide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Brain_2008_ifosfamide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Brain_2008_ifosfamide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Brain_2008_ifosfamide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,42 @@ Brain EG, Rezai K, Lokiec F, Gutierrez M, Urien S. Population pharmacokinetics a
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 17 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Brain_2008_ifosfamide` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `lcl` | 3.44 | L/h | log (shown back-transformed) | 18.15 |
+| `lec50` | 22 | umol/L | log (shown back-transformed) |  |
+| `lfovv_decloro2` | 0.0043 | 1/L | log (shown back-transformed) | 26.45 |
+| `lfovv_decloro3` | 0.0063 | 1/L | log (shown back-transformed) | 21.23 |
+| `lfovv_ohif` | 0.0019 | 1/L | log (shown back-transformed) | 43.92 |
+| `lgamma` | 0.16 |  | log (shown back-transformed) |  |
+| `lkm_decloro2` | 0.036 | 1/h | log (shown back-transformed) |  |
+| `lkm_decloro3` | 0.02 | 1/h | log (shown back-transformed) |  |
+| `lkm_ohif` | 0.14 | 1/h | log (shown back-transformed) | 30.69 |
+| `lmtt_anc` | 150 | h | log (shown back-transformed) | 30.69 |
+| `lmtt_bmg` | 243 | h | log (shown back-transformed) |  |
+| `lmtt_ind` | 62 | h | log (shown back-transformed) |  |
+| `lrbase_anc` | 4490 | cells/mm^3 | log (shown back-transformed) | 48.54 |
+| `lrbase_bmg` | 0.05 | mg/L | log (shown back-transformed) | 153.4 |
+| `lslope_anc` | 0.014 | L/umol | log (shown back-transformed) |  |
+| `lslope_bmg` | 0.32 | L/mg | log (shown back-transformed) | 3.238e+04 |
+| `lvc` | 46 | L | log (shown back-transformed) | 14.07 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.75). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,47 +71,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states enzyme, ohif, decloro3, decloro2, bmg, precursor1, precursor2, precursor3 ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states enzyme, ohif, decloro3, decloro2, bmg, precursor1, precursor2, precursor3 …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has ifosfamide → bmg (metabolism), the second reading none. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Brain_2008_ifosfamide (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- no TEI final-model table id; trying text-pointer table recovery
-- text-pointer recovery found no readable extracted parameter table
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.75 (3/4 fields) | 1 |
-
-<details><summary>1 field discrepancy</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['ifosfamide', 'bmg', 'metabolism']] | [] | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -127,5 +124,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bifosfamide%5D%20Ifosfamide_Brain2008_nlmixr2lib&amp;body=Drug%3A%20ifosfamide%0ARecord%3A%20Ifosfamide_Brain2008_nlmixr2lib%0APaper%3A%20Brain_2008%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ifosfamide%2FIfosfamide_Brain2008_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 17:22 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bifosfamide%5D%20Ifosfamide_Brain2008_nlmixr2lib&amp;body=Drug%3A%20ifosfamide%0ARecord%3A%20Ifosfamide_Brain2008_nlmixr2lib%0APaper%3A%20Brain_2008%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ifosfamide%2FIfosfamide_Brain2008_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

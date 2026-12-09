@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 450 mg oral (L01EP02)",
  "model_id": "Tepotinib_Hu2025_nlmixr2lib",
  "molar_masses": {
-  "central.C": 0.49258300000000005
+  "central.C": 0.49258300000000005,
+  "peripheral.C": 0.49258300000000005
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 1.2466666666666667e-05,

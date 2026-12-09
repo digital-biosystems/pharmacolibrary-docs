@@ -7,13 +7,13 @@
 
 > ## <span class="pk-badge pk-badge--blue" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Simulated</span>
 
-<div class="pk-model-meta" hidden drug="liraglutide" model-id="Liraglutide_Petri2015_nlmixr2lib" status="simulated" stale="false" population="pediatric and adult patients with type 2 diabetes" measured-compound="liraglutide" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="liraglutide" model-id="Liraglutide_Petri2015_nlmixr2lib" status="simulated" stale="false" population="" measured-compound="liraglutide" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Petri KC, Jacobsen LV, Klein DJ. Comparable liraglutide pharmacokinetics in pediatric and adult populations with type 2 diabetes: a population pharmacokinetic analysis. Clinical pharmacokinetics 54(6):663–670 (2015).
   ·  DOI: [10.1007/s40262-014-0229-z](https://doi.org/10.1007/s40262-014-0229-z)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`CarlssonPetri_2015_liraglutide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/CarlssonPetri_2015_liraglutide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CHILD = 0, SEXF = 0, WT = 90, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`CarlssonPetri_2015_liraglutide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/CarlssonPetri_2015_liraglutide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CHILD = 0, SEXF = 0, WT = 90, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Petri KC, Jacobsen LV, Klein DJ. Comparable liraglutide pharmacokinetics in pedi
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_liraglutide/Liraglutide_Petri2015_nlmixr2lib/Liraglutide_Petri2015_nlmixr2lib.svg" alt="Liraglutide_Petri2015_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -40,6 +40,21 @@ Petri KC, Jacobsen LV, Klein DJ. Comparable liraglutide pharmacokinetics in pedi
 | ka | kabs | 0.0657 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_liraglutide/Liraglutide_Petri2015_nlmixr2lib/Liraglutide_Petri2015_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `CarlssonPetri_2015_liraglutide` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_child_cl` | 0.107 |  | as estimated |  |
+| `e_male_cl` | 0.365 |  | as estimated |  |
+| `e_wt_cl` | 0.929 |  | as estimated |  |
+| `lcl` | 1.06 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 0.0657 | 1/h | log (shown back-transformed) |  |
+| `lvc` | 15.3 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -85,13 +100,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model CarlssonPetri_2015_liraglutide (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) S1
-- table Petri_2015_table_S1: unbound_uncertainty
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -197,5 +208,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bliraglutide%5D%20Liraglutide_Petri2015_nlmixr2lib&amp;body=Drug%3A%20liraglutide%0ARecord%3A%20Liraglutide_Petri2015_nlmixr2lib%0APaper%3A%20Petri_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_liraglutide%2FLiraglutide_Petri2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-22 09:00 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bliraglutide%5D%20Liraglutide_Petri2015_nlmixr2lib&amp;body=Drug%3A%20liraglutide%0ARecord%3A%20Liraglutide_Petri2015_nlmixr2lib%0APaper%3A%20Petri_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_liraglutide%2FLiraglutide_Petri2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

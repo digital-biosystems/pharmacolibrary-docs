@@ -5,7 +5,7 @@
 
 # saquinavir — `Saquinavir_von2009_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="saquinavir" model-id="Saquinavir_von2009_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="saquinavir" parameterization="apparent" topology="1C"></div>
 
@@ -13,7 +13,7 @@
 von Hentig N, Lötsch J. Cytochrome P450 3A inhibition by atazanavir and ritonavir, but not demography or drug formulation, influences saquinavir population pharmacokinetics in human immunodeficiency virus type 1-infected adults. Antimicrobial agents and chemotherapy 53(8):3524–3527 (2009).
   ·  DOI: [10.1128/AAC.00025-09](https://doi.org/10.1128/AAC.00025-09)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`vonHentig_2009_saquinavir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/vonHentig_2009_saquinavir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_ATAZANAVIR = 0, CONMED_RTV_AUC_12H = 6.70355, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`vonHentig_2009_saquinavir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/vonHentig_2009_saquinavir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_ATAZANAVIR = 0, CONMED_RTV_AUC_12H = 6.70355, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ von Hentig N, Lötsch J. Cytochrome P450 3A inhibition by atazanavir and ritonav
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 5 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_saquinavir/Saquinavir_von2009_nlmixr2lib/Saquinavir_von2009_nlmixr2lib.svg" alt="Saquinavir_von2009_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -40,6 +40,19 @@ von Hentig N, Lötsch J. Cytochrome P450 3A inhibition by atazanavir and ritonav
 | ka | kabs | 0.21 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_saquinavir/Saquinavir_von2009_nlmixr2lib/Saquinavir_von2009_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `vonHentig_2009_saquinavir` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_atazanavir_cl` | 0.703 |  | as estimated |
+| `e_rtv_auc_12h_cl` | -0.403 |  | as estimated |
+| `lcl` | 60.4 | L/h | log (shown back-transformed) |
+| `lka` | 0.21 | 1/h | log (shown back-transformed) |
+| `lvc` | 126 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -87,7 +100,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -195,5 +208,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsaquinavir%5D%20Saquinavir_von2009_nlmixr2lib&amp;body=Drug%3A%20saquinavir%0ARecord%3A%20Saquinavir_von2009_nlmixr2lib%0APaper%3A%20von_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_saquinavir%2FSaquinavir_von2009_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-24 04:42 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsaquinavir%5D%20Saquinavir_von2009_nlmixr2lib&amp;body=Drug%3A%20saquinavir%0ARecord%3A%20Saquinavir_von2009_nlmixr2lib%0APaper%3A%20von_2009%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_saquinavir%2FSaquinavir_von2009_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

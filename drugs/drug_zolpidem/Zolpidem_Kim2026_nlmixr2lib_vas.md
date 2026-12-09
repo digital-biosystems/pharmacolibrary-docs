@@ -5,15 +5,15 @@
 
 # zolpidem — `Zolpidem_Kim2026_nlmixr2lib_vas`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span>
 
-<div class="pk-model-meta" hidden drug="zolpidem" model-id="Zolpidem_Kim2026_nlmixr2lib_vas" status="curated_candidate" stale="false" population="healthy Korean volunteers" measured-compound="zolpidem" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="zolpidem" model-id="Zolpidem_Kim2026_nlmixr2lib_vas" status="curated_candidate" stale="false" population="" measured-compound="zolpidem" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Kim HC, Sunwoo J, Yoon S, Jang IJ, Chung JY. Population Pharmacokinetic-Pharmacodynamic Analysis of Zolpidem in Healthy Volunteers: Covariate Contributions to Variability in CNS Responses. CPT: pharmacometrics & systems pharmacology 15(3):e70208 (2026).
   ·  DOI: [10.1002/psp4.70208](https://doi.org/10.1002/psp4.70208)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kim_2026_zolpidem_vas`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kim_2026_zolpidem_vas.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kim_2026_zolpidem_vas`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kim_2026_zolpidem_vas.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Kim HC, Sunwoo J, Yoon S, Jang IJ, Chung JY. Population Pharmacokinetic-Pharmaco
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_zolpidem/Zolpidem_Kim2026_nlmixr2lib_vas/Zolpidem_Kim2026_nlmixr2lib_vas.svg" alt="Zolpidem_Kim2026_nlmixr2lib_vas diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,9 +42,29 @@ Kim HC, Sunwoo J, Yoon S, Jang IJ, Chung JY. Population Pharmacokinetic-Pharmaco
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_zolpidem/Zolpidem_Kim2026_nlmixr2lib_vas/Zolpidem_Kim2026_nlmixr2lib_vas_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kim_2026_zolpidem_vas` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `lcl` | 18 | L/h | log (shown back-transformed) | yes |  |
+| `lec50` | 146 | ug/L | log (shown back-transformed) |  | 53.89 |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |  |
+| `lhill` | 1.92 |  | log (shown back-transformed) |  |  |
+| `lka` | 11.7 | 1/h | log (shown back-transformed) | yes |  |
+| `lmtt` | 0.25 | h | log (shown back-transformed) | yes | 37.72 |
+| `lnn` | 19.4 |  | log (shown back-transformed) | yes |  |
+| `logitrbase_t1` | 0.303 |  | logit (shown back-transformed) |  | 134.2 |
+| `logitrbase_t2` | 0.362 |  | logit (shown back-transformed) |  | 95.98 |
+| `logitrbase_t3` | 0.198 |  | logit (shown back-transformed) |  | 210.2 |
+| `logitrbase_t4` | 0.127 |  | logit (shown back-transformed) |  | 100.6 |
+| `lvc` | 64 | L | log (shown back-transformed) | yes |  |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green">Reproduces paper</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -55,8 +75,6 @@ Kim HC, Sunwoo J, Yoon S, Jang IJ, Chung JY. Population Pharmacokinetic-Pharmaco
 ### Reviewer guidance
 
 **Reproduces paper: every check that could be run on this record passed.**
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has zolpidem, the second reading unknown; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -82,42 +100,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Kim_2026_zolpidem_vas (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp470208-tbl-0002:row2:col2 = '12.1 (6.6 to 22.3)'
-- unparsed cell psp470208-tbl-0002:row3:col2 = '0.25 (0.21 to 0.29)'
-- unparsed cell psp470208-tbl-0002:row4:col2 = '19.4 (13.6 to 28.9)'
-- unparsed cell psp470208-tbl-0002:row5:col2 = '18.0 (15.9 to 20.2)'
-- unparsed cell psp470208-tbl-0002:row6:col2 = '64.1 (58.3 to 69.9)'
-- unparsed cell psp470208-tbl-0002:row12:col2 = '18.9 (17.3 to 20.8)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.667 (8/12 fields) | 4 |
-
-<details><summary>4 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[bio].parameter_id` | Q40 | Q87 | mismatch |
-| `gpt-oss-120b` | `parameters[bio].rse_percent` | 1 |  | mismatch |
-| `gpt-oss-120b` | `screen.dose_compound` | zolpidem | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | zolpidem | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -224,5 +209,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzolpidem%5D%20Zolpidem_Kim2026_nlmixr2lib_vas&amp;body=Drug%3A%20zolpidem%0ARecord%3A%20Zolpidem_Kim2026_nlmixr2lib_vas%0APaper%3A%20Kim_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_zolpidem%2FZolpidem_Kim2026_nlmixr2lib_vas%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 23:10 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bzolpidem%5D%20Zolpidem_Kim2026_nlmixr2lib_vas&amp;body=Drug%3A%20zolpidem%0ARecord%3A%20Zolpidem_Kim2026_nlmixr2lib_vas%0APaper%3A%20Kim_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_zolpidem%2FZolpidem_Kim2026_nlmixr2lib_vas%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

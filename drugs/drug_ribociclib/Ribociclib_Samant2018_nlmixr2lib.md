@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: modelled infusion duration or rate.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="ribociclib" model-id="Ribociclib_Samant2018_nlmixr2lib" status="needs_review" stale="false" population="patients with advanced breast cancer" measured-compound="ribociclib" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="ribociclib" model-id="Ribociclib_Samant2018_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="ribociclib" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Samant TS, Dhuria S, Lu Y, Laisney M, Yang S, Grandeury A et al. Ribociclib Bioavailability Is Not Affected by Gastric pH Changes or Food Intake: In Silico and Clinical Evaluations. Clinical pharmacology and therapeutics 104(2):374–383 (2018).
   ·  DOI: [10.1002/cpt.940](https://doi.org/10.1002/cpt.940)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Samant_2018_ribociclib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Samant_2018_ribociclib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE = 600, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Samant_2018_ribociclib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Samant_2018_ribociclib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE = 600, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,33 @@ Samant TS, Dhuria S, Lu Y, Laisney M, Yang S, Grandeury A et al. Ribociclib Bioa
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Samant_2018_ribociclib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_dose_cl` | -0.308 |  | as estimated |  |  |
+| `e_dose_q` | -0.519 |  | as estimated |  |  |
+| `e_dose_vp` | -0.344 |  | as estimated |  |  |
+| `e_wt_cl` | 0.652 |  | as estimated |  |  |
+| `e_wt_q` | 1.216 |  | as estimated |  |  |
+| `e_wt_vp` | 0.773 |  | as estimated |  |  |
+| `lcl` | 26.43 | L/h | log (shown back-transformed) |  | 54.85 |
+| `ld1` | 3.4 | h | log (shown back-transformed) | yes |  |
+| `lq` | 81.5 | L/h | log (shown back-transformed) |  | 54.37 |
+| `ltlag` | 0.405 | h | log (shown back-transformed) |  |  |
+| `lvc` | 239.5 | L | log (shown back-transformed) |  | 123.4 |
+| `lvp` | 850.1 | L | log (shown back-transformed) |  | 60.51 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,28 +65,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: modelled infusion duration or rate.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Samant_2018_ribociclib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- transposed table Samant_2018_table_2: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- unparsed cell Samant_2018_table_2:row1:col7 = '1.00 (0.898, 1.11)'
-- unparsed cell Samant_2018_table_2:row2:col7 = '1 (–2, 8)'
-- unparsed cell Samant_2018_table_2:row3:col7 = '1.06 (1.01, 1.12)'
-- companion parameter table 2 transcribed (20 record(s))
-- LLM selected parameter table(s) 2, 3
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -107,5 +118,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bribociclib%5D%20Ribociclib_Samant2018_nlmixr2lib&amp;body=Drug%3A%20ribociclib%0ARecord%3A%20Ribociclib_Samant2018_nlmixr2lib%0APaper%3A%20Samant_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ribociclib%2FRibociclib_Samant2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 15:53 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bribociclib%5D%20Ribociclib_Samant2018_nlmixr2lib&amp;body=Drug%3A%20ribociclib%0ARecord%3A%20Ribociclib_Samant2018_nlmixr2lib%0APaper%3A%20Samant_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ribociclib%2FRibociclib_Samant2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

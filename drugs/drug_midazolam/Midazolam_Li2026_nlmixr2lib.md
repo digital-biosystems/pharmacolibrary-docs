@@ -5,15 +5,15 @@
 
 # midazolam — `Midazolam_Li2026_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="midazolam" model-id="Midazolam_Li2026_nlmixr2lib" status="accepted_with_caveats" stale="false" population="healthy volunteers and type 2 diabetes patients" measured-compound="midazolam" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="midazolam" model-id="Midazolam_Li2026_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="midazolam" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Li Y, Yang J, Zhou E, Geng K, Lei Z, Yao X et al. A microdose cocktail and population pharmacokinetic study suggests potentially reduced CYP3A and P-gp activities in type 2 diabetes. Frontiers in pharmacology 17:1924307 (2026).
   ·  DOI: [10.3389/fphar.2026.1924307](https://doi.org/10.3389/fphar.2026.1924307)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Li_2026_midazolam`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Li_2026_midazolam.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at GUT_SALMONELLA_PCT = 0.187, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Li_2026_midazolam`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Li_2026_midazolam.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at GUT_SALMONELLA_PCT = 0.187, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Li Y, Yang J, Zhou E, Geng K, Lei Z, Yao X et al. A microdose cocktail and popul
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 6 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_midazolam/Midazolam_Li2026_nlmixr2lib/Midazolam_Li2026_nlmixr2lib.svg" alt="Midazolam_Li2026_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,6 +42,20 @@ Li Y, Yang J, Zhou E, Geng K, Lei Z, Yao X et al. A microdose cocktail and popul
 | ka | kabs | 0.773 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_midazolam/Midazolam_Li2026_nlmixr2lib/Midazolam_Li2026_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Li_2026_midazolam` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_gut_salmonella_pct_cl` | 0.124 |  | as estimated |
+| `lcl` | 57.2 | L/h | log (shown back-transformed) |
+| `lka` | 0.773 | 1/h | log (shown back-transformed) |
+| `lq` | 44.1 | L/h | log (shown back-transformed) |
+| `lvc` | 8.32 | L | log (shown back-transformed) |
+| `lvp` | 326 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -89,21 +103,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Li_2026_midazolam (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table T2: ambiguous_numeric_format
-- table T2: units_need_context
-- table T2: representations disagree; selected evidence retained, not merged
-- table Li_2026_table_S4: unbound_uncertainty
-- table Li_2026_table_S4: unknown_column_role
-- table Li_2026_table_S4: missing_label
-- table Li_2026_table_S4: no_point_estimates
-- table Li_2026_table_S4: ragged_grid
-- companion parameter table S4 transcribed (70 record(s))
-- LLM selected parameter table(s) 2, S4
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -219,5 +221,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmidazolam%5D%20Midazolam_Li2026_nlmixr2lib&amp;body=Drug%3A%20midazolam%0ARecord%3A%20Midazolam_Li2026_nlmixr2lib%0APaper%3A%20Li_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_midazolam%2FMidazolam_Li2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-20 03:13 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmidazolam%5D%20Midazolam_Li2026_nlmixr2lib&amp;body=Drug%3A%20midazolam%0ARecord%3A%20Midazolam_Li2026_nlmixr2lib%0APaper%3A%20Li_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_midazolam%2FMidazolam_Li2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

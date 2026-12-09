@@ -5,15 +5,15 @@
 
 # somatrogon — `Somatrogon_Wang2025_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="somatrogon" model-id="Somatrogon_Wang2025_nlmixr2lib" status="accepted_with_caveats" stale="false" population="pediatric participants" measured-compound="somatrogon" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="somatrogon" model-id="Somatrogon_Wang2025_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="somatrogon" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Wang Y, Pei X, Niu T, Korth-Bradley J, Fostvedt L. Implementing a Bayesian approach using Stan with Torsten: Population pharmacokinetics analysis of somatrogon. CPT: pharmacometrics & systems pharmacology 14(2):351–364 (2025).
   ·  DOI: [10.1002/psp4.13279](https://doi.org/10.1002/psp4.13279)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2025_somatrogon`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2025_somatrogon.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, WT = 15, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2025_somatrogon`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2025_somatrogon.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, WT = 15, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Wang Y, Pei X, Niu T, Korth-Bradley J, Fostvedt L. Implementing a Bayesian appro
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_somatrogon/Somatrogon_Wang2025_nlmixr2lib/Somatrogon_Wang2025_nlmixr2lib.svg" alt="Somatrogon_Wang2025_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,6 +43,23 @@ Wang Y, Pei X, Niu T, Korth-Bradley J, Fostvedt L. Implementing a Bayesian appro
 | tlag | tlag | 1.116 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_somatrogon/Somatrogon_Wang2025_nlmixr2lib/Somatrogon_Wang2025_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wang_2025_somatrogon` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_ada_cl` | -0.111 |  | as estimated |
+| `e_wt_cl_q` | 1.258 |  | as estimated |
+| `e_wt_vc_vp` | 1.341 |  | as estimated |
+| `lcl` | 0.478 | L/h | log (shown back-transformed) |
+| `lka` | 0.178 | 1/h | log (shown back-transformed) |
+| `lq` | 0.065 | L/h | log (shown back-transformed) |
+| `ltlag` | 1.116 | h | log (shown back-transformed) |
+| `lvc` | 6.805 | L | log (shown back-transformed) |
+| `lvp` | 2.303 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -90,113 +107,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Wang_2025_somatrogon (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp413279-tbl-0005:row2:col1 = '0.472 (0.406, 0.538) a'
-- unparsed cell psp413279-tbl-0005:row2:col2 = '0.478 (0.416, 0.545)'
-- unparsed cell psp413279-tbl-0005:row2:col6 = '0.489 (0.429, 0.557)'
-- unparsed cell psp413279-tbl-0005:row2:col10 = '0.524 (0.473, 0.578)'
-- unparsed cell psp413279-tbl-0005:row3:col1 = '0.014 (0.009, 0.018) a'
-- unparsed cell psp413279-tbl-0005:row3:col2 = '0.065 (0.039, 0.098)'
-- unparsed cell psp413279-tbl-0005:row3:col6 = '0.063 (0.038, 0.093)'
-- unparsed cell psp413279-tbl-0005:row3:col10 = '0.052 (0.031, 0.079)'
-- unparsed cell psp413279-tbl-0005:row4:col1 = '10.9 (8.696, 13.104) a'
-- unparsed cell psp413279-tbl-0005:row4:col2 = '6.805 (4.775, 9.503)'
-- unparsed cell psp413279-tbl-0005:row4:col6 = '7.563 (5.397, 10.066)'
-- unparsed cell psp413279-tbl-0005:row4:col10 = '9.952 (8.454, 11.431)'
-- unparsed cell psp413279-tbl-0005:row5:col1 = '2.37 (0.314, 4.426) a'
-- unparsed cell psp413279-tbl-0005:row5:col2 = '2.303 (1.568, 3.125)'
-- unparsed cell psp413279-tbl-0005:row5:col6 = '2.252 (1.582, 3.077)'
-- unparsed cell psp413279-tbl-0005:row5:col10 = '2.042 (1.456, 2.713)'
-- unparsed cell psp413279-tbl-0005:row6:col1 = '0.313 (0.227, 0.399) a'
-- unparsed cell psp413279-tbl-0005:row6:col2 = '0.178 (0.11, 0.309)'
-- unparsed cell psp413279-tbl-0005:row6:col6 = '0.194 (0.111, 0.343)'
-- unparsed cell psp413279-tbl-0005:row6:col10 = '0.256 (0.139, 0.477)'
-- unparsed cell psp413279-tbl-0005:row7:col1 = '0.55 (0.475, 0.625) a'
-- unparsed cell psp413279-tbl-0005:row7:col2 = '0.691 (0.655, 0.728)'
-- unparsed cell psp413279-tbl-0005:row7:col6 = '0.692 (0.657, 0.728)'
-- unparsed cell psp413279-tbl-0005:row7:col10 = '0.694 (0.656, 0.733)'
-- unparsed cell psp413279-tbl-0005:row8:col1 = '0.353 (0.184, 0.522) a'
-- unparsed cell psp413279-tbl-0005:row8:col2 = '1.116 (0.282, 1.625)'
-- unparsed cell psp413279-tbl-0005:row8:col6 = '1.002 (0.225, 1.589)'
-- unparsed cell psp413279-tbl-0005:row8:col10 = '0.784 (0.143, 1.436)'
-- unparsed cell psp413279-tbl-0005:row9:col1 = '1.26 (0.994, 1.526) a'
-- unparsed cell psp413279-tbl-0005:row9:col2 = '1.258 (0.83, 1.715)'
-- unparsed cell psp413279-tbl-0005:row9:col6 = '1.265 (0.819, 1.703)'
-- unparsed cell psp413279-tbl-0005:row9:col10 = '1.324 (0.892, 1.742)'
-- unparsed cell psp413279-tbl-0005:row10:col1 = '1.74 (1.462, 2.018) a'
-- unparsed cell psp413279-tbl-0005:row10:col2 = '1.341 (0.722, 2.004)'
-- unparsed cell psp413279-tbl-0005:row10:col6 = '1.354 (0.692, 2.019)'
-- unparsed cell psp413279-tbl-0005:row10:col10 = '1.448 (0.846, 2.067)'
-- unparsed cell psp413279-tbl-0005:row11:col1 = '−0.258 (−0.274, −0.242) b'
-- unparsed cell psp413279-tbl-0005:row11:col2 = '−0.111 (−0.267, 0.063)'
-- unparsed cell psp413279-tbl-0005:row11:col6 = '−0.115 (−0.268, 0.062)'
-- unparsed cell psp413279-tbl-0005:row11:col10 = '−0.117 (−0.287, 0.054)'
-- unparsed cell psp413279-tbl-0005:row12:col2 = '0.058 (0.021, 0.113)'
-- unparsed cell psp413279-tbl-0005:row12:col6 = '0.060 (0.022, 0.12)'
-- unparsed cell psp413279-tbl-0005:row12:col10 = '0.076 (0.026, 0.151)'
-- unparsed cell psp413279-tbl-0005:row13:col2 = '0.106 (0.02, 0.224)'
-- unparsed cell psp413279-tbl-0005:row13:col6 = '0.104 (0.024, 0.223)'
-- unparsed cell psp413279-tbl-0005:row13:col10 = '0.131 (0.036, 0.264)'
-- unparsed cell psp413279-tbl-0005:row14:col2 = '0.352 (0.113, 0.685)'
-- unparsed cell psp413279-tbl-0005:row14:col6 = '0.320 (0.113, 0.623)'
-- unparsed cell psp413279-tbl-0005:row14:col10 = '0.325 (0.108, 0.626)'
-- unparsed cell psp413279-tbl-0005:row15:col2 = '−0.024 (−0.115, 0.06)'
-- unparsed cell psp413279-tbl-0005:row15:col6 = '−0.026 (−0.117, 0.059)'
-- unparsed cell psp413279-tbl-0005:row15:col10 = '−0.017 (−0.133, 0.094)'
-- unparsed cell psp413279-tbl-0005:row16:col2 = '0.006 (−0.191, 0.235)'
-- unparsed cell psp413279-tbl-0005:row16:col6 = '0.002 (−0.192, 0.213)'
-- unparsed cell psp413279-tbl-0005:row16:col10 = '−0.007 (−0.224, 0.245)'
-- unparsed cell psp413279-tbl-0005:row17:col2 = '0.307 (0.069, 0.711)'
-- unparsed cell psp413279-tbl-0005:row17:col6 = '0.338 (0.07, 0.776)'
-- unparsed cell psp413279-tbl-0005:row17:col10 = '0.372 (0.077, 0.859)'
-- unparsed cell psp413279-tbl-0005:row18:col2 = '0.005 (−0.04, 0.049)'
-- unparsed cell psp413279-tbl-0005:row18:col6 = '0.003 (−0.045, 0.048)'
-- unparsed cell psp413279-tbl-0005:row18:col10 = '0.002 (−0.06, 0.058)'
-- unparsed cell psp413279-tbl-0005:row19:col2 = '−0.007 (−0.136, 0.108)'
-- unparsed cell psp413279-tbl-0005:row19:col6 = '−0.011 (−0.131, 0.11)'
-- unparsed cell psp413279-tbl-0005:row19:col10 = '−0.013 (−0.145, 0.112)'
-- unparsed cell psp413279-tbl-0005:row20:col2 = '0.000 (−0.121, 0.122)'
-- unparsed cell psp413279-tbl-0005:row20:col6 = '0.003 (−0.134, 0.134)'
-- unparsed cell psp413279-tbl-0005:row20:col10 = '0.000 (−0.145, 0.145)'
-- unparsed cell psp413279-tbl-0005:row21:col2 = '0.096 (0.017, 0.266)'
-- unparsed cell psp413279-tbl-0005:row21:col6 = '0.095 (0.017, 0.25)'
-- unparsed cell psp413279-tbl-0005:row21:col10 = '0.098 (0.018, 0.26)'
-- unparsed cell Wang_2025_table_4:row0:col2 = 'U (0, 5)'
-- unparsed cell Wang_2025_table_4:row0:col3 = 'N (0.472, 2)'
-- unparsed cell Wang_2025_table_4:row0:col4 = 'N (0.472, 0.5)'
-- unparsed cell Wang_2025_table_4:row1:col2 = 'U (0, 5)'
-- unparsed cell Wang_2025_table_4:row1:col3 = 'N (0.0135, 0.1)'
-- unparsed cell Wang_2025_table_4:row1:col4 = 'N (0.0135, 0.05)'
-- unparsed cell Wang_2025_table_4:row2:col2 = 'U (0, 20)'
-- unparsed cell Wang_2025_table_4:row2:col3 = 'N (10.9, 3)'
-- unparsed cell Wang_2025_table_4:row2:col4 = 'N (10.9, 1)'
-- unparsed cell Wang_2025_table_4:row3:col2 = 'U (0, 20)'
-- unparsed cell Wang_2025_table_4:row3:col3 = 'N (2.37, 3)'
-- unparsed cell Wang_2025_table_4:row3:col4 = 'N (2.37, 1)'
-- unparsed cell Wang_2025_table_4:row4:col2 = 'U (0, 5)'
-- unparsed cell Wang_2025_table_4:row4:col3 = 'N (0.313, 1)'
-- unparsed cell Wang_2025_table_4:row4:col4 = 'N (0.313, 0.5)'
-- unparsed cell Wang_2025_table_4:row5:col2 = 'U (0, 5)'
-- unparsed cell Wang_2025_table_4:row5:col3 = 'N (0.55, 1)'
-- unparsed cell Wang_2025_table_4:row5:col4 = 'N (0.55, 0.5)'
-- unparsed cell Wang_2025_table_4:row6:col2 = 'U (0, 5)'
-- unparsed cell Wang_2025_table_4:row6:col3 = 'N (0.353, 1)'
-- unparsed cell Wang_2025_table_4:row6:col4 = 'N (0.353, 0.5)'
-- unparsed cell Wang_2025_table_4:row7:col2 = 'U (0, 5)'
-- unparsed cell Wang_2025_table_4:row7:col3 = 'N (1.26, 3)'
-- unparsed cell Wang_2025_table_4:row7:col4 = 'N (1.26, 1)'
-- unparsed cell Wang_2025_table_4:row8:col2 = 'U (0, 5)'
-- unparsed cell Wang_2025_table_4:row8:col3 = 'N (1.74, 3)'
-- unparsed cell Wang_2025_table_4:row8:col4 = 'N (1.74, 1)'
-- unparsed cell Wang_2025_table_4:row9:col2 = 'U (−1, 5)'
-- unparsed cell Wang_2025_table_4:row9:col3 = 'N (−0.258, 3)'
-- unparsed cell Wang_2025_table_4:row9:col4 = 'N (−0.258, 1)'
-- companion parameter table 4 transcribed (10 record(s))
-- LLM selected parameter table(s) 4, 5
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -310,5 +223,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsomatrogon%5D%20Somatrogon_Wang2025_nlmixr2lib&amp;body=Drug%3A%20somatrogon%0ARecord%3A%20Somatrogon_Wang2025_nlmixr2lib%0APaper%3A%20Wang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_somatrogon%2FSomatrogon_Wang2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 09:21 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsomatrogon%5D%20Somatrogon_Wang2025_nlmixr2lib&amp;body=Drug%3A%20somatrogon%0ARecord%3A%20Somatrogon_Wang2025_nlmixr2lib%0APaper%3A%20Wang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_somatrogon%2FSomatrogon_Wang2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

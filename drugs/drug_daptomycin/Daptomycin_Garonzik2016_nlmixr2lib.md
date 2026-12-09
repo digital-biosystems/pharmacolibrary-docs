@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states dap, bact_susceptible1, bact_susceptible2, bact_intermediate1, bact_intermediate2, bact_resistant1, bact_resistant2 (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="daptomycin" model-id="Daptomycin_Garonzik2016_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="daptomycin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Garonzik_2016)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Garonzik_2016_daptomycin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Garonzik_2016_daptomycin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at HS = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Garonzik_2016_daptomycin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Garonzik_2016_daptomycin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at HS = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,45 @@ not matched (stem Garonzik_2016)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 24 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Garonzik_2016_daptomycin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `beta_lag` | 10 |  | as estimated | yes |
+| `cfu0_log10` | 6.22 | log10 CFU/mL | as estimated |  |
+| `cfum_log10` | 9.2 | log10 CFU/mL | as estimated |  |
+| `fr_k12i` | 1 |  | as estimated | yes |
+| `fr_k12r` | 0.0442 |  | as estimated |  |
+| `fri_log10` | -3.65 |  | as estimated |  |
+| `frr_log10` | -5.67 |  | as estimated |  |
+| `ic50_k12_log10` | 7.81 | log10 CFU/mL | as estimated |  |
+| `imax_k12` | 0.99 |  | as estimated | yes |
+| `kmax_r` | 0 | 1/h | as estimated | yes |
+| `lfact_hs10` | 0.346 |  | log (shown back-transformed) |  |
+| `lfact_hs30` | 0.284 |  | log (shown back-transformed) |  |
+| `lfact_hs50` | 0.239 |  | log (shown back-transformed) |  |
+| `lfact_hs70` | 0.252 |  | log (shown back-transformed) |  |
+| `lk21` | 50 | 1/h | log (shown back-transformed) | yes |
+| `lkc50` | 4.81 | mg/L | log (shown back-transformed) |  |
+| `lkmax_i` | 1.45 | 1/h | log (shown back-transformed) |  |
+| `lkmax_s` | 14 | 1/h | log (shown back-transformed) |  |
+| `lmtt_k12` | 20.2 | h | log (shown back-transformed) |  |
+| `lmtt_lag` | 75.5 | h | log (shown back-transformed) |  |
+| `lsc50` | 0.0468 | mg/L | log (shown back-transformed) |  |
+| `smax_i` | 0.515 |  | as estimated |  |
+| `smax_r` | 0 |  | as estimated | yes |
+| `smax_s` | 0.99 |  | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +77,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states dap, bact_susceptible1, bact_susceptible2, bact_intermediate1, bact_intermediate2, bact_resistant1, bact_resistant2 (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states dap, bact_susceptible1, bact_susceptible2, bact_intermediate1, bact_intermediate2, bact_resistant1, bact_resistant2), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +90,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +130,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdaptomycin%5D%20Daptomycin_Garonzik2016_nlmixr2lib&amp;body=Drug%3A%20daptomycin%0ARecord%3A%20Daptomycin_Garonzik2016_nlmixr2lib%0APaper%3A%20Garonzik_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_daptomycin%2FDaptomycin_Garonzik2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdaptomycin%5D%20Daptomycin_Garonzik2016_nlmixr2lib&amp;body=Drug%3A%20daptomycin%0ARecord%3A%20Daptomycin_Garonzik2016_nlmixr2lib%0APaper%3A%20Garonzik_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_daptomycin%2FDaptomycin_Garonzik2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

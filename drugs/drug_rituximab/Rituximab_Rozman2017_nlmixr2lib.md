@@ -14,7 +14,7 @@
 ## Citation
 not matched (stem Rozman_2017)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Rozman_2017_rituximab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Rozman_2017_rituximab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 60, PFS_EVENT = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Rozman_2017_rituximab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Rozman_2017_rituximab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 60, PFS_EVENT = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ not matched (stem Rozman_2017)
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_rituximab v1_rituximab q_rituximab v2_rituximab"></div>
 
@@ -42,6 +42,24 @@ not matched (stem Rozman_2017)
 | vp | V2 | 8.61 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rituximab/Rituximab_Rozman2017_nlmixr2lib/Rituximab_Rozman2017_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Rozman_2017_rituximab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_age_cl_ss` | -0.0082 | 1/year | as estimated |  |
+| `e_pfs_event_cl_exp_kdes` | -0.822 |  | as estimated |  |
+| `e_sexf_vc` | -0.214 |  | as estimated |  |
+| `e_wt_cl_ss` | 1.23 |  | as estimated |  |
+| `lcl_exp_component` | 0.278 | L/day | log (shown back-transformed) |  |
+| `lcl_exp_inf` | 0.252 | L/day | log (shown back-transformed) | 18.5 |
+| `lcl_exp_kdes` | 0.143 | 1/day | log (shown back-transformed) | 161 |
+| `lq` | 1.02 | L/day | log (shown back-transformed) |  |
+| `lvc` | 4.62 | L | log (shown back-transformed) |  |
+| `lvp` | 8.61 | L | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -82,7 +100,7 @@ Extracted — rituximab: CL 0.0221 L/h, V1 4.62 L, Q 0.0425 L/h, V2 8.61 L.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -131,5 +149,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brituximab%5D%20Rituximab_Rozman2017_nlmixr2lib&amp;body=Drug%3A%20rituximab%0ARecord%3A%20Rituximab_Rozman2017_nlmixr2lib%0APaper%3A%20Rozman_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rituximab%2FRituximab_Rozman2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brituximab%5D%20Rituximab_Rozman2017_nlmixr2lib&amp;body=Drug%3A%20rituximab%0ARecord%3A%20Rituximab_Rozman2017_nlmixr2lib%0APaper%3A%20Rozman_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rituximab%2FRituximab_Rozman2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

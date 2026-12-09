@@ -2,11 +2,20 @@
  "dose_source": "library default",
  "model_id": "Fluorouracil_Deyme2019_klein_38",
  "molar_masses": {
-  "central.C": 0.1300772
+  "central.C": 0.1300772,
+  "peripheral.C": 0.1300772,
+  "peripheral2.C": 0.1300772
  },
  "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment",
+  "peripheral2.C": "second peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C",
+  "peripheral2.C"
  ],
  "parameters": {
   "Cl": 7e-06,

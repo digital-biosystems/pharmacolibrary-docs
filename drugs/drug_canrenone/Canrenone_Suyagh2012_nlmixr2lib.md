@@ -7,13 +7,13 @@
 
 > ## <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
 
-<div class="pk-model-meta" hidden drug="canrenone" model-id="Canrenone_Suyagh2012_nlmixr2lib" status="not_modelled" stale="false" population="paediatric patients" measured-compound="canrenone" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="canrenone" model-id="Canrenone_Suyagh2012_nlmixr2lib" status="not_modelled" stale="false" population="" measured-compound="canrenone" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Suyagh M, Hawwa AF, Collier PS, Millership JS, Kole P, Millar M et al. Population pharmacokinetic model of canrenone after intravenous administration of potassium canrenoate to paediatric patients. British journal of clinical pharmacology 74(5):864–872 (2012).
   ·  DOI: [10.1111/j.1365-2125.2012.04257.x](https://doi.org/10.1111/j.1365-2125.2012.04257.x)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Suyagh_2012_canrenone`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Suyagh_2012_canrenone.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Suyagh_2012_canrenone`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Suyagh_2012_canrenone.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -21,19 +21,17 @@ Suyagh M, Hawwa AF, Collier PS, Millership JS, Kole P, Millar M et al. Populatio
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed potassium canrenoate, measured canrenone.
-
 ## Model
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 5 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_canrenone/Canrenone_Suyagh2012_nlmixr2lib/Canrenone_Suyagh2012_nlmixr2lib.svg" alt="Canrenone_Suyagh2012_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Not simulated": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_canrenone v1_f_canrenone kabs_canrenone"></div>
 
@@ -44,6 +42,19 @@ Suyagh M, Hawwa AF, Collier PS, Millership JS, Kole P, Millar M et al. Populatio
 | ka | kabs | 5.25 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_canrenone/Canrenone_Suyagh2012_nlmixr2lib/Canrenone_Suyagh2012_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Suyagh_2012_canrenone` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `lcl` | 11.4 | L/h | log (shown back-transformed) |  |
+| `lka` | 5.25 | 1/h | log (shown back-transformed) |  |
+| `lvc` | 374.2 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -89,17 +100,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Suyagh_2012_canrenone (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Suyagh_2012_table_2:row0:col4 = '1.87 Ϯ 1.56'
-- unparsed cell Suyagh_2012_table_2:row1:col4 = '34.00 Ϯ 42.95'
-- unparsed cell Suyagh_2012_table_2:row2:col4 = '12.12 Ϯ 4.34'
-- unparsed cell Suyagh_2012_table_2:row3:col4 = '0.35 Ϯ 0.14'
-- unparsed cell Suyagh_2012_table_2:row4:col4 = '5.36 Ϯ 1.18'
-- companion parameter table 2 transcribed (20 record(s))
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -204,5 +207,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcanrenone%5D%20Canrenone_Suyagh2012_nlmixr2lib&amp;body=Drug%3A%20canrenone%0ARecord%3A%20Canrenone_Suyagh2012_nlmixr2lib%0APaper%3A%20Suyagh_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_canrenone%2FCanrenone_Suyagh2012_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 17:47 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcanrenone%5D%20Canrenone_Suyagh2012_nlmixr2lib&amp;body=Drug%3A%20canrenone%0ARecord%3A%20Canrenone_Suyagh2012_nlmixr2lib%0APaper%3A%20Suyagh_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_canrenone%2FCanrenone_Suyagh2012_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

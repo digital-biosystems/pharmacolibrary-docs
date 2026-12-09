@@ -14,7 +14,7 @@
 ## Citation
 not matched (stem Oggianu_2020)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Oggianu_2020_atomoxetine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Oggianu_2020_atomoxetine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2D6_PM = 0, WT = 73, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Oggianu_2020_atomoxetine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Oggianu_2020_atomoxetine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2D6_PM = 0, WT = 73, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ not matched (stem Oggianu_2020)
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_atomoxetine v1_f_atomoxetine kabs_atomoxetine"></div>
 
@@ -41,6 +41,23 @@ not matched (stem Oggianu_2020)
 | ka | kabs | 0.926 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_atomoxetine/Atomoxetine_Oggianu2020_nlmixr2lib/Atomoxetine_Oggianu2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Oggianu_2020_atomoxetine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `bp` | 0.605 |  | as estimated | yes |
+| `e_cyp2d6_pm_cl` | -2.337 |  | as estimated | yes |
+| `lcl` | 26.4 | L/h | log (shown back-transformed) | yes |
+| `lka` | 0.926 | 1/h | log (shown back-transformed) | yes |
+| `lqh` | 90 | L/h | log (shown back-transformed) | yes |
+| `lvh` | 1.648 | L | log (shown back-transformed) | yes |
+| `lvss` | 0.71 | L/kg | log (shown back-transformed) | yes |
+| `sdlcl_em` | 0.5198 |  | as estimated | yes |
+| `sdlcl_pm` | 0.1786 |  | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -80,7 +97,7 @@ Extracted — atomoxetine: CL/F 16.2 L/h, V1/F 50.2 L, kabs 0.926 1/h.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -127,5 +144,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batomoxetine%5D%20Atomoxetine_Oggianu2020_nlmixr2lib&amp;body=Drug%3A%20atomoxetine%0ARecord%3A%20Atomoxetine_Oggianu2020_nlmixr2lib%0APaper%3A%20Oggianu_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_atomoxetine%2FAtomoxetine_Oggianu2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batomoxetine%5D%20Atomoxetine_Oggianu2020_nlmixr2lib&amp;body=Drug%3A%20atomoxetine%0ARecord%3A%20Atomoxetine_Oggianu2020_nlmixr2lib%0APaper%3A%20Oggianu_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_atomoxetine%2FAtomoxetine_Oggianu2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

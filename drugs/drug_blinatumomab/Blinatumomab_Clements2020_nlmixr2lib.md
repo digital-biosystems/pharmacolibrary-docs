@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's terminal half-life (paper 5.11, model 1.87); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="blinatumomab" model-id="Blinatumomab_Clements2020_nlmixr2lib" status="needs_review" stale="false" population="pediatric and adult patients with hematological malignancies" measured-compound="blinatumomab" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="blinatumomab" model-id="Blinatumomab_Clements2020_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="blinatumomab" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Clements JD, Zhu M, Kuchimanchi M, Terminello B, Doshi S. Population Pharmacokinetics of Blinatumomab in Pediatric and Adult Patients with Hematological Malignancies. Clinical pharmacokinetics 59(4):463–474 (2020).
   ·  DOI: [10.1007/s40262-019-00823-8](https://doi.org/10.1007/s40262-019-00823-8)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Clements_2020_blinatumomab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Clements_2020_blinatumomab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.876, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Clements_2020_blinatumomab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Clements_2020_blinatumomab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.876, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Clements JD, Zhu M, Kuchimanchi M, Terminello B, Doshi S. Population Pharmacokin
 
 **Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 2 mapped to a Modelica template; the nlmixr2lib model has 4 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_blinatumomab/Blinatumomab_Clements2020_nlmixr2lib/Blinatumomab_Clements2020_nlmixr2lib.svg" alt="Blinatumomab_Clements2020_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_blinatumomab v1_blinatumomab"></div>
 
@@ -43,6 +43,18 @@ Clements JD, Zhu M, Kuchimanchi M, Terminello B, Doshi S. Population Pharmacokin
 | vc | V1 | 5.98 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_blinatumomab/Blinatumomab_Clements2020_nlmixr2lib/Blinatumomab_Clements2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Clements_2020_blinatumomab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_bsa_cl` | 0.62 |  | as estimated |
+| `expSd` | 0.559 |  | as estimated |
+| `lcl` | 2.22 | L/h | log (shown back-transformed) |
+| `lvc` | 5.98 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -83,15 +95,9 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 **Interpretation flags:**
 - imported from nlmixr2lib model Clements_2020_blinatumomab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- transposed table Clements_2020_table_2: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- companion parameter table 2 transcribed (16 record(s))
-- LLM selected parameter table(s) 2
-- dropped sensitivity-analysis table(s) 3 from the LLM selection — perturbations of a model, not a model
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -198,5 +204,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bblinatumomab%5D%20Blinatumomab_Clements2020_nlmixr2lib&amp;body=Drug%3A%20blinatumomab%0ARecord%3A%20Blinatumomab_Clements2020_nlmixr2lib%0APaper%3A%20Clements_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_blinatumomab%2FBlinatumomab_Clements2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 10:24 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bblinatumomab%5D%20Blinatumomab_Clements2020_nlmixr2lib&amp;body=Drug%3A%20blinatumomab%0ARecord%3A%20Blinatumomab_Clements2020_nlmixr2lib%0APaper%3A%20Clements_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_blinatumomab%2FBlinatumomab_Clements2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

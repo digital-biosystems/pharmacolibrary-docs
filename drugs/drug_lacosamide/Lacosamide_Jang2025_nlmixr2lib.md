@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0128, model 0.00697); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="lacosamide" model-id="Lacosamide_Jang2025_nlmixr2lib" status="needs_review" stale="false" population="epilepsy patients" measured-compound="lacosamide" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="lacosamide" model-id="Lacosamide_Jang2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="lacosamide" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Jang Y, Ahn SJ, Lee S, Kim Y, Lee HS, Lee YK et al. Saliva-based lacosamide monitoring paves the way toward personalized epilepsy pharmacotherapy. Scientific reports 15(1):19181 (2025).
   ·  DOI: [10.1038/s41598-025-04044-x](https://doi.org/10.1038/s41598-025-04044-x)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jang_2025_lacosamide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jang_2025_lacosamide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.856, CONMED_CBZ = 0, CONMED_PB = 0, CRCL = 107, CYP2C19_PM = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jang_2025_lacosamide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jang_2025_lacosamide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BSA = 1.856, CONMED_CBZ = 0, CONMED_PB = 0, CRCL = 107, CYP2C19_PM = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Jang Y, Ahn SJ, Lee S, Kim Y, Lee HS, Lee YK et al. Saliva-based lacosamide moni
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_lacosamide/Lacosamide_Jang2025_nlmixr2lib/Lacosamide_Jang2025_nlmixr2lib.svg" alt="Lacosamide_Jang2025_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_lacosamide v1_f_lacosamide kabs_lacosamide"></div>
 
@@ -44,6 +44,23 @@ Jang Y, Ahn SJ, Lee S, Kim Y, Lee HS, Lee YK et al. Saliva-based lacosamide moni
 | ka | kabs | 6.47 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_lacosamide/Lacosamide_Jang2025_nlmixr2lib/Lacosamide_Jang2025_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Jang_2025_lacosamide` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_bsa_vc` | 1.37 |  | as estimated | yes |
+| `e_conmed_cbz_cl` | 0.771 |  | as estimated |  |
+| `e_conmed_pb_cl` | 0.467 |  | as estimated |  |
+| `e_crcl_cl` | 0.579 |  | as estimated |  |
+| `e_cyp2c19_pm_cl` | 0.8034 |  | as estimated |  |
+| `lcl` | 1.78 | L/h | log (shown back-transformed) |  |
+| `lfsaliva` | 1.44 |  | log (shown back-transformed) |  |
+| `lka` | 6.47 | 1/h | log (shown back-transformed) | yes |
+| `lvc` | 41.6 | L | log (shown back-transformed) | yes |
+
 
 ## Caveats
 
@@ -89,56 +106,9 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 **Interpretation flags:**
 - imported from nlmixr2lib model Jang_2025_lacosamide (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab1:row2:col4 = '0.029*'
-- unparsed cell Tab1:row3:col1 = '67 (54.5%)'
-- unparsed cell Tab1:row3:col2 = '53 (55.8%)'
-- unparsed cell Tab1:row3:col3 = '14 (50%)'
-- unparsed cell Tab1:row9:col1 = '113 (91.9%)'
-- unparsed cell Tab1:row9:col2 = '86 (90.5%)'
-- unparsed cell Tab1:row9:col3 = '27 (96.4%)'
-- unparsed cell Tab1:row15:col1 = '37 (30.3%)'
-- unparsed cell Tab1:row15:col2 = '26 (27.4%)'
-- unparsed cell Tab1:row15:col3 = '11 (39.3%)'
-- unparsed cell Tab1:row16:col1 = '63 (51.2%)'
-- unparsed cell Tab1:row16:col2 = '63 (66.3%)'
-- unparsed cell Tab1:row24:col1 = '101 (83.5%)'
-- unparsed cell Tab1:row24:col2 = '77 (82.8%)'
-- unparsed cell Tab1:row24:col3 = '24 (85.7%)'
-- unparsed cell Tab1:row25:col1 = '18 (14.9%)'
-- unparsed cell Tab1:row25:col2 = '16 (17.4%)'
-- unparsed cell Tab1:row25:col3 = '2 (7.4%)'
-- unparsed cell Tab1:row26:col1 = '79 (65.3%)'
-- unparsed cell Tab1:row26:col2 = '58 (63.0%)'
-- unparsed cell Tab1:row26:col3 = '21 (77.8%)'
-- unparsed cell Tab1:row27:col1 = '12 (9.9%)'
-- unparsed cell Tab1:row27:col2 = '10 (10.9%)'
-- unparsed cell Tab1:row27:col3 = '2 (7.4%)'
-- unparsed cell Tab1:row28:col1 = '7 (5.8%)'
-- unparsed cell Tab1:row28:col2 = '6 (6.5%)'
-- unparsed cell Tab1:row28:col3 = '1 (3.7%)'
-- unparsed cell Tab1:row31:col1 = '109 (88.6%)'
-- unparsed cell Tab1:row31:col2 = '86 (90.5%)'
-- unparsed cell Tab1:row31:col3 = '23 (82.1%)'
-- unparsed cell Tab1:row32:col1 = '4.25 [2.57–7]'
-- unparsed cell Tab1:row32:col2 = '4.21 [2.54–6.85]'
-- unparsed cell Tab1:row32:col3 = '4.25 [ 2.92–7.46]'
-- unparsed cell Tab1:row33:col1 = '59 (48.0%)'
-- unparsed cell Tab1:row33:col2 = '43 (45.3%)'
-- unparsed cell Tab1:row33:col3 = '16 (57.1%)'
-- unparsed cell Tab1:row34:col1 = '59 (48.0%)'
-- unparsed cell Tab1:row34:col2 = '43 (45.3%)'
-- unparsed cell Tab1:row34:col3 = '16 (57.1%)'
-- unparsed cell Tab1:row37:col1 = '4.67 [3.03–6.86]'
-- unparsed cell Tab1:row37:col2 = '5.17 [2.93–6.86]'
-- unparsed cell Tab1:row37:col3 = '3.83 [3.27–6.33]'
-- unparsed cell Tab1:row39:col4 = '0.026*'
-- unparsed cell Tab1:row42:col4 = '0.011*'
-- LLM region Jang_2025:discussion_prose: no JSON records returned
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -264,5 +234,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blacosamide%5D%20Lacosamide_Jang2025_nlmixr2lib&amp;body=Drug%3A%20lacosamide%0ARecord%3A%20Lacosamide_Jang2025_nlmixr2lib%0APaper%3A%20Jang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lacosamide%2FLacosamide_Jang2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 06:56 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blacosamide%5D%20Lacosamide_Jang2025_nlmixr2lib&amp;body=Drug%3A%20lacosamide%0ARecord%3A%20Lacosamide_Jang2025_nlmixr2lib%0APaper%3A%20Jang_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lacosamide%2FLacosamide_Jang2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

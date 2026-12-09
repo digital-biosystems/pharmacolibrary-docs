@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_kpd, effect (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Hepatitis B Vaccine (Recombinant)" model-id="HepatitisBVaccineRecombinant_Sandra2024_nlmixr2lib_sirna_mou" status="needs_review" stale="false" population="" measured-compound="hepatitis b vaccine (recombinant)" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Sandra_2024)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sandra_2024_siRNA_hbsag_mouse_mbma`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/therapeuticArea/Sandra_2024_siRNA_hbsag_mouse_mbma.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at TRT_AB729 = 0, TRT_ALG125755 = 0, TRT_ALG125819 = 0, TRT_ARB1467 = 0, TRT_ARB1740 = 0, TRT_ARC520 = 0, TRT_OLX703A = 0, TRT_SIHBV74 = 0, TRT_SIHBV74_77 = 0, TRT_SIHBV75 = 0, TRT_SIHBV76 = 0, TRT_SIHBV77 = 0, TRT_VIR2218 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sandra_2024_siRNA_hbsag_mouse_mbma`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/therapeuticArea/Sandra_2024_siRNA_hbsag_mouse_mbma.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at TRT_AB729 = 0, TRT_ALG125755 = 0, TRT_ALG125819 = 0, TRT_ARB1467 = 0, TRT_ARB1740 = 0, TRT_ARC520 = 0, TRT_OLX703A = 0, TRT_SIHBV74 = 0, TRT_SIHBV74_77 = 0, TRT_SIHBV75 = 0, TRT_SIHBV76 = 0, TRT_SIHBV77 = 0, TRT_VIR2218 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,42 @@ not matched (stem Sandra_2024)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 21 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Sandra_2024_siRNA_hbsag_mouse_mbma` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `lhill_ab729` | 0.9349 |  | as estimated |  |  |
+| `lhill_arb1740` | 0.708 |  | as estimated |  |  |
+| `lhill_other` | 0 |  | as estimated | yes |  |
+| `lhill_sihbv77` | 0.2723 |  | as estimated |  |  |
+| `lid50_ab729` | 8.397 | ng | as estimated |  |  |
+| `lid50_alg125755` | 8.746 | ng | as estimated |  |  |
+| `lid50_alg125819` | 8.913 | ng | as estimated |  |  |
+| `lid50_arb1467` | 4.82 | ng | as estimated |  |  |
+| `lid50_arb1740` | 4.277 | ng | as estimated |  |  |
+| `lid50_arc520` | 3.784 | ng | as estimated |  |  |
+| `lid50_olx703a` | 7.856 | ng | as estimated |  |  |
+| `lid50_sihbv74` | 3.891 | ng | as estimated |  |  |
+| `lid50_sihbv74_77` | 3.725 | ng | as estimated |  |  |
+| `lid50_sihbv75` | 5.117 | ng | as estimated |  |  |
+| `lid50_sihbv76` | 5.618 | ng | as estimated |  |  |
+| `lid50_sihbv77` | 5.613 | ng | as estimated |  |  |
+| `lid50_vir2218` | 8.916 | ng | as estimated |  |  |
+| `lkdeg` | 0.7196 | 1/day | log (shown back-transformed) |  | 32.18 |
+| `lkel_chol` | -1.426 | 1/day | as estimated |  |  |
+| `lkel_galnac` | -3.414 | 1/day | as estimated |  |  |
+| `lkel_lnp` | -1.989 | 1/day | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +73,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_kpd, effect (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot_kpd, effect), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +86,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +126,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhepatitis_b_vaccine_recombinant%5D%20HepatitisBVaccineRecombinant_Sandra2024_nlmixr2lib_sirna_mou&amp;body=Drug%3A%20hepatitis_b_vaccine_recombinant%0ARecord%3A%20HepatitisBVaccineRecombinant_Sandra2024_nlmixr2lib_sirna_mou%0APaper%3A%20Sandra_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_hepatitis_b_vaccine_recombinant%2FHepatitisBVaccineRecombinant_Sandra2024_nlmixr2lib_sirna_mou%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhepatitis_b_vaccine_recombinant%5D%20HepatitisBVaccineRecombinant_Sandra2024_nlmixr2lib_sirna_mou&amp;body=Drug%3A%20hepatitis_b_vaccine_recombinant%0ARecord%3A%20HepatitisBVaccineRecombinant_Sandra2024_nlmixr2lib_sirna_mou%0APaper%3A%20Sandra_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_hepatitis_b_vaccine_recombinant%2FHepatitisBVaccineRecombinant_Sandra2024_nlmixr2lib_sirna_mou%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

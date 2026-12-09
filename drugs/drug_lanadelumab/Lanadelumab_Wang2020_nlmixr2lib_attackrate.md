@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="lanadelumab" model-id="Lanadelumab_Wang2020_nlmixr2lib_attackrate" status="needs_review" stale="false" population="healthy subjects and patients with hereditary angioedema" measured-compound="lanadelumab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="lanadelumab" model-id="Lanadelumab_Wang2020_nlmixr2lib_attackrate" status="needs_review" stale="false" population="" measured-compound="lanadelumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Wang Y, Marier JF, Kassir N, Chang C, Martin P. Pharmacokinetics, Pharmacodynamics, and Exposure-Response of Lanadelumab for Hereditary Angioedema. Clinical and translational science 13(6):1208–1216 (2020).
   ·  DOI: [10.1111/cts.12806](https://doi.org/10.1111/cts.12806)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2020_lanadelumab_attackrate`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2020_lanadelumab_attackrate.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CAV = None, HAERATE_BL = 3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2020_lanadelumab_attackrate`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2020_lanadelumab_attackrate.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CAV = None, HAERATE_BL = 3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,27 @@ Wang Y, Marier JF, Kassir N, Chang C, Martin P. Pharmacokinetics, Pharmacodynami
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 6 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wang_2020_lanadelumab_attackrate` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_haerate_bl_base` | 0.697 |  | as estimated |  |
+| `emax` | -3.74 |  | as estimated |  |
+| `lbase` | 2.01 | events/month | log (shown back-transformed) | 59.8 |
+| `lec50` | 4.03 | ug/mL | log (shown back-transformed) |  |
+| `lkdelay` | 0.613 | 1/month | log (shown back-transformed) |  |
+| `slope_pbo` | -0.0824 | 1/month | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,79 +60,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates CAV), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Wang_2020_lanadelumab_attackrate (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- transposed table cts12806-tbl-0001: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- unparsed cell cts12806-tbl-0001:row0:col2 = '150 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row0:col5 = '0.0278 (0.0173–0.0458)'
-- unparsed cell cts12806-tbl-0001:row0:col6 = '300 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row0:col9 = '0.0292 (0.0168–0.0583)'
-- unparsed cell cts12806-tbl-0001:row0:col10 = '300 mg Q2W'
-- unparsed cell cts12806-tbl-0001:row0:col13 = '0.0295 (0.0188–0.0822)'
-- unparsed cell cts12806-tbl-0001:row1:col2 = '150 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row1:col5 = '14.8 (9.03–19.3)'
-- unparsed cell cts12806-tbl-0001:row1:col6 = '300 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row1:col9 = '14.9 (8.39–27.7)'
-- unparsed cell cts12806-tbl-0001:row1:col10 = '300 mg Q2W'
-- unparsed cell cts12806-tbl-0001:row1:col13 = '15.2 (10.2–31.3)'
-- unparsed cell cts12806-tbl-0001:row2:col2 = '150 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row2:col5 = '218 (132–346)'
-- unparsed cell cts12806-tbl-0001:row2:col6 = '300 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row2:col9 = '425 (217–740)'
-- unparsed cell cts12806-tbl-0001:row2:col10 = '300 mg Q2W'
-- unparsed cell cts12806-tbl-0001:row2:col13 = '422 (140–625)'
-- unparsed cell cts12806-tbl-0001:row3:col2 = '150 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row3:col5 = '7.77 (4.73–12.3)'
-- unparsed cell cts12806-tbl-0001:row3:col6 = '300 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row3:col9 = '15.2 (7.74–26.4)'
-- unparsed cell cts12806-tbl-0001:row3:col10 = '300 mg Q2W'
-- unparsed cell cts12806-tbl-0001:row3:col13 = '30.1 (10.0–44.6)'
-- unparsed cell cts12806-tbl-0001:row4:col2 = '150 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row4:col5 = '11.4 (7.22–17.6)'
-- unparsed cell cts12806-tbl-0001:row4:col6 = '300 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row4:col9 = '22.3 (11.1–40.4)'
-- unparsed cell cts12806-tbl-0001:row4:col10 = '300 mg Q2W'
-- unparsed cell cts12806-tbl-0001:row4:col13 = '35.5 (12.1–53.7)'
-- unparsed cell cts12806-tbl-0001:row5:col2 = '150 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row5:col5 = '4.47 (2.42–7.75)'
-- unparsed cell cts12806-tbl-0001:row5:col6 = '300 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row5:col9 = '8.66 (2.97–14.7)'
-- unparsed cell cts12806-tbl-0001:row5:col10 = '300 mg Q2W'
-- unparsed cell cts12806-tbl-0001:row5:col13 = '24.0 (8.56–42.4)'
-- unparsed cell cts12806-tbl-0001:row6:col2 = '150 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row6:col5 = '120 (96.0–217)'
-- unparsed cell cts12806-tbl-0001:row6:col6 = '300 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row6:col9 = '121 (73.0–191)'
-- unparsed cell cts12806-tbl-0001:row6:col10 = '300 mg Q2W'
-- unparsed cell cts12806-tbl-0001:row6:col13 = '97.4 (74.3–121)'
-- unparsed cell cts12806-tbl-0001:row7:col2 = '150 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row7:col5 = '351 (291–443)'
-- unparsed cell cts12806-tbl-0001:row7:col6 = '300 mg Q4W'
-- unparsed cell cts12806-tbl-0001:row7:col9 = '340 (234–416)'
-- unparsed cell cts12806-tbl-0001:row7:col10 = '300 mg Q2W'
-- unparsed cell cts12806-tbl-0001:row7:col13 = '352 (258–507)'
-- companion parameter table S7 transcribed (5 record(s), model stage 'base')
-- unparsed cell Wang_2020_table_S13:row1:col3 = '45.1%'
-- unparsed cell Wang_2020_table_S13:row2:col3 = '9.5%'
-- unparsed cell Wang_2020_table_S13:row5:col3 = '23.6%'
-- companion parameter table S13 transcribed (35 record(s), model stage 'final')
-- transposed table Wang_2020_table_S14: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- companion parameter table S14 transcribed (121 record(s))
-- LLM selected parameter table(s) 1, S7, S13, S14
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -159,5 +113,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blanadelumab%5D%20Lanadelumab_Wang2020_nlmixr2lib_attackrate&amp;body=Drug%3A%20lanadelumab%0ARecord%3A%20Lanadelumab_Wang2020_nlmixr2lib_attackrate%0APaper%3A%20Wang_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lanadelumab%2FLanadelumab_Wang2020_nlmixr2lib_attackrate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 01:16 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blanadelumab%5D%20Lanadelumab_Wang2020_nlmixr2lib_attackrate&amp;body=Drug%3A%20lanadelumab%0ARecord%3A%20Lanadelumab_Wang2020_nlmixr2lib_attackrate%0APaper%3A%20Wang_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lanadelumab%2FLanadelumab_Wang2020_nlmixr2lib_attackrate%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

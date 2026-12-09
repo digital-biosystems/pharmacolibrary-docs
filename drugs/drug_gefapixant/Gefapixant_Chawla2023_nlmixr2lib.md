@@ -5,15 +5,15 @@
 
 # gefapixant — `Gefapixant_Chawla2023_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="gefapixant" model-id="Gefapixant_Chawla2023_nlmixr2lib" status="accepted_with_caveats" stale="false" population="healthy adults and patients with refractory or unexplained chronic cough" measured-compound="gefapixant" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="gefapixant" model-id="Gefapixant_Chawla2023_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="gefapixant" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Chawla A, Largajolli A, Hussain A, Kleijn H, Ait-Oudhia S, Anton J et al. Population pharmacokinetic analysis of the P2X3-receptor antagonist gefapixant. CPT: pharmacometrics & systems pharmacology 12(8):1107–1118 (2023).
   ·  DOI: [10.1002/psp4.12978](https://doi.org/10.1002/psp4.12978)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chawla_2023_gefapixant`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chawla_2023_gefapixant.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 59, CRCL = 87.2, FED = 0, FORM_GEF_F02 = 0, SEXF = 0, WT = 74, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chawla_2023_gefapixant`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chawla_2023_gefapixant.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 59, CRCL = 87.2, FED = 0, FORM_GEF_F02 = 0, SEXF = 0, WT = 74, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -21,13 +21,11 @@ Chawla A, Largajolli A, Hussain A, Kleijn H, Ait-Oudhia S, Anton J et al. Popula
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed gefaxipant, measured gefapixant.
-
 ## Model
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_gefapixant/Gefapixant_Chawla2023_nlmixr2lib/Gefapixant_Chawla2023_nlmixr2lib.svg" alt="Gefapixant_Chawla2023_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -45,6 +43,28 @@ Chawla A, Largajolli A, Hussain A, Kleijn H, Ait-Oudhia S, Anton J et al. Popula
 | tlag | tlag | 0.432 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_gefapixant/Gefapixant_Chawla2023_nlmixr2lib/Gefapixant_Chawla2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chawla_2023_gefapixant` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_age_cl` | -0.229 |  | as estimated |
+| `e_age_vc` | 0.0911 |  | as estimated |
+| `e_crcl_cl` | 0.375 |  | as estimated |
+| `e_fed_ka` | -0.594 |  | as estimated |
+| `e_sex_cl` | 0.0931 |  | as estimated |
+| `e_sex_vc` | 0.181 |  | as estimated |
+| `e_wt_cl` | 0.35 |  | as estimated |
+| `e_wt_vc` | 0.541 |  | as estimated |
+| `lcl` | 10.3 | L/h | log (shown back-transformed) |
+| `lka` | 2.25 | 1/h | log (shown back-transformed) |
+| `lq` | 3.51 | L/h | log (shown back-transformed) |
+| `ltlag` | 0.432 | h | log (shown back-transformed) |
+| `lvc` | 101 | L | log (shown back-transformed) |
+| `lvp` | 32.8 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -94,7 +114,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -209,5 +229,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgefapixant%5D%20Gefapixant_Chawla2023_nlmixr2lib&amp;body=Drug%3A%20gefapixant%0ARecord%3A%20Gefapixant_Chawla2023_nlmixr2lib%0APaper%3A%20Chawla_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gefapixant%2FGefapixant_Chawla2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 22:27 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgefapixant%5D%20Gefapixant_Chawla2023_nlmixr2lib&amp;body=Drug%3A%20gefapixant%0ARecord%3A%20Gefapixant_Chawla2023_nlmixr2lib%0APaper%3A%20Chawla_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gefapixant%2FGefapixant_Chawla2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 1500 mg oral (N03AX14)",
  "model_id": "Levetiracetam_Wang2012_reference",
  "molar_masses": {
-  "central.C": 0.170212
+  "central.C": 0.170212,
+  "peripheral.C": 0.170212
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 2.744444444444444e-07,

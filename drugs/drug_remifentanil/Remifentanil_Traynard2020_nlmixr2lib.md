@@ -13,7 +13,7 @@
 ## Citation
 not matched (stem Traynard_2020)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Traynard_2020_remifentanil`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Traynard_2020_remifentanil.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 36.6299, LBM = 55.1554, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Traynard_2020_remifentanil`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Traynard_2020_remifentanil.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 36.6299, LBM = 55.1554, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,11 +25,11 @@ not matched (stem Traynard_2020)
 
 **Structure:** 3-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 13 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_remifentanil v1_remifentanil q_remifentanil v2_remifentanil q2_remifentanil v3_remifentanil"></div>
 
@@ -43,6 +43,27 @@ not matched (stem Traynard_2020)
 | vp2 | V3 | 10.76 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_remifentanil/Remifentanil_Traynard2020_nlmixr2lib/Remifentanil_Traynard2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Traynard_2020_remifentanil` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_age_cl` | -0.3204 |  | as estimated |
+| `e_age_q` | -0.9506 |  | as estimated |
+| `e_age_q2` | -0.869 |  | as estimated |
+| `e_age_vp2` | -0.4624 |  | as estimated |
+| `e_lbm_cl` | 0.4107 |  | as estimated |
+| `e_lbm_vc` | 1.262 |  | as estimated |
+| `e_sex_vp2` | 0.2712 |  | as estimated |
+| `lcl` | 2.569 | L/min | log (shown back-transformed) |
+| `lq` | 0.08255 | L/min | log (shown back-transformed) |
+| `lq2` | 1.926 | L/min | log (shown back-transformed) |
+| `lvc` | 4.859 | L | log (shown back-transformed) |
+| `lvp` | 7.59 | L | log (shown back-transformed) |
+| `lvp2` | 8.204 | L | log (shown back-transformed) |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -85,7 +106,7 @@ The check had no reference to compare the clearance against, so the value is unv
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -136,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bremifentanil%5D%20Remifentanil_Traynard2020_nlmixr2lib&amp;body=Drug%3A%20remifentanil%0ARecord%3A%20Remifentanil_Traynard2020_nlmixr2lib%0APaper%3A%20Traynard_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_remifentanil%2FRemifentanil_Traynard2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bremifentanil%5D%20Remifentanil_Traynard2020_nlmixr2lib&amp;body=Drug%3A%20remifentanil%0ARecord%3A%20Remifentanil_Traynard2020_nlmixr2lib%0APaper%3A%20Traynard_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_remifentanil%2FRemifentanil_Traynard2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

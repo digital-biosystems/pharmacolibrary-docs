@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states peripheral3 (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="bedaquiline" model-id="Bedaquiline_Kurosawa2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="bedaquiline" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Kurosawa_2021)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kurosawa_2021_bedaquiline`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kurosawa_2021_bedaquiline.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_CLARITHROMYCIN = 0, DIS_TB_MDR = 0, FORM_TABLET = 0, RACE_BLACK = 0, SEXF = 0, STUDY_BDQ_C208_C209 = 0, STUDY_BDQ_CDE102_C104 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kurosawa_2021_bedaquiline`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kurosawa_2021_bedaquiline.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_CLARITHROMYCIN = 0, DIS_TB_MDR = 0, FORM_TABLET = 0, RACE_BLACK = 0, SEXF = 0, STUDY_BDQ_C208_C209 = 0, STUDY_BDQ_CDE102_C104 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,45 @@ not matched (stem Kurosawa_2021)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 24 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kurosawa_2021_bedaquiline` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_conmed_clarithromycin_cl` | -0.37 |  | as estimated |  |  |
+| `e_nonmdr_cl` | 0.375 |  | as estimated | yes |  |
+| `e_race_black_cl` | 0.52 |  | as estimated | yes |  |
+| `e_sexf_vc` | -0.157 |  | as estimated | yes |  |
+| `e_study_bdq_cde102_c104_f` | 1.51 |  | as estimated | yes |  |
+| `e_study_other_f` | 2.03 |  | as estimated | yes |  |
+| `expSd` | 0.206 |  | as estimated | yes |  |
+| `expSdC208C209` | 0.277 |  | as estimated | yes |  |
+| `lcl` | 2.78 | L/h | log (shown back-transformed) | yes | 53.78 |
+| `ld1` | 2.22 | h | log (shown back-transformed) | yes |  |
+| `ld2` | 1.48 | h | log (shown back-transformed) | yes |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 41.2 |
+| `lka` | 1000 | 1/h | log (shown back-transformed) | yes |  |
+| `logitfrel` | 0.3433 |  | logit; inverse logit 0.585 | yes | 160.8 |
+| `lq` | 11.8 | L/h | log (shown back-transformed) | yes |  |
+| `lq2` | 8.03 | L/h | log (shown back-transformed) | yes |  |
+| `lq3` | 3.58 | L/h | log (shown back-transformed) | yes |  |
+| `ltlag` | -0.6143 | h | as estimated | yes |  |
+| `ltlag_add` | 1.48 | h | log (shown back-transformed) | yes |  |
+| `ltlag_tablet` | -0.08665 | h | as estimated | yes |  |
+| `lvc` | 164 | L | log (shown back-transformed) | yes | 40.64 |
+| `lvp` | 178 | L | log (shown back-transformed) | yes |  |
+| `lvp2` | 3010 | L | log (shown back-transformed) | yes |  |
+| `lvp3` | 7350 | L | log (shown back-transformed) | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +77,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states peripheral3 (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states peripheral3), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +90,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +131,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbedaquiline%5D%20Bedaquiline_Kurosawa2021_nlmixr2lib&amp;body=Drug%3A%20bedaquiline%0ARecord%3A%20Bedaquiline_Kurosawa2021_nlmixr2lib%0APaper%3A%20Kurosawa_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bedaquiline%2FBedaquiline_Kurosawa2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbedaquiline%5D%20Bedaquiline_Kurosawa2021_nlmixr2lib&amp;body=Drug%3A%20bedaquiline%0ARecord%3A%20Bedaquiline_Kurosawa2021_nlmixr2lib%0APaper%3A%20Kurosawa_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bedaquiline%2FBedaquiline_Kurosawa2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

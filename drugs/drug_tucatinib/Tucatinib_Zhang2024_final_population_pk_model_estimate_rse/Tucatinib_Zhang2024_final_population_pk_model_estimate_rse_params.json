@@ -2,11 +2,17 @@
  "dose_source": "paper",
  "model_id": "Tucatinib_Zhang2024_final_population_pk_model_estimate_rse",
  "molar_masses": {
-  "C_central": 0.48053199999999996
+  "C_central": 0.48053199999999996,
+  "C_peripheral1": 0.48053199999999996
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "paper_doses_kind": "discrete",
  "paper_doses_mg": [

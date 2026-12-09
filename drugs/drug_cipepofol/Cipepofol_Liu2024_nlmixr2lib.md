@@ -4,14 +4,14 @@
 
 # Cipepofol — `Cipepofol_Liu2024_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="Cipepofol" model-id="Cipepofol_Liu2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="cipepofol" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 not matched (stem Liu_2024)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Liu_2024_ciprofol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Liu_2024_ciprofol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 33, DIS_CRITILL = 0, REGIMEN_CONTINF = 0, SAMPLE_ARTERIAL = 0, SEXF = 0, WT = 62, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Liu_2024_ciprofol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Liu_2024_ciprofol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 33, DIS_CRITILL = 0, REGIMEN_CONTINF = 0, SAMPLE_ARTERIAL = 0, SEXF = 0, WT = 62, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -23,7 +23,7 @@ not matched (stem Liu_2024)
 
 **Structure:** 3-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 17 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
@@ -39,6 +39,31 @@ not matched (stem Liu_2024)
 | vp2 | V3 | 82.9196 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cipepofol/Cipepofol_Liu2024_nlmixr2lib/Cipepofol_Liu2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Liu_2024_ciprofol` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_age_vc` | 0.496 |  | as estimated |
+| `e_noncritill_cl` | -0.237 |  | as estimated |
+| `e_sexf_cl` | 0.089 |  | as estimated |
+| `e_shortinf_cl` | 0.229 |  | as estimated |
+| `e_shortinf_q2` | 0.802 |  | as estimated |
+| `e_shortinf_vp` | -2.08 |  | as estimated |
+| `e_shortinf_vp2` | -1.62 |  | as estimated |
+| `e_venous_cl` | -0.195 |  | as estimated |
+| `e_wt_cl` | 0.578 |  | as estimated |
+| `expSdArterial` | 0.218 |  | as estimated |
+| `expSdVenous` | 0.319 |  | as estimated |
+| `lcl` | 80.9 | L/h | log (shown back-transformed) |
+| `lq` | 73.9 | L/h | log (shown back-transformed) |
+| `lq2` | 28.6 | L/h | log (shown back-transformed) |
+| `lvc` | 3.53 | L | log (shown back-transformed) |
+| `lvp` | 51.9 | L | log (shown back-transformed) |
+| `lvp2` | 419 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -85,7 +110,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -150,5 +175,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcipepofol%5D%20Cipepofol_Liu2024_nlmixr2lib&amp;body=Drug%3A%20cipepofol%0ARecord%3A%20Cipepofol_Liu2024_nlmixr2lib%0APaper%3A%20Liu_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cipepofol%2FCipepofol_Liu2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcipepofol%5D%20Cipepofol_Liu2024_nlmixr2lib&amp;body=Drug%3A%20cipepofol%0ARecord%3A%20Cipepofol_Liu2024_nlmixr2lib%0APaper%3A%20Liu_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cipepofol%2FCipepofol_Liu2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

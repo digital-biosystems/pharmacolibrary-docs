@@ -5,15 +5,15 @@
 
 # fedratinib — `Fedratinib_Ogasawara2019_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="fedratinib" model-id="Fedratinib_Ogasawara2019_nlmixr2lib" status="accepted_with_caveats" stale="false" population="adults with myelofibrosis, polycythemia vera, or essential thrombocythemia" measured-compound="fedratinib" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="fedratinib" model-id="Fedratinib_Ogasawara2019_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="fedratinib" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Ogasawara K, Zhou S, Krishna G, Palmisano M, Li Y. Population pharmacokinetics of fedratinib in patients with myelofibrosis, polycythemia vera, and essential thrombocythemia. Cancer chemotherapy and pharmacology 84(4):891–898 (2019).
   ·  DOI: [10.1007/s00280-019-03929-9](https://doi.org/10.1007/s00280-019-03929-9)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ogasawara_2019_fedratinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ogasawara_2019_fedratinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 78.3, DIS_PV = 0, DOSE = 400, WT = 70.1, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ogasawara_2019_fedratinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ogasawara_2019_fedratinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 78.3, DIS_PV = 0, DOSE = 400, WT = 70.1, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Ogasawara K, Zhou S, Krishna G, Palmisano M, Li Y. Population pharmacokinetics o
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 11 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_nlmixr2lib/Fedratinib_Ogasawara2019_nlmixr2lib.svg" alt="Fedratinib_Ogasawara2019_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +44,32 @@ Ogasawara K, Zhou S, Krishna G, Palmisano M, Li Y. Population pharmacokinetics o
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fedratinib/Fedratinib_Ogasawara2019_nlmixr2lib/Fedratinib_Ogasawara2019_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ogasawara_2019_fedratinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_crcl_cl` | 0.294 |  | as estimated |
+| `e_dis_pv_cl` | 1.54 |  | as estimated |
+| `e_dis_pv_vc` | 1.87 |  | as estimated |
+| `e_dose_vc` | -0.279 |  | as estimated |
+| `e_wt_vc` | 0.727 |  | as estimated |
+| `lcl` | 13 | L/h | log (shown back-transformed) |
+| `lka` | 1.57 | 1/h | log (shown back-transformed) |
+| `lq` | 45.2 | L/h | log (shown back-transformed) |
+| `ltlag` | 0.265 | h | log (shown back-transformed) |
+| `lvc` | 311 | L | log (shown back-transformed) |
+| `lvp` | 1460 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.647). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +82,6 @@ Ogasawara K, Zhou S, Krishna G, Palmisano M, Li Y. Population pharmacokinetics o
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of pv on cl/fb: this record has none, the second reading 1.54; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -92,54 +109,9 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 **Interpretation flags:**
 - imported from nlmixr2lib model Ogasawara_2019_fedratinib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row2:col2 = '13.1 (12.4 to 13.9)'
-- unparsed cell Tab2:row3:col2 = '313 (282 to 343)'
-- unparsed cell Tab2:row4:col2 = '45.2 (38.5 to 52.9)'
-- unparsed cell Tab2:row5:col2 = '1470 (1190 to 1790)'
-- unparsed cell Tab2:row6:col2 = '1.64 (1.34 to 2.05)'
-- unparsed cell Tab2:row7:col2 = '0.265 (0.264 to 0.321)'
-- unparsed cell Tab2:row8:col2 = '1.51 (1.23 to 1.96)'
-- unparsed cell Tab2:row9:col2 = '0.297 (0.157 to 0.441)'
-- unparsed cell Tab2:row10:col2 = '1.85 (1.40 to 2.42)'
-- unparsed cell Tab2:row11:col2 = '0.733 (0.383 to 1.10)'
-- unparsed cell Tab2:row15:col2 = '0.250 (0.176 to 0.352)'
-- unparsed cell Tab2:row16:col2 = '0.371 (0.247 to 0.510)'
-- unparsed cell Tab2:row17:col2 = '0.193 (0.145 to 0.249)'
-- unparsed cell Tab2:row18:col2 = '1.09 (0.728 to 1.54)'
-- unparsed cell Tab2:row20:col2 = '0.194 (0.159 to 0.264)'
-- LLM selected parameter table(s) 2
-- captured model equation F = 311 * 1.87(if PV) * (Weight/70.1)^0.727 * (Dose/400)^-0.279
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | not confirmed | 0.647 (11/17 fields) | 6 |
-
-<details><summary>6 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[pv on cl/fb]` |  | 1.54 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[pv on v2/fc]` | 1.87 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q319_weight]` | 0.727 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_v2_f_weight]` |  | 0.727 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[tvalag1].parameter_id` | Q83 | Q17 | mismatch |
-| `qwen3.8-27b` | `parameters[tvv2/f].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -254,5 +226,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfedratinib%5D%20Fedratinib_Ogasawara2019_nlmixr2lib&amp;body=Drug%3A%20fedratinib%0ARecord%3A%20Fedratinib_Ogasawara2019_nlmixr2lib%0APaper%3A%20Ogasawara_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fedratinib%2FFedratinib_Ogasawara2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 00:40 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfedratinib%5D%20Fedratinib_Ogasawara2019_nlmixr2lib&amp;body=Drug%3A%20fedratinib%0ARecord%3A%20Fedratinib_Ogasawara2019_nlmixr2lib%0APaper%3A%20Ogasawara_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fedratinib%2FFedratinib_Ogasawara2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

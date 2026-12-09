@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_doxol, transit1_ntprobnp, transit2_ntprobnp, transit3_ntprobnp, transit4_ntprobnp, transit5_ntprobnp, ntprobnp, transit1_gdf15 … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="doxorubicin" model-id="Doxorubicin_Dabour2026_nlmixr2lib" status="needs_review" stale="false" population="adults with breast cancer" measured-compound="doxorubicin" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="doxorubicin" model-id="Doxorubicin_Dabour2026_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="doxorubicin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Dabour MS, Blaes AH, Jacobson PA, Kirstein MN, Zordoky BN, Cheng S. Evaluation of Growth Differentiation Factor 15 as an Early Biomarker of Anthracycline-Induced Cardiotoxicity Using an Integrated PK/PD Model. Clinical and translational science 19(5):e70595 (2026).
   ·  DOI: [10.1111/cts.70595](https://doi.org/10.1111/cts.70595)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Dabour_2026_doxorubicin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Dabour_2026_doxorubicin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BMI = 25, DOSE_DOXORUBICIN_CUM_MGM2 = None, OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Dabour_2026_doxorubicin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Dabour_2026_doxorubicin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BMI = 25, DOSE_DOXORUBICIN_CUM_MGM2 = None, OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,40 @@ Dabour MS, Blaes AH, Jacobson PA, Kirstein MN, Zordoky BN, Cheng S. Evaluation o
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 19 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Dabour_2026_doxorubicin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_bmi_rbase_gdf15` | 0.956 |  | as estimated |  |  |
+| `e_dose_doxorubicin_cum_mgm2_rbase_gdf15` | 0.352 |  | as estimated |  |  |
+| `lcl` | 54.2 | L/h | log (shown back-transformed) | yes | 8.33 |
+| `lcle_doxol` | 106 | L/h | log (shown back-transformed) | yes | 18.5 |
+| `lec50_gdf15` | 0.0385 | mg/L | log (shown back-transformed) |  | 59.79 |
+| `lemax_gdf15` | 16.84 |  | log (shown back-transformed) |  |  |
+| `lkin_ntprobnp` | 110 | pg/mL/h | log (shown back-transformed) | yes | 48.51 |
+| `lkout_gdf15` | 1.012 | 1/h | log (shown back-transformed) |  | 48.86 |
+| `lkout_ntprobnp` | 1.66 | 1/h | log (shown back-transformed) | yes |  |
+| `lktr_gdf15` | 0.851 | 1/h | log (shown back-transformed) |  |  |
+| `lmtt_ntprobnp` | 34.7 | h | log (shown back-transformed) | yes | 38.79 |
+| `lq` | 66.1 | L/h | log (shown back-transformed) | yes | 15.4 |
+| `lq2` | 23.4 | L/h | log (shown back-transformed) | yes |  |
+| `lrbase_gdf15` | 744.9 | pg/mL | log (shown back-transformed) |  | 31.72 |
+| `lslope_ntprobnp` | 115 | L/mg | log (shown back-transformed) | yes | 73.89 |
+| `lvc` | 16.9 | L | log (shown back-transformed) | yes | 10.5 |
+| `lvc_doxol` | 1880 | L | log (shown back-transformed) | yes | 37.31 |
+| `lvp` | 1650 | L | log (shown back-transformed) | yes | 26.7 |
+| `lvp2` | 61.8 | L | log (shown back-transformed) | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,11 +73,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_doxol, transit1_ntprobnp, transit2_ntprobnp, transit3_ntprobnp, transit4_ntprobnp, transit5_ntprobnp, ntprobnp, transit1_gdf15 … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_doxol, transit1_ntprobnp, transit2_ntprobnp, transit3_ntprobnp, transit4_ntprobnp, transit5_ntprobnp, ntprobnp, transit1_gdf15 …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates DOSE_DOXORUBICIN_CUM_MGM2), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -60,7 +86,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +126,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdoxorubicin%5D%20Doxorubicin_Dabour2026_nlmixr2lib&amp;body=Drug%3A%20doxorubicin%0ARecord%3A%20Doxorubicin_Dabour2026_nlmixr2lib%0APaper%3A%20Dabour_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_doxorubicin%2FDoxorubicin_Dabour2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-19 23:01 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdoxorubicin%5D%20Doxorubicin_Dabour2026_nlmixr2lib&amp;body=Drug%3A%20doxorubicin%0ARecord%3A%20Doxorubicin_Dabour2026_nlmixr2lib%0APaper%3A%20Dabour_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_doxorubicin%2FDoxorubicin_Dabour2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

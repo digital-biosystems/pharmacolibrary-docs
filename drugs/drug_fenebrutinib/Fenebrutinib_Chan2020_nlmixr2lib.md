@@ -13,7 +13,7 @@
 ## Citation
 not matched (stem Chan_2020)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chan_2020_fenebrutinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chan_2020_fenebrutinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 48, CONMED_PPI = 0, DIS_HEALTHY = 0, FED = 0, FORM_FENEBRUTINIB_TABLET = 0, OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chan_2020_fenebrutinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chan_2020_fenebrutinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 48, CONMED_PPI = 0, DIS_HEALTHY = 0, FED = 0, FORM_FENEBRUTINIB_TABLET = 0, OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,11 +25,11 @@ not matched (stem Chan_2020)
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 23 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_fenebrutinib v1_fenebrutinib q_fenebrutinib v2_fenebrutinib q2_fenebrutinib v3_fenebrutinib"></div>
 
@@ -43,6 +43,37 @@ not matched (stem Chan_2020)
 | vp2 | V3 | 273 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fenebrutinib/Fenebrutinib_Chan2020_nlmixr2lib/Fenebrutinib_Chan2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chan_2020_fenebrutinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_age_cl` | -0.161 |  | as estimated |  |  |
+| `e_conmed_ppi_cl` | -0.411 |  | as estimated |  |  |
+| `e_conmed_ppi_f` | -0.4201 |  | as estimated |  |  |
+| `e_conmed_ppi_mtt` | -0.1803 |  | as estimated |  |  |
+| `e_fed_mtt` | 0.3577 |  | as estimated |  |  |
+| `e_fed_nn` | -0.1462 |  | as estimated |  |  |
+| `e_healthy_cl` | 0.4187 |  | as estimated |  |  |
+| `e_ppi_fed_f` | -0.3667 |  | as estimated |  |  |
+| `e_ppi_fed_mtt` | 0.8154 |  | as estimated |  |  |
+| `e_tablet_nn` | -3.016 |  | as estimated |  |  |
+| `lcl` | 19.5 | L/h | log (shown back-transformed) |  |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |  |
+| `lkruv_hv` | 1.94 | 1/h | log (shown back-transformed) |  |  |
+| `lmtt` | 0.849 | h | log (shown back-transformed) |  | 29.99 |
+| `lnn` | 14.9 |  | log (shown back-transformed) |  |  |
+| `logitfruv_hv` | 0.8695 |  | logit (shown back-transformed) |  |  |
+| `lq` | 52.8 | L/h | log (shown back-transformed) |  |  |
+| `lq2` | 4.47 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 381 | L | log (shown back-transformed) |  |  |
+| `lvp` | 284 | L | log (shown back-transformed) |  |  |
+| `lvp2` | 273 | L | log (shown back-transformed) |  |  |
+| `propSd` | 0.39 |  | as estimated |  |  |
+| `propSd_hv` | 1.94 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -85,7 +116,7 @@ Extracted — fenebrutinib: CL 53 L/h, V1 381 L, Q 52.8 L/h, V2 284 L, Q2 4.47 L
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -136,5 +167,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfenebrutinib%5D%20Fenebrutinib_Chan2020_nlmixr2lib&amp;body=Drug%3A%20fenebrutinib%0ARecord%3A%20Fenebrutinib_Chan2020_nlmixr2lib%0APaper%3A%20Chan_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fenebrutinib%2FFenebrutinib_Chan2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfenebrutinib%5D%20Fenebrutinib_Chan2020_nlmixr2lib&amp;body=Drug%3A%20fenebrutinib%0ARecord%3A%20Fenebrutinib_Chan2020_nlmixr2lib%0APaper%3A%20Chan_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fenebrutinib%2FFenebrutinib_Chan2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

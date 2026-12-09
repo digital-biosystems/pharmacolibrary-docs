@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1 (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="midazolam" model-id="Midazolam_van2015_nlmixr2lib_circadian" status="needs_review" stale="false" population="healthy adults" measured-compound="midazolam" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="midazolam" model-id="Midazolam_van2015_nlmixr2lib_circadian" status="needs_review" stale="false" population="" measured-compound="midazolam" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 van Rongen A, Kervezee L, Brill M, van Meir H, den Hartigh J, Guchelaar HJ et al. Population Pharmacokinetic Model Characterizing 24-Hour Variation in the Pharmacokinetics of Oral and Intravenous Midazolam in Healthy Volunteers. CPT: pharmacometrics & systems pharmacology 4(8):454–464 (2015).
   ·  DOI: [10.1002/psp4.12007](https://doi.org/10.1002/psp4.12007)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`vanRongen_2015_midazolam_circadian`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/vanRongen_2015_midazolam_circadian.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at OCC = 0, ROUTE_IV = 0, TCLOCK = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`vanRongen_2015_midazolam_circadian`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/vanRongen_2015_midazolam_circadian.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at OCC = 0, ROUTE_IV = 0, TCLOCK = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,39 @@ van Rongen A, Kervezee L, Brill M, van Meir H, den Hartigh J, Guchelaar HJ et al
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `vanRongen_2015_midazolam_circadian` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `acrophase_cl` | 1130 | min | as estimated |  |
+| `acrophase_fdepot` | 734 | min | as estimated |  |
+| `amp_cl` | 0.027 | L/min | as estimated |  |
+| `amp_fdepot` | 0.041 |  | as estimated |  |
+| `e_tclock_ka` | 1.41 |  | as estimated |  |
+| `lcl` | 0.379 | L/min | log (shown back-transformed) | 16.2 |
+| `lfdepot` | 0.277 |  | log (shown back-transformed) | 23.3 |
+| `lka` | 0.053 | 1/min | log (shown back-transformed) | 19.1 |
+| `lq` | 0.27 | L/min | log (shown back-transformed) |  |
+| `lq2` | 1.31 | L/min | log (shown back-transformed) |  |
+| `lvc` | 18.2 | L | log (shown back-transformed) |  |
+| `lvp` | 22.5 | L | log (shown back-transformed) |  |
+| `propSd_Cc_iv` | 0.154 |  | as estimated |  |
+| `propSd_Cc_oral` | 0.18 |  | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.727). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,53 +68,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1 (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates TCLOCK), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on how the model is parameterised: this record has apparent, the second reading mechanistic; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model vanRongen_2015_midazolam_circadian (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table tbl2: ambiguous_numeric_format
-- table tbl2: representations disagree; selected evidence retained, not merged
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.727 (16/22 fields) | 6 |
-
-<details><summary>6 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
-| `gpt-oss-120b` | `parameters[clmesor]` | 0.379 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[f= fmesor+amp x cos((2π/1440)*(time-acrophase))].parameter_id` | Q900 | Q40 | mismatch |
-| `gpt-oss-120b` | `parameters[f]` | 0.277 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fraction ka at 14:00]` | 1.41 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka = ktr].parameter_id` | Q306 | Q49 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -134,5 +122,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmidazolam%5D%20Midazolam_van2015_nlmixr2lib_circadian&amp;body=Drug%3A%20midazolam%0ARecord%3A%20Midazolam_van2015_nlmixr2lib_circadian%0APaper%3A%20van_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_midazolam%2FMidazolam_van2015_nlmixr2lib_circadian%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-20 03:14 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmidazolam%5D%20Midazolam_van2015_nlmixr2lib_circadian&amp;body=Drug%3A%20midazolam%0ARecord%3A%20Midazolam_van2015_nlmixr2lib_circadian%0APaper%3A%20van_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_midazolam%2FMidazolam_van2015_nlmixr2lib_circadian%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -5,15 +5,15 @@
 
 # treosulfan — `Treosulfan_Danielak2018_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="treosulfan" model-id="Treosulfan_Danielak2018_nlmixr2lib" status="accepted_with_caveats" stale="false" population="pediatric patients" measured-compound="treosulfan" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="treosulfan" model-id="Treosulfan_Danielak2018_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="treosulfan" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Danielak D, Twardosz J, Kasprzyk A, Wachowiak J, Kałwak K, Główka F. Population pharmacokinetics of treosulfan and development of a limited sampling strategy in children prior to hematopoietic stem cell transplantation. European journal of clinical pharmacology 74(1):79–89 (2018).
   ·  DOI: [10.1007/s00228-017-2344-x](https://doi.org/10.1007/s00228-017-2344-x)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Danielak_2017_treosulfan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Danielak_2017_treosulfan.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 26.9, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Danielak_2017_treosulfan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Danielak_2017_treosulfan.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 26.9, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Danielak D, Twardosz J, Kasprzyk A, Wachowiak J, Kałwak K, Główka F. Populati
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_treosulfan/Treosulfan_Danielak2018_nlmixr2lib/Treosulfan_Danielak2018_nlmixr2lib.svg" alt="Treosulfan_Danielak2018_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,13 +42,28 @@ Danielak D, Twardosz J, Kasprzyk A, Wachowiak J, Kałwak K, Główka F. Populati
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_treosulfan/Treosulfan_Danielak2018_nlmixr2lib/Treosulfan_Danielak2018_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Danielak_2017_treosulfan` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `e_wt_vp` | 1 |  | as estimated | yes |
+| `lcl` | 14.7 | L/h | log (shown back-transformed) |  |
+| `lq` | 2.25 | L/h | log (shown back-transformed) |  |
+| `lvc` | 26 | L | log (shown back-transformed) |  |
+| `lvp` | 9.93 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,8 +76,6 @@ Danielak D, Twardosz J, Kasprzyk A, Wachowiak J, Kałwak K, Główka F. Populati
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-Independently confirmed by `gpt-oss-120b`.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -85,36 +98,9 @@ Independently confirmed by `gpt-oss-120b`.
 **Interpretation flags:**
 - imported from nlmixr2lib model Danielak_2017_treosulfan (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row2:col2 = '14.78 (14.70–14.84)'
-- unparsed cell Tab2:row4:col2 = '25.94 (25.70–26.18)'
-- unparsed cell Tab2:row6:col2 = '2.63 (2.53–2.72)'
-- unparsed cell Tab2:row7:col2 = '9.89 (9.74–10.05)'
-- unparsed cell Tab2:row10:col2 = '24.0 (23.6–24.3)'
-- unparsed cell Tab2:row11:col2 = '50.8 (50.2–51.3)'
-- unparsed cell Tab2:row12:col2 = '32.7 (31.6–33.7)'
-- unparsed cell Tab2:row13:col2 = '68.9 (67.7–70.1)'
-- unparsed cell Tab2:row14:col2 = '0.184 (0.182–0.185)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (12/12 fields) | none |
-
-_All readers agree on the compared fields of this record._
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -224,5 +210,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btreosulfan%5D%20Treosulfan_Danielak2018_nlmixr2lib&amp;body=Drug%3A%20treosulfan%0ARecord%3A%20Treosulfan_Danielak2018_nlmixr2lib%0APaper%3A%20Danielak_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_treosulfan%2FTreosulfan_Danielak2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 16:33 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btreosulfan%5D%20Treosulfan_Danielak2018_nlmixr2lib&amp;body=Drug%3A%20treosulfan%0ARecord%3A%20Treosulfan_Danielak2018_nlmixr2lib%0APaper%3A%20Danielak_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_treosulfan%2FTreosulfan_Danielak2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

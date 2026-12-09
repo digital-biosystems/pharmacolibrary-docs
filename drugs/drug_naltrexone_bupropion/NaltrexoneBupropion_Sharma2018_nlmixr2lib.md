@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no typical clearance and central volume in model() (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="naltrexone;bupropion" model-id="NaltrexoneBupropion_Sharma2018_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="naltrexone;bupropion" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Sharma_2018)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sharma_2018_naltrexone_bupropion`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sharma_2018_naltrexone_bupropion.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_BUP_DOSE = 0, CONMED_NAL_DOSE = 0, DIS_DIAB = 0, RACE_BLACK = 0, RACE_OTHER = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sharma_2018_naltrexone_bupropion`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sharma_2018_naltrexone_bupropion.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_BUP_DOSE = 0, CONMED_NAL_DOSE = 0, DIS_DIAB = 0, RACE_BLACK = 0, RACE_OTHER = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,37 @@ not matched (stem Sharma_2018)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 16 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Sharma_2018_naltrexone_bupropion` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_race_black_dstim` | -0.4108 |  | as estimated |  |  |
+| `e_race_other_dstim` | -0.4741 |  | as estimated |  |  |
+| `e_t2dm_bw0` | 0.04675 |  | as estimated |  |  |
+| `e_t2dm_emax` | -0.2026 |  | as estimated |  |  |
+| `e_t2dm_kout` | -0.2983 |  | as estimated |  |  |
+| `e_t2dm_kpro` | 2.857 |  | as estimated |  |  |
+| `lbw0` | 98.4 | kg | log (shown back-transformed) |  | 15.7 |
+| `ldstim` | 0.185 |  | log (shown back-transformed) |  | 17.7 |
+| `led50_bup` | 645 | mg | log (shown back-transformed) |  | 607 |
+| `led50_nal` | 54.6 | mg | log (shown back-transformed) |  | 207 |
+| `lemax` | 4.69 | kg | log (shown back-transformed) |  | 52.6 |
+| `let50` | 9.14 | week | log (shown back-transformed) |  | 12.5 |
+| `lkde` | 0.0792 | 1/week | log (shown back-transformed) |  |  |
+| `lkout` | 0.0543 | 1/week | log (shown back-transformed) |  | 3.8 |
+| `lkpro_kgy` | 0.7 | kg/year | log (shown back-transformed) | yes |  |
+| `lkrel` | 0.0344 | 1/week | log (shown back-transformed) |  | 177 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +68,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no typical clearance and central volume in model() (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no typical clearance and central volume in model()), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (concentration scale not readable (no central state)), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +81,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +121,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnaltrexone_bupropion%5D%20NaltrexoneBupropion_Sharma2018_nlmixr2lib&amp;body=Drug%3A%20naltrexone_bupropion%0ARecord%3A%20NaltrexoneBupropion_Sharma2018_nlmixr2lib%0APaper%3A%20Sharma_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_naltrexone_bupropion%2FNaltrexoneBupropion_Sharma2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnaltrexone_bupropion%5D%20NaltrexoneBupropion_Sharma2018_nlmixr2lib&amp;body=Drug%3A%20naltrexone_bupropion%0ARecord%3A%20NaltrexoneBupropion_Sharma2018_nlmixr2lib%0APaper%3A%20Sharma_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_naltrexone_bupropion%2FNaltrexoneBupropion_Sharma2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

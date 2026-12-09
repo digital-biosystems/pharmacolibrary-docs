@@ -7,13 +7,13 @@
 
 > ## <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
 
-<div class="pk-model-meta" hidden drug="tadalafil" model-id="Tadalafil_FergusonSells2022_nlmixr2lib" status="not_modelled" stale="false" population="adults and pediatric patients with pulmonary arterial hypertension" measured-compound="tadalafil" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="tadalafil" model-id="Tadalafil_FergusonSells2022_nlmixr2lib" status="not_modelled" stale="false" population="" measured-compound="tadalafil" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Ferguson-Sells L, Velez de Mendizabal N, Li B, Small D. Population Pharmacokinetics of Tadalafil in Pediatric Patients with Pulmonary Arterial Hypertension: A Combined Adult/Pediatric Model. Clinical pharmacokinetics 61(2):249–262 (2022).
   ·  DOI: [10.1007/s40262-021-01052-8](https://doi.org/10.1007/s40262-021-01052-8)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`FergusonSells_2022_tadalafil`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/FergusonSells_2022_tadalafil.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 52.4, CONMED_BOSENTAN = 0, DOSE = 16.27, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`FergusonSells_2022_tadalafil`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/FergusonSells_2022_tadalafil.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 52.4, CONMED_BOSENTAN = 0, DOSE = 16.27, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,13 +25,13 @@ Ferguson-Sells L, Velez de Mendizabal N, Li B, Small D. Population Pharmacokinet
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_tadalafil/Tadalafil_FergusonSells2022_nlmixr2lib/Tadalafil_FergusonSells2022_nlmixr2lib.svg" alt="Tadalafil_FergusonSells2022_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Not simulated": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_tadalafil v1_tadalafil kabs_tadalafil fab_tadalafil"></div>
 
@@ -44,13 +44,29 @@ Ferguson-Sells L, Velez de Mendizabal N, Li B, Small D. Population Pharmacokinet
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tadalafil/Tadalafil_FergusonSells2022_nlmixr2lib/Tadalafil_FergusonSells2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `FergusonSells_2022_tadalafil` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_fdepot` | 0.1 |  | as estimated |  |
+| `e_conmed_bosentan_cl` | -0.418 |  | as estimated |  |
+| `e_dose_fdepot` | -0.227 |  | as estimated |  |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `lcl` | 3.23 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 0.86 | 1/h | log (shown back-transformed) |  |
+| `lvc` | 88.1 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--neutral" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Not simulated</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +79,6 @@ Ferguson-Sells L, Velez de Mendizabal N, Li B, Small D. Population Pharmacokinet
 **No model has been built from this record yet; the covariate scenarios were not simulated.**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has tadalafil, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -90,101 +104,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model FergusonSells_2022_tadalafil (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row1:col2 = '201%b (26.4)'
-- unparsed cell Tab2:row1:col3 = '0.891 (0.652, 1.22)'
-- unparsed cell Tab2:row1:col4 = '198 (91.5, 390)'
-- unparsed cell Tab2:row4:col2 = '48.5%b (11.0)'
-- unparsed cell Tab2:row4:col3 = '3.22 (3.00, 3.46)'
-- unparsed cell Tab2:row4:col4 = '48.2 (42.3, 53.8)'
-- unparsed cell Tab2:row7:col2 = '32.1%b (42.3)'
-- unparsed cell Tab2:row7:col3 = '88.1 (79.5, 99.5)'
-- unparsed cell Tab2:row7:col4 = '31.0 (13.8, 48.2)'
-- unparsed cell Tab2:row11:col3 = '0.101 (0.0121, 0.190)'
-- unparsed cell Tab2:row13:col3 = '43.3 (17.4, 70.0)'
-- unparsed cell Ferguson-Sells_2022_table_3:row2:col4 = '2.46e1.59'
-- unparsed cell Ferguson-Sells_2022_table_3:row2:col5 = '123f79.7'
-- unparsed cell Ferguson-Sells_2022_table_3:row2:col6 = '14,82511,524'
-- unparsed cell Ferguson-Sells_2022_table_3:row2:col7 = '618g480g'
-- unparsed cell Ferguson-Sells_2022_table_3:row2:col8 = '34.7g34.7g'
-- unparsed cell Ferguson-Sells_2022_table_3:row3:col4 = '2.33 (1.06–4.84)'
-- unparsed cell Ferguson-Sells_2022_table_3:row3:col5 = '107 (65.8–178)'
-- unparsed cell Ferguson-Sells_2022_table_3:row3:col6 = '17,100 (8260–37,800)'
-- unparsed cell Ferguson-Sells_2022_table_3:row3:col7 = '714 (344–1570)'
-- unparsed cell Ferguson-Sells_2022_table_3:row3:col8 = '32.0 (13.2–79.4)'
-- unparsed cell Ferguson-Sells_2022_table_3:row4:col4 = '2.63 (1.29–5.73)'
-- unparsed cell Ferguson-Sells_2022_table_3:row4:col5 = '85.6 (50.4–145)'
-- unparsed cell Ferguson-Sells_2022_table_3:row4:col6 = '15,200 (6980–31,100)'
-- unparsed cell Ferguson-Sells_2022_table_3:row4:col7 = '633 (291–1300)'
-- unparsed cell Ferguson-Sells_2022_table_3:row4:col8 = '22.6 (8.98–55.6)'
-- unparsed cell Ferguson-Sells_2022_table_3:row5:col4 = '2.38 (1.09–4.85)'
-- unparsed cell Ferguson-Sells_2022_table_3:row5:col5 = '45.7 (27.5–76.5)'
-- unparsed cell Ferguson-Sells_2022_table_3:row5:col6 = '8390 (4130–18,400)'
-- unparsed cell Ferguson-Sells_2022_table_3:row5:col7 = '350 (172–767)'
-- unparsed cell Ferguson-Sells_2022_table_3:row5:col8 = '13.5 (5.56–34.3)'
-- unparsed cell Ferguson-Sells_2022_table_3:row6:col4 = '2.45 (1.20–5.19)'
-- unparsed cell Ferguson-Sells_2022_table_3:row6:col5 = '24.6 (15.1–41.0)'
-- unparsed cell Ferguson-Sells_2022_table_3:row6:col6 = '8170 (3850–16,700)'
-- unparsed cell Ferguson-Sells_2022_table_3:row6:col7 = '340 (161–694)'
-- unparsed cell Ferguson-Sells_2022_table_3:row6:col8 = '6.94 (2.88–17.7)'
-- unparsed cell Ferguson-Sells_2022_table_3:row8:col4 = '4.31e2.79'
-- unparsed cell Ferguson-Sells_2022_table_3:row8:col5 = '123f79.7'
-- unparsed cell Ferguson-Sells_2022_table_3:row8:col7 = '400g286g'
-- unparsed cell Ferguson-Sells_2022_table_3:row8:col8 = '19.8g19.8g'
-- unparsed cell Ferguson-Sells_2022_table_3:row9:col4 = '4.05 (1.93–8.10)'
-- unparsed cell Ferguson-Sells_2022_table_3:row9:col5 = '107 (64.8–181)'
-- unparsed cell Ferguson-Sells_2022_table_3:row9:col6 = '9870 (4940–20,700)'
-- unparsed cell Ferguson-Sells_2022_table_3:row9:col7 = '411 (206–863)'
-- unparsed cell Ferguson-Sells_2022_table_3:row9:col8 = '18.5 (8.11–44.8)'
-- unparsed cell Ferguson-Sells_2022_table_3:row10:col4 = '4.45 (2.05–9.36)'
-- unparsed cell Ferguson-Sells_2022_table_3:row10:col5 = '86.9 (52.9–146)'
-- unparsed cell Ferguson-Sells_2022_table_3:row10:col6 = '8990 (4270–19,500)'
-- unparsed cell Ferguson-Sells_2022_table_3:row10:col7 = '375 (178–815)'
-- unparsed cell Ferguson-Sells_2022_table_3:row10:col8 = '13.3 (5.65–33.9)'
-- unparsed cell Ferguson-Sells_2022_table_3:row11:col4 = '4.00 (1.89–8.21)'
-- unparsed cell Ferguson-Sells_2022_table_3:row11:col5 = '46.8 (26.5–78.8)'
-- unparsed cell Ferguson-Sells_2022_table_3:row11:col6 = '5000 (2440–10,600)'
-- unparsed cell Ferguson-Sells_2022_table_3:row11:col7 = '209 (102–440)'
-- unparsed cell Ferguson-Sells_2022_table_3:row11:col8 = '8.08 (3.15–20.3)'
-- unparsed cell Ferguson-Sells_2022_table_3:row12:col4 = '4.39 (2.12–9.22)'
-- unparsed cell Ferguson-Sells_2022_table_3:row12:col5 = '24.5 (14.5–42.5)'
-- unparsed cell Ferguson-Sells_2022_table_3:row12:col6 = '4550 (2170–9450)'
-- unparsed cell Ferguson-Sells_2022_table_3:row12:col7 = '190 (90.4–394)'
-- unparsed cell Ferguson-Sells_2022_table_3:row12:col8 = '3.78 (1.60–9.23)'
-- companion parameter table 3 transcribed (31 record(s))
-- LLM selected parameter table(s) 2, 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.2 (2/10 fields) | 8 |
-
-<details><summary>8 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[fe]` | 1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fe]` |  | 1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | 0.860 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` |  | 0.860 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q87_age]` |  | 0.100 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical adult, phirst-1 adult model]` |  | 4020 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | tadalafil | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | tadalafil | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -247,5 +169,5 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btadalafil%5D%20Tadalafil_FergusonSells2022_nlmixr2lib&amp;body=Drug%3A%20tadalafil%0ARecord%3A%20Tadalafil_FergusonSells2022_nlmixr2lib%0APaper%3A%20Ferguson-Sells_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tadalafil%2FTadalafil_FergusonSells2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 16:41 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btadalafil%5D%20Tadalafil_FergusonSells2022_nlmixr2lib&amp;body=Drug%3A%20tadalafil%0ARecord%3A%20Tadalafil_FergusonSells2022_nlmixr2lib%0APaper%3A%20Ferguson-Sells_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tadalafil%2FTadalafil_FergusonSells2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

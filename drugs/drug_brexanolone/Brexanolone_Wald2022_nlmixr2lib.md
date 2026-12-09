@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's time of the peak (tmax); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="brexanolone" model-id="Brexanolone_Wald2022_nlmixr2lib" status="needs_review" stale="false" population="healthy lactating women and patients with postpartum depression" measured-compound="brexanolone" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="brexanolone" model-id="Brexanolone_Wald2022_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="brexanolone" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Wald J, Henningsson A, Hanze E, Hoffmann E, Li H, Colquhoun H et al. Allopregnanolone Concentrations in Breast Milk and Plasma from Healthy Volunteers Receiving Brexanolone Injection, With Population Pharmacokinetic Modeling of Potential Relative Infant Dose. Clinical pharmacokinetics 61(9):1307–1319 (2022).
   ·  DOI: [10.1007/s40262-022-01155-w](https://doi.org/10.1007/s40262-022-01155-w)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wald_2022_brexanolone`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wald_2022_brexanolone.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 82.9, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wald_2022_brexanolone`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wald_2022_brexanolone.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 82.9, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Wald J, Henningsson A, Hanze E, Hoffmann E, Li H, Colquhoun H et al. Allopregnan
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_brexanolone/Brexanolone_Wald2022_nlmixr2lib/Brexanolone_Wald2022_nlmixr2lib.svg" alt="Brexanolone_Wald2022_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_brexanolone v1_brexanolone q_brexanolone v2_brexanolone"></div>
 
@@ -46,13 +46,28 @@ Wald J, Henningsson A, Hanze E, Hoffmann E, Li H, Colquhoun H et al. Allopregnan
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_brexanolone/Brexanolone_Wald2022_nlmixr2lib/Brexanolone_Wald2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wald_2022_brexanolone` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `lcl` | 89.8 | L/h | log (shown back-transformed) |  |
+| `lcmpr` | 1.36 |  | log (shown back-transformed) |  |
+| `lq` | 37.9 | L/h | log (shown back-transformed) |  |
+| `lvc` | 117 | L | log (shown back-transformed) |  |
+| `lvp` | 470 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.188). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -65,8 +80,6 @@ Wald J, Henningsson A, Hanze E, Hoffmann E, Li H, Colquhoun H et al. Allopregnan
 **The model does not reproduce the paper's time of the peak (tmax); the covariate scenarios were not simulated.**
 
 Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — brexanolone: CL 89.8 L/h, V1 117 L, Q 37.9 L/h, V2 470 L.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has brexanolone → allopregnanolone (interconversion), the second reading none; it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -89,45 +102,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the lin
 **Interpretation flags:**
 - imported from nlmixr2lib model Wald_2022_brexanolone (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.188 (3/16 fields) | 13 |
-
-<details><summary>13 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['brexanolone', 'allopregnanolone', 'interconversion']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[auc0-60]` | 3358.4 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[auc0-inf]` | 3736.5 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cavg]` | 70.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl]` | 87.5 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cmax]` | 89.7 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[css]` | 80.1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[maximum]` |  | 193.2 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[minimum]` |  | 3927 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[t1⁄2]` | 11.3 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[tmax]` | 47.8 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vz]` | 1431.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[λz]` | 0.06 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -242,5 +219,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbrexanolone%5D%20Brexanolone_Wald2022_nlmixr2lib&amp;body=Drug%3A%20brexanolone%0ARecord%3A%20Brexanolone_Wald2022_nlmixr2lib%0APaper%3A%20Wald_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_brexanolone%2FBrexanolone_Wald2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 22:02 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbrexanolone%5D%20Brexanolone_Wald2022_nlmixr2lib&amp;body=Drug%3A%20brexanolone%0ARecord%3A%20Brexanolone_Wald2022_nlmixr2lib%0APaper%3A%20Wald_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_brexanolone%2FBrexanolone_Wald2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

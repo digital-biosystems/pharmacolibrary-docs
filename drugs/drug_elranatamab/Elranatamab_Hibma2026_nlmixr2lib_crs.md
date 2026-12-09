@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="elranatamab" model-id="Elranatamab_Hibma2026_nlmixr2lib_crs" status="needs_review" stale="false" population="patients with relapsed or refractory multiple myeloma" measured-compound="elranatamab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="elranatamab" model-id="Elranatamab_Hibma2026_nlmixr2lib_crs" status="needs_review" stale="false" population="" measured-compound="elranatamab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Hibma JE, Irby D, Liu A, Elmeliegy M, King LE, Gifondorwa D et al. Elranatamab Population Pharmacokinetics and Exposure-Response for Cytokine Release Syndrome in Patients with Relapsed or Refractory Multiple Myeloma. Clinical pharmacokinetics (2026).
   ·  DOI: [10.1007/s40262-026-01663-z](https://doi.org/10.1007/s40262-026-01663-z)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hibma_2026_elranatamab_crs`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hibma_2026_elranatamab_crs.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CTROUGH = None, TUM_BURDEN_HIGH = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hibma_2026_elranatamab_crs`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hibma_2026_elranatamab_crs.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CTROUGH = None, TUM_BURDEN_HIGH = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,18 +25,28 @@ Hibma JE, Irby D, Liu A, Elmeliegy M, King LE, Gifondorwa D et al. Elranatamab P
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 3 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Hibma_2026_elranatamab_crs` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_ctrough_logit` | 1.35 |  | as estimated |
+| `e_tum_burden_high_logit` | 1.14 |  | as estimated |
+| `logit_ref` | -7.65 |  | logit; inverse logit 0.0004758 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.704). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,80 +56,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates CTROUGH), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which compound was dosed: this record has elranatamab, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Hibma_2026_elranatamab_crs (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row1:col4 = '(0.266; 0.382)'
-- unparsed cell Tab2:row2:col4 = '(4.239; 5.315)'
-- unparsed cell Tab2:row3:col4 = '(12.123; 18.713)'
-- unparsed cell Tab2:row4:col4 = '(0.161; 0.386)'
-- unparsed cell Tab2:row5:col4 = '(0.134; 0.193)'
-- unparsed cell Tab2:row6:col4 = '(3.441; 4.164)'
-- unparsed cell Tab2:row7:col4 = '(5.858; 7.970)'
-- unparsed cell Tab2:row8:col4 = '(2.732; 2.928)'
-- unparsed cell Tab2:row9:col4 = '(0.217; 0.234)'
-- unparsed cell Tab2:row10:col4 = '(0.556; 0.568)'
-- unparsed cell Tab2:row11:col4 = '(0.262; 0.311)'
-- unparsed cell Tab2:row12:col4 = '(2.934; 3.342)'
-- unparsed cell Tab2:row13:col4 = '(0.397; 0.447)'
-- unparsed cell Tab2:row14:col4 = '(0.320; 0.375)'
-- unparsed cell Tab2:row15:col4 = '(0.330; 0.365)'
-- unparsed cell Tab2:row16:col4 = '(0.482; 0.553)'
-- unparsed cell Tab2:row17:col4 = '(−0.613; −0.371)'
-- unparsed cell Tab2:row18:col4 = '(0.571; 1.462)'
-- unparsed cell Tab2:row19:col4 = '(2.031; −0.886)'
-- unparsed cell Tab2:row21:col4 = '(24.08; 143.6)'
-- unparsed cell Tab2:row22:col4 = '(58.91; 77.01)'
-- unparsed cell Tab2:row23:col4 = '(83.25; 173.38)'
-- unparsed cell Tab2:row24:col4 = '(372.8; 512.41)'
-- unparsed cell Tab2:row25:col4 = '(62.45; 93.01)'
-- unparsed cell Tab2:row26:col4 = '(57.01; 81.06)'
-- unparsed cell Tab2:row27:col4 = '(116.1; 150.9)'
-- unparsed cell Tab2:row31:col4 = '(57.88; 77.59)'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | not confirmed | 0.704 (19/27 fields) | 8 |
-
-<details><summary>8 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[blsbcma]` |  | 6.914 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[sex_on_clelranatamab]` |  | -0.492 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_cl_sex]` | -0.492 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[vc,elranatamab].parameter_id` | Q63 | Q61 | mismatch |
-| `qwen3.8-27b` | `parameters[vc,sbcma]` |  | 15.418 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[vp,elranatamab]` | 2.83 |  | only_one_extracted |
-| `qwen3.8-27b` | `screen.dose_compound` | elranatamab | unknown | mismatch |
-| `qwen3.8-27b` | `screen.primary_analyte` | elranatamab | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -159,5 +109,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Belranatamab%5D%20Elranatamab_Hibma2026_nlmixr2lib_crs&amp;body=Drug%3A%20elranatamab%0ARecord%3A%20Elranatamab_Hibma2026_nlmixr2lib_crs%0APaper%3A%20Hibma_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_elranatamab%2FElranatamab_Hibma2026_nlmixr2lib_crs%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 12:33 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Belranatamab%5D%20Elranatamab_Hibma2026_nlmixr2lib_crs&amp;body=Drug%3A%20elranatamab%0ARecord%3A%20Elranatamab_Hibma2026_nlmixr2lib_crs%0APaper%3A%20Hibma_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_elranatamab%2FElranatamab_Hibma2026_nlmixr2lib_crs%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states vg, ve, adam, hb, tsp1, vg_adam, ve_adam, vg_hb ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="rADAMTS13" model-id="Radamts13_McBride2025_nlmixr2lib_qsp" status="needs_review" stale="false" population="" measured-compound="radamts13" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem McBride_2025)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`McBride_2025_radamts13_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/McBride_2025_radamts13_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 68.7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`McBride_2025_radamts13_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/McBride_2025_radamts13_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 68.7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,68 @@ not matched (stem McBride_2025)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 47 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `McBride_2025_radamts13_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `adam_act_iu_ug` | 1.5 | IU/ug | as estimated | yes |
+| `adam_pct` | 1e-05 |  | as estimated | yes |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `f_cat_platelet` | 1 |  | as estimated | yes |
+| `hb_ss` | 89 | ug/mL | as estimated | yes |
+| `k_ag` | 3.58e+08 | 1/nM^2/h | as estimated | yes |
+| `kcat_ve` | 0.168 | 1/h | as estimated | yes |
+| `kcat_ve_ag` | 0.0383 | 1/nM/h | as estimated | yes |
+| `kcat_vg` | 0 | 1/h | as estimated | yes |
+| `kd_ve_adam` | 0.0101 | nM | as estimated | yes |
+| `kd_ve_hb` | 457.5 | nM | as estimated | yes |
+| `kd_ve_platelet` | 4.37 | nM | as estimated | yes |
+| `kd_ve_tsp1` | 0.1 | nM | as estimated | yes |
+| `kd_vg_adam` | 80 | nM | as estimated | yes |
+| `kd_vg_hb` | 2.059e+04 | nM | as estimated | yes |
+| `kdeg_adam` | 0.01155 | 1/h | as estimated | yes |
+| `kdeg_ag` | 0.02888 | 1/h | as estimated | yes |
+| `kdeg_hb` | 0.6931 | 1/h | as estimated | yes |
+| `kdeg_platelet` | 0.004126 | 1/h | as estimated | yes |
+| `kdeg_tsp1` | 0.07702 | 1/h | as estimated | yes |
+| `kdeg_vwf` | 0.04621 | 1/h | as estimated | yes |
+| `kdeg_vwf_frag` | 1.386 | 1/h | as estimated | yes |
+| `kon_ve_adam` | 527 | 1/nM/h | as estimated | yes |
+| `kon_ve_hb` | 0.36 | 1/nM/h | as estimated | yes |
+| `kon_ve_platelet` | 2.36 | 1/nM/h | as estimated | yes |
+| `kon_ve_tsp1` | 0.36 | 1/nM/h | as estimated | yes |
+| `kon_vg_adam` | 0.36 | 1/nM/h | as estimated | yes |
+| `kon_vg_hb` | 0.36 | 1/nM/h | as estimated | yes |
+| `ksyn_platelet` | 2.37e-06 | nM/h | as estimated | yes |
+| `lcl` | 0.0389 | L/h | log (shown back-transformed) | yes |
+| `lfrel` | 0.9263 |  | log (shown back-transformed) | yes |
+| `lq` | 0.0456 | L/h | log (shown back-transformed) | yes |
+| `lvc` | 2.69 | L | log (shown back-transformed) | yes |
+| `lvp` | 3.71 | L | log (shown back-transformed) | yes |
+| `n_pl` | 2 |  | as estimated | yes |
+| `radam_ag_ec50` | 0.218 | IU/mL | as estimated | yes |
+| `spike_amount` | 0.05688 |  | as estimated | yes |
+| `spike_day` | 56.04 | day | as estimated | yes |
+| `spike_duration` | 168 | h | as estimated | yes |
+| `spike_steep` | 0.5 | h | as estimated | yes |
+| `tau_pd` | 0.1 | h | as estimated | yes |
+| `tsp1_ss` | 3200 | ng/mL | as estimated | yes |
+| `ve_frac_base` | 0.0271 |  | as estimated | yes |
+| `vwf_pct` | 100 | % | as estimated | yes |
+| `vwf_ss_ref` | 46.8 | nM | as estimated | yes |
+| `wt_ref` | 68.7 | kg | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +100,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states vg, ve, adam, hb, tsp1, vg_adam, ve_adam, vg_hb ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states vg, ve, adam, hb, tsp1, vg_adam, ve_adam, vg_hb …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +113,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +153,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bradamts13%5D%20Radamts13_McBride2025_nlmixr2lib_qsp&amp;body=Drug%3A%20radamts13%0ARecord%3A%20Radamts13_McBride2025_nlmixr2lib_qsp%0APaper%3A%20McBride_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_radamts13%2FRadamts13_McBride2025_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bradamts13%5D%20Radamts13_McBride2025_nlmixr2lib_qsp&amp;body=Drug%3A%20radamts13%0ARecord%3A%20Radamts13_McBride2025_nlmixr2lib_qsp%0APaper%3A%20McBride_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_radamts13%2FRadamts13_McBride2025_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

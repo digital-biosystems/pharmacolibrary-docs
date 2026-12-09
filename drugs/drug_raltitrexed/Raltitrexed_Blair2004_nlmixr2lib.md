@@ -5,15 +5,15 @@
 
 # raltitrexed — `Raltitrexed_Blair2004_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="raltitrexed" model-id="Raltitrexed_Blair2004_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients with advanced solid tumours" measured-compound="raltitrexed" parameterization="mechanistic" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="raltitrexed" model-id="Raltitrexed_Blair2004_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="raltitrexed" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Blair EY, Rivory LP, Clarke SJ, McLachlan AJ. Population pharmacokinetics of raltitrexed in patients with advanced solid tumours. British journal of clinical pharmacology 57(4):416–426 (2004).
   ·  DOI: [10.1111/j.1365-2125.2003.02050.x](https://doi.org/10.1111/j.1365-2125.2003.02050.x)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Blair_2004_raltitrexed`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Blair_2004_raltitrexed.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, CRCL = 100, WT = 72.8, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Blair_2004_raltitrexed`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Blair_2004_raltitrexed.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, CRCL = 100, WT = 72.8, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Blair EY, Rivory LP, Clarke SJ, McLachlan AJ. Population pharmacokinetics of ral
 
 **Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_raltitrexed/Raltitrexed_Blair2004_nlmixr2lib/Raltitrexed_Blair2004_nlmixr2lib.svg" alt="Raltitrexed_Blair2004_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,6 +43,23 @@ Blair EY, Rivory LP, Clarke SJ, McLachlan AJ. Population pharmacokinetics of ral
 | Q2 / k31 | V3 | 1132.03 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_raltitrexed/Raltitrexed_Blair2004_nlmixr2lib/Raltitrexed_Blair2004_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Blair_2004_raltitrexed` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_alb_vc` | -0.16 |  | as estimated |  |
+| `e_crcl_cl` | 0.02 |  | as estimated |  |
+| `e_wt_vc` | 0.08 | L/kg | as estimated |  |
+| `lcl` | 0.54 | L/h | log (shown back-transformed) |  |
+| `lk12` | 0.99 | 1/h | log (shown back-transformed) | 19.79 |
+| `lk13` | 0.96 | 1/h | log (shown back-transformed) | 28.6 |
+| `lk21` | 0.97 | 1/h | log (shown back-transformed) | 13.78 |
+| `lk31` | 0.01 | 1/h | log (shown back-transformed) | 27.91 |
+| `lvc` | 6.64 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -87,22 +104,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Blair_2004_raltitrexed (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell tab_0:row4:col1 = '16 ± 3 (7-23)'
-- unparsed cell tab_0:row4:col2 = '16 ± 3 (3-23)'
-- unparsed cell tab_0:row5:col1 = '3.9 ± 2.3 (0.2-8.6)'
-- unparsed cell tab_0:row5:col2 = '4.9 ± 1.9 (0.2-9.2)'
-- unparsed cell tab_0:row5:col3 = '4.3 ± 2.2 (0.2-9.2)'
-- unparsed cell tab_0:row7:col1 = '56.1 ± 11.0 (21-73)'
-- unparsed cell tab_0:row7:col2 = '54.1 ± 11.9 (24-74)'
-- unparsed cell tab_0:row7:col3 = '55.5 ± 11.3 (21-74)'
-- unparsed cell tab_0:row9:col1 = '1.8 ± 0.2 (1.3-2.4)'
-- unparsed cell tab_0:row9:col2 = '1.8 ± 0.2 (1.3-2.3)'
-- unparsed cell tab_0:row9:col3 = '1.8 ± 0.2 (1.3-2.4)'
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -217,5 +221,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Braltitrexed%5D%20Raltitrexed_Blair2004_nlmixr2lib&amp;body=Drug%3A%20raltitrexed%0ARecord%3A%20Raltitrexed_Blair2004_nlmixr2lib%0APaper%3A%20Blair_2004%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_raltitrexed%2FRaltitrexed_Blair2004_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 17:17 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Braltitrexed%5D%20Raltitrexed_Blair2004_nlmixr2lib&amp;body=Drug%3A%20raltitrexed%0ARecord%3A%20Raltitrexed_Blair2004_nlmixr2lib%0APaper%3A%20Blair_2004%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_raltitrexed%2FRaltitrexed_Blair2004_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

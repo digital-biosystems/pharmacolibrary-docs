@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states blood_eosinophils.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="depemokimab" model-id="Depemokimab_Thorsted2026_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="depemokimab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Thorsted_2026)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Thorsted_2026_depemokimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Thorsted_2026_depemokimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 50, ALB = 45, CRCL = 94, DIS_CHRONIC_RHINOSINUSITIS_NASAL_POLYPS = 0, DIS_HEALTHY = 0, DOSE_LOW = 0, INJSITE_ARM = 0, INJSITE_THIGH = 0, RACE_ASIAN = 0, STUDY_205722 = 0, STUDY_208021 = 0, WT = 76, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Thorsted_2026_depemokimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Thorsted_2026_depemokimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 50, ALB = 45, CRCL = 94, DIS_CHRONIC_RHINOSINUSITIS_NASAL_POLYPS = 0, DIS_HEALTHY = 0, DOSE_LOW = 0, INJSITE_ARM = 0, INJSITE_THIGH = 0, RACE_ASIAN = 0, STUDY_205722 = 0, STUDY_208021 = 0, WT = 76, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,60 @@ not matched (stem Thorsted_2026)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 39 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Thorsted_2026_depemokimab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_age_emax` | 0.0066 | 1/year | as estimated |  |  |
+| `e_age_ka` | -0.00735 | 1/year | as estimated |  |  |
+| `e_alb_cl` | -0.00684 |  | as estimated |  |  |
+| `e_crcl_cl` | 0.00134 |  | as estimated |  |  |
+| `e_dis_chronic_rhinosinusitis_nasal_polyps_cl` | 0.0625 |  | as estimated |  |  |
+| `e_dis_chronic_rhinosinusitis_nasal_polyps_emax` | 0.32 |  | as estimated |  |  |
+| `e_dis_chronic_rhinosinusitis_nasal_polyps_fdepot` | -0.0509 |  | as estimated |  |  |
+| `e_dis_healthy_ka` | 0.588 |  | as estimated |  |  |
+| `e_dis_healthy_vc` | -0.0513 |  | as estimated |  |  |
+| `e_dose_low_cl` | -0.349 |  | as estimated |  |  |
+| `e_injsite_abdomen_ka` | 0.52 |  | as estimated |  |  |
+| `e_lrbase_emax` | 0.834 |  | as estimated |  |  |
+| `e_race_asian_asthma_emax` | 0.45 |  | as estimated |  |  |
+| `e_race_asian_crswnp_emax` | 0.187 |  | as estimated |  |  |
+| `e_race_asian_vc` | 0.0788 |  | as estimated |  |  |
+| `e_study_205722_cl` | 0.155 |  | as estimated |  |  |
+| `e_study_205722_ec50` | -0.561 |  | as estimated |  |  |
+| `e_study_205722_expSd_blood_eosinophils` | -0.242 |  | as estimated |  |  |
+| `e_study_205722_fdepot` | -0.173 |  | as estimated |  |  |
+| `e_study_205722_ka` | 0.627 |  | as estimated |  |  |
+| `e_study_205722_slope_placebo` | 0.357 | 1/year | as estimated |  |  |
+| `e_study_208021_cl` | -0.219 |  | as estimated |  |  |
+| `e_study_208021_ka` | 0.405 |  | as estimated |  |  |
+| `e_tadlt3h_expSd` | 5.18 |  | as estimated |  |  |
+| `e_wt_cl` | 0.841 |  | as estimated |  |  |
+| `e_wt_emax` | -0.00471 | 1/kg | as estimated |  |  |
+| `e_wt_vc` | 0.887 |  | as estimated |  |  |
+| `expSd` | 0.178 |  | as estimated |  |  |
+| `expSd_blood_eosinophils` | 0.426 |  | as estimated |  |  |
+| `lcl` | 0.092 | L/day | log (shown back-transformed) |  | 10.13 |
+| `lec50` | 0.194 | ug/mL | log (shown back-transformed) |  |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 16.82 |
+| `lhill` | 1.64 |  | log (shown back-transformed) |  |  |
+| `lka` | 0.212 | 1/day | log (shown back-transformed) |  | 36.21 |
+| `lkout` | 0.225 | 1/day | log (shown back-transformed) |  |  |
+| `logitemax` | 0.848 |  | logit (shown back-transformed) |  | 52.93 |
+| `lrbase` | 317 | cells/uL | log (shown back-transformed) |  | 71.96 |
+| `lvc` | 6.29 | L | log (shown back-transformed) |  |  |
+| `slope_placebo` | -0.0466 | 1/year | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +92,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states blood_eosinophils.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states blood_eosinophils), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +105,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +146,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdepemokimab%5D%20Depemokimab_Thorsted2026_nlmixr2lib&amp;body=Drug%3A%20depemokimab%0ARecord%3A%20Depemokimab_Thorsted2026_nlmixr2lib%0APaper%3A%20Thorsted_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_depemokimab%2FDepemokimab_Thorsted2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdepemokimab%5D%20Depemokimab_Thorsted2026_nlmixr2lib&amp;body=Drug%3A%20depemokimab%0ARecord%3A%20Depemokimab_Thorsted2026_nlmixr2lib%0APaper%3A%20Thorsted_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_depemokimab%2FDepemokimab_Thorsted2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

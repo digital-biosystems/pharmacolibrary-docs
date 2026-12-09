@@ -14,7 +14,7 @@
 Scholl C, Lepper A, Lehr T, Hanke N, Schneider KL, Brockmöller J et al. Population nutrikinetics of green tea extract. PloS one (2018).
   ·  DOI: [10.1371/journal.pone.0193074](https://doi.org/10.1371/journal.pone.0193074)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Scholl_2018_egc`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Scholl_2018_egc.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_BIRTHCONTROL = 0, SNP_ABCC2_RS3740066_HET = 0, SNP_ABCC2_RS3740066_HOM = 0, SNP_ABCC2_RS717620_HET = 0, SNP_ABCC2_RS717620_HOM = 0, SNP_COMT_RS4680_HOM = 0, SNP_SLCO1B1_RS2306283_HET = 0, SNP_SLCO1B1_RS2306283_HOM = 0, SNP_UGT1A1_RS8175347_HET = 0, SNP_UGT1A1_RS8175347_HOM = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Scholl_2018_egc`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Scholl_2018_egc.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_BIRTHCONTROL = 0, SNP_ABCC2_RS3740066_HET = 0, SNP_ABCC2_RS3740066_HOM = 0, SNP_ABCC2_RS717620_HET = 0, SNP_ABCC2_RS717620_HOM = 0, SNP_COMT_RS4680_HOM = 0, SNP_SLCO1B1_RS2306283_HET = 0, SNP_SLCO1B1_RS2306283_HOM = 0, SNP_UGT1A1_RS8175347_HET = 0, SNP_UGT1A1_RS8175347_HOM = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ Scholl C, Lepper A, Lehr T, Hanke N, Schneider KL, Brockmöller J et al. Populat
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 13 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_epigallocatechin v1_epigallocatechin q_epigallocatechin v2_epigallocatechin kabs_epigallocatechin tlag_epigallocatechin fab_epigallocatechin"></div>
 
@@ -45,6 +45,27 @@ Scholl C, Lepper A, Lehr T, Hanke N, Schneider KL, Brockmöller J et al. Populat
 | fdepot | Fab | 1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_epigallocatechin/Epigallocatechin_Scholl2018_nlmixr2lib/Epigallocatechin_Scholl2018_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Scholl_2018_egc` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_conmed_birthcontrol_vc` | 0.45 |  | as estimated |  |
+| `e_snp_abcc2_rs3740066_cc_q` | 2.33 |  | as estimated |  |
+| `e_snp_abcc2_rs717620_vc` | -0.37 |  | as estimated |  |
+| `e_snp_comt_rs4680_hom_fdepot` | 0.76 |  | as estimated |  |
+| `e_snp_slco1b1_rs2306283_aa_cl` | 0.653 |  | as estimated |  |
+| `e_snp_ugt1a1_rs8175347_wt_cl` | 0.744 |  | as estimated |  |
+| `lcl` | 560 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 0.83 | 1/h | log (shown back-transformed) |  |
+| `lq` | 324 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.413 | h | log (shown back-transformed) |  |
+| `lvc` | 1180 | L | log (shown back-transformed) |  |
+| `lvp` | 1.01e+04 | L | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -88,7 +109,7 @@ The check had no reference to compare the clearance against, so the value is unv
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -139,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bepigallocatechin%5D%20Epigallocatechin_Scholl2018_nlmixr2lib&amp;body=Drug%3A%20epigallocatechin%0ARecord%3A%20Epigallocatechin_Scholl2018_nlmixr2lib%0APaper%3A%20Scholl_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_epigallocatechin%2FEpigallocatechin_Scholl2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bepigallocatechin%5D%20Epigallocatechin_Scholl2018_nlmixr2lib&amp;body=Drug%3A%20epigallocatechin%0ARecord%3A%20Epigallocatechin_Scholl2018_nlmixr2lib%0APaper%3A%20Scholl_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_epigallocatechin%2FEpigallocatechin_Scholl2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

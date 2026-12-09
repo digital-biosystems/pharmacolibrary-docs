@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states s_kva0, s_kva1, s_kva2, s_kva34.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="belantamab mafodotin" model-id="BelantamabMafodotin_Carreo2026_nlmixr2lib_kva" status="needs_review" stale="false" population="" measured-compound="belantamab mafodotin" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -15,7 +15,7 @@
 Carreño F, van Noort M, Taylor A, Zeiser S, Papathanasiou T, Post TM et al. Simulation Framework to Investigate Efficacy and Ocular Safety of Belantamab Mafodotin Combinations in Relapsed/Refractory Multiple Myeloma. CPT: pharmacometrics & systems pharmacology 15(6):e70276 (2026).
   ·  DOI: [10.1002/psp4.70276](https://doi.org/10.1002/psp4.70276)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Carreno_2026_belantamab_kva`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Carreno_2026_belantamab_kva.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 40, BMI = 27, COMBO_BELAMAF = 0, COMBO_BOR_DEX = 0, COMBO_LEN_DEX = 0, COMBO_POM_DEX = 0, IGG = 15, RACE_ASIAN = 0, RACE_BLACK = 0, SBCMA = 50, STUDY_DREAMM6 = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Carreno_2026_belantamab_kva`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Carreno_2026_belantamab_kva.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 40, BMI = 27, COMBO_BELAMAF = 0, COMBO_BOR_DEX = 0, COMBO_LEN_DEX = 0, COMBO_POM_DEX = 0, IGG = 15, RACE_ASIAN = 0, RACE_BLACK = 0, SBCMA = 50, STUDY_DREAMM6 = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,59 @@ Carreño F, van Noort M, Taylor A, Zeiser S, Papathanasiou T, Post TM et al. Sim
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 38 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Carreno_2026_belantamab_kva` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `cl_time_hill` | 2.869 |  | as estimated |  |  |
+| `cl_time_max` | -0.4028 |  | as estimated |  |  |
+| `cref_kva` | 3.357 | ug/mL | as estimated | yes |  |
+| `e_alb_cl` | -0.698 |  | as estimated |  |  |
+| `e_alb_vc` | -0.3015 |  | as estimated |  |  |
+| `e_alb_vp` | 0.5669 |  | as estimated |  |  |
+| `e_bmi_vc` | -0.4593 |  | as estimated |  |  |
+| `e_bor_gmu` | 1.325 |  | as estimated |  |  |
+| `e_bor_gnd` | 1.022 |  | as estimated |  |  |
+| `e_bor_lambda10` | 0.2517 |  | as estimated |  |  |
+| `e_combo_gnu` | 1.354 |  | as estimated |  |  |
+| `e_combo_imax` | 1.442 |  | as estimated |  |  |
+| `e_igg_cl` | 0.1699 |  | as estimated |  |  |
+| `e_igg_imax` | 0.1918 |  | as estimated |  |  |
+| `e_len_gmu` | 3.376 |  | as estimated |  |  |
+| `e_len_lambda21` | 0.6236 |  | as estimated |  |  |
+| `e_race_asian_cl` | 0.9125 |  | as estimated |  |  |
+| `e_race_black_cl` | 0.861 |  | as estimated |  |  |
+| `e_sbcma_cl` | 0.1128 |  | as estimated |  |  |
+| `e_sbcma_gnu` | -0.2003 |  | as estimated |  |  |
+| `e_sbcma_imax` | 0.1597 |  | as estimated |  |  |
+| `e_sbcma_vc` | 0.0401 |  | as estimated |  |  |
+| `e_wt_cl_q` | 0.542 |  | as estimated |  |  |
+| `e_wt_vc_vp` | 0.9285 |  | as estimated |  |  |
+| `gmd` | 0.6998 |  | as estimated |  |  |
+| `gmu` | 0.1549 |  | as estimated |  |  |
+| `gmu12_dreamm6` | 0.3686 |  | as estimated |  |  |
+| `gnu12_dreamm6` | 0.07795 | 1/day | as estimated |  |  |
+| `lcl` | 0.9255 | L/day | log (shown back-transformed) |  | 26.11 |
+| `lcl_t50` | 66.36 | day | log (shown back-transformed) |  | 69.32 |
+| `lgnd` | 3.908 |  | log (shown back-transformed) |  |  |
+| `lgnu` | 0.02145 | 1/day | log (shown back-transformed) |  | 89.06 |
+| `llambda10` | 0.02806 | 1/day | log (shown back-transformed) |  |  |
+| `llambda21` | 0.009361 | 1/day | log (shown back-transformed) |  | 132.1 |
+| `llambda32` | 0.03338 | 1/day | log (shown back-transformed) |  | 139.5 |
+| `lq` | 0.7105 | L/day | log (shown back-transformed) |  | 19 |
+| `lvc` | 4.213 | L | log (shown back-transformed) |  | 20 |
+| `lvp` | 6.629 | L | log (shown back-transformed) |  | 30.59 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,11 +92,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states s_kva0, s_kva1, s_kva2, s_kva34.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states s_kva0, s_kva1, s_kva2, s_kva34), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -60,7 +105,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +145,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbelantamab_mafodotin%5D%20BelantamabMafodotin_Carreo2026_nlmixr2lib_kva&amp;body=Drug%3A%20belantamab_mafodotin%0ARecord%3A%20BelantamabMafodotin_Carreo2026_nlmixr2lib_kva%0APaper%3A%20Carre%C3%B1o_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_belantamab_mafodotin%2FBelantamabMafodotin_Carreo2026_nlmixr2lib_kva%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 09:51 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbelantamab_mafodotin%5D%20BelantamabMafodotin_Carreo2026_nlmixr2lib_kva&amp;body=Drug%3A%20belantamab_mafodotin%0ARecord%3A%20BelantamabMafodotin_Carreo2026_nlmixr2lib_kva%0APaper%3A%20Carre%C3%B1o_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_belantamab_mafodotin%2FBelantamabMafodotin_Carreo2026_nlmixr2lib_kva%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

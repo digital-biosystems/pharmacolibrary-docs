@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states A, O, F, P, N, I0, I1, I2 … (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="lecanemab" model-id="Lecanemab_Cao2026_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="lecanemab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Cao_2026)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Cao_2026_lecanemab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Cao_2026_lecanemab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 72, APOE4_CARRIER = 0, APOE4_HET = 0, APOE4_HOM = 0, CSS_LEC = None, DIS_AD_DEMENTIA = 0, DIS_AD_LMCI = 0, DIS_AD_MCI = 0, DIS_AD_MILD = 0, RACE_ASIAN = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Cao_2026_lecanemab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Cao_2026_lecanemab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 72, APOE4_CARRIER = 0, APOE4_HET = 0, APOE4_HOM = 0, CSS_LEC = None, DIS_AD_DEMENTIA = 0, DIS_AD_LMCI = 0, DIS_AD_MCI = 0, DIS_AD_MILD = 0, RACE_ASIAN = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,112 @@ not matched (stem Cao_2026)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 91 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Cao_2026_lecanemab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_AGE_DELECAP` | 0.041 | 1/year | as estimated |  |  |
+| `e_AGE_PABFLOOR` | -0.0019 | 1/year | as estimated |  |  |
+| `e_AGE_shapeAdas` | -0.021 | 1/year | as estimated |  |  |
+| `e_APOE4CAR_alphaAdas` | -0.097 |  | as estimated |  |  |
+| `e_APOE4CAR_alphaCdr` | -0.21 |  | as estimated |  |  |
+| `e_APOE4HET_kAggAO` | 0.15 |  | as estimated |  |  |
+| `e_APOE4HOM_kAggAO` | 0.18 |  | as estimated |  |  |
+| `e_ASIAN_PABFLOOR` | 0.038 |  | as estimated |  |  |
+| `e_ASIAN_alphaAdas` | 0.14 |  | as estimated |  |  |
+| `e_DEM_alphaAdas` | 0.39 |  | as estimated |  |  |
+| `e_DEM_alphaCdr` | 0.39 |  | as estimated |  |  |
+| `e_LMCI_alphaAdas` | 0.13 |  | as estimated |  |  |
+| `e_MCI_alphaAdas` | 0.14 |  | as estimated |  |  |
+| `e_MCI_kAggAO` | 0.12 |  | as estimated |  |  |
+| `e_MILD_alphaAdas` | 0.16 |  | as estimated |  |  |
+| `e_MILD_alphaCdr` | 0.18 |  | as estimated |  |  |
+| `e_MILD_kAggAO` | 0.032 |  | as estimated |  |  |
+| `lA0` | 1700 | pg/mL | log (shown back-transformed) | yes |  |
+| `lABSUVR0` | 1.06 |  | log (shown back-transformed) |  | 7.009 |
+| `lADAS0` | 7.54 |  | log (shown back-transformed) |  |  |
+| `lCDR0` | 0.69 |  | log (shown back-transformed) |  |  |
+| `lDELECAF` | 0.068 | mL/ug | log (shown back-transformed) |  | 588.1 |
+| `lDELECAP` | 0.0015 | mL/ug | log (shown back-transformed) |  | 56.95 |
+| `lN0` | 6.14e+07 | cells/mL | log (shown back-transformed) | yes |  |
+| `lPABFLOOR` | 0.091 |  | log (shown back-transformed) |  | 7.209 |
+| `lPPTAUFLOOR` | 0.32 | pg/mL | log (shown back-transformed) |  | 28.56 |
+| `lShapeTau` | 1.5 |  | log (shown back-transformed) | yes |  |
+| `lTAUSUVR0` | 0.69 |  | log (shown back-transformed) |  | 2.2 |
+| `lalphaAdas` | 16.9 | mL/cell | log (shown back-transformed) |  | 20.2 |
+| `lalphaCdr` | 3.58 | mL/cell | log (shown back-transformed) |  | 30.69 |
+| `lbetaTS` | 10 | mL/pg/year | log (shown back-transformed) | yes |  |
+| `lcA` | 1500 | 1/year | log (shown back-transformed) | yes |  |
+| `lcF` | 0.12 | 1/year | log (shown back-transformed) |  | 0.57 |
+| `lcO` | 0.5 | 1/year | log (shown back-transformed) | yes |  |
+| `lcP` | 0.26 | 1/year | log (shown back-transformed) |  | 0.22 |
+| `lcTP` | 8.6 | 1/year | log (shown back-transformed) | yes |  |
+| `lcTS` | 8.6 | 1/year | log (shown back-transformed) | yes |  |
+| `ldI2` | 0.012 | 1/year | log (shown back-transformed) | yes |  |
+| `ldc1Adas` | 1.6 | mL/cell | log (shown back-transformed) | yes |  |
+| `ldc1Cdr` | 2.5 | mL/cell | log (shown back-transformed) | yes |  |
+| `ldc2Adas` | 2.5 | mL/cell | log (shown back-transformed) | yes |  |
+| `ldc2Cdr` | 20 | mL/cell | log (shown back-transformed) | yes |  |
+| `ldcdnAdas` | 1323 | mL/cell | log (shown back-transformed) |  |  |
+| `ldcdnCdr` | 1075 | mL/cell | log (shown back-transformed) |  |  |
+| `leFT01` | 1e-07 | mL/pg | log (shown back-transformed) | yes |  |
+| `leFT12` | 1.2e-08 | mL/pg | log (shown back-transformed) | yes |  |
+| `leFT2d` | 8.8e-10 | mL/pg | log (shown back-transformed) | yes |  |
+| `lehcAdas` | 2e-08 | mL/pg | log (shown back-transformed) |  | 5.304 |
+| `lehcCdr` | 2.4e-08 | mL/pg | log (shown back-transformed) |  | 12.04 |
+| `lfI1T` | 0.47 |  | log (shown back-transformed) | yes |  |
+| `lfPFA` | 1 |  | log (shown back-transformed) | yes |  |
+| `lfPFC` | 0.001 |  | log (shown back-transformed) | yes |  |
+| `lfPFP` | 0.0001 |  | log (shown back-transformed) | yes |  |
+| `lfPFT` | 1 |  | log (shown back-transformed) | yes |  |
+| `lfPPT` | 0.39 |  | log (shown back-transformed) |  |  |
+| `lkAggAO` | 20.11 | 1/year | log (shown back-transformed) |  | 9.32 |
+| `lkAggFP` | 0.34 | 1/year | log (shown back-transformed) |  | 91.51 |
+| `lkAggOF` | 284 | 1/year | log (shown back-transformed) | yes |  |
+| `lkDeAggFO` | 10 | 1/year | log (shown back-transformed) | yes |  |
+| `lkDeAggOA` | 693.6 | 1/year | log (shown back-transformed) |  | 1 |
+| `lkDeAggPF` | 0.025 | 1/year | log (shown back-transformed) | yes | 26.45 |
+| `lpNA` | 0.054 | pg/cell/year | log (shown back-transformed) |  | 13.06 |
+| `lpPI0` | 1.8e-06 | pg/cell/year | log (shown back-transformed) |  | 56.95 |
+| `lpPI1` | 4.9e-05 | pg/cell/year | log (shown back-transformed) |  | 60.69 |
+| `lpPI2` | 4e-05 | pg/cell/year | log (shown back-transformed) | yes |  |
+| `lpPN` | 1e-06 | pg/cell/year | log (shown back-transformed) | yes |  |
+| `lpSI0` | 2e-06 | pg/cell/year | log (shown back-transformed) |  | 1.9 |
+| `lpSI1` | 8.2e-05 | pg/cell/year | log (shown back-transformed) |  | 0.77 |
+| `lpSI2` | 1.65 | pg/cell/year | log (shown back-transformed) | yes |  |
+| `lrI0` | 82.95 | 1/year | log (shown back-transformed) | yes |  |
+| `lrI1` | 0.23 | 1/year | log (shown back-transformed) | yes |  |
+| `lrI2` | 0.00037 | 1/year | log (shown back-transformed) | yes |  |
+| `lrho01` | 7.3e-06 | mL/pg | log (shown back-transformed) | yes |  |
+| `lrho12` | 1e-14 | mL/pg | log (shown back-transformed) | yes |  |
+| `lrho2d` | 1e-14 | mL/pg | log (shown back-transformed) | yes |  |
+| `lsA` | 1.4e-05 | mL/pg | log (shown back-transformed) |  | 0.31 |
+| `lsC2PAb` | 9.9e-06 | mL/pg | log (shown back-transformed) |  |  |
+| `lsC2PPtau` | 0.078 |  | log (shown back-transformed) |  |  |
+| `lsF` | 6.9e-08 | mL/pg | log (shown back-transformed) | yes | 15.08 |
+| `lsI2TAUPET` | 6e-07 | mL/cell | log (shown back-transformed) |  | 38.3 |
+| `lsN1` | 5e-05 | mL/pg | log (shown back-transformed) | yes |  |
+| `lsN2` | 2e-07 | mL/pg | log (shown back-transformed) | yes |  |
+| `lsO` | 0.00034 | mL/pg | log (shown back-transformed) |  | 0.25 |
+| `lsP` | 5.6e-08 | mL/pg | log (shown back-transformed) |  | 0.47 |
+| `lsTauP` | 8.2e-08 | mL/pg | log (shown back-transformed) |  | 2.1 |
+| `lsTauS` | 8.8e-08 | mL/pg | log (shown back-transformed) |  | 0.47 |
+| `lshapeAdas` | 6.23 |  | log (shown back-transformed) |  | 83.9 |
+| `lshapeCdr` | 2.92 |  | log (shown back-transformed) |  | 102.9 |
+| `ltI01` | 0.0051 | 1/year | log (shown back-transformed) |  | 15.08 |
+| `ltI12` | 0.01 | 1/year | log (shown back-transformed) |  | 0.48 |
+| `ltN` | 1e-05 | 1/year | log (shown back-transformed) | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +144,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states A, O, F, P, N, I0, I1, I2 … (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states A, O, F, P, N, I0, I1, I2 …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates CSS_LEC), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +157,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +197,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blecanemab%5D%20Lecanemab_Cao2026_nlmixr2lib&amp;body=Drug%3A%20lecanemab%0ARecord%3A%20Lecanemab_Cao2026_nlmixr2lib%0APaper%3A%20Cao_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lecanemab%2FLecanemab_Cao2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blecanemab%5D%20Lecanemab_Cao2026_nlmixr2lib&amp;body=Drug%3A%20lecanemab%0ARecord%3A%20Lecanemab_Cao2026_nlmixr2lib%0APaper%3A%20Cao_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lecanemab%2FLecanemab_Cao2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

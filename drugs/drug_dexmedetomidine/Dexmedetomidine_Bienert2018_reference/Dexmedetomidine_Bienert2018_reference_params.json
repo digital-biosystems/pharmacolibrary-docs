@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 1 mg parenteral (N05CM18)",
  "model_id": "Dexmedetomidine_Bienert2018_reference",
  "molar_masses": {
-  "central.C": 0.2002795
+  "central.C": 0.2002795,
+  "peripheral.C": 0.2002795
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 1.4194444444444445e-05,

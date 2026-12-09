@@ -5,15 +5,15 @@
 
 # trofinetide — `Trofinetide_Darwish2025_nlmixr2lib_darwish_2025a`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="trofinetide" model-id="Trofinetide_Darwish2025_nlmixr2lib_darwish_2025a" status="accepted_with_caveats" stale="false" population="healthy volunteers and patients with Rett syndrome, fragile X syndrome, or traumatic brain injury (age 5-64 years)" measured-compound="trofinetide" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="trofinetide" model-id="Trofinetide_Darwish2025_nlmixr2lib_darwish_2025a" status="accepted_with_caveats" stale="false" population="" measured-compound="trofinetide" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Darwish M, Passarell J, Maxwell K, Youakim JM, Bradley H, Bishop KM. Population Pharmacokinetic Modeling to Support Trofinetide Dosing for the Treatment of Rett Syndrome. Advances in therapy 42(2):1026–1043 (2025).
   ·  DOI: [10.1007/s12325-024-03056-9](https://doi.org/10.1007/s12325-024-03056-9)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Darwish_2025a_trofinetide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Darwish_2025a_trofinetide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AE_DIARRHEA = 0, AGE = 22.4, CRCL = 124, DIS_FXS = 0, DIS_RETT = 0, DIS_TBI = 0, DOSE_18G = 0, DOSE_24G = 0, FED = 0, WT = 58, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Darwish_2025a_trofinetide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Darwish_2025a_trofinetide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AE_DIARRHEA = 0, AGE = 22.4, CRCL = 124, DIS_FXS = 0, DIS_RETT = 0, DIS_TBI = 0, DOSE_18G = 0, DOSE_24G = 0, FED = 0, WT = 58, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Darwish M, Passarell J, Maxwell K, Youakim JM, Bradley H, Bishop KM. Population 
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 21 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_trofinetide/Trofinetide_Darwish2025_nlmixr2lib_darwish_2025a/Trofinetide_Darwish2025_nlmixr2lib_darwish_2025a.svg" alt="Trofinetide_Darwish2025_nlmixr2lib_darwish_2025a diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +44,42 @@ Darwish M, Passarell J, Maxwell K, Youakim JM, Bradley H, Bishop KM. Population 
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trofinetide/Trofinetide_Darwish2025_nlmixr2lib_darwish_2025a/Trofinetide_Darwish2025_nlmixr2lib_darwish_2025a_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Darwish_2025a_trofinetide` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_age_vc` | 0.549 |  | as estimated |
+| `e_crcl_cl` | 0.273 |  | as estimated |
+| `e_diarrhea_f` | -0.148 |  | as estimated |
+| `e_dose18g_f` | -0.132 |  | as estimated |
+| `e_dose24g_f` | -0.284 |  | as estimated |
+| `e_fed_f` | -0.133 |  | as estimated |
+| `e_fed_ka` | -0.0949 |  | as estimated |
+| `e_fxs_vc` | 1.15 |  | as estimated |
+| `e_rett_cl` | -0.169 |  | as estimated |
+| `e_rett_vp` | 0.616 |  | as estimated |
+| `e_tbi_cl` | 0.235 |  | as estimated |
+| `e_tbi_vp` | -0.752 |  | as estimated |
+| `e_wt_cl` | 0.443 |  | as estimated |
+| `expSd_Cc_hv` | 0.2809 |  | as estimated |
+| `expSd_Cc_patient` | 0.3701 |  | as estimated |
+| `lcl` | 11.8 | L/h | log (shown back-transformed) |
+| `lfdepot` | 0.828 |  | log (shown back-transformed) |
+| `lka` | 0.391 | 1/h | log (shown back-transformed) |
+| `lq` | 1.44 | L/h | log (shown back-transformed) |
+| `lvc` | 24.9 | L | log (shown back-transformed) |
+| `lvp` | 35.3 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.667). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +92,6 @@ Darwish M, Passarell J, Maxwell K, Youakim JM, Bradley H, Bishop KM. Population 
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has trofinetide, the second reading unknown; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -92,55 +119,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Darwish_2025a_trofinetide (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row2:col4 = '13.6%CV'
-- unparsed cell Tab2:row4:col1 = '− 0.169'
-- unparsed cell Tab2:row7:col4 = '30.8%CV'
-- unparsed cell Tab2:row10:col4 = '64.4%CV'
-- unparsed cell Tab2:row11:col4 = '28.2%CV'
-- unparsed cell Tab2:row13:col1 = '− 0.752'
-- unparsed cell Tab2:row15:col1 = '− 0.0949'
-- unparsed cell Tab2:row16:col4 = '20.8%CV'
-- unparsed cell Tab2:row17:col1 = '− 0.133'
-- unparsed cell Tab2:row18:col1 = '− 0.132'
-- unparsed cell Tab2:row19:col1 = '− 0.284'
-- unparsed cell Tab2:row20:col1 = '− 0.148'
-- unparsed cell Tab2:row21:col4 = '28.1%CV'
-- unparsed cell Tab2:row22:col4 = '37.0%CV'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.667 (18/27 fields) | 9 |
-
-<details><summary>9 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[f1].covariate_forms` | ['additive_shift', 'additive_shift'] | ['additive_shift'] | mismatch |
-| `gpt-oss-120b` | `parameters[theta_fab_fed]` | 7.28 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q319_age_power]` | 8.84 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q87_category]` |  | 21.0 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q87_fed]` |  | 7.28 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v1_age_power]` |  | 8.84 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc].covariate_forms` | ['additive_shift'] | ['additive_shift', 'power'] | mismatch |
-| `gpt-oss-120b` | `screen.dose_compound` | trofinetide | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | trofinetide | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -254,5 +235,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrofinetide%5D%20Trofinetide_Darwish2025_nlmixr2lib_darwish_2025a&amp;body=Drug%3A%20trofinetide%0ARecord%3A%20Trofinetide_Darwish2025_nlmixr2lib_darwish_2025a%0APaper%3A%20Darwish_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trofinetide%2FTrofinetide_Darwish2025_nlmixr2lib_darwish_2025a%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 05:01 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrofinetide%5D%20Trofinetide_Darwish2025_nlmixr2lib_darwish_2025a&amp;body=Drug%3A%20trofinetide%0ARecord%3A%20Trofinetide_Darwish2025_nlmixr2lib_darwish_2025a%0APaper%3A%20Darwish_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trofinetide%2FTrofinetide_Darwish2025_nlmixr2lib_darwish_2025a%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

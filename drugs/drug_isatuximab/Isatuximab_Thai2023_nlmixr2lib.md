@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_kpd, mprotein, cumhaz_pfs (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="isatuximab" model-id="Isatuximab_Thai2023_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="isatuximab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Thai_2023)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Thai_2023_isatuximab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Thai_2023_isatuximab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 35, ALPR = 1, B2M = 3.9, CONMED_DEXAMETHASONE = 0, DIS_EMD = 0, FORM_ISA_P2F2 = 0, MCPROT = 28.1, MM_NIGG = 0, N_PRIOR_LINES = 4, RACE_ASIAN = 0, REFRACTORY_LEN = 0, REGION_JAPAN = 0, SEXF = 0, WT = 75.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Thai_2023_isatuximab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Thai_2023_isatuximab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 35, ALPR = 1, B2M = 3.9, CONMED_DEXAMETHASONE = 0, DIS_EMD = 0, FORM_ISA_P2F2 = 0, MCPROT = 28.1, MM_NIGG = 0, N_PRIOR_LINES = 4, RACE_ASIAN = 0, REFRACTORY_LEN = 0, REGION_JAPAN = 0, SEXF = 0, WT = 75.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,60 @@ not matched (stem Thai_2023)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 39 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Thai_2023_isatuximab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `cl_time_hill` | 3.91 |  | as estimated | yes |  |
+| `cl_time_max` | 0.664 |  | as estimated | yes |  |
+| `e_alb_rbase` | -1.83 |  | as estimated |  |  |
+| `e_alpr_rbase` | -0.233 |  | as estimated |  |  |
+| `e_asian_vc` | -0.275 |  | as estimated | yes |  |
+| `e_b2m_cl` | 0.343 |  | as estimated | yes |  |
+| `e_b2m_pfs` | -1.76e-07 |  | as estimated |  |  |
+| `e_dexamethasone_pfs` | -0.363 |  | as estimated |  |  |
+| `e_emd_pfs` | 0.799 |  | as estimated |  |  |
+| `e_japan_rbase` | -0.216 |  | as estimated |  |  |
+| `e_lines_rbase` | 0.21 |  | as estimated |  |  |
+| `e_mcprot_kkillmax` | -0.56 |  | as estimated |  |  |
+| `e_mprotein_slope_pfs` | 6.65 | day*L/g | as estimated |  |  |
+| `e_nigg_cl` | -0.751 |  | as estimated | yes |  |
+| `e_nigg_cl_t50` | -0.931 |  | as estimated | yes |  |
+| `e_nigg_rbase` | -0.255 |  | as estimated |  |  |
+| `e_nonrefractory_len_p` | -0.514 |  | as estimated |  |  |
+| `e_p2f2_vc` | -0.137 |  | as estimated | yes |  |
+| `e_sexf_vc` | -0.126 |  | as estimated | yes |  |
+| `e_wt_cl` | 0.621 |  | as estimated | yes |  |
+| `e_wt_q` | 0.477 |  | as estimated | yes |  |
+| `e_wt_vc` | 0.472 |  | as estimated | yes |  |
+| `e_wt_vp` | 0.719 |  | as estimated | yes |  |
+| `lcl` | 0.2292 | L/day | log (shown back-transformed) | yes | 47.5 |
+| `lcl_t50` | 43.96 | day | log (shown back-transformed) | yes | 115 |
+| `lec50` | 1.13 | umol/L | log (shown back-transformed) |  | 188.1 |
+| `lgamma_pfs` | 1.56 |  | log (shown back-transformed) |  |  |
+| `lkel` | 2.42 | 1/day | log (shown back-transformed) | yes |  |
+| `lkkillmax` | 0.0396 | 1/day | log (shown back-transformed) |  | 106.4 |
+| `lkm` | 0.3 | mg/L | log (shown back-transformed) | yes | 88.9 |
+| `llambda` | 0.0192 | 1/day | log (shown back-transformed) |  | 160.8 |
+| `llambda_pfs` | 272 | day | log (shown back-transformed) |  |  |
+| `lp` | 0.00531 | 1/day | log (shown back-transformed) |  | 120.5 |
+| `lq` | 1.037 | L/day | log (shown back-transformed) | yes | 85.8 |
+| `lrbase` | 27 | g/L | log (shown back-transformed) |  | 41.43 |
+| `lslope_dexamethasone` | 5.47 | L/umol | log (shown back-transformed) |  |  |
+| `lvc` | 5.13 | L | log (shown back-transformed) | yes | 25.7 |
+| `lvmax` | 3.264 | mg/L/day | log (shown back-transformed) | yes | 61.5 |
+| `lvp` | 3.62 | L | log (shown back-transformed) | yes | 45.6 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +92,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_kpd, mprotein, cumhaz_pfs (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot_kpd, mprotein, cumhaz_pfs), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +105,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +145,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisatuximab%5D%20Isatuximab_Thai2023_nlmixr2lib&amp;body=Drug%3A%20isatuximab%0ARecord%3A%20Isatuximab_Thai2023_nlmixr2lib%0APaper%3A%20Thai_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_isatuximab%2FIsatuximab_Thai2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bisatuximab%5D%20Isatuximab_Thai2023_nlmixr2lib&amp;body=Drug%3A%20isatuximab%0ARecord%3A%20Isatuximab_Thai2023_nlmixr2lib%0APaper%3A%20Thai_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_isatuximab%2FIsatuximab_Thai2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

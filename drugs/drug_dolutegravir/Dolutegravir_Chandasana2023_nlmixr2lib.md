@@ -5,14 +5,14 @@
 
 # dolutegravir — `Dolutegravir_Chandasana2023_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="dolutegravir" model-id="Dolutegravir_Chandasana2023_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="dolutegravir" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 not matched (stem Chandasana_2023)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chandasana_2023_dolutegravir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chandasana_2023_dolutegravir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FED = 0, FORM_DTG_DT = 0, OCC = 0, PAGE = 72, STUDY_ODYSSEY = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chandasana_2023_dolutegravir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chandasana_2023_dolutegravir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FED = 0, FORM_DTG_DT = 0, OCC = 0, PAGE = 72, STUDY_ODYSSEY = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Chandasana_2023)
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_dolutegravir/Dolutegravir_Chandasana2023_nlmixr2lib/Dolutegravir_Chandasana2023_nlmixr2lib.svg" alt="Dolutegravir_Chandasana2023_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -39,6 +39,28 @@ not matched (stem Chandasana_2023)
 | ka | kabs | 0.854 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dolutegravir/Dolutegravir_Chandasana2023_nlmixr2lib/Dolutegravir_Chandasana2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chandasana_2023_dolutegravir` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `addSd` | 0.0405 | ug/mL | as estimated |  |
+| `addSd_odyssey` | 0.3 | ug/mL | as estimated |  |
+| `e_food_fdepot` | 0.09531 |  | as estimated |  |
+| `e_form_dt_fdepot` | 0.4253 |  | as estimated |  |
+| `e_form_dt_ka` | 0.7129 |  | as estimated |  |
+| `e_wt_cl` | 0.455 |  | as estimated |  |
+| `e_wt_vc` | 0.556 |  | as estimated |  |
+| `hill_mat` | 3.43 |  | as estimated | yes |
+| `lcl` | 1.03 | L/h | log (shown back-transformed) |  |
+| `lka` | 0.854 | 1/h | log (shown back-transformed) |  |
+| `lvc` | 13.6 | L | log (shown back-transformed) |  |
+| `propSd` | 0.286 |  | as estimated |  |
+| `propSd_odyssey` | 0.111 |  | as estimated |  |
+| `tmat50` | 52.2 | week | as estimated | yes |
+
 
 ## Caveats
 
@@ -86,7 +108,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -191,5 +213,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdolutegravir%5D%20Dolutegravir_Chandasana2023_nlmixr2lib&amp;body=Drug%3A%20dolutegravir%0ARecord%3A%20Dolutegravir_Chandasana2023_nlmixr2lib%0APaper%3A%20Chandasana_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dolutegravir%2FDolutegravir_Chandasana2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdolutegravir%5D%20Dolutegravir_Chandasana2023_nlmixr2lib&amp;body=Drug%3A%20dolutegravir%0ARecord%3A%20Dolutegravir_Chandasana2023_nlmixr2lib%0APaper%3A%20Chandasana_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dolutegravir%2FDolutegravir_Chandasana2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

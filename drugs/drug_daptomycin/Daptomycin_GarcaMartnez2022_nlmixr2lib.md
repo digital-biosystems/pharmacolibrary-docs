@@ -9,13 +9,13 @@
 
 > C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error); nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 0.0%, AUC 14.2%).
 
-<div class="pk-model-meta" hidden drug="daptomycin" model-id="Daptomycin_GarcaMartnez2022_nlmixr2lib" status="needs_review" stale="false" population="patients with normal and impaired renal function" measured-compound="daptomycin" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="daptomycin" model-id="Daptomycin_GarcaMartnez2022_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="daptomycin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 García-Martínez T, Bellés-Medall MD, García-Cremades M, Ferrando-Piqueres R, Mangas-Sanjuán V, Merino-Sanjuan M. Population Pharmacokinetic/Pharmacodynamic Modelling of Daptomycin for Schedule Optimization in Patients with Renal Impairment. Pharmaceutics 14(10) (2022).
   ·  DOI: [10.3390/pharmaceutics14102226](https://doi.org/10.3390/pharmaceutics14102226)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`GarciaMartinez_2022_daptomycin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/GarciaMartinez_2022_daptomycin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 92.8, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`GarciaMartinez_2022_daptomycin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/GarciaMartinez_2022_daptomycin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 92.8, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ García-Martínez T, Bellés-Medall MD, García-Cremades M, Ferrando-Piqueres R,
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_daptomycin v1_daptomycin q_daptomycin v2_daptomycin"></div>
 
@@ -44,9 +44,24 @@ García-Martínez T, Bellés-Medall MD, García-Cremades M, Ferrando-Piqueres R,
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_daptomycin/Daptomycin_GarcaMartnez2022_nlmixr2lib/Daptomycin_GarcaMartnez2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `GarciaMartinez_2022_daptomycin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_crcl_cl` | 0.19 |  | as estimated |
+| `lbmax` | 160 | mg/L | log (shown back-transformed) |
+| `lcl` | 6.98 | L/h | log (shown back-transformed) |
+| `lkd` | 3.56 | mg/L | log (shown back-transformed) |
+| `lq` | 1.96 | L/h | log (shown back-transformed) |
+| `lvc` | 0.95 | L | log (shown back-transformed) |
+| `lvp` | 21 | L | log (shown back-transformed) |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.385). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,8 +74,6 @@ García-Martínez T, Bellés-Medall MD, García-Cremades M, Ferrando-Piqueres R,
 **C9 clearance/volume outside physiological window (implausible magnitude — unit/scale extraction error); nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 0.0%, AUC 14.2%).**
 
 No model template covers this structure. Extracted — daptomycin: CL 0.196 L/h, V1 0.0266 L, Q 0.0549 L/h, V2 0.588 L.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[bmax].value`: this record has 160, the second reading 26; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -83,49 +96,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 **Interpretation flags:**
 - imported from nlmixr2lib model GarciaMartinez_2022_daptomycin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell pharmaceutics-14-02226-t002:row3:col6 = '[6.63–7.44]'
-- unparsed cell pharmaceutics-14-02226-t002:row4:col6 = '[0.92–1.09]'
-- unparsed cell pharmaceutics-14-02226-t002:row5:col6 = '[1.43–2.48]'
-- unparsed cell pharmaceutics-14-02226-t002:row6:col6 = '[19.3–22.1]'
-- unparsed cell pharmaceutics-14-02226-t002:row7:col6 = '[129–183]'
-- unparsed cell pharmaceutics-14-02226-t002:row8:col6 = '[3.17–3.93]'
-- unparsed cell pharmaceutics-14-02226-t002:row9:col6 = '[0.18–0.22]'
-- unparsed cell pharmaceutics-14-02226-t002:row11:col6 = '[21–42]'
-- unparsed cell pharmaceutics-14-02226-t002:row12:col6 = '[52–94]'
-- unparsed cell pharmaceutics-14-02226-t002:row14:col6 = '[18–24]'
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.385 (5/13 fields) | 8 |
-
-<details><summary>8 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[bmax].value` | 160 | 26 | mismatch |
-| `gpt-oss-120b` | `parameters[cl].value` | 6.98 | 14 | mismatch |
-| `gpt-oss-120b` | `parameters[crcl_on_cl]` | 0.19 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[kd].value` | 3.56 | 15 | mismatch |
-| `gpt-oss-120b` | `parameters[q].value` | 1.96 | 21 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_crcl]` |  | 12 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v1].value` | 0.95 | 9 | mismatch |
-| `gpt-oss-120b` | `parameters[v2].value` | 21 | 19 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -174,5 +147,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdaptomycin%5D%20Daptomycin_GarcaMartnez2022_nlmixr2lib&amp;body=Drug%3A%20daptomycin%0ARecord%3A%20Daptomycin_GarcaMartnez2022_nlmixr2lib%0APaper%3A%20Garc%C3%ADa-Mart%C3%ADnez_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_daptomycin%2FDaptomycin_GarcaMartnez2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 11:59 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdaptomycin%5D%20Daptomycin_GarcaMartnez2022_nlmixr2lib&amp;body=Drug%3A%20daptomycin%0ARecord%3A%20Daptomycin_GarcaMartnez2022_nlmixr2lib%0APaper%3A%20Garc%C3%ADa-Mart%C3%ADnez_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_daptomycin%2FDaptomycin_GarcaMartnez2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states iHep_LV, dHep_LV, HBV_LV, HBsAg_LV, DC_LV, DCa_LV, IFNa_LV, NK_LV … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="hepatitis B surface antigen" model-id="HepatitisBSurfaceAntigen_AsinPrieto2021_nlmixr2lib_hepatitis" status="needs_review" stale="false" population="" measured-compound="hepatitis b surface antigen" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem AsinPrieto_2021)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`AsinPrieto_2021_hepatitisB_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/therapeuticArea/AsinPrieto_2021_hepatitisB_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`AsinPrieto_2021_hepatitisB_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/therapeuticArea/AsinPrieto_2021_hepatitisB_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,103 @@ not matched (stem AsinPrieto_2021)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 82 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `AsinPrieto_2021_hepatitisB_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `CTL50_Treg_prol` | 1e+06 | cell/mL | as estimated |
+| `CTLa_max_LN` | 1e+05 | cell/mL | as estimated |
+| `CTLa_max_LV` | 2e+06 | cell/mL | as estimated |
+| `CTLa_ratio` | 0.65 |  | as estimated |
+| `DC50_Bcell_prol` | 1 | cell/mL | as estimated |
+| `DC50_CTL_prol` | 1 | cell/mL | as estimated |
+| `HBV0` | 0.67 | virion/mL | as estimated |
+| `HBV50_CTL_prol` | 10 | virion/mL | as estimated |
+| `HBV50_DC` | 10 | virion/mL | as estimated |
+| `HBsAg50_IFNa` | 2.2e+11 | molecule/mL | as estimated |
+| `Hep_tot` | 1.33e+08 | cell/mL | as estimated |
+| `IFNa50_HBV` | 100 | pg/mL | as estimated |
+| `IFNg50_HBV` | 531.7 | pg/mL | as estimated |
+| `MTT_PB` | 50 | day | as estimated |
+| `NK_ratio` | 0.5 |  | as estimated |
+| `N_PB` | 5 |  | as estimated |
+| `SLP_IFNa_NK` | 5.25 | mL/pg | as estimated |
+| `Treg50_CTL_exh` | 1e+06 | cell/mL | as estimated |
+| `Treg_max_LV` | 2e+06 | cell/mL | as estimated |
+| `V_LN` | 730 | mL | as estimated |
+| `V_LV` | 1500 | mL | as estimated |
+| `V_PL` | 3000 | mL | as estimated |
+| `gamma_CTL` | 4 |  | as estimated |
+| `kLN_PL_CTLa` | 0.9 | 1/day | as estimated |
+| `kLN_PL_PC` | 0.9 | 1/day | as estimated |
+| `kLV_LN_DCa` | 0.9 | 1/day | as estimated |
+| `kLV_PL_ALT` | 0.09 | 1/day | as estimated |
+| `kLV_PL_HBV` | 1 | 1/day | as estimated |
+| `kLV_PL_HBsAg` | 1 | 1/day | as estimated |
+| `kPL_LV_CTLa` | 0.9 | 1/day | as estimated |
+| `kPL_LV_DC` | 0.0599 | 1/day | as estimated |
+| `kPL_LV_HBV` | 1 | 1/day | as estimated |
+| `kPL_LV_HBsAg` | 1 | 1/day | as estimated |
+| `kPL_LV_NK` | 0.575 | 1/day | as estimated |
+| `kact_Bcell` | 1 | 1/day | as estimated |
+| `kact_CTL` | 0.0001 | mL/cell/day | as estimated |
+| `kact_DC` | 0.2 | 1/day | as estimated |
+| `kact_NK` | 1.82e-05 | 1/day | as estimated |
+| `kact_Treg` | 0.0256 | mL/cell/day | as estimated |
+| `kdeath_Bcell` | 0.2 | 1/day | as estimated |
+| `kdeath_CTL` | 0.102 | 1/day | as estimated |
+| `kdeath_CTLa` | 0.33 | 1/day | as estimated |
+| `kdeath_CTLexh` | 0.033 | 1/day | as estimated |
+| `kdeath_DC` | 0.231 | 1/day | as estimated |
+| `kdeath_Hep` | 0.0039 | 1/day | as estimated |
+| `kdeath_NK` | 0.069 | 1/day | as estimated |
+| `kdeath_PB` | 0.1 | 1/day | as estimated |
+| `kdeath_PC` | 0.1 | 1/day | as estimated |
+| `kdeath_Treg` | 0.1 | 1/day | as estimated |
+| `kdeath_dHep` | 13 | 1/day | as estimated |
+| `kdeg_ALT` | 0.09 | 1/day | as estimated |
+| `kdeg_HBV` | 0.7 | 1/day | as estimated |
+| `kdeg_HBsAg` | 0.0835 | 1/day | as estimated |
+| `kdeg_IFNa` | 5.74 | 1/day | as estimated |
+| `kdeg_IFNg` | 33.4 | 1/day | as estimated |
+| `kdeg_antiHBc` | 0.033 | 1/day | as estimated |
+| `kdeg_antiHBs` | 0.033 | 1/day | as estimated |
+| `kdeg_cpxHBV` | 2.7 | 1/day | as estimated |
+| `kdeg_cpxHBsAg` | 2.7 | 1/day | as estimated |
+| `kexh_CTLa` | 0.403 | 1/day | as estimated |
+| `kinf` | 3e-10 | mL/virion/day | as estimated |
+| `klytic_CTL` | 3.7e-05 | mL/cell/day | as estimated |
+| `klytic_NK` | 7.536e-07 | mL/cell/day | as estimated |
+| `koff_antiHBs` | 10 | 1/day | as estimated |
+| `kon_antiHBs` | 1e-12 | mL/molecule/day | as estimated |
+| `kprod_antiHBc` | 1.2e+09 | molecule/cell/day | as estimated |
+| `kprod_antiHBs` | 1.2e+09 | molecule/cell/day | as estimated |
+| `kprol_CTL` | 0.57 | 1/day | as estimated |
+| `kprol_Treg` | 0.7 | 1/day | as estimated |
+| `krec_CTL` | 0.1 | cell/cell/day | as estimated |
+| `ksyn_ALT` | 8.1e-08 | IU/cell/day | as estimated |
+| `ksyn_Bcell` | 200 | cell/mL/day | as estimated |
+| `ksyn_CTL` | 1000 | cell/mL/day | as estimated |
+| `ksyn_DC` | 1.076e+04 | cell/mL/day | as estimated |
+| `ksyn_HBV` | 315 | virion/cell/day | as estimated |
+| `ksyn_HBsAg` | 4.516e+04 | molecule/cell/day | as estimated |
+| `ksyn_IFNa` | 459.2 | pg/mL/day | as estimated |
+| `ksyn_IFNa_DC` | 0.1 | pg/cell/day | as estimated |
+| `ksyn_IFNg_CTL` | 0.0034 | pg/cell/day | as estimated |
+| `ksyn_IFNg_NK` | 0.00334 | pg/cell/day | as estimated |
+| `ksyn_NK` | 1.185e+05 | cell/mL/day | as estimated |
+| `pDC_ratio` | 0.36 |  | as estimated |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +134,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states iHep_LV, dHep_LV, HBV_LV, HBsAg_LV, DC_LV, DCa_LV, IFNa_LV, NK_LV … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states iHep_LV, dHep_LV, HBV_LV, HBsAg_LV, DC_LV, DCa_LV, IFNa_LV, NK_LV …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +147,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +187,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhepatitis_b_surface_antigen%5D%20HepatitisBSurfaceAntigen_AsinPrieto2021_nlmixr2lib_hepatitis&amp;body=Drug%3A%20hepatitis_b_surface_antigen%0ARecord%3A%20HepatitisBSurfaceAntigen_AsinPrieto2021_nlmixr2lib_hepatitis%0APaper%3A%20AsinPrieto_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_hepatitis_b_surface_antigen%2FHepatitisBSurfaceAntigen_AsinPrieto2021_nlmixr2lib_hepatitis%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhepatitis_b_surface_antigen%5D%20HepatitisBSurfaceAntigen_AsinPrieto2021_nlmixr2lib_hepatitis&amp;body=Drug%3A%20hepatitis_b_surface_antigen%0ARecord%3A%20HepatitisBSurfaceAntigen_AsinPrieto2021_nlmixr2lib_hepatitis%0APaper%3A%20AsinPrieto_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_hepatitis_b_surface_antigen%2FHepatitisBSurfaceAntigen_AsinPrieto2021_nlmixr2lib_hepatitis%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

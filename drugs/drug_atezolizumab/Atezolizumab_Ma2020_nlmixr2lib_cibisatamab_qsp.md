@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states q_V_C_T1, q_V_C_T0, q_V_C_atezolizumab, q_V_C_cibis, q_V_P_T1, q_V_P_T0, q_V_P_atezolizumab, q_V_P_cibis … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="atezolizumab" model-id="Atezolizumab_Ma2020_nlmixr2lib_cibisatamab_qsp" status="needs_review" stale="false" population="" measured-compound="atezolizumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Ma_2020)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ma_2020_atezolizumab_cibisatamab_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ma_2020_atezolizumab_cibisatamab_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ma_2020_atezolizumab_cibisatamab_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ma_2020_atezolizumab_cibisatamab_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,168 @@ not matched (stem Ma_2020)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 147 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ma_2020_atezolizumab_cibisatamab_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `APC0_LN` | 1.2e+09 | count/L | as estimated | yes |
+| `APC0_T` | 4e+08 | count/L | as estimated | yes |
+| `APC_PDL1_total` | 1.6e+06 | count | as estimated | yes |
+| `A_APC` | 9e-08 | dm^2 | as estimated | yes |
+| `A_Tcell` | 1.513e-08 | dm^2 | as estimated | yes |
+| `A_cell` | 8.973e-08 | dm^2 | as estimated | yes |
+| `C1_CEA_total` | 2e+04 | count | as estimated | yes |
+| `CEA_CD3_50` | 8e+10 | count/dm^2 | as estimated | yes |
+| `C_PDL1_total` | 1.6e+05 | count | as estimated | yes |
+| `C_max` | 4.189e+14 | count | as estimated | yes |
+| `Chi_CEA_cibis` | 3.333e+10 | 1/dm | as estimated | yes |
+| `Chi_PD1` | 3.333e+08 | 1/dm | as estimated | yes |
+| `Chi_PDL1` | 3.333e+09 | 1/dm | as estimated | yes |
+| `DAMPs` | 8.07e+09 |  | as estimated | yes |
+| `IL2_50` | 1.927e+14 | count/L | as estimated | yes |
+| `IL2_50_Treg` | 1.927e+12 | count/L | as estimated | yes |
+| `K_PD1_PDLX` | 250 | count | as estimated | yes |
+| `N0` | 5 |  | as estimated | yes |
+| `N_IL2` | 11 |  | as estimated | yes |
+| `N_M1p1_TCR` | 10 |  | as estimated | yes |
+| `P0_C1` | 6.022e+15 | 1/L | as estimated | yes |
+| `P1_C1` | 6.022e+15 | 1/L | as estimated | yes |
+| `Q_T0_in` | 356.6 | count/day | as estimated | yes |
+| `Q_T0_out` | 1.13 | 1/day | as estimated | yes |
+| `Q_T1_in` | 218.9 | count/day | as estimated | yes |
+| `Q_T1_out` | 1.13 | 1/day | as estimated | yes |
+| `SA_Tcell` | 1.513e-08 | dm^2 | as estimated | yes |
+| `SA_cell` | 1.064e-07 | dm^2 | as estimated | yes |
+| `T0_CD3_total` | 6.1e+04 | count | as estimated | yes |
+| `T1_CD3_total` | 6.1e+04 | count | as estimated | yes |
+| `TCR_p0_tot` | 1.038e+12 | count/dm^2 | as estimated | yes |
+| `TCR_p1_tot` | 1.038e+12 | count/dm^2 | as estimated | yes |
+| `T_PD1_total` | 6e+04 | count | as estimated | yes |
+| `V_Tmin` | 1e-09 | L | as estimated | yes |
+| `a0` | 0.6926 |  | as estimated | yes |
+| `a1` | -0.09611 |  | as estimated | yes |
+| `a2` | 0.008638 |  | as estimated | yes |
+| `a3` | -0.000404 |  | as estimated | yes |
+| `a4` | 7.592e-06 |  | as estimated | yes |
+| `aPD1` | 0 | count/L | as estimated | yes |
+| `c0` | 6.022e+14 | count/L | as estimated | yes |
+| `c50` | 6.022e+14 | count/L | as estimated | yes |
+| `dT_syn` | 3e-08 | dm | as estimated | yes |
+| `delta_PDL2` | 1 |  | as estimated | yes |
+| `gamma_C_atezolizumab` | 0.3643 |  | as estimated | yes |
+| `gamma_C_cibis` | 0.46 |  | as estimated | yes |
+| `gamma_LN_atezolizumab` | 0.2 |  | as estimated | yes |
+| `gamma_LN_cibis` | 0.2 |  | as estimated | yes |
+| `gamma_P_atezolizumab` | 0.0405 |  | as estimated | yes |
+| `gamma_P_cibis` | 0.067 |  | as estimated | yes |
+| `gamma_T_atezolizumab` | 0.522 |  | as estimated | yes |
+| `gamma_T_cibis` | 0.522 |  | as estimated | yes |
+| `k_APC_death` | 0.01 | 1/day | as estimated | yes |
+| `k_APC_mat` | 1.5 | 1/day | as estimated | yes |
+| `k_APC_mig` | 4 | 1/day | as estimated | yes |
+| `k_C1_death` | 1e-05 | 1/day | as estimated | yes |
+| `k_C1_growth` | 0.005 | 1/day | as estimated | yes |
+| `k_C1_therapy` | 0 | 1/day | as estimated | yes |
+| `k_C_BTcell` | 1 | 1/day | as estimated | yes |
+| `k_C_BTreg` | 1 | 1/day | as estimated | yes |
+| `k_C_T1` | 3 | 1/day | as estimated | yes |
+| `k_IL2_cons` | 8.672e+10 | 1/day | as estimated | yes |
+| `k_IL2_deg` | 288 | 1/day | as estimated | yes |
+| `k_IL2_sec` | 4.336e+11 | 1/day | as estimated | yes |
+| `k_M1p0_TCR_off` | 8.64e+04 | 1/day | as estimated | yes |
+| `k_M1p0_TCR_on` | 8.64e-06 |  | as estimated | yes |
+| `k_M1p1_TCR_off` | 8.64e+04 | 1/day | as estimated | yes |
+| `k_M1p1_TCR_on` | 8.64e-06 |  | as estimated | yes |
+| `k_M1p1_TCR_p` | 8.64e+04 | 1/day | as estimated | yes |
+| `k_P0_d1` | 6.022e+16 | count/L | as estimated | yes |
+| `k_P0_deg` | 17.28 | 1/day | as estimated | yes |
+| `k_P0_on` | 2.391e-19 |  | as estimated | yes |
+| `k_P0_up` | 14.4 |  | as estimated | yes |
+| `k_P1_d1` | 2.409e+16 | count/L | as estimated | yes |
+| `k_P1_deg` | 17.28 | 1/day | as estimated | yes |
+| `k_P1_on` | 2.391e-19 |  | as estimated | yes |
+| `k_P1_up` | 14.4 |  | as estimated | yes |
+| `k_T0_act` | 20 | 1/day | as estimated | yes |
+| `k_T0_death` | 0.01 | 1/day | as estimated | yes |
+| `k_T0_pro` | 1 | 1/day | as estimated | yes |
+| `k_T1` | 0.1 | 1/day | as estimated | yes |
+| `k_T1_act` | 20 | 1/day | as estimated | yes |
+| `k_T1_death` | 0.01 | 1/day | as estimated | yes |
+| `k_T1_pro` | 1 | 1/day | as estimated | yes |
+| `k_Treg` | 1 | 1/day | as estimated | yes |
+| `k_Treg_TCE` | 2 | 1/day | as estimated | yes |
+| `k_c` | 2 | 1/day | as estimated | yes |
+| `k_cell_clear` | 0.1 | 1/day | as estimated | yes |
+| `k_cl_atezolizumab` | 0.072 | 1/day | as estimated | yes |
+| `k_cl_cibis` | 0.6 | 1/day | as estimated | yes |
+| `k_mAPC_death` | 0.02 | 1/day | as estimated | yes |
+| `k_p0_deg` | 144 | 1/day | as estimated | yes |
+| `k_p1_deg` | 144 | 1/day | as estimated | yes |
+| `k_xP0_deg` | 2 | 1/day | as estimated | yes |
+| `k_xP1_deg` | 2 | 1/day | as estimated | yes |
+| `kin` | 14.4 | 1/day | as estimated | yes |
+| `koff_CD3_cibis` | 64.8 | 1/day | as estimated | yes |
+| `koff_CEA_cibis` | 11.23 | 1/day | as estimated | yes |
+| `koff_PD1_PDL1` | 1.24e+05 | 1/day | as estimated | yes |
+| `koff_PD1_PDL2` | 4.571e+04 | 1/day | as estimated | yes |
+| `koff_PD1_aPD1` | 292 | 1/day | as estimated | yes |
+| `koff_PDL1_aPDL1` | 14.86 | 1/day | as estimated | yes |
+| `kon_CD3_cibis` | 1.435e-15 |  | as estimated | yes |
+| `kon_CEA_cibis` | 1.435e-16 |  | as estimated | yes |
+| `kon_PD1_PDL1` | 8.369e-07 |  | as estimated | yes |
+| `kon_PD1_PDL2` | 1.1e-06 |  | as estimated | yes |
+| `kon_PD1_aPD1` | 1.865e-13 |  | as estimated | yes |
+| `kon_PDL1_aPDL1` | 6.169e-14 |  | as estimated | yes |
+| `kout` | 28.8 | 1/day | as estimated | yes |
+| `n_CEA_CD3` | 3 |  | as estimated | yes |
+| `n_PD1` | 2 |  | as estimated | yes |
+| `n_T0_clones` | 100 |  | as estimated | yes |
+| `n_T1_clones` | 10 |  | as estimated | yes |
+| `n_sites_APC` | 10 |  | as estimated | yes |
+| `p0_50` | 2.646e+05 | count/dm^2 | as estimated | yes |
+| `p1_50` | 2.646e+05 | count/dm^2 | as estimated | yes |
+| `phi_M1p1_TCR` | 7776 | 1/day | as estimated | yes |
+| `q_LD_atezolizumab` | 2.16 | 1/day | as estimated | yes |
+| `q_LD_cibis` | 2.16 | 1/day | as estimated | yes |
+| `q_LN_atezolizumab` | 6.029e-06 | L/day | as estimated | yes |
+| `q_LN_cibis` | 2.38e-05 | L/day | as estimated | yes |
+| `q_P_atezolizumab` | 6.029e-06 | L/day | as estimated | yes |
+| `q_P_cibis` | 2.38e-05 | L/day | as estimated | yes |
+| `q_T0_LN_out` | 24 | 1/day | as estimated | yes |
+| `q_T0_P_in` | 289.4 | 1/day | as estimated | yes |
+| `q_T0_P_out` | 0.015 | 1/day | as estimated | yes |
+| `q_T0_T_in` | 4.824 |  | as estimated | yes |
+| `q_T1_LN_out` | 24 | 1/day | as estimated | yes |
+| `q_T1_P_in` | 289.4 | 1/day | as estimated | yes |
+| `q_T1_P_out` | 1 | 1/day | as estimated | yes |
+| `q_T1_T_in` | 4.824 |  | as estimated | yes |
+| `q_T_atezolizumab` | 0.7361 | 1/day | as estimated | yes |
+| `q_T_cibis` | 0.7361 | 1/day | as estimated | yes |
+| `r_PDL2APC` | 0.065 |  | as estimated | yes |
+| `r_PDL2C` | 0.065 |  | as estimated | yes |
+| `vol_A_e` | 1.5e-09 | dm^2 | as estimated | yes |
+| `vol_A_s` | 9e-08 | dm^2 | as estimated | yes |
+| `vol_TCEsyn_T0_C1` | 7.56e-09 | dm^2 | as estimated | yes |
+| `vol_TCEsyn_T1_C1` | 7.56e-09 | dm^2 | as estimated | yes |
+| `vol_Tcell` | 1.76e-13 | L/count | as estimated | yes |
+| `vol_V_C` | 5 | L | as estimated | yes |
+| `vol_V_LN` | 0.001374 | L | as estimated | yes |
+| `vol_V_P` | 60 | L | as estimated | yes |
+| `vol_V_e` | 4e-16 | L | as estimated | yes |
+| `vol_cell` | 2.527e-12 | L/count | as estimated | yes |
+| `vol_syn_T1_APC` | 3.78e-09 | dm^2 | as estimated | yes |
+| `vol_syn_T1_C1` | 3.78e-09 | dm^2 | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +200,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states q_V_C_T1, q_V_C_T0, q_V_C_atezolizumab, q_V_C_cibis, q_V_P_T1, q_V_P_T0, q_V_P_atezolizumab, q_V_P_cibis … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states q_V_C_T1, q_V_C_T0, q_V_C_atezolizumab, q_V_C_cibis, q_V_P_T1, q_V_P_T0, q_V_P_atezolizumab, q_V_P_cibis …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +213,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +253,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batezolizumab%5D%20Atezolizumab_Ma2020_nlmixr2lib_cibisatamab_qsp&amp;body=Drug%3A%20atezolizumab%0ARecord%3A%20Atezolizumab_Ma2020_nlmixr2lib_cibisatamab_qsp%0APaper%3A%20Ma_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_atezolizumab%2FAtezolizumab_Ma2020_nlmixr2lib_cibisatamab_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batezolizumab%5D%20Atezolizumab_Ma2020_nlmixr2lib_cibisatamab_qsp&amp;body=Drug%3A%20atezolizumab%0ARecord%3A%20Atezolizumab_Ma2020_nlmixr2lib_cibisatamab_qsp%0APaper%3A%20Ma_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_atezolizumab%2FAtezolizumab_Ma2020_nlmixr2lib_cibisatamab_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

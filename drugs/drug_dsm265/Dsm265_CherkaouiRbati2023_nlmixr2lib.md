@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states parasite_liver, kill_liver, parasite_blood, kill_blood (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="dsm265" model-id="Dsm265_CherkaouiRbati2023_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="dsm265" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem CherkaouiRbati_2023)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`CherkaouiRbati_2023_dsm265`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/CherkaouiRbati_2023_dsm265.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`CherkaouiRbati_2023_dsm265`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/CherkaouiRbati_2023_dsm265.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,44 @@ not matched (stem CherkaouiRbati_2023)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 23 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `CherkaouiRbati_2023_dsm265` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_dose_frel` | -0.102 |  | as estimated |  |  |
+| `lcl` | 0.476 | L/h | log (shown back-transformed) |  | 25.29 |
+| `ld1` | 2.85 | h | log (shown back-transformed) |  | 61.07 |
+| `lec50_blood` | 1.25 | ug/mL | log (shown back-transformed) | yes |  |
+| `lec50_liver` | 1.7 | ug/mL | log (shown back-transformed) |  |  |
+| `lemax_blood` | 0.205 | 1/h | log (shown back-transformed) | yes |  |
+| `lemax_liver` | 0.205 | 1/h | log (shown back-transformed) | yes |  |
+| `lfinc` | 0.00119 |  | log (shown back-transformed) | yes | 14.28 |
+| `lfrel` | 1 |  | log (shown back-transformed) | yes | 21.14 |
+| `lhill_blood` | 10 |  | log (shown back-transformed) | yes |  |
+| `lhill_liver` | 10 |  | log (shown back-transformed) | yes |  |
+| `lkgrow_blood` | 0.0624 | 1/h | log (shown back-transformed) | yes |  |
+| `lkgrow_liver` | 0.0716 | 1/h | log (shown back-transformed) | yes |  |
+| `lkin` | 0.0771 | 1/h | log (shown back-transformed) | yes |  |
+| `lklb` | 6 | 1/h | log (shown back-transformed) | yes |  |
+| `lq` | 37.1 | L/h | log (shown back-transformed) |  |  |
+| `lrhoec50` | 1 |  | log (shown back-transformed) | yes | 46.68 |
+| `lrhogr` | 1 |  | log (shown back-transformed) | yes | 11.83 |
+| `lsigtliver` | 0.1 | h | log (shown back-transformed) | yes |  |
+| `lt50` | 144 | h | log (shown back-transformed) | yes |  |
+| `ltlag` | 0.147 | h | log (shown back-transformed) |  | 82.42 |
+| `lvc` | 8.58 | L | log (shown back-transformed) |  | 144.1 |
+| `lvp` | 57.3 | L | log (shown back-transformed) |  | 28.67 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +75,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states parasite_liver, kill_liver, parasite_blood, kill_blood (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states parasite_liver, kill_liver, parasite_blood, kill_blood), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +88,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +128,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdsm265%5D%20Dsm265_CherkaouiRbati2023_nlmixr2lib&amp;body=Drug%3A%20dsm265%0ARecord%3A%20Dsm265_CherkaouiRbati2023_nlmixr2lib%0APaper%3A%20CherkaouiRbati_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dsm265%2FDsm265_CherkaouiRbati2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdsm265%5D%20Dsm265_CherkaouiRbati2023_nlmixr2lib&amp;body=Drug%3A%20dsm265%0ARecord%3A%20Dsm265_CherkaouiRbati2023_nlmixr2lib%0APaper%3A%20CherkaouiRbati_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dsm265%2FDsm265_CherkaouiRbati2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

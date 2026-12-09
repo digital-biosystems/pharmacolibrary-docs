@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 150 mg parenteral (J01XB02)",
  "model_id": "PolymyxinBSulfate_Chen2022v2_reference",
  "molar_masses": {
-  "central.C": 1.203499
+  "central.C": 1.203499,
+  "peripheral.C": 1.203499
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 6.750000000000001e-07,

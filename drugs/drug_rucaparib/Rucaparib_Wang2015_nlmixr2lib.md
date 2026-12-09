@@ -5,7 +5,7 @@
 
 # rucaparib — `Rucaparib_Wang2015_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="rucaparib" model-id="Rucaparib_Wang2015_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="rucaparib" parameterization="mechanistic" topology="3C"></div>
 
@@ -13,7 +13,7 @@
 Wang DD, Li C, Sun W, Zhang S, Shalinsky DR, Kern KA et al. PARP activity in peripheral blood lymphocytes as a predictive biomarker for PARP inhibition in tumor tissues - A population pharmacokinetic/pharmacodynamic analysis of rucaparib. Clinical pharmacology in drug development 4(2):89–98 (2015).
   ·  DOI: [10.1002/cpdd.176](https://doi.org/10.1002/cpdd.176)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2015_rucaparib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2015_rucaparib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BL_PARP_PBL = 90.8, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2015_rucaparib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2015_rucaparib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BL_PARP_PBL = 90.8, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Wang DD, Li C, Sun W, Zhang S, Shalinsky DR, Kern KA et al. PARP activity in per
 
 **Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_rucaparib/Rucaparib_Wang2015_nlmixr2lib/Rucaparib_Wang2015_nlmixr2lib.svg" alt="Rucaparib_Wang2015_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,6 +43,24 @@ Wang DD, Li C, Sun W, Zhang S, Shalinsky DR, Kern KA et al. PARP activity in per
 | vp2 | V3 | 48 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_rucaparib/Rucaparib_Wang2015_nlmixr2lib/Rucaparib_Wang2015_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wang_2015_rucaparib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_bl_parp_pbl_emin` | 0.62 |  | as estimated |  |
+| `lcl` | 17.5 | L/h | log (shown back-transformed) |  |
+| `le0` | 90.8 | pmol/10^6 cells | log (shown back-transformed) | 116 |
+| `lemin` | 8.24 | pmol/10^6 cells | log (shown back-transformed) | 46.9 |
+| `lic50` | 1.05 | ng/mL | log (shown back-transformed) | 61.7 |
+| `lq` | 21.7 | L/h | log (shown back-transformed) |  |
+| `lq2` | 52.9 | L/h | log (shown back-transformed) |  |
+| `lvc` | 15.5 | L | log (shown back-transformed) |  |
+| `lvp` | 311 | L | log (shown back-transformed) |  |
+| `lvp2` | 48 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -89,7 +107,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -205,5 +223,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brucaparib%5D%20Rucaparib_Wang2015_nlmixr2lib&amp;body=Drug%3A%20rucaparib%0ARecord%3A%20Rucaparib_Wang2015_nlmixr2lib%0APaper%3A%20Wang_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rucaparib%2FRucaparib_Wang2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 21:39 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brucaparib%5D%20Rucaparib_Wang2015_nlmixr2lib&amp;body=Drug%3A%20rucaparib%0ARecord%3A%20Rucaparib_Wang2015_nlmixr2lib%0APaper%3A%20Wang_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_rucaparib%2FRucaparib_Wang2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

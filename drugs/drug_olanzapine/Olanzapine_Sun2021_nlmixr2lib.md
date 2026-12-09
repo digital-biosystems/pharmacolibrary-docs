@@ -5,14 +5,14 @@
 
 # olanzapine — `Olanzapine_Sun2021_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="olanzapine" model-id="Olanzapine_Sun2021_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="olanzapine" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 not matched (stem Sun_2021)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sun_2021_olanzapine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sun_2021_olanzapine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 36, CONMED_RIFAMPICIN = 0, FED = 0, HEPIMP_MOD = 0, OCC = 0, RACE_BLACK = 0, RENALIMP_SEV = 0, SEXF = 0, SMOKE = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sun_2021_olanzapine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sun_2021_olanzapine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 36, CONMED_RIFAMPICIN = 0, FED = 0, HEPIMP_MOD = 0, OCC = 0, RACE_BLACK = 0, RENALIMP_SEV = 0, SEXF = 0, SMOKE = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Sun_2021)
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 16 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_olanzapine/Olanzapine_Sun2021_nlmixr2lib/Olanzapine_Sun2021_nlmixr2lib.svg" alt="Olanzapine_Sun2021_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,6 +43,30 @@ not matched (stem Sun_2021)
 | fdepot | Fab | 1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_olanzapine/Olanzapine_Sun2021_nlmixr2lib/Olanzapine_Sun2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Sun_2021_olanzapine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_vc` | 0.356 |  | as estimated |  |
+| `e_conmed_rifampicin_cl` | 1.8 |  | as estimated |  |
+| `e_fed_fdepot` | 0.943 |  | as estimated |  |
+| `e_hepimp_mod_cl` | 0.875 |  | as estimated | yes |
+| `e_race_black_cl` | 1.1 |  | as estimated |  |
+| `e_renalimp_sev_cl` | 0.801 |  | as estimated |  |
+| `e_sexf_cl` | 0.862 |  | as estimated |  |
+| `e_smoke_cl` | 1.3 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `lcl` | 15.5 | L/h | log (shown back-transformed) |  |
+| `lka` | 0.861 | 1/h | log (shown back-transformed) |  |
+| `lq` | 6.15 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.782 | h | log (shown back-transformed) | yes |
+| `lvc` | 656 | L | log (shown back-transformed) |  |
+| `lvp` | 225 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -90,7 +114,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -201,5 +225,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolanzapine%5D%20Olanzapine_Sun2021_nlmixr2lib&amp;body=Drug%3A%20olanzapine%0ARecord%3A%20Olanzapine_Sun2021_nlmixr2lib%0APaper%3A%20Sun_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_olanzapine%2FOlanzapine_Sun2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bolanzapine%5D%20Olanzapine_Sun2021_nlmixr2lib&amp;body=Drug%3A%20olanzapine%0ARecord%3A%20Olanzapine_Sun2021_nlmixr2lib%0APaper%3A%20Sun_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_olanzapine%2FOlanzapine_Sun2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

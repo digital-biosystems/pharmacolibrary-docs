@@ -2,11 +2,17 @@
  "dose_source": "library default",
  "model_id": "Acetaminophen_Franke2015_nlmixr2lib_food",
  "molar_masses": {
-  "C_central": 0.151165
+  "C_central": 0.151165,
+  "C_peripheral1": 0.151165
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 6.361111111111111e-06,

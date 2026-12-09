@@ -15,7 +15,7 @@
 van Steeg TJ, Freijer J, Danhof M, de Lange EC. Pharmacokinetic-pharmacodynamic modelling of S(-)-atenolol in rats: reduction of isoprenaline-induced tachycardia as a continuous pharmacodynamic endpoint. British journal of pharmacology 151(3):356–366 (2007).
   ·  DOI: [10.1038/sj.bjp.0707234](https://doi.org/10.1038/sj.bjp.0707234)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`vanSteeg_2007_atenolol_noniso_rat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/vanSteeg_2007_atenolol_noniso_rat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`vanSteeg_2007_atenolol_noniso_rat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/vanSteeg_2007_atenolol_noniso_rat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -29,11 +29,11 @@ van Steeg TJ, Freijer J, Danhof M, de Lange EC. Pharmacokinetic-pharmacodynamic 
 
 **Structure:** 3-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_s_atenolol v1_s_atenolol q_s_atenolol v2_s_atenolol q2_s_atenolol v3_s_atenolol"></div>
 
@@ -47,6 +47,24 @@ van Steeg TJ, Freijer J, Danhof M, de Lange EC. Pharmacokinetic-pharmacodynamic 
 | vp2 | V3 | 0.849 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_s_atenolol/SAtenolol_van2007_nlmixr2lib_noniso_rat/SAtenolol_van2007_nlmixr2lib_noniso_rat_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `vanSteeg_2007_atenolol_noniso_rat` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e0` | 362 | beats/min | as estimated |  |
+| `emax` | -43 | beats/min | as estimated |  |
+| `lcl` | 11.7 | mL/min | log (shown back-transformed) |  |
+| `lec50` | 27.9 | ng/mL | log (shown back-transformed) |  |
+| `lhill` | 1 |  | log (shown back-transformed) | yes |
+| `lq` | 15 | mL/min | log (shown back-transformed) |  |
+| `lq2` | 8.5 | mL/min | log (shown back-transformed) |  |
+| `lvc` | 115 | mL | log (shown back-transformed) |  |
+| `lvp` | 173 | mL | log (shown back-transformed) |  |
+| `lvp2` | 849 | mL | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -89,7 +107,7 @@ Extracted — s atenolol: CL 0.702 L/h, V1 0.115 L, Q 0.9 L/h, V2 0.173 L, Q2 0.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -129,5 +147,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bs_atenolol%5D%20SAtenolol_van2007_nlmixr2lib_noniso_rat&amp;body=Drug%3A%20s_atenolol%0ARecord%3A%20SAtenolol_van2007_nlmixr2lib_noniso_rat%0APaper%3A%20van_2007%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_s_atenolol%2FSAtenolol_van2007_nlmixr2lib_noniso_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 01:01 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bs_atenolol%5D%20SAtenolol_van2007_nlmixr2lib_noniso_rat&amp;body=Drug%3A%20s_atenolol%0ARecord%3A%20SAtenolol_van2007_nlmixr2lib_noniso_rat%0APaper%3A%20van_2007%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_s_atenolol%2FSAtenolol_van2007_nlmixr2lib_noniso_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

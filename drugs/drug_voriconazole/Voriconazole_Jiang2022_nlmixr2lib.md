@@ -14,7 +14,7 @@
 ## Citation
 not matched (stem Jiang_2022)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jiang_2022_voriconazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jiang_2022_voriconazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRP = 43.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jiang_2022_voriconazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jiang_2022_voriconazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRP = 43.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ not matched (stem Jiang_2022)
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 5 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_voriconazole v1_f_voriconazole kabs_voriconazole"></div>
 
@@ -41,6 +41,19 @@ not matched (stem Jiang_2022)
 | ka | kabs | 1.1 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_voriconazole/Voriconazole_Jiang2022_nlmixr2lib/Voriconazole_Jiang2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Jiang_2022_voriconazole` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_crp_cl` | -0.135 |  | as estimated |  |
+| `lcl` | 4.34 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 0.951 |  | log (shown back-transformed) |  |
+| `lka` | 1.1 | 1/h | log (shown back-transformed) | yes |
+| `lvc` | 97.4 | L | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -80,7 +93,7 @@ Extracted — voriconazole: CL/F 3.79 L/h, V1/F 97.4 L, kabs 1.1 1/h.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -127,5 +140,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvoriconazole%5D%20Voriconazole_Jiang2022_nlmixr2lib&amp;body=Drug%3A%20voriconazole%0ARecord%3A%20Voriconazole_Jiang2022_nlmixr2lib%0APaper%3A%20Jiang_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_voriconazole%2FVoriconazole_Jiang2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvoriconazole%5D%20Voriconazole_Jiang2022_nlmixr2lib&amp;body=Drug%3A%20voriconazole%0ARecord%3A%20Voriconazole_Jiang2022_nlmixr2lib%0APaper%3A%20Jiang_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_voriconazole%2FVoriconazole_Jiang2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

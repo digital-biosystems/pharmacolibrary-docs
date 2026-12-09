@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000136, model 0.00119); the model does not reproduce the paper's time of the peak (tmax) (paper 0.81, model 0.593) (+2 more).
 
-<div class="pk-model-meta" hidden drug="tramadol" model-id="Tramadol_SoriaChacartegui2026_nlmixr2lib" status="needs_review" stale="false" population="healthy adults" measured-compound="tramadol" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="tramadol" model-id="Tramadol_SoriaChacartegui2026_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="tramadol" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Soria-Chacartegui P, Würthwein G, Zubiaur P, Almenara S, Ochoa D, Abad-Santos F et al. Role of Pharmacogenetics on Tramadol Pharmacokinetics: A Population Pharmacokinetic Model. European journal of drug metabolism and pharmacokinetics 51(2):205–216 (2026).
   ·  DOI: [10.1007/s13318-026-00986-3](https://doi.org/10.1007/s13318-026-00986-3)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`SoriaChacartegui_2026_tramadol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/SoriaChacartegui_2026_tramadol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2D6_IM = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`SoriaChacartegui_2026_tramadol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/SoriaChacartegui_2026_tramadol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2D6_IM = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Soria-Chacartegui P, Würthwein G, Zubiaur P, Almenara S, Ochoa D, Abad-Santos F
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_tramadol/Tramadol_SoriaChacartegui2026_nlmixr2lib/Tramadol_SoriaChacartegui2026_nlmixr2lib.svg" alt="Tramadol_SoriaChacartegui2026_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_tramadol v1_f_tramadol q_f_tramadol v2_f_tramadol kabs_tramadol"></div>
 
@@ -47,13 +47,30 @@ Soria-Chacartegui P, Würthwein G, Zubiaur P, Almenara S, Ochoa D, Abad-Santos F
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tramadol/Tramadol_SoriaChacartegui2026_nlmixr2lib/Tramadol_SoriaChacartegui2026_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `SoriaChacartegui_2026_tramadol` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_cyp2d6_im_cl` | -0.198 |  | as estimated |  |
+| `e_wt_vc` | 0.0311 | 1/kg | as estimated |  |
+| `lcl` | 51.1 | L/h | log (shown back-transformed) |  |
+| `lka` | 3.09 | 1/h | log (shown back-transformed) |  |
+| `lmtt` | 0.24 | h | log (shown back-transformed) | 20.7 |
+| `lntr` | 17.6 |  | log (shown back-transformed) |  |
+| `lq` | 175 | L/h | log (shown back-transformed) |  |
+| `lvc` | 126 | L | log (shown back-transformed) |  |
+| `lvp` | 171 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -66,8 +83,6 @@ Soria-Chacartegui P, Würthwein G, Zubiaur P, Almenara S, Ochoa D, Abad-Santos F
 **The model does not reproduce the paper's peak concentration (Cmax) (paper 0.000136, model 0.00119); the model does not reproduce the paper's time of the peak (tmax) (paper 0.81, model 0.593) (+2 more).**
 
 Simulated as the paper dosed it, the model's peak concentration (Cmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's time of the peak (tmax) differs from the value the paper reports by more than the tolerance. Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — tramadol: CL/F 51.1 L/h, V1/F 126 L, Q/F 175 L/h, V2/F 171 L, kabs 3.09 1/h.
-
-Independently confirmed by `gpt-oss-120b`.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -95,32 +110,9 @@ Independently confirmed by `gpt-oss-120b`.
 **Interpretation flags:**
 - imported from nlmixr2lib model SoriaChacartegui_2026_tramadol (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table Tab2: unparsed_numeric_cell
-- table Tab2: representations disagree; selected evidence retained, not merged
-- table Soria-Chacartegui_2026_table_3: unparsed_numeric_cell
-- companion parameter table 3 transcribed (16 record(s))
-- LLM selected parameter table(s) 3
-- dropped sensitivity-analysis table(s) 2 from the LLM selection — perturbations of a model, not a model
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (22/22 fields) | none |
-
-_All readers agree on the compared fields of this record._
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -258,5 +250,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btramadol%5D%20Tramadol_SoriaChacartegui2026_nlmixr2lib&amp;body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_SoriaChacartegui2026_nlmixr2lib%0APaper%3A%20Soria-Chacartegui_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tramadol%2FTramadol_SoriaChacartegui2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-22 11:13 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btramadol%5D%20Tramadol_SoriaChacartegui2026_nlmixr2lib&amp;body=Drug%3A%20tramadol%0ARecord%3A%20Tramadol_SoriaChacartegui2026_nlmixr2lib%0APaper%3A%20Soria-Chacartegui_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tramadol%2FTramadol_SoriaChacartegui2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

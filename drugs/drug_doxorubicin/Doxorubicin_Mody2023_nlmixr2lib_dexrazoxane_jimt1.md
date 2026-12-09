@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 0.00).">in vitro</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states conc_dox, conc_dexrazoxane, transit1_dox, transit2_dox, transit3_dox, transit1_dexrazoxane, transit2_dexrazoxane, transit3_dexrazoxane … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="doxorubicin" model-id="Doxorubicin_Mody2023_nlmixr2lib_dexrazoxane_jimt1" status="needs_review" stale="false" population="cancer patients" measured-compound="doxorubicin" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="doxorubicin" model-id="Doxorubicin_Mody2023_nlmixr2lib_dexrazoxane_jimt1" status="needs_review" stale="false" population="" measured-compound="doxorubicin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Mody H, Vaidya TR, Ait-Oudhia S. In vitro to clinical translational pharmacokinetic/pharmacodynamic modeling of doxorubicin (DOX) and dexrazoxane (DEX) interactions: Safety assessment and optimization. Scientific reports 13(1):3100 (2023).
   ·  DOI: [10.1038/s41598-023-29964-4](https://doi.org/10.1038/s41598-023-29964-4)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mody_2023_doxorubicin_dexrazoxane_jimt1`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Mody_2023_doxorubicin_dexrazoxane_jimt1.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mody_2023_doxorubicin_dexrazoxane_jimt1`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Mody_2023_doxorubicin_dexrazoxane_jimt1.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -28,18 +28,36 @@ Mody H, Vaidya TR, Ait-Oudhia S. In vitro to clinical translational pharmacokine
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 11 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Mody_2023_doxorubicin_dexrazoxane_jimt1` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `lkc50_dexrazoxane` | 21.2 | uM | log (shown back-transformed) |  |
+| `lkc50_dox` | 0.315 | uM | log (shown back-transformed) |  |
+| `lkdeg_dexrazoxane` | 0.054 | 1/h | log (shown back-transformed) | yes |
+| `lkdeg_dox` | 0.022 | 1/h | log (shown back-transformed) | yes |
+| `lkgrow` | 0.0171 | 1/h | log (shown back-transformed) |  |
+| `lkmax_dexrazoxane` | 0.0482 | 1/h | log (shown back-transformed) |  |
+| `lkmax_dox` | 0.0705 | 1/h | log (shown back-transformed) |  |
+| `lktr_dexrazoxane` | 0.0335 | 1/h | log (shown back-transformed) |  |
+| `lktr_dox` | 0.0703 | 1/h | log (shown back-transformed) |  |
+| `lpsi` | 2 |  | log (shown back-transformed) |  |
+| `lrbase` | 100 | % | log (shown back-transformed) | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0), qwen3.8-27b (not confirmed, agreement 0.091). Primary extraction retained.">cross-checked ✓ (majority) 1/2</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 0.00).">in vitro</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 0.00).">in vitro</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,66 +67,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states conc_dox, conc_dexrazoxane, transit1_dox, transit2_dox, transit3_dox, transit1_dexrazoxane, transit2_dexrazoxane, transit3_dexrazoxane … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states conc_dox, conc_dexrazoxane, transit1_dox, transit2_dox, transit3_dox, transit1_dexrazoxane, transit2_dexrazoxane, transit3_dexrazoxane …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on which compound was dosed: this record has doxorubicin and dexrazoxane, the second reading doxorubicin; it also differs on 19 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Mody_2023_doxorubicin_dexrazoxane_jimt1 (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓ (majority)</span>  ·  1 of 2 readers agree  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (22/22 fields) | none |
-| `qwen3.8-27b` | not confirmed | 0.091 (2/22 fields) | 20 |
-
-<details><summary>20 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[cl]` |  | 53.3 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[cl]` | 53.3 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[k12]` |  | 1 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[k12]` | 1 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[k21]` |  | 1 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[k21]` | 1 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[kel]` |  | 1 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[kel]` | 1 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[q2]` |  | 58.7 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[q2]` | 58.7 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[q3]` |  | 21.8 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[q3]` | 21.8 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[v2]` |  | 1830 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[v2]` | 1830 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[v3]` |  | 71.6 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[v3]` | 71.6 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[v]` |  | 17.7 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[v]` | 17.7 |  | only_one_extracted |
-| `qwen3.8-27b` | `screen.dose_compound` | doxorubicin and dexrazoxane | doxorubicin | mismatch |
-| `qwen3.8-27b` | `screen.primary_analyte` | doxorubicin and dexrazoxane | doxorubicin | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -148,5 +120,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdoxorubicin%5D%20Doxorubicin_Mody2023_nlmixr2lib_dexrazoxane_jimt1&amp;body=Drug%3A%20doxorubicin%0ARecord%3A%20Doxorubicin_Mody2023_nlmixr2lib_dexrazoxane_jimt1%0APaper%3A%20Mody_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_doxorubicin%2FDoxorubicin_Mody2023_nlmixr2lib_dexrazoxane_jimt1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-19 23:02 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdoxorubicin%5D%20Doxorubicin_Mody2023_nlmixr2lib_dexrazoxane_jimt1&amp;body=Drug%3A%20doxorubicin%0ARecord%3A%20Doxorubicin_Mody2023_nlmixr2lib_dexrazoxane_jimt1%0APaper%3A%20Mody_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_doxorubicin%2FDoxorubicin_Mody2023_nlmixr2lib_dexrazoxane_jimt1%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

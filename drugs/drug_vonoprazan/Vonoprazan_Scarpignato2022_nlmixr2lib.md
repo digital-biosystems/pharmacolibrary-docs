@@ -5,15 +5,15 @@
 
 # vonoprazan — `Vonoprazan_Scarpignato2022_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="vonoprazan" model-id="Vonoprazan_Scarpignato2022_nlmixr2lib" status="accepted_with_caveats" stale="false" population="healthy volunteers and patients with gastroesophageal reflux disease" measured-compound="vonoprazan" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="vonoprazan" model-id="Vonoprazan_Scarpignato2022_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="vonoprazan" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Scarpignato C, Leifke E, Smith N, Mulford DJ, Lahu G, Facius A et al. A Population Pharmacokinetic Model of Vonoprazan: Evaluating the Effects of Race, Disease Status, and Other Covariates on Exposure. Journal of clinical pharmacology 62(6):801–811 (2022).
   ·  DOI: [10.1002/jcph.2019](https://doi.org/10.1002/jcph.2019)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Scarpignato_2022_vonoprazan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Scarpignato_2022_vonoprazan.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 48, CREAT = 72, DIS_GERD = 0, DOSE_VONOPRAZAN_MG = 20, FED_HIGHFAT = 0, MIX_LONG_TLAG = 0, RACE_ASIAN = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Scarpignato_2022_vonoprazan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Scarpignato_2022_vonoprazan.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 48, CREAT = 72, DIS_GERD = 0, DOSE_VONOPRAZAN_MG = 20, FED_HIGHFAT = 0, MIX_LONG_TLAG = 0, RACE_ASIAN = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Scarpignato C, Leifke E, Smith N, Mulford DJ, Lahu G, Facius A et al. A Populati
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 20 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_vonoprazan/Vonoprazan_Scarpignato2022_nlmixr2lib/Vonoprazan_Scarpignato2022_nlmixr2lib.svg" alt="Vonoprazan_Scarpignato2022_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +44,41 @@ Scarpignato C, Leifke E, Smith N, Mulford DJ, Lahu G, Facius A et al. A Populati
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vonoprazan/Vonoprazan_Scarpignato2022_nlmixr2lib/Vonoprazan_Scarpignato2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Scarpignato_2022_vonoprazan` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_vc` | 0.466 |  | as estimated |  |
+| `e_creat_cl` | -0.36 |  | as estimated |  |
+| `e_creat_vc` | -0.294 |  | as estimated |  |
+| `e_dis_gerd_cl` | -0.338 |  | as estimated |  |
+| `e_dis_gerd_ka` | -0.615 |  | as estimated |  |
+| `e_dis_gerd_vc` | -0.329 |  | as estimated |  |
+| `e_dose_fdepot` | 0.389 |  | as estimated |  |
+| `e_fed_highfat_ka` | -0.588 |  | as estimated |  |
+| `e_mix_long_tlag_tlag` | 1.07 |  | as estimated |  |
+| `e_race_nonasian_ka` | -0.202 |  | as estimated |  |
+| `e_race_nonasian_vp` | -0.117 |  | as estimated |  |
+| `e_sexf_ka` | -0.172 |  | as estimated |  |
+| `e_wt_cl` | 0.409 |  | as estimated |  |
+| `lcl` | 119 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 2.51 | 1/h | log (shown back-transformed) |  |
+| `lq` | 50.4 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.225 | h | log (shown back-transformed) |  |
+| `lvc` | 1037 | L | log (shown back-transformed) |  |
+| `lvp` | 324 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.821). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +91,6 @@ Scarpignato C, Leifke E, Smith N, Mulford DJ, Lahu G, Facius A et al. A Populati
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of creatinine_effect_exp: this record has 27.6, the second reading none; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -92,62 +118,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Scarpignato_2022_vonoprazan (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell jcph2019-tbl-0003:row1:col4 = '0.358, 0.420'
-- unparsed cell jcph2019-tbl-0003:row2:col4 = '0.218, 0.231'
-- unparsed cell jcph2019-tbl-0003:row3:col3 = '101, 113'
-- unparsed cell jcph2019-tbl-0003:row4:col4 = '1.91, 3.11'
-- unparsed cell jcph2019-tbl-0003:row5:col3 = '–70.7, –46.9'
-- unparsed cell jcph2019-tbl-0003:row6:col3 = '–39.8, –0.6'
-- unparsed cell jcph2019-tbl-0003:row7:col3 = '–36.6, 2.3'
-- unparsed cell jcph2019-tbl-0003:row8:col3 = '–78.8, –44.3'
-- unparsed cell jcph2019-tbl-0003:row9:col3 = '0.8, 1.0'
-- unparsed cell jcph2019-tbl-0003:row10:col4 = '72, 165'
-- unparsed cell jcph2019-tbl-0003:row11:col3 = '0.249, 0.568'
-- unparsed cell jcph2019-tbl-0003:row12:col3 = '–0.54, –0.18'
-- unparsed cell jcph2019-tbl-0003:row13:col3 = '–44.1, –23.4'
-- unparsed cell jcph2019-tbl-0003:row14:col3 = '0.888, 0.942'
-- unparsed cell jcph2019-tbl-0003:row15:col3 = '0.38, 0.44'
-- unparsed cell jcph2019-tbl-0003:row16:col4 = '736, 1338'
-- unparsed cell jcph2019-tbl-0003:row17:col3 = '–0.454, –0.135'
-- unparsed cell jcph2019-tbl-0003:row18:col3 = '0.398, 0.534'
-- unparsed cell jcph2019-tbl-0003:row19:col3 = '–47.1, –18.8'
-- unparsed cell jcph2019-tbl-0003:row20:col3 = '0.3, 0.4'
-- unparsed cell jcph2019-tbl-0003:row21:col4 = '43.3, 57.5'
-- unparsed cell jcph2019-tbl-0003:row22:col4 = '294, 354'
-- unparsed cell jcph2019-tbl-0003:row23:col3 = '–17.7, –5.78'
-- unparsed cell jcph2019-tbl-0003:row24:col3 = '0.1, 0.3'
-- unparsed cell jcph2019-tbl-0003:row25:col4 = '27.8, 29.6'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.821 (23/28 fields) | 5 |
-
-<details><summary>5 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[creatinine_effect_exp]` | 27.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[frel].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_creatinine]` |  | 27.6 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_frel_food]` |  | 10.3 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q44_food]` | 10.3 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -266,5 +239,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvonoprazan%5D%20Vonoprazan_Scarpignato2022_nlmixr2lib&amp;body=Drug%3A%20vonoprazan%0ARecord%3A%20Vonoprazan_Scarpignato2022_nlmixr2lib%0APaper%3A%20Scarpignato_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vonoprazan%2FVonoprazan_Scarpignato2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 19:30 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvonoprazan%5D%20Vonoprazan_Scarpignato2022_nlmixr2lib&amp;body=Drug%3A%20vonoprazan%0ARecord%3A%20Vonoprazan_Scarpignato2022_nlmixr2lib%0APaper%3A%20Scarpignato_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vonoprazan%2FVonoprazan_Scarpignato2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

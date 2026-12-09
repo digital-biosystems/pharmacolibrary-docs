@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="pegcetacoplan" model-id="Pegcetacoplan_Crass2024_nlmixr2lib" status="needs_review" stale="false" population="patients with paroxysmal nocturnal hemoglobinuria and healthy subjects" measured-compound="pegcetacoplan" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="pegcetacoplan" model-id="Pegcetacoplan_Crass2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="pegcetacoplan" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Crass RL, Smith B, Adriaens S, Chapel S, Langdon G. Population Pharmacokinetic and Pharmacokinetic/Pharmacodynamic Analyses of Pegcetacoplan in Patients with Paroxysmal Nocturnal Hemoglobinuria. Drugs in R&D 24(4):563–573 (2024).
   ·  DOI: [10.1007/s40268-024-00500-7](https://doi.org/10.1007/s40268-024-00500-7)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Crass_2024_pegcetacoplan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Crass_2024_pegcetacoplan.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_PNH = 0, FORM_PEGCET_LYOPHILIZED = 0, STUDY_PEGCET_PHASE3 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Crass_2024_pegcetacoplan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Crass_2024_pegcetacoplan.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_PNH = 0, FORM_PEGCET_LYOPHILIZED = 0, STUDY_PEGCET_PHASE3 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,36 @@ Crass RL, Smith B, Adriaens S, Chapel S, Langdon G. Population Pharmacokinetic a
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 11 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Crass_2024_pegcetacoplan` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_dis_pnh_cl` | 0.257 |  | as estimated |  |
+| `e_form_pegcet_lyophilized_fdepot` | 0.22 |  | as estimated |  |
+| `e_wt_cl` | 0.646 |  | as estimated |  |
+| `e_wt_vc` | 0.809 |  | as estimated |  |
+| `expSd_healthy` | 0.2 |  | as estimated |  |
+| `expSd_pnh_ph12` | 0.326 |  | as estimated |  |
+| `expSd_pnh_ph3` | 0.163 |  | as estimated |  |
+| `lcl` | 0.0117 | L/h | log (shown back-transformed) | 20.9 |
+| `lfdepot` | 0.758 |  | log (shown back-transformed) |  |
+| `lka` | 0.037 | 1/h | log (shown back-transformed) | 52.5 |
+| `lvc` | 3.96 | L | log (shown back-transformed) | 21.4 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,48 +65,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-Independently confirmed by `gpt-oss-120b`.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Crass_2024_pegcetacoplan (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- transposed table Crass_2024_table_2: parameters were across the columns, populations/subgroups down the first column — transposed for parsing
-- unparsed cell Crass_2024_table_2:row0:col3 = '(IQR) [5th; 95th percentiles]'
-- unparsed cell Crass_2024_table_2:row0:col6 = '(IQR) [5th; 95th percentiles]'
-- unparsed cell Crass_2024_table_2:row1:col3 = '(0.246-0.334) [0.198; 0.417]'
-- unparsed cell Crass_2024_table_2:row1:col6 = '(0.299-0.424) [0.235; 0.553]'
-- unparsed cell Crass_2024_table_2:row2:col3 = '(3.42-4.72) [2.78; 5.95]'
-- unparsed cell Crass_2024_table_2:row2:col6 = '(3.27-4.79) [2.56; 6.34]'
-- companion parameter table 2 transcribed (9 record(s))
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (8/8 fields) | none |
-
-_All readers agree on the compared fields of this record._
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -129,5 +119,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpegcetacoplan%5D%20Pegcetacoplan_Crass2024_nlmixr2lib&amp;body=Drug%3A%20pegcetacoplan%0ARecord%3A%20Pegcetacoplan_Crass2024_nlmixr2lib%0APaper%3A%20Crass_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pegcetacoplan%2FPegcetacoplan_Crass2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 00:08 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpegcetacoplan%5D%20Pegcetacoplan_Crass2024_nlmixr2lib&amp;body=Drug%3A%20pegcetacoplan%0ARecord%3A%20Pegcetacoplan_Crass2024_nlmixr2lib%0APaper%3A%20Crass_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pegcetacoplan%2FPegcetacoplan_Crass2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

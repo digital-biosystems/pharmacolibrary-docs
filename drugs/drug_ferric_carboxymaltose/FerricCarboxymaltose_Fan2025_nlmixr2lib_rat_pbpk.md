@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states ivip, plasma, bone, gut, heart, kidney, muscle, skin … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Ferric carboxymaltose" model-id="FerricCarboxymaltose_Fan2025_nlmixr2lib_rat_pbpk" status="needs_review" stale="false" population="" measured-compound="ferric carboxymaltose" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Fan_2025)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Fan_2025_iron_ferriccarboxymaltose_rat_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Fan_2025_iron_ferriccarboxymaltose_rat_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Fan_2025_iron_ferriccarboxymaltose_rat_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Fan_2025_iron_ferriccarboxymaltose_rat_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,60 @@ not matched (stem Fan_2025)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 39 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Fan_2025_iron_ferriccarboxymaltose_rat_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `lcl` | 0.0001647 | L/h | log (shown back-transformed) |  |
+| `lkp_adipose` | 0.258 |  | log (shown back-transformed) |  |
+| `lkp_bone` | 8.64 |  | log (shown back-transformed) |  |
+| `lkp_brain` | 1.087 |  | log (shown back-transformed) |  |
+| `lkp_gut` | 5.349 |  | log (shown back-transformed) |  |
+| `lkp_heart` | 17.64 |  | log (shown back-transformed) |  |
+| `lkp_kidney` | 6.41 |  | log (shown back-transformed) |  |
+| `lkp_liver` | 59.4 |  | log (shown back-transformed) |  |
+| `lkp_lung` | 13.7 |  | log (shown back-transformed) |  |
+| `lkp_muscle` | 2.28 |  | log (shown back-transformed) |  |
+| `lkp_other` | 2.3e-09 |  | log (shown back-transformed) |  |
+| `lkp_skin` | 4.651 |  | log (shown back-transformed) |  |
+| `lkp_spleen` | 147.9 |  | log (shown back-transformed) |  |
+| `lmtt_rbc` | 147.7 | h | log (shown back-transformed) |  |
+| `lq_bone_rbc` | 0.0006467 | L/h | log (shown back-transformed) |  |
+| `q_adipose` | 0.0265 | L/h | as estimated | yes |
+| `q_bone` | 0.168 | L/h | as estimated | yes |
+| `q_brain` | 0.132 | L/h | as estimated | yes |
+| `q_gut` | 0.498 | L/h | as estimated | yes |
+| `q_heart` | 0.26 | L/h | as estimated | yes |
+| `q_kidney` | 0.611 | L/h | as estimated | yes |
+| `q_liver` | 0.782 | L/h | as estimated | yes |
+| `q_muscle` | 0.134 | L/h | as estimated | yes |
+| `q_skin` | 0.386 | L/h | as estimated | yes |
+| `q_spleen` | 0.0417 | L/h | as estimated | yes |
+| `qc` | 6.624 | L/h | as estimated | yes |
+| `v_adipose` | 0.01084 | L | as estimated | yes |
+| `v_bone` | 0.01713 | L | as estimated | yes |
+| `v_brain` | 0.01117 | L | as estimated | yes |
+| `v_gut` | 0.01084 | L | as estimated | yes |
+| `v_heart` | 0.00087 | L | as estimated | yes |
+| `v_kidney` | 0.00249 | L | as estimated | yes |
+| `v_liver` | 0.01117 | L | as estimated | yes |
+| `v_lung` | 0.00108 | L | as estimated | yes |
+| `v_muscle` | 0.1323 | L | as estimated | yes |
+| `v_other` | 0.02727 | L | as estimated | yes |
+| `v_plasma` | 0.0078 | L | as estimated | yes |
+| `v_skin` | 0.04337 | L | as estimated | yes |
+| `v_spleen` | 0.00065 | L | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +91,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states ivip, plasma, bone, gut, heart, kidney, muscle, skin … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states ivip, plasma, bone, gut, heart, kidney, muscle, skin …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +104,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +144,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bferric_carboxymaltose%5D%20FerricCarboxymaltose_Fan2025_nlmixr2lib_rat_pbpk&amp;body=Drug%3A%20ferric_carboxymaltose%0ARecord%3A%20FerricCarboxymaltose_Fan2025_nlmixr2lib_rat_pbpk%0APaper%3A%20Fan_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ferric_carboxymaltose%2FFerricCarboxymaltose_Fan2025_nlmixr2lib_rat_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bferric_carboxymaltose%5D%20FerricCarboxymaltose_Fan2025_nlmixr2lib_rat_pbpk&amp;body=Drug%3A%20ferric_carboxymaltose%0ARecord%3A%20FerricCarboxymaltose_Fan2025_nlmixr2lib_rat_pbpk%0APaper%3A%20Fan_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ferric_carboxymaltose%2FFerricCarboxymaltose_Fan2025_nlmixr2lib_rat_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

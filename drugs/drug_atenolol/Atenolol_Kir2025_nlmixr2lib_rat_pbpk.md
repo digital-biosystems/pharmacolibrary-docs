@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states a_blood, a_rapidly_perfused, a_slowly_perfused, a_kidney (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="atenolol" model-id="Atenolol_Kir2025_nlmixr2lib_rat_pbpk" status="needs_review" stale="false" population="malnourished rats" measured-compound="atenolol" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="atenolol" model-id="Atenolol_Kir2025_nlmixr2lib_rat_pbpk" status="needs_review" stale="false" population="" measured-compound="atenolol" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Kir F, Sahin S, Jusko WJ. Minimal Physiologically-Based Pharmacokinetic Modeling of Atenolol and Metoprolol Absorption in Malnourished Rats. European journal of drug metabolism and pharmacokinetics 50(3):251–263 (2025).
   ·  DOI: [10.1007/s13318-025-00943-6](https://doi.org/10.1007/s13318-025-00943-6)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kir_2025_atenolol_rat_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kir_2025_atenolol_rat_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at MAL_NOURISH = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kir_2025_atenolol_rat_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kir_2025_atenolol_rat_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at MAL_NOURISH = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -28,18 +28,50 @@ Kir F, Sahin S, Jusko WJ. Minimal Physiologically-Based Pharmacokinetic Modeling
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 25 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kir_2025_atenolol_rat_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `bpr_control` | 1 |  | as estimated | yes |  |
+| `bpr_malnourished` | 1.014 |  | as estimated | yes |  |
+| `dose_po` | 250 | mg/kg | as estimated | yes |  |
+| `fd_rapidly_perfused` | 0.134 |  | as estimated |  |  |
+| `k01_control` | 1.19 | mg/min/kg | as estimated |  |  |
+| `k01_malnourished` | 1.012 | mg/min/kg | as estimated |  |  |
+| `k02_control` | 1.86 | mg/min/kg | as estimated |  |  |
+| `k02_malnourished` | 1.68 | mg/min/kg | as estimated |  |  |
+| `k03_control` | 0 | mg/min/kg | as estimated | yes |  |
+| `k03_malnourished` | 1.16 | mg/min/kg | as estimated |  |  |
+| `kp_kidney` | 3 |  | as estimated | yes |  |
+| `kp_rapidly_perfused` | 1.43 |  | as estimated |  |  |
+| `lcl` | 16.04 | mL/min/kg | log (shown back-transformed) |  | 12.45 |
+| `propSd_control` | 0.256 |  | as estimated |  |  |
+| `propSd_malnourished` | 0.234 |  | as estimated |  |  |
+| `q_co` | 179.9 | mL/min/kg | as estimated | yes |  |
+| `q_kidney` | 29 | mL/min/kg | as estimated | yes |  |
+| `t_abs1` | 120 | min | as estimated | yes |  |
+| `t_abs2` | 300 | min | as estimated | yes |  |
+| `t_abs3_control` | 360 | min | as estimated | yes |  |
+| `t_abs3_malnourished` | 420 | min | as estimated | yes |  |
+| `v_blood` | 58.82 | mL/kg | as estimated | yes |  |
+| `v_kidney` | 6.16 | mL/kg | as estimated | yes |  |
+| `v_rapidly_perfused` | 37.08 | mL/kg | as estimated | yes |  |
+| `v_slowly_perfused` | 897.9 | mL/kg | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.467). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,61 +81,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states a_blood, a_rapidly_perfused, a_slowly_perfused, a_kidney (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states a_blood, a_rapidly_perfused, a_slowly_perfused, a_kidney), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of f ce: this record has none, the second reading 0.426; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Kir_2025_atenolol_rat_pbpk (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row3:col1 = 'Fractional distribution parameter for Tissue 1'
-- unparsed cell Tab2:row4:col1 = 'Tissue-to-plasma partition coefficient for Tissue 1'
-- unparsed cell Tab2:row7:col1 = '1.012*'
-- unparsed cell Tab2:row8:col2 = '1.86**'
-- unparsed cell Kir_2025_table_3:row2:col1 = 'Fractional distribution parameter for Tissue 1'
-- unparsed cell Kir_2025_table_3:row3:col1 = 'Tissue-to-plasma partition coefficient for Tissue 1'
-- unparsed cell Kir_2025_table_3:row5:col2 = '4.5*'
-- companion parameter table 3 transcribed (32 record(s))
-- LLM selected parameter table(s) 2, 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.467 (7/15 fields) | 8 |
-
-<details><summary>8 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[f ce]` |  | 0.426 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[f m]` | 0.839 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[fr c]` |  | 0.336 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k01 c].value` | 1.19 | 4.5 | mismatch |
-| `gpt-oss-120b` | `parameters[k01 m]` |  | 0.611 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k03 cc]` | 0 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[kp1]` | 4.033 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[kp1b]` |  | 1.43 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -143,5 +134,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batenolol%5D%20Atenolol_Kir2025_nlmixr2lib_rat_pbpk&amp;body=Drug%3A%20atenolol%0ARecord%3A%20Atenolol_Kir2025_nlmixr2lib_rat_pbpk%0APaper%3A%20Kir_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_atenolol%2FAtenolol_Kir2025_nlmixr2lib_rat_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 23:08 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Batenolol%5D%20Atenolol_Kir2025_nlmixr2lib_rat_pbpk&amp;body=Drug%3A%20atenolol%0ARecord%3A%20Atenolol_Kir2025_nlmixr2lib_rat_pbpk%0APaper%3A%20Kir_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_atenolol%2FAtenolol_Kir2025_nlmixr2lib_rat_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

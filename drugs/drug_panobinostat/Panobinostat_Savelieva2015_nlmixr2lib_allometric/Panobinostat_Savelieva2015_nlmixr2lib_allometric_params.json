@@ -2,11 +2,20 @@
  "dose_source": "library default",
  "model_id": "Panobinostat_Savelieva2015_nlmixr2lib_allometric",
  "molar_masses": {
-  "central.C": 0.349434
+  "central.C": 0.349434,
+  "peripheral.C": 0.349434,
+  "peripheral2.C": 0.349434
  },
  "note": "Values for the shared PK_3C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment",
+  "peripheral2.C": "second peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C",
+  "peripheral2.C"
  ],
  "parameters": {
   "Cl": 8.009166666666666e-06,

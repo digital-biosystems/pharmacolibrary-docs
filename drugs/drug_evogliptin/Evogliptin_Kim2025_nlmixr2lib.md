@@ -5,15 +5,15 @@
 
 # evogliptin — `Evogliptin_Kim2025_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="evogliptin" model-id="Evogliptin_Kim2025_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients with varying degrees of renal disease and healthy subjects" measured-compound="evogliptin" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="evogliptin" model-id="Evogliptin_Kim2025_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="evogliptin" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Kim B, Kim JE, Lee S, Oh J, Cho JY, Jang IJ et al. Population pharmacokinetic and pharmacodynamic model of evogliptin: Severe uremia increases the bioavailability of evogliptin. CPT: pharmacometrics & systems pharmacology 14(2):246–256 (2025).
   ·  DOI: [10.1002/psp4.13263](https://doi.org/10.1002/psp4.13263)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kim_2025_evogliptin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kim_2025_evogliptin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AMYL = 59.5, TRIG = 112.5, WT = 65, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kim_2025_evogliptin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kim_2025_evogliptin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AMYL = 59.5, TRIG = 112.5, WT = 65, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Kim B, Kim JE, Lee S, Oh J, Cho JY, Jang IJ et al. Population pharmacokinetic an
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_evogliptin/Evogliptin_Kim2025_nlmixr2lib/Evogliptin_Kim2025_nlmixr2lib.svg" alt="Evogliptin_Kim2025_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +44,36 @@ Kim B, Kim JE, Lee S, Oh J, Cho JY, Jang IJ et al. Population pharmacokinetic an
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_evogliptin/Evogliptin_Kim2025_nlmixr2lib/Evogliptin_Kim2025_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kim_2025_evogliptin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_amyl_fdepot` | 0.363 |  | as estimated |  |  |
+| `e_trig_fdepot` | 0.268 |  | as estimated |  |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |  |
+| `e_wt_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc` | 1 |  | as estimated | yes |  |
+| `e_wt_vp` | 1 |  | as estimated | yes |  |
+| `hill` | 2.14 |  | as estimated |  |  |
+| `lcl` | 22.1 | L/h | log (shown back-transformed) |  |  |
+| `lec50` | 1.08 | ug/L | log (shown back-transformed) |  | 26.34 |
+| `lemax` | 88.9 | % | log (shown back-transformed) |  |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |  |
+| `lka` | 1.26 | 1/h | log (shown back-transformed) |  |  |
+| `lq` | 46.3 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 829 | L | log (shown back-transformed) |  |  |
+| `lvp` | 465 | L | log (shown back-transformed) |  |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.65). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +86,6 @@ Kim B, Kim JE, Lee S, Oh J, Cho JY, Jang IJ et al. Population pharmacokinetic an
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of amyl-f1: this record has none, the second reading 0.36; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -92,56 +113,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Kim_2025_evogliptin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp413263-tbl-0001:row3:col3 = '22.0 (19.2–25.9)'
-- unparsed cell psp413263-tbl-0001:row4:col3 = '834.7 (717.3–977.9)'
-- unparsed cell psp413263-tbl-0001:row5:col3 = '1.29 (1.01–1.67)'
-- unparsed cell psp413263-tbl-0001:row6:col3 = '45.9 (17.9–67.8)'
-- unparsed cell psp413263-tbl-0001:row7:col3 = '461.8 (364.0–567.3)'
-- unparsed cell psp413263-tbl-0001:row13:col3 = '0.35 (0.17–0.64)'
-- unparsed cell psp413263-tbl-0001:row14:col3 = '0.26 (0.09–0.43)'
-- unparsed cell psp413263-tbl-0001:row16:col3 = '20.6 (7.1–30.2)'
-- unparsed cell psp413263-tbl-0001:row17:col3 = '23.8 (9.2–36.5)'
-- unparsed cell psp413263-tbl-0001:row18:col3 = '76.7 (62.0–91.5)'
-- unparsed cell psp413263-tbl-0001:row19:col3 = '22.6 (12.0–36.5)'
-- unparsed cell psp413263-tbl-0001:row21:col3 = '11.1 (9.8–12.4)'
-- unparsed cell psp413263-tbl-0001:row23:col3 = '89.0 (87.8–90.4)'
-- unparsed cell psp413263-tbl-0001:row24:col3 = '1.08 (0.98–1.18)'
-- unparsed cell psp413263-tbl-0001:row25:col3 = '2.14 (1.97–2.31)'
-- unparsed cell psp413263-tbl-0001:row27:col3 = '25.1 (18.7–33.4)'
-- unparsed cell psp413263-tbl-0001:row29:col3 = '16.2 (11.6–22.9)'
-- LLM selected parameter table(s) 1
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.65 (13/20 fields) | 7 |
-
-<details><summary>7 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[amyl-f1]` |  | 0.36 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[c1]` |  | 65 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f].covariate_forms` | ['power'] | ['power', 'power'] | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q76_wt_power]` | 1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v1_f_wt_power]` |  | 1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc/f].covariate_forms` | [] | ['power'] | mismatch |
-| `gpt-oss-120b` | `parameters[wt_vp_fd]` |  | 1 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -254,5 +228,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bevogliptin%5D%20Evogliptin_Kim2025_nlmixr2lib&amp;body=Drug%3A%20evogliptin%0ARecord%3A%20Evogliptin_Kim2025_nlmixr2lib%0APaper%3A%20Kim_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_evogliptin%2FEvogliptin_Kim2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-04 23:49 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bevogliptin%5D%20Evogliptin_Kim2025_nlmixr2lib&amp;body=Drug%3A%20evogliptin%0ARecord%3A%20Evogliptin_Kim2025_nlmixr2lib%0APaper%3A%20Kim_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_evogliptin%2FEvogliptin_Kim2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

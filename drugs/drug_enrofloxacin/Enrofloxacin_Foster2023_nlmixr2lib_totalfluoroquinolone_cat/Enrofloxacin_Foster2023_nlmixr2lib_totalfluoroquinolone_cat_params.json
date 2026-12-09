@@ -2,11 +2,17 @@
  "dose_source": "library default",
  "model_id": "Enrofloxacin_Foster2023_nlmixr2lib_totalfluoroquinolone_cat",
  "molar_masses": {
-  "C_central": 0.3593947
+  "C_central": 0.3593947,
+  "C_peripheral1": 0.3593947
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 7.06388888888889e-08,

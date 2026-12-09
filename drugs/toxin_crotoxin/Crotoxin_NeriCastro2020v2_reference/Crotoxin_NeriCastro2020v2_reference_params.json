@@ -2,11 +2,17 @@
  "dose_source": "library default",
  "model_id": "Crotoxin_NeriCastro2020v2_reference",
  "molar_masses": {
-  "central.C": 0.319248
+  "central.C": 0.319248,
+  "peripheral.C": 0.319248
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 6.486111111111112e-06,

@@ -5,15 +5,15 @@
 
 # levamlodipine — `Levamlodipine_Li2025_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="levamlodipine" model-id="Levamlodipine_Li2025_nlmixr2lib" status="accepted_with_caveats" stale="false" population="smoking patients" measured-compound="levamlodipine" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="levamlodipine" model-id="Levamlodipine_Li2025_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="levamlodipine" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Li G, Guan Y, Yang Y, Xiang Q, Chen S, Shao J et al. Model-Informed Precision Dosing of Levamlodipine Besylate in Smoking Patients. Drug design, development and therapy 19:3193–3207 (2025).
   ·  DOI: [10.2147/DDDT.S501762](https://doi.org/10.2147/DDDT.S501762)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Li_2025_levamlodipine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Li_2025_levamlodipine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 90.5, URIC_ACID = 311, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Li_2025_levamlodipine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Li_2025_levamlodipine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 90.5, URIC_ACID = 311, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -21,13 +21,11 @@ Li G, Guan Y, Yang Y, Xiang Q, Chen S, Shao J et al. Model-Informed Precision Do
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed levamlodipine besylate, measured levamlodipine.
-
 ## Model
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_levamlodipine/Levamlodipine_Li2025_nlmixr2lib/Levamlodipine_Li2025_nlmixr2lib.svg" alt="Levamlodipine_Li2025_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,6 +40,22 @@ Li G, Guan Y, Yang Y, Xiang Q, Chen S, Shao J et al. Model-Informed Precision Do
 | ka | kabs | 0.79 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levamlodipine/Levamlodipine_Li2025_nlmixr2lib/Levamlodipine_Li2025_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Li_2025_levamlodipine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_crcl_cl` | 0.95 |  | as estimated |  |  |
+| `e_uric_acid_cl` | -0.69 |  | as estimated |  |  |
+| `lcl` | 58.76 | L/h | log (shown back-transformed) |  |  |
+| `le0` | 168 | mmHg | log (shown back-transformed) |  | 0 |
+| `lic50` | 1.71 | ng/mL | log (shown back-transformed) |  | 0 |
+| `limax` | 31.1 | mmHg | log (shown back-transformed) |  | 0 |
+| `lka` | 0.79 | 1/h | log (shown back-transformed) | yes |  |
+| `lvc` | 3383 | L | log (shown back-transformed) |  |  |
+
 
 ## Caveats
 
@@ -87,26 +101,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Li_2025_levamlodipine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell t0006:row3:col4 = '1723 ~ 4821'
-- unparsed cell t0006:row4:col4 = '51.82 ~ 69.27'
-- unparsed cell t0006:row5:col4 = '1.35 ~ 2.31'
-- unparsed cell t0006:row6:col4 = '162 ~ 172'
-- unparsed cell t0006:row7:col4 = '19 ~ 43'
-- unparsed cell t0006:row8:col4 = '−0.82 ~ −0.54'
-- unparsed cell t0006:row9:col4 = '0.64 ~ 1.21'
-- unparsed cell t0006:row10:col4 = '0.04 ~ 0.07'
-- unparsed cell Li_2025_table_4:row0:col3 = 'h−1'
-- unparsed cell Li_2025_table_4:row2:col2 = 'L·h−1'
-- companion parameter table 4 transcribed (6 record(s), model stage 'base')
-- unparsed cell Li_2025_table_5:row0:col3 = '·h−1'
-- companion parameter table 5 transcribed (1 record(s), model stage 'final')
-- LLM selected parameter table(s) 4, 5
-- dropped sensitivity-analysis table(s) 6 from the LLM selection — perturbations of a model, not a model
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -214,5 +211,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevamlodipine%5D%20Levamlodipine_Li2025_nlmixr2lib&amp;body=Drug%3A%20levamlodipine%0ARecord%3A%20Levamlodipine_Li2025_nlmixr2lib%0APaper%3A%20Li_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levamlodipine%2FLevamlodipine_Li2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 03:26 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevamlodipine%5D%20Levamlodipine_Li2025_nlmixr2lib&amp;body=Drug%3A%20levamlodipine%0ARecord%3A%20Levamlodipine_Li2025_nlmixr2lib%0APaper%3A%20Li_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levamlodipine%2FLevamlodipine_Li2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

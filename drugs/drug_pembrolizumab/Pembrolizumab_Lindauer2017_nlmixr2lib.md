@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states tumor_vs, tumor_es_ub, tumor_es_b, tumor_is, complex_blood, complex_tumor, target_tumor, tumor_vol (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="pembrolizumab" model-id="Pembrolizumab_Lindauer2017_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="pembrolizumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -15,7 +15,7 @@
 Lindauer A, Valiathan CR, Mehta K, Sriram V, de Greef R, Elassaiss-Schaap J et al. Translational Pharmacokinetic/Pharmacodynamic Modeling of Tumor Growth Inhibition Supports Dose-Range Selection of the Anti-PD-1 Antibody Pembrolizumab. CPT: pharmacometrics & systems pharmacology 6(1):11–20 (2017).
   ·  DOI: [10.1002/psp4.12130](https://doi.org/10.1002/psp4.12130)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lindauer_2017_pembrolizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lindauer_2017_pembrolizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lindauer_2017_pembrolizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lindauer_2017_pembrolizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -28,18 +28,59 @@ Lindauer A, Valiathan CR, Mehta K, Sriram V, de Greef R, Elassaiss-Schaap J et a
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 34 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Lindauer_2017_pembrolizumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `clup_norm` | 0.8784 | 1/day | as estimated | yes |  |
+| `ec50_tp` | 1.46 | nM | as estimated | yes |  |
+| `emax_tp` | 94.7 |  | as estimated | yes |  |
+| `f_lymph` | 0.002 |  | as estimated | yes |  |
+| `f_v_es` | 0.005 |  | as estimated | yes |  |
+| `f_v_is` | 0.55 |  | as estimated | yes |  |
+| `f_v_vs` | 0.07 |  | as estimated | yes |  |
+| `fcrn_init` | 4.98e+04 | nM | as estimated | yes |  |
+| `fr_recycle` | 0.715 |  | as estimated | yes |  |
+| `kdeg_endo` | 1030 | 1/day | as estimated | yes |  |
+| `kdeg_pd1` | 0.059 | 1/day | as estimated | yes |  |
+| `koff_fcrn` | 573.6 | 1/day | as estimated | yes |  |
+| `koff_pd1` | 3.456 | 1/day | as estimated | yes |  |
+| `kon_fcrn` | 19.01 |  | as estimated | yes |  |
+| `kon_pd1` | 69.12 |  | as estimated | yes |  |
+| `lcl` | 0.167 | L/day | log (shown back-transformed) | yes |  |
+| `lgamma` | 2.28 |  | log (shown back-transformed) | yes |  |
+| `lkm` | 0.078 | ug/mL | log (shown back-transformed) | yes |  |
+| `ll0` | 0.0036 | 1/day | log (shown back-transformed) |  | 59.4 |
+| `ll1` | 1e+06 | mL/day | log (shown back-transformed) | yes |  |
+| `lq` | 0.384 | L/day | log (shown back-transformed) | yes |  |
+| `lrbase` | 41.5 | mL | log (shown back-transformed) |  | 37.5 |
+| `lsltg` | 2.575e-06 | 1/day | log (shown back-transformed) | yes |  |
+| `lvc` | 2.877 | L | log (shown back-transformed) | yes |  |
+| `lvmax` | 0.114 | mg/day | log (shown back-transformed) | yes |  |
+| `lvp` | 2.854 | L | log (shown back-transformed) | yes |  |
+| `mw_mab` | 1.49e+05 | g/mol | as estimated | yes |  |
+| `n_pd1_tc` | 1e+04 | receptors/cell | as estimated | yes |  |
+| `n_tcell` | 792 | cells/uL | as estimated | yes |  |
+| `plq_norm` | 304.8 | 1/day | as estimated | yes |  |
+| `psi` | 20 |  | as estimated | yes |  |
+| `tmulti` | 4.32 |  | as estimated | yes |  |
+| `v_ref` | 0.842 |  | as estimated | yes |  |
+| `v_ref_is` | 0.2 |  | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.591). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="The paper reports both human and animal data (from the LLM relevance screen, p(non-human) 0.50).">human + animal</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,13 +90,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states tumor_vs, tumor_es_ub, tumor_es_b, tumor_is, complex_blood, complex_tumor, target_tumor, tumor_vol (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states tumor_vs, tumor_es_ub, tumor_es_b, tumor_is, complex_blood, complex_tumor, target_tumor, tumor_vol), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on parameter Q25: this record has none, the second reading 0.0366; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -64,36 +103,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on paramet
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.591 (13/22 fields) | 9 |
-
-<details><summary>9 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `values[Q25]` |  | 0.0366 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q320]` |  | 94.7 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q330]` | 0.106 | 6.55 | mismatch |
-| `gpt-oss-120b` | `values[Q358]` | 340 |  | only_one_extracted |
-| `gpt-oss-120b` | `values[Q47]` |  | 0.0194 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q61]` |  | 170 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q72]` |  | 4.3 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q75]` |  | 49.8 | only_one_extracted |
-| `gpt-oss-120b` | `values[Q900]` |  | 1000 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -133,5 +143,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpembrolizumab%5D%20Pembrolizumab_Lindauer2017_nlmixr2lib&amp;body=Drug%3A%20pembrolizumab%0ARecord%3A%20Pembrolizumab_Lindauer2017_nlmixr2lib%0APaper%3A%20Lindauer_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pembrolizumab%2FPembrolizumab_Lindauer2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 18:18 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpembrolizumab%5D%20Pembrolizumab_Lindauer2017_nlmixr2lib&amp;body=Drug%3A%20pembrolizumab%0ARecord%3A%20Pembrolizumab_Lindauer2017_nlmixr2lib%0APaper%3A%20Lindauer_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pembrolizumab%2FPembrolizumab_Lindauer2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -2,11 +2,17 @@
  "dose_source": "library default",
  "model_id": "LSerine_Schouten2021_reference",
  "molar_masses": {
-  "central.C": 0.105093
+  "central.C": 0.105093,
+  "peripheral.C": 0.105093
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 7.0023148148148146e-09,

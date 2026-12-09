@@ -9,13 +9,13 @@
 
 > The clearance plausibility check could not be computed.
 
-<div class="pk-model-meta" hidden drug="tucatinib" model-id="Tucatinib_Zhang2024_nlmixr2lib" status="needs_review" stale="false" population="healthy participants and patients with HER2+ metastatic breast or colorectal cancer" measured-compound="tucatinib" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="tucatinib" model-id="Tucatinib_Zhang2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="tucatinib" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Zhang D, Taylor A, Zhao JJ, Endres CJ, Topletz-Erickson A. Population Pharmacokinetic Analysis of Tucatinib in Healthy Participants and Patients with Breast Cancer or Colorectal Cancer. Clinical pharmacokinetics 63(10):1477–1487 (2024).
   ·  DOI: [10.1007/s40262-024-01412-0](https://doi.org/10.1007/s40262-024-01412-0)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhang_2024_tucatinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhang_2024_tucatinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at TUMTP_BREAST = 0, TUMTP_CRC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhang_2024_tucatinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhang_2024_tucatinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at TUMTP_BREAST = 0, TUMTP_CRC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Zhang D, Taylor A, Zhao JJ, Endres CJ, Topletz-Erickson A. Population Pharmacoki
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_tucatinib v1_tucatinib q_tucatinib v2_tucatinib kabs_tucatinib tlag_tucatinib fab_tucatinib"></div>
 
@@ -46,6 +46,24 @@ Zhang D, Taylor A, Zhao JJ, Endres CJ, Topletz-Erickson A. Population Pharmacoki
 | fdepot | Fab | 1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_tucatinib/Tucatinib_Zhang2024_nlmixr2lib/Tucatinib_Zhang2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Zhang_2024_tucatinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_tumtp_breast_cl` | -0.519 |  | as estimated |  |
+| `e_tumtp_crc_cl` | -0.705 |  | as estimated |  |
+| `e_tumtp_crc_fdepot` | -0.637 |  | as estimated |  |
+| `lcl` | 112 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 0.424 | 1/h | log (shown back-transformed) |  |
+| `lq` | 89.9 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.392 | h | log (shown back-transformed) |  |
+| `lvc` | 125 | L | log (shown back-transformed) |  |
+| `lvp` | 635 | L | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -87,50 +105,9 @@ The check had no reference to compare the clearance against, so the value is unv
 **Interpretation flags:**
 - imported from nlmixr2lib model Zhang_2024_tucatinib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab1:row1:col2 = '112 (105, 119)'
-- unparsed cell Tab1:row2:col2 = '104 (62.4, 145)'
-- unparsed cell Tab1:row3:col2 = '83.4 (72.4, 97)'
-- unparsed cell Tab1:row4:col2 = '659 (594, 740)'
-- unparsed cell Tab1:row5:col2 = '0.385 (0.333, 0.453)'
-- unparsed cell Tab1:row6:col2 = '0.395 (0.385, 0.445)'
-- unparsed cell Tab1:row16:col2 = '0.274 (0.0326, 0.507)'
-- unparsed cell Tab1:row18:col2 = '1.06 (0.0693, 1.57)'
-- unparsed cell Tab1:row19:col2 = '0.326 (0.309, 0.343)'
-- unparsed cell Zhang_2024_table_2:row1:col1 = '5770 [2100, 14,200]'
-- unparsed cell Zhang_2024_table_2:row1:col3 = '3230 [1310, 9210]'
-- unparsed cell Zhang_2024_table_2:row1:col5 = '2730 [541, 5760]'
-- unparsed cell Zhang_2024_table_2:row2:col1 = '759 [221, 1840]'
-- unparsed cell Zhang_2024_table_2:row2:col3 = '402 [141, 960]'
-- unparsed cell Zhang_2024_table_2:row2:col5 = '480 [59, 1120]'
-- unparsed cell Zhang_2024_table_2:row3:col1 = '303 [102, 870]'
-- unparsed cell Zhang_2024_table_2:row3:col3 = '188 [42.9, 675]'
-- unparsed cell Zhang_2024_table_2:row3:col5 = '88.4 [20.3, 263]'
-- unparsed cell Zhang_2024_table_2:row4:col1 = '1.94 [1.36, 4.59]'
-- unparsed cell Zhang_2024_table_2:row4:col3 = '2.45 [1.38, 5.32]'
-- unparsed cell Zhang_2024_table_2:row4:col5 = '1.34 [1.13, 2.38]'
-- unparsed cell Zhang_2024_table_2:row5:col1 = '1.59 [1.14, 3.99]'
-- unparsed cell Zhang_2024_table_2:row5:col3 = '1.92 [1.16, 3.53]'
-- unparsed cell Zhang_2024_table_2:row5:col5 = '1.19 [1.07, 2.12]'
-- unparsed cell Zhang_2024_table_2:row6:col1 = '2.38 [1.49, 5.94]'
-- unparsed cell Zhang_2024_table_2:row6:col3 = '2.96 [1.94, 6.81]'
-- unparsed cell Zhang_2024_table_2:row6:col5 = '1.57 [1.23, 2.76]'
-- unparsed cell Zhang_2024_table_2:row7:col1 = '52 [21.2, 143]'
-- unparsed cell Zhang_2024_table_2:row7:col3 = '92.9 [32.6, 230]'
-- unparsed cell Zhang_2024_table_2:row7:col5 = '110 [52.1, 555]'
-- unparsed cell Zhang_2024_table_2:row8:col1 = '838 [257, 2190]'
-- unparsed cell Zhang_2024_table_2:row8:col3 = '2130 [1680, 4690]'
-- unparsed cell Zhang_2024_table_2:row8:col5 = '752 [409, 5650]'
-- unparsed cell Zhang_2024_table_2:row9:col1 = '16.2 [7.48, 58.9]'
-- unparsed cell Zhang_2024_table_2:row9:col3 = '21.3 [11.9, 53.5]'
-- unparsed cell Zhang_2024_table_2:row9:col5 = '8.76 [5.22, 21]'
-- companion parameter table 2 transcribed (27 record(s))
-- LLM selected parameter table(s) 2
-- dropped sensitivity-analysis table(s) 1 from the LLM selection — perturbations of a model, not a model
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -181,5 +158,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btucatinib%5D%20Tucatinib_Zhang2024_nlmixr2lib&amp;body=Drug%3A%20tucatinib%0ARecord%3A%20Tucatinib_Zhang2024_nlmixr2lib%0APaper%3A%20Zhang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tucatinib%2FTucatinib_Zhang2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 08:33 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btucatinib%5D%20Tucatinib_Zhang2024_nlmixr2lib&amp;body=Drug%3A%20tucatinib%0ARecord%3A%20Tucatinib_Zhang2024_nlmixr2lib%0APaper%3A%20Zhang_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tucatinib%2FTucatinib_Zhang2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

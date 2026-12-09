@@ -14,7 +14,7 @@
 ## Citation
 not matched (stem Yarur_2025)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yarur_2025_ustekinumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yarur_2025_ustekinumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, ALB = 10, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yarur_2025_ustekinumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yarur_2025_ustekinumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, ALB = 10, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ not matched (stem Yarur_2025)
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_ustekinumab v1_f_ustekinumab q_f_ustekinumab v2_f_ustekinumab kabs_ustekinumab"></div>
 
@@ -43,6 +43,22 @@ not matched (stem Yarur_2025)
 | ka | kabs | 0.00591667 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ustekinumab/Ustekinumab_Yarur2025_nlmixr2lib/Ustekinumab_Yarur2025_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yarur_2025_ustekinumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_ada_cl` | 0.566 |  | as estimated | yes |
+| `e_alb_cl` | -0.887 |  | as estimated | yes |
+| `lcl` | 0.161 | L/day | log (shown back-transformed) | yes |
+| `lfdepot` | 0.735 |  | log (shown back-transformed) | yes |
+| `lka` | 0.142 | 1/day | log (shown back-transformed) | yes |
+| `lq` | 0.0322 | L/day | log (shown back-transformed) | yes |
+| `lvc` | 3.72 | L | log (shown back-transformed) | yes |
+| `lvp` | 0.393 | L | log (shown back-transformed) | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -84,7 +100,7 @@ No model template covers this structure. Extracted — ustekinumab: CL/F 0.0229 
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -134,5 +150,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bustekinumab%5D%20Ustekinumab_Yarur2025_nlmixr2lib&amp;body=Drug%3A%20ustekinumab%0ARecord%3A%20Ustekinumab_Yarur2025_nlmixr2lib%0APaper%3A%20Yarur_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ustekinumab%2FUstekinumab_Yarur2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bustekinumab%5D%20Ustekinumab_Yarur2025_nlmixr2lib&amp;body=Drug%3A%20ustekinumab%0ARecord%3A%20Ustekinumab_Yarur2025_nlmixr2lib%0APaper%3A%20Yarur_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ustekinumab%2FUstekinumab_Yarur2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

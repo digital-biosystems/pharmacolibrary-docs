@@ -14,7 +14,7 @@
 ## Citation
 not matched (stem Tod_1998)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tod_1998_amikacin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tod_1998_amikacin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 51, CREAT = 0.9, SEXF = 0, WT = 64, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tod_1998_amikacin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tod_1998_amikacin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 51, CREAT = 0.9, SEXF = 0, WT = 64, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ not matched (stem Tod_1998)
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_amikacin v1_amikacin q_amikacin v2_amikacin"></div>
 
@@ -42,6 +42,21 @@ not matched (stem Tod_1998)
 | vp | V2 | 11.4 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_amikacin/Amikacin_Tod1998_nlmixr2lib/Amikacin_Tod1998_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Tod_1998_amikacin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `cl_renal_female` | 0.64 | not stated | as estimated |
+| `cl_renal_male` | 0.797 | not stated | as estimated |
+| `e_age_cl_renal` | 0.985 |  | as estimated |
+| `lcl` | 1.66 | L/h | log (shown back-transformed) |
+| `lq` | 4.43 | L/h | log (shown back-transformed) |
+| `lvc` | 8.92 | L | log (shown back-transformed) |
+| `lvp` | 11.4 | L | log (shown back-transformed) |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -82,7 +97,7 @@ The check had no reference to compare the clearance against, so the value is unv
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -131,5 +146,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamikacin%5D%20Amikacin_Tod1998_nlmixr2lib&amp;body=Drug%3A%20amikacin%0ARecord%3A%20Amikacin_Tod1998_nlmixr2lib%0APaper%3A%20Tod_1998%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_amikacin%2FAmikacin_Tod1998_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bamikacin%5D%20Amikacin_Tod1998_nlmixr2lib&amp;body=Drug%3A%20amikacin%0ARecord%3A%20Amikacin_Tod1998_nlmixr2lib%0APaper%3A%20Tod_1998%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_amikacin%2FAmikacin_Tod1998_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

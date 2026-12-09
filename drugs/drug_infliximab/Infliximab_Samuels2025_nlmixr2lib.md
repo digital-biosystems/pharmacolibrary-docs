@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates ERYTHROCYTE_SEDIMENTATION_RATE, NEUTROPHIL_CD64_RATIO.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="infliximab" model-id="Infliximab_Samuels2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="infliximab" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -15,7 +15,7 @@
 Samuels A, Irie K, Mizuno T, Reifenberg J, Punt N, Vinks AA et al. Integrating early response biomarkers in pharmacokinetic models: A novel method to individualize the initial infliximab dose in patients with Crohn's disease. Clinical and translational science 18(2):e70086 (2025).
   ·  DOI: [10.1111/cts.70086](https://doi.org/10.1111/cts.70086)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Samuels_2025_infliximab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Samuels_2025_infliximab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, CONC_ADA_NGML = 22, CYCLE = 1, ERYTHROCYTE_SEDIMENTATION_RATE = None, NEUTROPHIL_CD64_RATIO = None, WT = 65, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Samuels_2025_infliximab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Samuels_2025_infliximab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, CONC_ADA_NGML = 22, CYCLE = 1, ERYTHROCYTE_SEDIMENTATION_RATE = None, NEUTROPHIL_CD64_RATIO = None, WT = 65, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,38 @@ Samuels A, Irie K, Mizuno T, Reifenberg J, Punt N, Vinks AA et al. Integrating e
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 17 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Samuels_2025_infliximab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `alb_dosenum_max` | 0.11 |  | as estimated |  |  |
+| `dosenum50` | 1.1 | count | as estimated | yes |  |
+| `e_alb_cl` | -1.07 |  | as estimated | yes |  |
+| `e_conc_ada_cl` | 0.134 |  | as estimated | yes |  |
+| `e_erythrocyte_sedimentation_rate_cl` | 0.101 |  | as estimated | yes |  |
+| `e_neutrophil_cd64_ratio_cl` | 0.168 |  | as estimated | yes |  |
+| `e_wt_cl` | 0.594 |  | as estimated | yes |  |
+| `e_wt_q` | 1 |  | as estimated | yes |  |
+| `e_wt_vc` | 0.55 |  | as estimated | yes |  |
+| `e_wt_vp` | 0.586 |  | as estimated | yes |  |
+| `erythrocyte_sedimentation_rate_dosenum_max` | -0.978 |  | as estimated |  |  |
+| `lcl` | 0.0138 | L/h | log (shown back-transformed) | yes | 25.48 |
+| `lq` | 0.00953 | L/h | log (shown back-transformed) | yes |  |
+| `lvc` | 2.97 | L | log (shown back-transformed) | yes |  |
+| `lvp` | 2.84 | L | log (shown back-transformed) | yes |  |
+| `neutrophil_cd64_ratio_dosenum_max` | -0.362 |  | as estimated |  |  |
+| `wt_dosenum_max` | 0.046 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,11 +71,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates ERYTHROCYTE_SEDIMENTATION_RATE, NEUTROPHIL_CD64_RATIO.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates ERYTHROCYTE_SEDIMENTATION_RATE, NEUTROPHIL_CD64_RATIO), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -60,7 +84,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +124,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binfliximab%5D%20Infliximab_Samuels2025_nlmixr2lib&amp;body=Drug%3A%20infliximab%0ARecord%3A%20Infliximab_Samuels2025_nlmixr2lib%0APaper%3A%20Samuels_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_infliximab%2FInfliximab_Samuels2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 23:52 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binfliximab%5D%20Infliximab_Samuels2025_nlmixr2lib&amp;body=Drug%3A%20infliximab%0ARecord%3A%20Infliximab_Samuels2025_nlmixr2lib%0APaper%3A%20Samuels_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_infliximab%2FInfliximab_Samuels2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

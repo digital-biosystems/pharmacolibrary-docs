@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">rat</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states precursor_5fu, central_5fu, peripheral1_5fu.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="tegafur" model-id="Tegafur_Kim2017_nlmixr2lib_rat" status="needs_review" stale="false" population="rats" measured-compound="tegafur" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="tegafur" model-id="Tegafur_Kim2017_nlmixr2lib_rat" status="needs_review" stale="false" population="" measured-compound="tegafur" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Kim TH, Shin S, Shin JC, Bulitta JB, Weon KY, Yoo SD et al. Effect of Sipjeondaebo-Tang on the Pharmacokinetics of S-1, an Anticancer Agent, in Rats Evaluated by Population Pharmacokinetic Modeling. Molecules (Basel, Switzerland) 22(9) (2017).
   ·  DOI: [10.3390/molecules22091488](https://doi.org/10.3390/molecules22091488)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kim_2017_tegafur_rat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kim_2017_tegafur_rat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_SDT = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kim_2017_tegafur_rat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kim_2017_tegafur_rat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_SDT = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -28,14 +28,36 @@ Kim TH, Shin S, Shin JC, Bulitta JB, Weon KY, Yoo SD et al. Effect of Sipjeondae
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kim_2017_tegafur_rat` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `fm` | 0.342 |  | as estimated |  |
+| `lcl` | 0.0813 | L/h/kg | log (shown back-transformed) | 4.704 |
+| `lcl_5fu_ctl` | 1.258 | L/h/kg | as estimated | 42.08 |
+| `lcl_5fu_sdt` | 1.78 | L/h/kg | as estimated | 15.91 |
+| `lk_5fu_form` | 2.88 | 1/h | log (shown back-transformed) | 105.4 |
+| `lk_precursor_5fu_form_ctl` | -2.104 | 1/h | as estimated | 60.06 |
+| `lk_precursor_5fu_form_sdt` | -2.822 | 1/h | as estimated | 96.18 |
+| `lka_ctl` | -1.217 | 1/h | as estimated | 10.08 |
+| `lka_sdt` | -1.625 | 1/h | as estimated | 11.22 |
+| `lq` | 0.184 | L/h/kg | log (shown back-transformed) | 33.27 |
+| `lq_5fu` | 1.87 | L/h/kg | log (shown back-transformed) | 42.77 |
+| `lvc` | 0.0464 | L/kg | log (shown back-transformed) | 103.6 |
+| `lvc_5fu` | 0.623 | L/kg | log (shown back-transformed) | 58.12 |
+| `lvp` | 0.137 | L/kg | log (shown back-transformed) | 11.92 |
+| `lvp_5fu` | 0.294 | L/kg | log (shown back-transformed) | 44.95 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -49,37 +71,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states precursor_5fu, central_5fu, peripheral1_5fu.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states precursor_5fu, central_5fu, peripheral1_5fu), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Kim_2017_tegafur_rat (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Kim_2017_table_1:row1:col3 = '3.5 ± 0.7 *'
-- unparsed cell Kim_2017_table_1:row2:col4 = '3.2 ± 1.6 *'
-- unparsed cell Kim_2017_table_1:row3:col4 = '4960.0 ± 431.9 *'
-- unparsed cell Kim_2017_table_1:row7:col2 = '0.6 ± 0.2 *'
-- unparsed cell Kim_2017_table_1:row10:col4 = '64.3 ± 23.0 *'
-- unparsed cell Kim_2017_table_1:row11:col4 = '362.7 ± 96.2 *'
-- unparsed cell Kim_2017_table_1:row12:col4 = '429.6 ± 83.2 *'
-- unparsed cell Kim_2017_table_1:row13:col4 = '1.5 ± 0.5 *'
-- unparsed cell Kim_2017_table_1:row16:col4 = '142.3 ± 41.8 *'
-- unparsed cell Kim_2017_table_1:row17:col4 = '180.2 ± 41.5 *'
-- unparsed cell Kim_2017_table_1:row18:col4 = '247.4 ± 57.4 *'
-- unparsed cell Kim_2017_table_1:row19:col4 = '101.9 ± 22.6 *'
-- unparsed cell Kim_2017_table_1:row20:col4 = '6.8 ± 0.9 *'
-- companion parameter table 1 transcribed (73 record(s))
-- LLM selected parameter table(s) 1, 2
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -120,5 +125,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btegafur%5D%20Tegafur_Kim2017_nlmixr2lib_rat&amp;body=Drug%3A%20tegafur%0ARecord%3A%20Tegafur_Kim2017_nlmixr2lib_rat%0APaper%3A%20Kim_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tegafur%2FTegafur_Kim2017_nlmixr2lib_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 17:20 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btegafur%5D%20Tegafur_Kim2017_nlmixr2lib_rat&amp;body=Drug%3A%20tegafur%0ARecord%3A%20Tegafur_Kim2017_nlmixr2lib_rat%0APaper%3A%20Kim_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tegafur%2FTegafur_Kim2017_nlmixr2lib_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

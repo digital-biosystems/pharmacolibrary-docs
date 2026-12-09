@@ -5,14 +5,14 @@
 
 # Anacetrapib — `Anacetrapib_Krishna2011_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="Anacetrapib" model-id="Anacetrapib_Krishna2011_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="anacetrapib" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 not matched (stem Krishna_2011)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Krishna_2011_anacetrapib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Krishna_2011_anacetrapib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE = 1, FED_HIGHFAT = 0, FED_LOWFAT = 0, FED_PATIENTSELECTED = 0, FORM_ANACETRAPIB_LFC = 0, NDOSEUNITS = 5.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Krishna_2011_anacetrapib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Krishna_2011_anacetrapib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE = 1, FED_HIGHFAT = 0, FED_LOWFAT = 0, FED_PATIENTSELECTED = 0, FORM_ANACETRAPIB_LFC = 0, NDOSEUNITS = 5.5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Krishna_2011)
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_anacetrapib/Anacetrapib_Krishna2011_nlmixr2lib/Anacetrapib_Krishna2011_nlmixr2lib.svg" alt="Anacetrapib_Krishna2011_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,6 +43,29 @@ not matched (stem Krishna_2011)
 | fdepot | Fab | 0.982143 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_anacetrapib/Anacetrapib_Krishna2011_nlmixr2lib/Anacetrapib_Krishna2011_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Krishna_2011_anacetrapib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `dose_50` | 55 | mg | as estimated |  |
+| `dose_max` | 1 |  | as estimated | yes |
+| `e_fed_highfat_dose_50` | 274 | mg | as estimated |  |
+| `e_fed_highfat_fdepot` | 2.7 |  | as estimated |  |
+| `e_fed_lowfat_fdepot` | 2.4 |  | as estimated |  |
+| `e_fed_patientselected_fdepot` | 3.3 |  | as estimated |  |
+| `e_ndoseunits_fdepot` | 0.07 |  | as estimated |  |
+| `lcl` | 7.6 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 0.48 | 1/h | log (shown back-transformed) | yes |
+| `lq` | 5.3 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.918 | h | log (shown back-transformed) |  |
+| `lvc` | 55 | L | log (shown back-transformed) |  |
+| `lvp` | 244 | L | log (shown back-transformed) |  |
+| `ndoseunits_50` | 0.67 | count | as estimated |  |
+
 
 ## Caveats
 
@@ -90,7 +113,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -201,5 +224,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Banacetrapib%5D%20Anacetrapib_Krishna2011_nlmixr2lib&amp;body=Drug%3A%20anacetrapib%0ARecord%3A%20Anacetrapib_Krishna2011_nlmixr2lib%0APaper%3A%20Krishna_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_anacetrapib%2FAnacetrapib_Krishna2011_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Banacetrapib%5D%20Anacetrapib_Krishna2011_nlmixr2lib&amp;body=Drug%3A%20anacetrapib%0ARecord%3A%20Anacetrapib_Krishna2011_nlmixr2lib%0APaper%3A%20Krishna_2011%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_anacetrapib%2FAnacetrapib_Krishna2011_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

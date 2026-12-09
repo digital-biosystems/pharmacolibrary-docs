@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates POD.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="tacrolimus" model-id="Tacrolimus_Itohara2019_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="tacrolimus" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Itohara_2019)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Itohara_2019_tacrolimus_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Itohara_2019_tacrolimus_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP3A5_EXPR = 0, CYP3A5_EXPR_DONOR = 0, POD = None, SEXF = 0, WT = 66.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Itohara_2019_tacrolimus_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Itohara_2019_tacrolimus_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP3A5_EXPR = 0, CYP3A5_EXPR_DONOR = 0, POD = None, SEXF = 0, WT = 66.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,48 @@ not matched (stem Itohara_2019)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 27 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Itohara_2019_tacrolimus_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `abund_cyp3a4_gut` | 7.658e+04 | pmol | as estimated | yes |
+| `abund_cyp3a4_liver` | 93 | pmol/mg | as estimated | yes |
+| `abund_cyp3a5_gut` | 2.028e+04 | pmol | as estimated | yes |
+| `abund_cyp3a5_liver` | 17 | pmol/mg | as estimated | yes |
+| `bpr` | 35 |  | as estimated | yes |
+| `fa` | 0.6 |  | as estimated | yes |
+| `fq_liver_female` | 0.28 |  | as estimated | yes |
+| `fq_liver_male` | 0.255 |  | as estimated | yes |
+| `fq_pv_female` | 0.215 |  | as estimated | yes |
+| `fq_pv_male` | 0.19 |  | as estimated | yes |
+| `fu` | 0.013 |  | as estimated | yes |
+| `fu_gut` | 1 |  | as estimated | yes |
+| `gr` | 0.6 |  | as estimated | yes |
+| `isef` | 0.24 |  | as estimated | yes |
+| `km_cyp3a4_12oh` | 0.29 | umol/L | as estimated | yes |
+| `km_cyp3a4_13odm` | 0.21 | umol/L | as estimated | yes |
+| `km_cyp3a5_12oh` | 0.35 | umol/L | as estimated | yes |
+| `km_cyp3a5_13odm` | 0.21 | umol/L | as estimated | yes |
+| `lka` | 4.48 | 1/h | log (shown back-transformed) | yes |
+| `lvc` | 1.29 | L/kg | log (shown back-transformed) | yes |
+| `mppgl_vliver` | 56.04 | mg*L/g | as estimated | yes |
+| `qco` | 251 | L/h | as estimated | yes |
+| `qgut` | 11.4 | L/h | as estimated | yes |
+| `vmax_cyp3a4_12oh` | 0.6 | pmol/min/pmol | as estimated | yes |
+| `vmax_cyp3a4_13odm` | 8 | pmol/min/pmol | as estimated | yes |
+| `vmax_cyp3a5_12oh` | 1.4 | pmol/min/pmol | as estimated | yes |
+| `vmax_cyp3a5_13odm` | 17 | pmol/min/pmol | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +80,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates POD.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates POD), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +93,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +134,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btacrolimus%5D%20Tacrolimus_Itohara2019_nlmixr2lib_pbpk&amp;body=Drug%3A%20tacrolimus%0ARecord%3A%20Tacrolimus_Itohara2019_nlmixr2lib_pbpk%0APaper%3A%20Itohara_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tacrolimus%2FTacrolimus_Itohara2019_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btacrolimus%5D%20Tacrolimus_Itohara2019_nlmixr2lib_pbpk&amp;body=Drug%3A%20tacrolimus%0ARecord%3A%20Tacrolimus_Itohara2019_nlmixr2lib_pbpk%0APaper%3A%20Itohara_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tacrolimus%2FTacrolimus_Itohara2019_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

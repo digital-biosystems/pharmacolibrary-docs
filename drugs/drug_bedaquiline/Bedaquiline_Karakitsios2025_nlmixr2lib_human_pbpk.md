@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, lung_ew, lung_iw, lesion, caseum1, caseum2, caseum3 ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="bedaquiline" model-id="Bedaquiline_Karakitsios2025_nlmixr2lib_human_pbpk" status="needs_review" stale="false" population="" measured-compound="bedaquiline" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Karakitsios_2025)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Karakitsios_2025_bedaquiline_human_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Karakitsios_2025_bedaquiline_human_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 32, ALB = 4.04, RACE_BLACK = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Karakitsios_2025_bedaquiline_human_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Karakitsios_2025_bedaquiline_human_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 32, ALB = 4.04, RACE_BLACK = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,68 @@ not matched (stem Karakitsios_2025)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 47 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Karakitsios_2025_bedaquiline_human_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `bp` | 1 |  | as estimated | yes |  |
+| `e_age_cl` | 0.008808 | 1/year | as estimated |  |  |
+| `e_alb_cl` | 1.64 |  | as estimated |  |  |
+| `e_alb_vc` | 1 |  | as estimated | yes |  |
+| `e_race_black_cl` | 0.8387 |  | as estimated |  |  |
+| `e_wt_cl` | 0.1809 |  | as estimated |  |  |
+| `e_wt_vc` | 1 |  | as estimated | yes |  |
+| `flys_cell` | 0.078 |  | as estimated | yes |  |
+| `fni_iw_macrophage` | 1 |  | as estimated | yes |  |
+| `fu_ew` | 0.00082 |  | as estimated | yes |  |
+| `fu_iw` | 1 |  | as estimated | yes |  |
+| `fu_iw_macrophage` | 1 |  | as estimated | yes |  |
+| `fu_plasma` | 0.0005 |  | as estimated | yes |  |
+| `h_caseum` | 0.75 |  | as estimated | yes |  |
+| `lcl` | 2.616 | L/h | log (shown back-transformed) |  | 40.63 |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 28.92 |
+| `lfulys_fnilys` | 1.941e-08 |  | log (shown back-transformed) | yes |  |
+| `lkcas` | 0.25 | not stated | log (shown back-transformed) | yes |  |
+| `lkp_caseum` | 0.71 |  | log (shown back-transformed) | yes |  |
+| `lkp_foamy` | 1.44e+06 |  | log (shown back-transformed) | yes |  |
+| `lkp_macrophage` | 5.68e+06 |  | log (shown back-transformed) | yes |  |
+| `lmat` | 3.972 | h | log (shown back-transformed) |  | 148.2 |
+| `logitfmat` | 0.4664 |  | logit (shown back-transformed) |  |  |
+| `lperm_cells` | 55.7 | cm/h | log (shown back-transformed) | yes |  |
+| `lq` | 3.658 | L/h | log (shown back-transformed) |  | 44.57 |
+| `lq2` | 7.335 | L/h | log (shown back-transformed) |  |  |
+| `lrate_foamy` | 5780 | 1/h | log (shown back-transformed) | yes |  |
+| `lrate_macrophage` | 1.43e+05 | 1/h | log (shown back-transformed) | yes |  |
+| `lvc` | 198.3 | L | log (shown back-transformed) |  | 43.31 |
+| `lvp` | 8549 | L | log (shown back-transformed) |  |  |
+| `lvp2` | 2691 | L | log (shown back-transformed) |  |  |
+| `ph_ew` | 7.4 |  | as estimated | yes |  |
+| `ph_iw` | 6.69 |  | as estimated | yes |  |
+| `ph_lesion_iw` | 5.84 |  | as estimated | yes |  |
+| `ph_lysosome` | 5 |  | as estimated | yes |  |
+| `ph_plasma` | 7.4 |  | as estimated | yes |  |
+| `pka1` | 8.5 |  | as estimated | yes |  |
+| `pka2` | 1.1 |  | as estimated | yes |  |
+| `qlung` | 3.56e+05 | mL/h | as estimated | yes |  |
+| `ratio_cas1` | 1.67 |  | as estimated | yes |  |
+| `ratio_inner` | 1 |  | as estimated | yes |  |
+| `sa_cells` | 9.6e+05 | cm^2 | as estimated | yes |  |
+| `tau_caseum` | 0.001 | h | as estimated | yes |  |
+| `v_ew` | 89.2 | mL | as estimated | yes |  |
+| `v_iw` | 351 | mL | as estimated | yes |  |
+| `v_lysosome` | 5.47 | mL | as estimated | yes |  |
+| `v_pb` | 101.2 | mL | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +100,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, lung_ew, lung_iw, lesion, caseum1, caseum2, caseum3 ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, transit2, lung_ew, lung_iw, lesion, caseum1, caseum2, caseum3 …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +113,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +154,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbedaquiline%5D%20Bedaquiline_Karakitsios2025_nlmixr2lib_human_pbpk&amp;body=Drug%3A%20bedaquiline%0ARecord%3A%20Bedaquiline_Karakitsios2025_nlmixr2lib_human_pbpk%0APaper%3A%20Karakitsios_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bedaquiline%2FBedaquiline_Karakitsios2025_nlmixr2lib_human_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbedaquiline%5D%20Bedaquiline_Karakitsios2025_nlmixr2lib_human_pbpk&amp;body=Drug%3A%20bedaquiline%0ARecord%3A%20Bedaquiline_Karakitsios2025_nlmixr2lib_human_pbpk%0APaper%3A%20Karakitsios_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bedaquiline%2FBedaquiline_Karakitsios2025_nlmixr2lib_human_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

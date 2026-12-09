@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3 (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="dupilumab" model-id="Dupilumab_Nguyen2026_nlmixr2lib" status="needs_review" stale="false" population="adults, adolescents, and children with eosinophilic esophagitis" measured-compound="dupilumab" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="dupilumab" model-id="Dupilumab_Nguyen2026_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="dupilumab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Nguyen JH, Chehade M, Dellon ES, Radin A, Chittenden J, Kamal MA et al. Population Pharmacokinetics of Dupilumab in Adults, Adolescents, and Children With Eosinophilic Esophagitis. Clinical pharmacology and therapeutics 119(6):1555–1564 (2026).
   ·  DOI: [10.1002/cpt.70233](https://doi.org/10.1002/cpt.70233)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Nguyen_2026_dupilumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Nguyen_2026_dupilumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 45, DIS_EOE = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Nguyen_2026_dupilumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Nguyen_2026_dupilumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 45, DIS_EOE = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,41 @@ Nguyen JH, Chehade M, Dellon ES, Radin A, Chittenden J, Kamal MA et al. Populati
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 16 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Nguyen_2026_dupilumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_alb_cl` | -1.16 |  | as estimated |  |  |
+| `e_dis_eoe_cl` | -0.05763 |  | as estimated |  |  |
+| `e_dis_eoe_vc_vp` | 0.2311 |  | as estimated |  |  |
+| `e_dis_eoe_vmax` | -0.2459 |  | as estimated |  |  |
+| `e_wt_cl` | 1.08 |  | as estimated |  |  |
+| `e_wt_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc_vp` | 0.71 |  | as estimated |  |  |
+| `lcl` | 0.145 | L/day | log (shown back-transformed) | yes | 31.92 |
+| `lfdepot` | 0.659 |  | log (shown back-transformed) | yes |  |
+| `lka` | 0.284 | 1/day | log (shown back-transformed) | yes |  |
+| `lkm` | 0.134 | mg/L | log (shown back-transformed) | yes |  |
+| `lmtt` | 0.0726 | day | log (shown back-transformed) | yes |  |
+| `lq` | 0.511 | L/day | log (shown back-transformed) | yes |  |
+| `lvc` | 2.39 | L | log (shown back-transformed) | yes |  |
+| `lvmax` | 1.07 | mg/L/day | log (shown back-transformed) | yes |  |
+| `lvp` | 1.47 | L | log (shown back-transformed) | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,50 +70,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3 (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, transit2, transit3), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-Independently confirmed by `gpt-oss-120b`.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Nguyen_2026_dupilumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell cpt70233-tbl-0002:row13:col1 = '0.252 (0.250, 0.254)'
-- unparsed cell cpt70233-tbl-0002:row14:col1 = '11.6 (11.5, 11.8)'
-- unparsed cell cpt70233-tbl-0002:row15:col1 = '1.08 (1.07, 1.08)'
-- unparsed cell cpt70233-tbl-0002:row16:col1 = '0.710 (0.706, 0.714)'
-- unparsed cell cpt70233-tbl-0002:row17:col1 = '−1.16 (−1.17, −1.15)'
-- unparsed cell cpt70233-tbl-0002:row18:col1 = '0.944 (0.944, 0.944)'
-- unparsed cell cpt70233-tbl-0002:row19:col1 = '0.782 (0.780, 0.783)'
-- unparsed cell cpt70233-tbl-0002:row20:col1 = '1.26 (1.26, 1.26)'
-- unparsed cell cpt70233-tbl-0002:row22:col1 = '0.0970 (0.0969, 0.0971)'
-- unparsed cell cpt70233-tbl-0002:row23:col1 = '0.0260 (0.0260, 0.0261)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (4/4 fields) | none |
-
-_All readers agree on the compared fields of this record._
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -131,5 +124,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdupilumab%5D%20Dupilumab_Nguyen2026_nlmixr2lib&amp;body=Drug%3A%20dupilumab%0ARecord%3A%20Dupilumab_Nguyen2026_nlmixr2lib%0APaper%3A%20Nguyen_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dupilumab%2FDupilumab_Nguyen2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 08:14 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdupilumab%5D%20Dupilumab_Nguyen2026_nlmixr2lib&amp;body=Drug%3A%20dupilumab%0ARecord%3A%20Dupilumab_Nguyen2026_nlmixr2lib%0APaper%3A%20Nguyen_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dupilumab%2FDupilumab_Nguyen2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

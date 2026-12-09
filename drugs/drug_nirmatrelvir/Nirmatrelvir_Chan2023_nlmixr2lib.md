@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's peak concentration (Cmax) (paper 0.0159, model 0.00117); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="Nirmatrelvir" model-id="Nirmatrelvir_Chan2023_nlmixr2lib" status="needs_review" stale="false" population="adults and adolescents with/without COVID-19" measured-compound="nirmatrelvir" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="Nirmatrelvir" model-id="Nirmatrelvir_Chan2023_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="nirmatrelvir" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Chan PLS, Singh RSP, Cox DS, Shi H, Damle B, Nicholas T. Dosing recommendation of nirmatrelvir/ritonavir using an integrated population pharmacokinetic analysis. CPT: pharmacometrics & systems pharmacology 12(12):1897–1910 (2023).
   ·  DOI: [10.1002/psp4.13039](https://doi.org/10.1002/psp4.13039)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chan_2023_nirmatrelvir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chan_2023_nirmatrelvir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 45, CONMED_CBZ = 0, CONMED_ITRACONAZOLE = 0, CRCL = 100, DIS_COVID19 = 0, DOSE_NMV_MG = 300, FORM_NMV_TAB150 = 0, STUDY_NMV_PHASE23 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chan_2023_nirmatrelvir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chan_2023_nirmatrelvir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 45, CONMED_CBZ = 0, CONMED_ITRACONAZOLE = 0, CRCL = 100, DIS_COVID19 = 0, DOSE_NMV_MG = 300, FORM_NMV_TAB150 = 0, STUDY_NMV_PHASE23 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -23,19 +23,17 @@ Chan PLS, Singh RSP, Cox DS, Shi H, Damle B, Nicholas T. Dosing recommendation o
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed nirmatrelvir/ritonavir, measured nirmatrelvir.
-
 ## Model
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 18 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_nlmixr2lib/Nirmatrelvir_Chan2023_nlmixr2lib.svg" alt="Nirmatrelvir_Chan2023_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_nirmatrelvir v1_nirmatrelvir q_nirmatrelvir v2_nirmatrelvir kabs_nirmatrelvir fab_nirmatrelvir"></div>
 
@@ -49,6 +47,32 @@ Chan PLS, Singh RSP, Cox DS, Shi H, Damle B, Nicholas T. Dosing recommendation o
 | fdepot | Fab | 1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nirmatrelvir/Nirmatrelvir_Chan2023_nlmixr2lib/Nirmatrelvir_Chan2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chan_2023_nirmatrelvir` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_vc` | -0.425 |  | as estimated |  |
+| `e_cbz_cl` | 0.74 |  | as estimated |  |
+| `e_crcl_bp_cl` | 70.1 | mL/min/1.73 m^2 | as estimated |  |
+| `e_crcl_cl` | 1.05 |  | as estimated |  |
+| `e_dis_covid19_cl` | -0.341 |  | as estimated |  |
+| `e_dose_fdepot` | -0.409 |  | as estimated |  |
+| `e_form_nmv_tab150_fdepot` | -0.379 |  | as estimated |  |
+| `e_itraconazole_cl` | -0.308 |  | as estimated |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |
+| `lcl` | 9.09 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 0.873 | 1/h | log (shown back-transformed) |  |
+| `lq` | 1.28 | L/h | log (shown back-transformed) |  |
+| `lvc` | 56.9 | L | log (shown back-transformed) |  |
+| `lvp` | 12.8 | L | log (shown back-transformed) |  |
+| `propSd_Cc_phase1` | 0.324 |  | as estimated |  |
+| `propSd_Cc_phase23` | 1.39 |  | as estimated |  |
+
 
 ## Caveats
 
@@ -96,12 +120,9 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 **Interpretation flags:**
 - imported from nlmixr2lib model Chan_2023_nirmatrelvir (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -218,5 +239,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnirmatrelvir%5D%20Nirmatrelvir_Chan2023_nlmixr2lib&amp;body=Drug%3A%20nirmatrelvir%0ARecord%3A%20Nirmatrelvir_Chan2023_nlmixr2lib%0APaper%3A%20Chan_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nirmatrelvir%2FNirmatrelvir_Chan2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 17:40 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnirmatrelvir%5D%20Nirmatrelvir_Chan2023_nlmixr2lib&amp;body=Drug%3A%20nirmatrelvir%0ARecord%3A%20Nirmatrelvir_Chan2023_nlmixr2lib%0APaper%3A%20Chan_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nirmatrelvir%2FNirmatrelvir_Chan2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

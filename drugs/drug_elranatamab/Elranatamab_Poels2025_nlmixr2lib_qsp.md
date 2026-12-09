@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states target, complex, drug_cd3_central, tcell_central, cytokine_central, mprotein, flc, bonemarrow ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="elranatamab" model-id="Elranatamab_Poels2025_nlmixr2lib_qsp" status="needs_review" stale="false" population="" measured-compound="elranatamab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Poels_2025)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Poels_2025_elranatamab_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Poels_2025_elranatamab_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Poels_2025_elranatamab_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Poels_2025_elranatamab_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,76 @@ not matched (stem Poels_2025)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 55 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Poels_2025_elranatamab_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `cr_ec50` | 0.5 | pM | as estimated | yes |
+| `cr_emax` | 8.059e+04 | pg/mL/h | as estimated | yes |
+| `cr_ic50` | 1e+04 | pg/mL*h | as estimated | yes |
+| `cr_imax` | 1 |  | as estimated | yes |
+| `cr_n` | 1 |  | as estimated | yes |
+| `cr_n_ih` | 2.5 |  | as estimated | yes |
+| `cytokine0_central` | 2.857 | pg/mL | as estimated | yes |
+| `eps_kill` | 1e-06 | cells/uL | as estimated | yes |
+| `imax_tc` | 1 |  | as estimated | yes |
+| `kdeg_flc` | 0.1733 | 1/h | as estimated | yes |
+| `kdeg_mprotein` | 0.0021 | 1/h | as estimated | yes |
+| `kdeg_sbcma` | 0.01925 | 1/h | as estimated | yes |
+| `kel_tc` | 0.1046 | 1/h | as estimated | yes |
+| `koff_bcma` | 0.162 | 1/h | as estimated | yes |
+| `koff_cd3` | 82.17 | 1/h | as estimated | yes |
+| `kon_bcma` | 0.0054 | 1/pM/h | as estimated | yes |
+| `kon_cd3` | 0.00198 | 1/pM/h | as estimated | yes |
+| `ktr_sbcma_bm_c` | 0.1 | 1/h | as estimated | yes |
+| `lalpha_kill` | 0.02 | 1/h | log (shown back-transformed) |  |
+| `lalpha_resis` | 0.5 |  | log (shown back-transformed) |  |
+| `lbcma_density` | 1.259e+04 | receptors/cell | log (shown back-transformed) |  |
+| `lbeta_prod` | 1 | pg/mL/h | log (shown back-transformed) |  |
+| `lbeta_resis` | 0.1 | 1/h | log (shown back-transformed) |  |
+| `lcd3_density` | 6e+04 | receptors/cell | log (shown back-transformed) |  |
+| `lcl` | 0.01396 | L/h | log (shown back-transformed) | yes |
+| `lfdepot` | 0.511 |  | log (shown back-transformed) | yes |
+| `lflc0` | 400.9 | mg/L | log (shown back-transformed) |  |
+| `lka` | 0.006167 | 1/h | log (shown back-transformed) | yes |
+| `lkdeg_cyt` | 0.5 | 1/h | log (shown back-transformed) |  |
+| `lkg0` | 0.000332 | 1/h | log (shown back-transformed) |  |
+| `lkg1` | 1500 | cells/uL/h | log (shown back-transformed) |  |
+| `lkm_kill` | 0.000425 |  | log (shown back-transformed) |  |
+| `lksat_tc` | 150 | pg/mL | log (shown back-transformed) |  |
+| `lksat_trimer_tc` | 0.02 | pM | log (shown back-transformed) |  |
+| `lktc_bm_c` | 0.3893 | 1/h | log (shown back-transformed) |  |
+| `lktc_c_bm` | 0.2 | 1/h | log (shown back-transformed) |  |
+| `lktr_ab_bm_c` | 0.3 | 1/h | log (shown back-transformed) |  |
+| `lktr_ab_c_bm` | 0.1 | 1/h | log (shown back-transformed) |  |
+| `lktr_cyt` | 0.625 | 1/h | log (shown back-transformed) |  |
+| `lmm0` | 2.25e+05 | cells/uL | log (shown back-transformed) |  |
+| `lmm_max` | 3e+06 | cells/uL | log (shown back-transformed) |  |
+| `lmprotein0` | 18.7 | g/L | log (shown back-transformed) |  |
+| `ln_cytokine_tc` | 2 |  | log (shown back-transformed) |  |
+| `ln_kill` | 0.8 |  | log (shown back-transformed) |  |
+| `ln_trimer_tc` | 1.5 |  | log (shown back-transformed) |  |
+| `lq` | 0.008416 | L/h | log (shown back-transformed) | yes |
+| `lsbcma0_central` | 5329 | pM | log (shown back-transformed) |  |
+| `ltau_mm` | 24 | h | log (shown back-transformed) |  |
+| `ltau_resis` | 600 | h | log (shown back-transformed) |  |
+| `ltcell0_central` | 203 | cells/uL | log (shown back-transformed) |  |
+| `lvc` | 4.25 | L | log (shown back-transformed) | yes |
+| `lvp` | 7.8 | L | log (shown back-transformed) | yes |
+| `psi_switch` | 20 |  | as estimated | yes |
+| `sbcma_pm_per_ngml` | 185 |  | as estimated | yes |
+| `vbm` | 1.75 | L | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +107,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states target, complex, drug_cd3_central, tcell_central, cytokine_central, mprotein, flc, bonemarrow ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states target, complex, drug_cd3_central, tcell_central, cytokine_central, mprotein, flc, bonemarrow …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +120,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +161,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Belranatamab%5D%20Elranatamab_Poels2025_nlmixr2lib_qsp&amp;body=Drug%3A%20elranatamab%0ARecord%3A%20Elranatamab_Poels2025_nlmixr2lib_qsp%0APaper%3A%20Poels_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_elranatamab%2FElranatamab_Poels2025_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Belranatamab%5D%20Elranatamab_Poels2025_nlmixr2lib_qsp&amp;body=Drug%3A%20elranatamab%0ARecord%3A%20Elranatamab_Poels2025_nlmixr2lib_qsp%0APaper%3A%20Poels_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_elranatamab%2FElranatamab_Poels2025_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

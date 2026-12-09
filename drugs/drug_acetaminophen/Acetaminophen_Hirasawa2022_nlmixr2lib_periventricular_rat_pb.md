@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states brain_vascular, brain_choroid_plexus_vascular, brain_ecf, brain_cell_membrane, brain_icf, brain_lysosome, brain_csf_lv, brain_csf_tfv ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Acetaminophen" model-id="Acetaminophen_Hirasawa2022_nlmixr2lib_periventricular_rat_pb" status="needs_review" stale="false" population="" measured-compound="acetaminophen" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Hirasawa_2022)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hirasawa_2022_acetaminophen_periventricular_rat_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hirasawa_2022_acetaminophen_periventricular_rat_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hirasawa_2022_acetaminophen_periventricular_rat_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hirasawa_2022_acetaminophen_periventricular_rat_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,65 @@ not matched (stem Hirasawa_2022)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 44 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Hirasawa_2022_acetaminophen_periventricular_rat_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `CL_PV` | 0.0217 | mL/min | as estimated |  |
+| `Q_CBF` | 2.87 | mL/min | as estimated | yes |
+| `Q_CPBF` | 0.016 | mL/min | as estimated | yes |
+| `Q_CSF_cis_D` | 0.00107 | mL/min | as estimated | yes |
+| `Q_CSF_ven_D` | 0.000251 | mL/min | as estimated | yes |
+| `Q_ECF` | 0.0002 | mL/min | as estimated | yes |
+| `Q_SAS` | 0.00517 | mL/min | as estimated |  |
+| `SA_BBB` | 155 | cm^2 | as estimated | yes |
+| `SA_BCM` | 4250 | cm^2 | as estimated | yes |
+| `SA_BCSFB` | 25 | cm^2 | as estimated | yes |
+| `SA_LYSO` | 2700 | cm^2 | as estimated | yes |
+| `V_BCM` | 0.09 | mL | as estimated | yes |
+| `V_CM` | 0.017 | mL | as estimated | yes |
+| `V_CPMV` | 0.000784 | mL | as estimated | yes |
+| `V_ECF` | 0.36 | mL | as estimated | yes |
+| `V_ICF` | 1.44 | mL | as estimated | yes |
+| `V_LV` | 0.0075 | mL | as estimated | yes |
+| `V_LYS` | 0.018 | mL | as estimated | yes |
+| `V_MV` | 0.054 | mL | as estimated | yes |
+| `V_SAS` | 0.135 | mL | as estimated | yes |
+| `V_TFV` | 0.0075 | mL | as estimated | yes |
+| `cf_ppa` | 1 |  | as estimated | yes |
+| `f_para_BBB` | 6e-05 |  | as estimated | yes |
+| `f_para_BCSFB` | 0.0005 |  | as estimated | yes |
+| `f_trans` | 0.998 |  | as estimated | yes |
+| `kpuu_cm` | 1.05 |  | as estimated | yes |
+| `kpuu_ecf` | 0.22 |  | as estimated | yes |
+| `kpuu_lv` | 1.05 |  | as estimated | yes |
+| `lcl` | 0.075 | mL/min | log (shown back-transformed) |  |
+| `logp` | 0.91 |  | as estimated | yes |
+| `lq` | 11.6 | mL/min | log (shown back-transformed) |  |
+| `lvc` | 218 | mL | log (shown back-transformed) |  |
+| `lvp` | 4070 | mL | log (shown back-transformed) |  |
+| `mwt` | 151.2 | g/mol | as estimated | yes |
+| `pH_CSF` | 7.3 |  | as estimated | yes |
+| `pH_ECF` | 7.3 |  | as estimated | yes |
+| `pH_ICF` | 7 |  | as estimated | yes |
+| `pH_LYS` | 5 |  | as estimated | yes |
+| `pH_PL` | 7.4 |  | as estimated | yes |
+| `pka` | 9.46 |  | as estimated | yes |
+| `pkb` | -4.4 |  | as estimated | yes |
+| `ud_ratio` | 1.59 |  | as estimated | yes |
+| `w_BBB` | 5e-05 | cm | as estimated | yes |
+| `w_BCSFB` | 5e-05 | cm | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +97,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states brain_vascular, brain_choroid_plexus_vascular, brain_ecf, brain_cell_membrane, brain_icf, brain_lysosome, brain_csf_lv, brain_csf_tfv ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states brain_vascular, brain_choroid_plexus_vascular, brain_ecf, brain_cell_membrane, brain_icf, brain_lysosome, brain_csf_lv, brain_csf_tfv …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +110,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +150,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bacetaminophen%5D%20Acetaminophen_Hirasawa2022_nlmixr2lib_periventricular_rat_pb&amp;body=Drug%3A%20acetaminophen%0ARecord%3A%20Acetaminophen_Hirasawa2022_nlmixr2lib_periventricular_rat_pb%0APaper%3A%20Hirasawa_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_acetaminophen%2FAcetaminophen_Hirasawa2022_nlmixr2lib_periventricular_rat_pb%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bacetaminophen%5D%20Acetaminophen_Hirasawa2022_nlmixr2lib_periventricular_rat_pb&amp;body=Drug%3A%20acetaminophen%0ARecord%3A%20Acetaminophen_Hirasawa2022_nlmixr2lib_periventricular_rat_pb%0APaper%3A%20Hirasawa_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_acetaminophen%2FAcetaminophen_Hirasawa2022_nlmixr2lib_periventricular_rat_pb%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

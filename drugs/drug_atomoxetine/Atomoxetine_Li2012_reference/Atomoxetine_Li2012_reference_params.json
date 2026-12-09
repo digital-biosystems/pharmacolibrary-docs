@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 80 mg oral (N06BA09)",
  "model_id": "Atomoxetine_Li2012_reference",
  "molar_masses": {
-  "central.C": 0.2553547
+  "central.C": 0.2553547,
+  "peripheral.C": 0.2553547
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 0.00012619444444444443,

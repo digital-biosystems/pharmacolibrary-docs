@@ -5,15 +5,15 @@
 
 # levofloxacin — `Levofloxacin_Setiawan2022_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="levofloxacin" model-id="Levofloxacin_Setiawan2022_nlmixr2lib" status="accepted_with_caveats" stale="false" population="hospitalized adult patients" measured-compound="levofloxacin" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="levofloxacin" model-id="Levofloxacin_Setiawan2022_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="levofloxacin" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Setiawan E, Abdul-Aziz MH, Cotta MO, Susaniwati S, Cahjono H, Sari IY et al. Population pharmacokinetics and dose optimization of intravenous levofloxacin in hospitalized adult patients. Scientific reports 12(1):8930 (2022).
   ·  DOI: [10.1038/s41598-022-12627-1](https://doi.org/10.1038/s41598-022-12627-1)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Setiawan_2022_levofloxacin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Setiawan_2022_levofloxacin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Setiawan_2022_levofloxacin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Setiawan_2022_levofloxacin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Setiawan E, Abdul-Aziz MH, Cotta MO, Susaniwati S, Cahjono H, Sari IY et al. Pop
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 6 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_levofloxacin/Levofloxacin_Setiawan2022_nlmixr2lib/Levofloxacin_Setiawan2022_nlmixr2lib.svg" alt="Levofloxacin_Setiawan2022_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -41,6 +41,20 @@ Setiawan E, Abdul-Aziz MH, Cotta MO, Susaniwati S, Cahjono H, Sari IY et al. Pop
 | vp | V2 | 28.2 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_levofloxacin/Levofloxacin_Setiawan2022_nlmixr2lib/Levofloxacin_Setiawan2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Setiawan_2022_levofloxacin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_crcl_cl` | 0.044 |  | as estimated |  |
+| `fu` | 0.7 |  | as estimated | yes |
+| `lcl` | 0.358 | L/h | log (shown back-transformed) |  |
+| `lq` | 30.9 | L/h | log (shown back-transformed) |  |
+| `lvc` | 27.6 | L | log (shown back-transformed) |  |
+| `lvp` | 28.2 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -83,12 +97,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Setiawan_2022_levofloxacin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -198,5 +209,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevofloxacin%5D%20Levofloxacin_Setiawan2022_nlmixr2lib&amp;body=Drug%3A%20levofloxacin%0ARecord%3A%20Levofloxacin_Setiawan2022_nlmixr2lib%0APaper%3A%20Setiawan_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levofloxacin%2FLevofloxacin_Setiawan2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-04 09:59 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevofloxacin%5D%20Levofloxacin_Setiawan2022_nlmixr2lib&amp;body=Drug%3A%20levofloxacin%0ARecord%3A%20Levofloxacin_Setiawan2022_nlmixr2lib%0APaper%3A%20Setiawan_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levofloxacin%2FLevofloxacin_Setiawan2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

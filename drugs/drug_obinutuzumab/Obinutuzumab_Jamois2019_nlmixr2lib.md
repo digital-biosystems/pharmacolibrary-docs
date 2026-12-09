@@ -15,7 +15,7 @@
 Jamois C, Gibiansky E, Gibiansky L, Buchheit V, Sahin D, Cartron G et al. Role of obinutuzumab exposure on clinical outcome of follicular lymphoma treated with first-line immunochemotherapy. British journal of clinical pharmacology 85(7):1495–1506 (2019).
   ·  DOI: [10.1111/bcp.13920](https://doi.org/10.1111/bcp.13920)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jamois_2019_obinutuzumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jamois_2019_obinutuzumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, AGE = 65, ALB = 40, CONMED_BENDAMUSTINE = 0, CONMED_CHOP = 0, CONMED_FC = 0, SEXF = 0, TUMSZ = 3000, TUMTP_CLL = 0, TUMTP_MCL = 0, TUMTP_MZL = 0, TUMTP_SLL = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jamois_2019_obinutuzumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jamois_2019_obinutuzumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, AGE = 65, ALB = 40, CONMED_BENDAMUSTINE = 0, CONMED_CHOP = 0, CONMED_FC = 0, SEXF = 0, TUMSZ = 3000, TUMTP_CLL = 0, TUMTP_MCL = 0, TUMTP_MZL = 0, TUMTP_SLL = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Jamois C, Gibiansky E, Gibiansky L, Buchheit V, Sahin D, Cartron G et al. Role o
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 30 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_obinutuzumab v1_obinutuzumab q_obinutuzumab v2_obinutuzumab"></div>
 
@@ -43,6 +43,44 @@ Jamois C, Gibiansky E, Gibiansky L, Buchheit V, Sahin D, Cartron G et al. Role o
 | vp | V2 | 1.47 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_obinutuzumab/Obinutuzumab_Jamois2019_nlmixr2lib/Obinutuzumab_Jamois2019_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Jamois_2019_obinutuzumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_ada_cl_exp_component` | 1.128 |  | as estimated |  |
+| `e_ada_cl_exp_kdes` | 0.5539 |  | as estimated |  |
+| `e_age_cl_exp_inf` | -0.211 |  | as estimated |  |
+| `e_alb_cl_exp_inf` | -0.493 |  | as estimated |  |
+| `e_cll_cl_exp_component` | 0.8242 |  | as estimated |  |
+| `e_cll_cl_exp_inf` | 0.3716 |  | as estimated |  |
+| `e_conmed_bendamustine_cl_exp_kdes` | -0.7636 |  | as estimated |  |
+| `e_conmed_chop_cl_exp_kdes` | -1.255 |  | as estimated |  |
+| `e_conmed_fc_cl_exp_kdes` | 1.058 |  | as estimated |  |
+| `e_mcl_cl_exp_component` | 1.092 |  | as estimated |  |
+| `e_mcl_cl_exp_inf` | 0.7129 |  | as estimated |  |
+| `e_mzl_cl_exp_component` | 0.3365 |  | as estimated |  |
+| `e_sex_cl_exp_component` | 0.392 |  | as estimated |  |
+| `e_sex_cl_exp_inf` | 0.1655 |  | as estimated |  |
+| `e_sex_vc` | 0.174 |  | as estimated |  |
+| `e_sll_cl_exp_inf` | 0.3221 |  | as estimated |  |
+| `e_tumsz_cl_exp_component` | 0.345 |  | as estimated |  |
+| `e_tumsz_cl_exp_inf` | 0.0596 |  | as estimated |  |
+| `e_wt_cl_exp_inf` | 0.721 |  | as estimated |  |
+| `e_wt_vc` | 0.437 |  | as estimated |  |
+| `e_wt_vp` | 0.776 |  | as estimated |  |
+| `lcl_exp_component` | 0.145 | L/day | log (shown back-transformed) | 140.5 |
+| `lcl_exp_inf` | 0.0753 | L/day | log (shown back-transformed) | 42.08 |
+| `lcl_exp_kdes` | 0.112 | 1/day | log (shown back-transformed) | 112.8 |
+| `lq` | 1.32 | L/day | log (shown back-transformed) |  |
+| `lvc` | 2.59 | L | log (shown back-transformed) |  |
+| `lvp` | 1.47 | L | log (shown back-transformed) |  |
+| `sd50` | 7.55 | ug/mL | as estimated |  |
+| `sdH` | 0.121 |  | as estimated |  |
+| `sdL` | 1.59 |  | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -83,7 +121,7 @@ Extracted — obinutuzumab: CL 0.0126 L/h, V1 3.08 L, Q 0.055 L/h, V2 1.47 L.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -132,5 +170,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bobinutuzumab%5D%20Obinutuzumab_Jamois2019_nlmixr2lib&amp;body=Drug%3A%20obinutuzumab%0ARecord%3A%20Obinutuzumab_Jamois2019_nlmixr2lib%0APaper%3A%20Jamois_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_obinutuzumab%2FObinutuzumab_Jamois2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 18:07 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bobinutuzumab%5D%20Obinutuzumab_Jamois2019_nlmixr2lib&amp;body=Drug%3A%20obinutuzumab%0ARecord%3A%20Obinutuzumab_Jamois2019_nlmixr2lib%0APaper%3A%20Jamois_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_obinutuzumab%2FObinutuzumab_Jamois2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

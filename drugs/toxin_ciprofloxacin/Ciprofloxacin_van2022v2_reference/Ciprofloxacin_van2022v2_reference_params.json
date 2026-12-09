@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 1000 mg oral (J01MA02)",
  "model_id": "Ciprofloxacin_van2022v2_reference",
  "molar_masses": {
-  "central.C": 0.331347
+  "central.C": 0.331347,
+  "peripheral.C": 0.331347
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "paper_reference": {
   "cmax": [

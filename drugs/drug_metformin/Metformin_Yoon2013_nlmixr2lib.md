@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's peak concentration (Cmax) (paper 0.363, model 0.00245); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="metformin" model-id="Metformin_Yoon2013_nlmixr2lib" status="needs_review" stale="false" population="healthy subjects" measured-compound="metformin" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="metformin" model-id="Metformin_Yoon2013_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="metformin" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Yoon H, Cho HY, Yoo HD, Kim SM, Lee YB. Influences of organic cation transporter polymorphisms on the population pharmacokinetics of metformin in healthy subjects. The AAPS journal 15(2):571–580 (2013).
   ·  DOI: [10.1208/s12248-013-9460-z](https://doi.org/10.1208/s12248-013-9460-z)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yoon_2013_metformin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yoon_2013_metformin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at SNP_SLC22A2_808GT = 0, SNP_SLC22A4_917CT = 0, WT = 67.74, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yoon_2013_metformin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yoon_2013_metformin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at SNP_SLC22A2_808GT = 0, SNP_SLC22A4_917CT = 0, WT = 67.74, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Yoon H, Cho HY, Yoo HD, Kim SM, Lee YB. Influences of organic cation transporter
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib.svg" alt="Metformin_Yoon2013_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_metformin v1_f_metformin kabs_metformin tlag_metformin"></div>
 
@@ -45,6 +45,21 @@ Yoon H, Cho HY, Yoo HD, Kim SM, Lee YB. Influences of organic cation transporter
 | tlag | tlag | 0.182 | h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_metformin/Metformin_Yoon2013_nlmixr2lib/Metformin_Yoon2013_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yoon_2013_metformin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_snp_oct2_cl` | -0.248 |  | as estimated |
+| `e_snp_octn1_cl` | -0.234 |  | as estimated |
+| `e_wt_vc` | 0.0183 | 1/kg | as estimated |
+| `lcl` | 136 | L/h | log (shown back-transformed) |
+| `lka` | 0.248 | 1/h | log (shown back-transformed) |
+| `ltlag` | 0.182 | h | log (shown back-transformed) |
+| `lvc` | 112 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -90,14 +105,9 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 **Interpretation flags:**
 - imported from nlmixr2lib model Yoon_2013_metformin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- no TEI final-model table id; trying text-pointer table recovery
-- unparsed cell Yoon_2013_table_p7_1:row1:col4 = '−0.329 to −0.0814'
-- unparsed cell Yoon_2013_table_p7_1:row2:col4 = '−0.399 to −0.0150'
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -223,5 +233,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmetformin%5D%20Metformin_Yoon2013_nlmixr2lib&amp;body=Drug%3A%20metformin%0ARecord%3A%20Metformin_Yoon2013_nlmixr2lib%0APaper%3A%20Yoon_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_metformin%2FMetformin_Yoon2013_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-09-14 22:58 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmetformin%5D%20Metformin_Yoon2013_nlmixr2lib&amp;body=Drug%3A%20metformin%0ARecord%3A%20Metformin_Yoon2013_nlmixr2lib%0APaper%3A%20Yoon_2013%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_metformin%2FMetformin_Yoon2013_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

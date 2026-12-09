@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states crel_central, crel_peripheral1, crel_peripheral2, auc_central, ecf_drg, ecf_pn, brain_ecf, brain_ecf2 ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="paclitaxel" model-id="Paclitaxel_Ibrahim2026_nlmixr2lib_rodent" status="needs_review" stale="false" population="" measured-compound="paclitaxel" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Ibrahim_2026)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ibrahim_2026_paclitaxel_rodent`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ibrahim_2026_paclitaxel_rodent.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at SPECIES_MOUSE = 0, WT = 0.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ibrahim_2026_paclitaxel_rodent`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ibrahim_2026_paclitaxel_rodent.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at SPECIES_MOUSE = 0, WT = 0.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,75 @@ not matched (stem Ibrahim_2026)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 54 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ibrahim_2026_paclitaxel_rodent` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `bl_nfl_brain` | 4.3e+05 | pg/mL | as estimated | yes |
+| `bl_nfl_pns` | 5.387e+08 | pg/mL | as estimated | yes |
+| `bslope_crel` | 4.46 | L/mL | as estimated | yes |
+| `fcrel` | 0.5252 |  | as estimated |  |
+| `fecf_brain` | 0.2 | mL/g | as estimated | yes |
+| `fecf_drg` | 0.2 | mL/g | as estimated | yes |
+| `fecf_pn` | 0.5 | mL/g | as estimated | yes |
+| `ficf_brain` | 0.8 | mL/g | as estimated | yes |
+| `ficf_drg` | 0.8 | mL/g | as estimated | yes |
+| `ficf_pn` | 0.5 | mL/g | as estimated | yes |
+| `fu` | 0.069 |  | as estimated | yes |
+| `kd_brain` | 4.208 | ug/L | as estimated | yes |
+| `kout_nfl_serum` | 10.1 | 1/day | as estimated | yes |
+| `kpuu_brain` | 0.032 |  | as estimated | yes |
+| `kpuu_drg` | 4.25 |  | as estimated | yes |
+| `kpuu_pn` | 4.48 |  | as estimated | yes |
+| `kpuucell_brain` | 11.2 |  | as estimated | yes |
+| `kpuucell_drg` | 1.45 |  | as estimated | yes |
+| `kpuucell_pn` | 0.55 |  | as estimated | yes |
+| `lauc50` | 97.91 | mg*h/L | log (shown back-transformed) |  |
+| `lbl_nfl_csf` | 222.5 | pg/mL | log (shown back-transformed) |  |
+| `lbl_nfl_serum` | 17.64 | pg/mL | log (shown back-transformed) |  |
+| `lbmax_brain` | 0.02591 | mg/L | log (shown back-transformed) |  |
+| `lbmax_drg` | 0.2867 | mg/L | log (shown back-transformed) |  |
+| `lbmax_max` | 14.94 |  | log (shown back-transformed) |  |
+| `lbmax_pn` | 0.1443 | mg/L | log (shown back-transformed) |  |
+| `lcl` | 1.073 | L/h | log (shown back-transformed) |  |
+| `lclout_brain` | 23.69 | uL/h | log (shown back-transformed) |  |
+| `lclout_drg` | 0.577 | uL/h | log (shown back-transformed) |  |
+| `lclout_pn` | 772.5 | uL/h | log (shown back-transformed) |  |
+| `lhill` | 2.755 |  | log (shown back-transformed) |  |
+| `lkd` | 0.3527 | ug/L | log (shown back-transformed) |  |
+| `lkm_crel` | 2.57 | mL/L | log (shown back-transformed) | yes |
+| `lkmt` | 0.1009 | ug/L | log (shown back-transformed) |  |
+| `lq` | 16.82 | L/h | log (shown back-transformed) |  |
+| `lq2_crel` | 0.479 | L/h | log (shown back-transformed) | yes |
+| `lq_brain` | 6.467 | uL/h | log (shown back-transformed) |  |
+| `lq_crel` | 1.17 | L/h | log (shown back-transformed) | yes |
+| `lslp_nfl` | 0.029 |  | log (shown back-transformed) |  |
+| `ltmax` | 0.5473 | mg/h | log (shown back-transformed) |  |
+| `lvc` | 0.559 | L | log (shown back-transformed) |  |
+| `lvc_crel` | 4.54 | L | log (shown back-transformed) | yes |
+| `lvmax_crel` | 0.175 | mL/h | log (shown back-transformed) |  |
+| `lvp` | 7.492 | L | log (shown back-transformed) |  |
+| `lvp2_crel` | 3.53 | L | log (shown back-transformed) | yes |
+| `lvp_brain` | 3.226 | mL | log (shown back-transformed) |  |
+| `lvp_crel` | 1.32 | L | log (shown back-transformed) | yes |
+| `slp_bmax_pn` | 0.01937 |  | as estimated |  |
+| `v_csf` | 0.25 | mL | as estimated | yes |
+| `v_serum` | 5 | mL | as estimated | yes |
+| `wt_brain_mouse` | 0.4 | g | as estimated | yes |
+| `wt_brain_rat` | 1.8 | g | as estimated | yes |
+| `wt_drg` | 40 | mg | as estimated | yes |
+| `wt_pn` | 2781 | mg | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +107,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states crel_central, crel_peripheral1, crel_peripheral2, auc_central, ecf_drg, ecf_pn, brain_ecf, brain_ecf2 ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states crel_central, crel_peripheral1, crel_peripheral2, auc_central, ecf_drg, ecf_pn, brain_ecf, brain_ecf2 …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +120,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +160,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpaclitaxel%5D%20Paclitaxel_Ibrahim2026_nlmixr2lib_rodent&amp;body=Drug%3A%20paclitaxel%0ARecord%3A%20Paclitaxel_Ibrahim2026_nlmixr2lib_rodent%0APaper%3A%20Ibrahim_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paclitaxel%2FPaclitaxel_Ibrahim2026_nlmixr2lib_rodent%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpaclitaxel%5D%20Paclitaxel_Ibrahim2026_nlmixr2lib_rodent&amp;body=Drug%3A%20paclitaxel%0ARecord%3A%20Paclitaxel_Ibrahim2026_nlmixr2lib_rodent%0APaper%3A%20Ibrahim_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paclitaxel%2FPaclitaxel_Ibrahim2026_nlmixr2lib_rodent%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

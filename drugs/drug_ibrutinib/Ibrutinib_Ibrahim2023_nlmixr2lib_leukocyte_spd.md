@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states pbtk, cll_subpop1, cll_subpop2, cll_subpop3, cll_bld (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="ibrutinib" model-id="Ibrutinib_Ibrahim2023_nlmixr2lib_leukocyte_spd" status="needs_review" stale="false" population="" measured-compound="ibrutinib" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -15,7 +15,7 @@
 Ibrahim EIK, Karlsson MO, Friberg LE. Assessment of ibrutinib scheduling on leukocyte, lymph node size and blood pressure dynamics in chronic lymphocytic leukemia through pharmacokinetic-pharmacodynamic models. CPT: pharmacometrics & systems pharmacology 12(9):1305–1318 (2023).
   ·  DOI: [10.1002/psp4.13010](https://doi.org/10.1002/psp4.13010)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ibrahim_2023_ibrutinib_leukocyte_spd`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ibrahim_2023_ibrutinib_leukocyte_spd.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AUC_IBRU = None, LINE_1L = 0, TUM_IGHV_MUT = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ibrahim_2023_ibrutinib_leukocyte_spd`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ibrahim_2023_ibrutinib_leukocyte_spd.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AUC_IBRU = None, LINE_1L = 0, TUM_IGHV_MUT = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,44 @@ Ibrahim EIK, Karlsson MO, Friberg LE. Assessment of ibrutinib scheduling on leuk
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 23 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ibrahim_2023_ibrutinib_leukocyte_spd` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `boxcox_base` | -0.1932 |  | as estimated |  |  |
+| `imax_pbtk` | 1 |  | as estimated | yes |  |
+| `liauc50_pbtk` | 34.12 | h*ng/mL | log (shown back-transformed) |  | 296.5 |
+| `lkd_bld` | 0.007626 | 1/day | log (shown back-transformed) |  | 92.14 |
+| `lkd_tiss` | 0.1769 | 1/day | log (shown back-transformed) |  | 195.4 |
+| `lkh` | 0.469 | 1/day | log (shown back-transformed) |  | 208.1 |
+| `lkout_pbtk` | 1.348 | 1/day | log (shown back-transformed) |  | 281.8 |
+| `lkp` | 0.004164 | 1/day | log (shown back-transformed) |  | 85.07 |
+| `llambda_dec` | 0.0009107 | 1/day | log (shown back-transformed) |  | 112.2 |
+| `lnrmbld_rr` | 17.29 | 10^9 cells | log (shown back-transformed) |  |  |
+| `lnrmbld_tn` | 32.92 | 10^9 cells | log (shown back-transformed) |  |  |
+| `lnrmln` | 2.191 | cm^2 | log (shown back-transformed) |  | 94.88 |
+| `logit_frc1` | 0.8912 |  | log (shown back-transformed) |  | 161.9 |
+| `logit_frc2` | 0.263 |  | log (shown back-transformed) |  | 176.7 |
+| `lrbase_cllbld` | 64.35 | 10^9 cells | log (shown back-transformed) |  | 726.9 |
+| `lrbase_clltiss` | 2090 | 10^9 cells | log (shown back-transformed) |  | 55.72 |
+| `lrbase_spd_m` | 19.54 | cm^2 | log (shown back-transformed) |  |  |
+| `lrbase_spd_unm` | 48.72 | cm^2 | log (shown back-transformed) |  |  |
+| `lslp2` | 11.31 |  | log (shown back-transformed) |  |  |
+| `lslp3` | 0.09834 |  | log (shown back-transformed) |  |  |
+| `pbtk_base` | 1 |  | as estimated | yes |  |
+| `slp1` | 1 |  | as estimated | yes |  |
+| `vbld` | 5 | L | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,11 +77,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states pbtk, cll_subpop1, cll_subpop2, cll_subpop3, cll_bld (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states pbtk, cll_subpop1, cll_subpop2, cll_subpop3, cll_bld), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates AUC_IBRU), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -60,7 +90,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +130,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bibrutinib%5D%20Ibrutinib_Ibrahim2023_nlmixr2lib_leukocyte_spd&amp;body=Drug%3A%20ibrutinib%0ARecord%3A%20Ibrutinib_Ibrahim2023_nlmixr2lib_leukocyte_spd%0APaper%3A%20Ibrahim_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ibrutinib%2FIbrutinib_Ibrahim2023_nlmixr2lib_leukocyte_spd%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 01:22 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bibrutinib%5D%20Ibrutinib_Ibrahim2023_nlmixr2lib_leukocyte_spd&amp;body=Drug%3A%20ibrutinib%0ARecord%3A%20Ibrutinib_Ibrahim2023_nlmixr2lib_leukocyte_spd%0APaper%3A%20Ibrahim_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ibrutinib%2FIbrutinib_Ibrahim2023_nlmixr2lib_leukocyte_spd%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

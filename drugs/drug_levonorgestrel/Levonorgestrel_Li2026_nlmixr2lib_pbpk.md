@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_vaginal, vaginal_lumen, vaginal_lumen_precip, vaginal_epithelium, vaginal_stroma, pelvic_blood, cervical_fluid, cervical_epithelium … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="levonorgestrel" model-id="Levonorgestrel_Li2026_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="levonorgestrel" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Li_2026)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Li_2026_levonorgestrel_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Li_2026_levonorgestrel_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 0.916, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Li_2026_levonorgestrel_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Li_2026_levonorgestrel_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 0.916, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,96 @@ not matched (stem Li_2026)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 75 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Li_2026_levonorgestrel_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `bpr` | 1.07 |  | as estimated | yes |
+| `bwfrac_adipose` | 0.327 |  | as estimated | yes |
+| `bwfrac_arterial` | 0.019 |  | as estimated | yes |
+| `bwfrac_cervical_fluid` | 8.62e-06 |  | as estimated | yes |
+| `bwfrac_cervix` | 0.000431 |  | as estimated | yes |
+| `bwfrac_gut` | 0.0165 |  | as estimated | yes |
+| `bwfrac_kidney` | 0.004 |  | as estimated | yes |
+| `bwfrac_liver` | 0.026 |  | as estimated | yes |
+| `bwfrac_lung` | 0.008 |  | as estimated | yes |
+| `bwfrac_pelvic_blood` | 0.00259 |  | as estimated | yes |
+| `bwfrac_spleen` | 0.0026 |  | as estimated | yes |
+| `bwfrac_uterine_fluid` | 1.72e-06 |  | as estimated | yes |
+| `bwfrac_uterus` | 0.00138 |  | as estimated | yes |
+| `bwfrac_vaginal_epithelium` | 0.000151 |  | as estimated | yes |
+| `bwfrac_vaginal_lumen` | 8.62e-06 |  | as estimated | yes |
+| `bwfrac_vaginal_stroma` | 0.000181 |  | as estimated | yes |
+| `bwfrac_venous` | 0.056 |  | as estimated | yes |
+| `fu` | 0.015 |  | as estimated | yes |
+| `funi_lumen` | 1 |  | as estimated | yes |
+| `funi_tissue` | 1 |  | as estimated | yes |
+| `hill_sol` | 5 |  | as estimated | yes |
+| `k_ce_cf` | 0.212 | 1/h | as estimated | yes |
+| `k_ce_cm` | 0.043 | 1/h | as estimated | yes |
+| `k_ce_ue` | 0.01 | 1/h | as estimated | yes |
+| `k_ce_ve` | 0.0001 | 1/h | as estimated | yes |
+| `k_cf_ce` | 2 | 1/h | as estimated | yes |
+| `k_cf_uf` | 0.0001 | 1/h | as estimated | yes |
+| `k_cf_vl` | 0.0001 | 1/h | as estimated | yes |
+| `k_cm_ce` | 0.212 | 1/h | as estimated | yes |
+| `k_cm_pb` | 0.043 | 1/h | as estimated | yes |
+| `k_cm_um` | 0.0001 | 1/h | as estimated | yes |
+| `k_cm_vs` | 0.0001 | 1/h | as estimated | yes |
+| `k_pb_cm` | 1 | 1/h | as estimated | yes |
+| `k_pb_um` | 3 | 1/h | as estimated | yes |
+| `k_pb_vs` | 0.2 | 1/h | as estimated | yes |
+| `k_ue_ce` | 0.0001 | 1/h | as estimated | yes |
+| `k_ue_uf` | 0.148 | 1/h | as estimated | yes |
+| `k_ue_um` | 0.076 | 1/h | as estimated | yes |
+| `k_uf_cf` | 0.0001 | 1/h | as estimated | yes |
+| `k_uf_ue` | 2 | 1/h | as estimated | yes |
+| `k_um_cm` | 0.0001 | 1/h | as estimated | yes |
+| `k_um_pb` | 0.076 | 1/h | as estimated | yes |
+| `k_um_ue` | 0.097 | 1/h | as estimated | yes |
+| `k_ve_ce` | 0.001 | 1/h | as estimated | yes |
+| `k_ve_vl` | 0.01 | 1/h | as estimated | yes |
+| `k_ve_vs` | 0.43 | 1/h | as estimated | yes |
+| `k_ve_vs_active` | 0 | 1/h | as estimated | yes |
+| `k_vl_cf` | 0.0001 | 1/h | as estimated | yes |
+| `k_vl_ve` | 5 | 1/h | as estimated | yes |
+| `k_vs_cm` | 0.0001 | 1/h | as estimated | yes |
+| `k_vs_pb` | 0.15 | 1/h | as estimated | yes |
+| `k_vs_pb_active` | 0 | 1/h | as estimated | yes |
+| `k_vs_ve` | 0.01 | 1/h | as estimated | yes |
+| `lcl` | 7.06 | L/h | log (shown back-transformed) | yes |
+| `lcl_lumen` | 2.5e-05 | L/h | log (shown back-transformed) | yes |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 1.5 | 1/h | log (shown back-transformed) | yes |
+| `lkp_adipose` | 5 |  | log (shown back-transformed) | yes |
+| `lkp_cervical_stroma` | 0.01 |  | log (shown back-transformed) | yes |
+| `lkp_gut` | 4 |  | log (shown back-transformed) | yes |
+| `lkp_kidney` | 1.9 |  | log (shown back-transformed) | yes |
+| `lkp_liver` | 2.1 |  | log (shown back-transformed) | yes |
+| `lkp_lung` | 2.5 |  | log (shown back-transformed) | yes |
+| `lkp_other` | 0.6 |  | log (shown back-transformed) | yes |
+| `lkp_spleen` | 1.1 |  | log (shown back-transformed) | yes |
+| `lkp_uterine_myometrium` | 0.01 |  | log (shown back-transformed) | yes |
+| `lkp_vaginal_stroma` | 0.01 |  | log (shown back-transformed) | yes |
+| `q_cardiac` | 294 | L/h | as estimated | yes |
+| `q_pelvic` | 2.44 | L/h | as estimated | yes |
+| `qfrac_adipose` | 0.11 |  | as estimated | yes |
+| `qfrac_gut` | 0.14 |  | as estimated | yes |
+| `qfrac_kidney` | 0.15 |  | as estimated | yes |
+| `qfrac_liver` | 0.1 |  | as estimated | yes |
+| `qfrac_spleen` | 0.03 |  | as estimated | yes |
+| `sol_lumen` | 2.05 | mg/L | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +128,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_vaginal, vaginal_lumen, vaginal_lumen_precip, vaginal_epithelium, vaginal_stroma, pelvic_blood, cervical_fluid, cervical_epithelium … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot_vaginal, vaginal_lumen, vaginal_lumen_precip, vaginal_epithelium, vaginal_stroma, pelvic_blood, cervical_fluid, cervical_epithelium …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +141,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +182,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevonorgestrel%5D%20Levonorgestrel_Li2026_nlmixr2lib_pbpk&amp;body=Drug%3A%20levonorgestrel%0ARecord%3A%20Levonorgestrel_Li2026_nlmixr2lib_pbpk%0APaper%3A%20Li_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levonorgestrel%2FLevonorgestrel_Li2026_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blevonorgestrel%5D%20Levonorgestrel_Li2026_nlmixr2lib_pbpk&amp;body=Drug%3A%20levonorgestrel%0ARecord%3A%20Levonorgestrel_Li2026_nlmixr2lib_pbpk%0APaper%3A%20Li_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_levonorgestrel%2FLevonorgestrel_Li2026_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

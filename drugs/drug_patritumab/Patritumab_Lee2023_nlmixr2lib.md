@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_dxd (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Patritumab" model-id="Patritumab_Lee2023_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="patritumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Lee_2023)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lee_2023_patritumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lee_2023_patritumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 40, CRCL = 90, ECOG_GE1 = 0, HEPIMP = 0, RACE_ASIAN = 0, SEXF = 0, TUMSZ = None, TUMTP_BREAST = 0, WT = 57.4, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Lee_2023_patritumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Lee_2023_patritumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 40, CRCL = 90, ECOG_GE1 = 0, HEPIMP = 0, RACE_ASIAN = 0, SEXF = 0, TUMSZ = None, TUMTP_BREAST = 0, WT = 57.4, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,61 @@ not matched (stem Lee_2023)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 40 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Lee_2023_patritumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_alb_cl_ss` | -0.49 |  | as estimated |  |  |
+| `e_alb_fm_dxd_ns` | -0.271 |  | as estimated |  |  |
+| `e_asian_cl_ss` | 0.0198 |  | as estimated |  |  |
+| `e_asian_fm_dxd_ns` | 0.05827 |  | as estimated |  |  |
+| `e_asian_vc` | -0.0758 |  | as estimated |  |  |
+| `e_bc_cl_ss` | -0.06507 |  | as estimated |  |  |
+| `e_bc_cl_time` | -0.1098 |  | as estimated |  |  |
+| `e_bc_fm_dxd_ns` | 0.03922 |  | as estimated |  |  |
+| `e_ecog_cl_ss` | 0.03922 |  | as estimated |  |  |
+| `e_ecog_fm_dxd_ns` | 0.04879 |  | as estimated |  |  |
+| `e_egfr_cl_ss` | -0.302 |  | as estimated |  |  |
+| `e_egfr_fm_dxd_ns` | 0.035 |  | as estimated |  |  |
+| `e_hep_cl_ss` | -0.09872 |  | as estimated |  |  |
+| `e_hep_fm_dxd_ns` | 0.08618 |  | as estimated |  |  |
+| `e_male_cl_ss` | 0.2624 |  | as estimated |  |  |
+| `e_male_fm_dxd_ns` | -0.1649 |  | as estimated |  |  |
+| `e_male_vc` | 0.1655 |  | as estimated |  |  |
+| `e_sld_cl_time` | -0.0758 |  | as estimated |  |  |
+| `e_sld_kdes` | -0.139 |  | as estimated |  |  |
+| `e_wt_cl` | 0.343 |  | as estimated |  |  |
+| `e_wt_fm_dxd_ns` | 0.139 |  | as estimated |  |  |
+| `e_wt_vc` | 0.475 |  | as estimated |  |  |
+| `lcl_dxd` | 4.42 | L/h | log (shown back-transformed) |  | 33.77 |
+| `lcl_exp_component` | 0.0858 | L/h | log (shown back-transformed) |  | 59.03 |
+| `lcl_exp_kdes` | 0.217 | 1/h | log (shown back-transformed) |  |  |
+| `lcl_ss` | 0.0136 | L/h | log (shown back-transformed) |  | 36.8 |
+| `lcl_t50` | 1380 | h | log (shown back-transformed) |  | 100.9 |
+| `lcl_time_emax` | 0.603 |  | log (shown back-transformed) |  |  |
+| `lcl_time_hill` | 3.75 |  | log (shown back-transformed) |  |  |
+| `lfm_dxd_mm` | 0.272 |  | log (shown back-transformed) |  |  |
+| `lfm_dxd_ns` | 1 |  | log (shown back-transformed) | yes | 19.68 |
+| `lfm_dxd_t` | 0.272 |  | log (shown back-transformed) |  |  |
+| `lkm` | 45.8 | nmol/L | log (shown back-transformed) |  |  |
+| `lkm_dxd` | 0.483 | nmol/L | log (shown back-transformed) |  |  |
+| `lq` | 0.0221 | L/h | log (shown back-transformed) |  | 73.4 |
+| `lvc` | 2.91 | L | log (shown back-transformed) |  | 14.39 |
+| `lvc_dxd` | 5.96 | L | log (shown back-transformed) |  | 7.186 |
+| `lvmax` | 2.15 | nmol/L/h | log (shown back-transformed) |  |  |
+| `lvmax_dxd` | 6.18 | nmol/L/h | log (shown back-transformed) |  |  |
+| `lvp` | 3.17 | L | log (shown back-transformed) |  | 34.43 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +92,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_dxd (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_dxd), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates TUMSZ), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +105,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +145,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpatritumab%5D%20Patritumab_Lee2023_nlmixr2lib&amp;body=Drug%3A%20patritumab%0ARecord%3A%20Patritumab_Lee2023_nlmixr2lib%0APaper%3A%20Lee_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_patritumab%2FPatritumab_Lee2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpatritumab%5D%20Patritumab_Lee2023_nlmixr2lib&amp;body=Drug%3A%20patritumab%0ARecord%3A%20Patritumab_Lee2023_nlmixr2lib%0APaper%3A%20Lee_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_patritumab%2FPatritumab_Lee2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

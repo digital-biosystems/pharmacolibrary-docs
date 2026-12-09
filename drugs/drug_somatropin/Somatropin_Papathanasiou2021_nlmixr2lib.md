@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states igf1.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="somatropin" model-id="Somatropin_Papathanasiou2021_nlmixr2lib" status="needs_review" stale="false" population="children and adults with growth hormone deficiency" measured-compound="somatropin" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="somatropin" model-id="Somatropin_Papathanasiou2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="somatropin" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Papathanasiou T, Agersø H, Damholt BB, Højby Rasmussen M, Kildemoes RJ. Population Pharmacokinetics and Pharmacodynamics of Once-Daily Growth Hormone Norditropin. Clinical pharmacokinetics 60(9):1217–1226 (2021).
   ·  DOI: [10.1007/s40262-021-01011-3](https://doi.org/10.1007/s40262-021-01011-3)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Papathanasiou_2021_somatropin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Papathanasiou_2021_somatropin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CHILD = 0, STUDY_NCT00936403 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Papathanasiou_2021_somatropin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Papathanasiou_2021_somatropin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CHILD = 0, STUDY_NCT00936403 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,18 +25,44 @@ Papathanasiou T, Agersø H, Damholt BB, Højby Rasmussen M, Kildemoes RJ. Popula
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 19 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Papathanasiou_2021_somatropin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_wt_c0` | -0.991 |  | as estimated |  |  |
+| `e_wt_cl` | 0.982 |  | as estimated |  |  |
+| `e_wt_emax_adult` | 0.46 |  | as estimated | yes |  |
+| `e_wt_emax_ped` | 1.94 |  | as estimated |  |  |
+| `e_wt_ka` | -0.687 |  | as estimated |  |  |
+| `lc0` | 0.188 | ng/mL | log (shown back-transformed) |  | 177 |
+| `lcl` | 24.7 | L/h | log (shown back-transformed) |  | 33.2 |
+| `lec50` | 2.13 | ng/mL | log (shown back-transformed) |  |  |
+| `lemax_adult` | 15.1 | ng/mL/h | log (shown back-transformed) | yes |  |
+| `lemax_ped` | 6.48 | ng/mL/h | log (shown back-transformed) |  |  |
+| `lka` | 0.122 | 1/h | log (shown back-transformed) |  | 89.7 |
+| `lkin` | 0.949 | ng/mL/h | log (shown back-transformed) |  | 117 |
+| `lkout` | 0.0262 | 1/h | log (shown back-transformed) |  | 17.4 |
+| `lvc` | 28.2 | L | log (shown back-transformed) |  | 77.5 |
+| `propSd_Cc_adult` | 0.414 |  | as estimated |  |  |
+| `propSd_Cc_ped` | 0.561 |  | as estimated |  |  |
+| `propSd_IGF1_trial1` | 0.146 |  | as estimated |  |  |
+| `propSd_IGF1_trial2` | 0.087 |  | as estimated |  |  |
+| `propSd_IGF1_trial3` | 0.114 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (primary re-run, agreement 0.222). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,59 +72,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states igf1.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states igf1), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has somatropin → igf-i (interconversion), the second reading somatropin → igf‐i (stimulation); it also differs on 6 more fields. That field does not shape the model.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Papathanasiou_2021_somatropin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row1:col2 = '0.122 (0.07–0.17)'
-- unparsed cell Tab2:row2:col2 = '28.2 (17.1–39.3)'
-- unparsed cell Tab2:row3:col2 = '24.7 (16.2–33.2)'
-- unparsed cell Tab2:row4:col2 = '0.188 (0.03–0.35)'
-- unparsed cell Tab2:row5:col2 = '0.982 (0.62–1.34)'
-- unparsed cell Tab2:row6:col2 = '− 0.687 (− 1.17 to − 0.20)'
-- unparsed cell Tab2:row7:col2 = '−0.991 (− 1.96 to − 0.02)'
-- LLM selected parameter table(s) 1
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | primary re-run | 0.222 (2/9 fields) | 7 |
-
-<details><summary>7 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['somatropin', 'igf-i', 'interconversion']] | [['somatropin', 'igf‐i', 'stimulation']] | mismatch |
-| `gpt-oss-120b` | `model.parameterization` | mechanistic | apparent | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f]` |  | 24.7 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[f]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ghbase]` |  | 0.188 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` |  | 0.122 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v/f]` |  | 28.2 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -139,5 +126,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsomatropin%5D%20Somatropin_Papathanasiou2021_nlmixr2lib&amp;body=Drug%3A%20somatropin%0ARecord%3A%20Somatropin_Papathanasiou2021_nlmixr2lib%0APaper%3A%20Papathanasiou_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_somatropin%2FSomatropin_Papathanasiou2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 09:23 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsomatropin%5D%20Somatropin_Papathanasiou2021_nlmixr2lib&amp;body=Drug%3A%20somatropin%0ARecord%3A%20Somatropin_Papathanasiou2021_nlmixr2lib%0APaper%3A%20Papathanasiou_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_somatropin%2FSomatropin_Papathanasiou2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

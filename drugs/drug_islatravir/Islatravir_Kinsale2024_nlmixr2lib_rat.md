@@ -5,15 +5,15 @@
 
 # Islatravir — `Islatravir_Kinsale2024_nlmixr2lib_rat`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span> <span class="pk-badge pk-badge--species" title="Animal study (rat), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">rat</span>
 
-<div class="pk-model-meta" hidden drug="Islatravir" model-id="Islatravir_Kinsale2024_nlmixr2lib_rat" status="curated_candidate" stale="false" population="adult Wistar rats" measured-compound="islatravir" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="Islatravir" model-id="Islatravir_Kinsale2024_nlmixr2lib_rat" status="curated_candidate" stale="false" population="" measured-compound="islatravir" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Kinsale TS, Cottrell ML, Li L, Brand R, Gatto G, Luecke E et al. Pharmacokinetic Modeling to Guide Preclinical Development of an Islatravir-Eluting Reservoir-Style Biodegradable Implant for Long-Acting HIV PrEP. Pharmaceutics 16(2) (2024).
   ·  DOI: [10.3390/pharmaceutics16020201](https://doi.org/10.3390/pharmaceutics16020201)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kinsale_2024_islatravir_rat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kinsale_2024_islatravir_rat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kinsale_2024_islatravir_rat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kinsale_2024_islatravir_rat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,7 +27,7 @@ Kinsale TS, Cottrell ML, Li L, Brand R, Gatto G, Luecke E et al. Pharmacokinetic
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 5 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_islatravir/Islatravir_Kinsale2024_nlmixr2lib_rat/Islatravir_Kinsale2024_nlmixr2lib_rat.svg" alt="Islatravir_Kinsale2024_nlmixr2lib_rat diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,6 +44,19 @@ Kinsale TS, Cottrell ML, Li L, Brand R, Gatto G, Luecke E et al. Pharmacokinetic
 | ka | kabs | 12.23 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_islatravir/Islatravir_Kinsale2024_nlmixr2lib_rat/Islatravir_Kinsale2024_nlmixr2lib_rat_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kinsale_2024_islatravir_rat` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `lalpha` | 1.21 | 1/h | log (shown back-transformed) |
+| `lbeta` | 0.103 | 1/h | log (shown back-transformed) |
+| `lk21` | 0.1138 | 1/h | log (shown back-transformed) |
+| `lka` | 12.23 | 1/h | log (shown back-transformed) |
+| `lvc` | 1.02 | L | log (shown back-transformed) |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -85,12 +98,9 @@ Kinsale TS, Cottrell ML, Li L, Brand R, Gatto G, Luecke E et al. Pharmacokinetic
 **Interpretation flags:**
 - imported from nlmixr2lib model Kinsale_2024_islatravir_rat (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table Kinsale_2024_table_1: units_need_context
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -204,5 +214,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bislatravir%5D%20Islatravir_Kinsale2024_nlmixr2lib_rat&amp;body=Drug%3A%20islatravir%0ARecord%3A%20Islatravir_Kinsale2024_nlmixr2lib_rat%0APaper%3A%20Kinsale_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_islatravir%2FIslatravir_Kinsale2024_nlmixr2lib_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-22 10:23 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bislatravir%5D%20Islatravir_Kinsale2024_nlmixr2lib_rat&amp;body=Drug%3A%20islatravir%0ARecord%3A%20Islatravir_Kinsale2024_nlmixr2lib_rat%0APaper%3A%20Kinsale_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_islatravir%2FIslatravir_Kinsale2024_nlmixr2lib_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

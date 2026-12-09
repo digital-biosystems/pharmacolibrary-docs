@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states e2_placebo (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="linzagolix" model-id="Linzagolix_Pohl2022_nlmixr2lib_e2" status="needs_review" stale="false" population="adults with endometriosis and healthy volunteers" measured-compound="linzagolix" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="linzagolix" model-id="Linzagolix_Pohl2022_nlmixr2lib_e2" status="needs_review" stale="false" population="" measured-compound="linzagolix" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Pohl O, Baron K, Riggs M, French J, Garcia R, Gotteland JP. A model-based analysis to guide gonadotropin-releasing hormone receptor antagonist use for management of endometriosis. British journal of clinical pharmacology 88(5):2359–2371 (2022).
   ·  DOI: [10.1111/bcp.15171](https://doi.org/10.1111/bcp.15171)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Pohl_2022_linzagolix_e2`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Pohl_2022_linzagolix_e2.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 35, AUC_LZGX = None, BL_E2 = None, DIS_HEALTHY = 0, RACE_WHITE = 0, T_ABT = None, WT = 58, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Pohl_2022_linzagolix_e2`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Pohl_2022_linzagolix_e2.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 35, AUC_LZGX = None, BL_E2 = None, DIS_HEALTHY = 0, RACE_WHITE = 0, T_ABT = None, WT = 58, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,35 @@ Pohl O, Baron K, Riggs M, French J, Garcia R, Gotteland JP. A model-based analys
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Pohl_2022_linzagolix_e2` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_abt_e2` | 1.58 | pg/mL/week | as estimated |  |
+| `e_age_bl_e2` | 0.0829 |  | as estimated |  |
+| `e_bl_e2_drug` | -0.12 |  | as estimated |  |
+| `e_nonwhite_bl_e2` | 0.804 |  | as estimated |  |
+| `e_wt_bl_e2` | -0.699 |  | as estimated |  |
+| `expSd_e2_hv` | 0.4909 |  | as estimated |  |
+| `expSd_e2_patient` | 0.781 |  | as estimated |  |
+| `lauc50` | 1.68e+05 | ng*h/mL | log (shown back-transformed) |  |
+| `lbl_e2_healthy` | 3.281 | pg/mL | as estimated |  |
+| `lbl_e2_patient` | 4.079 | pg/mL | as estimated |  |
+| `lemax_pbo` | 0.65 |  | log (shown back-transformed) |  |
+| `lhill` | 1.78 |  | log (shown back-transformed) |  |
+| `limax` | 1 |  | log (shown back-transformed) | yes |
+| `lkp_e2` | 0.231 | 1/week | log (shown back-transformed) | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +67,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states e2_placebo (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states e2_placebo), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates AUC_LZGX, BL_E2, T_ABT), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +80,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +120,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blinzagolix%5D%20Linzagolix_Pohl2022_nlmixr2lib_e2&amp;body=Drug%3A%20linzagolix%0ARecord%3A%20Linzagolix_Pohl2022_nlmixr2lib_e2%0APaper%3A%20Pohl_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_linzagolix%2FLinzagolix_Pohl2022_nlmixr2lib_e2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 09:25 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blinzagolix%5D%20Linzagolix_Pohl2022_nlmixr2lib_e2&amp;body=Drug%3A%20linzagolix%0ARecord%3A%20Linzagolix_Pohl2022_nlmixr2lib_e2%0APaper%3A%20Pohl_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_linzagolix%2FLinzagolix_Pohl2022_nlmixr2lib_e2%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

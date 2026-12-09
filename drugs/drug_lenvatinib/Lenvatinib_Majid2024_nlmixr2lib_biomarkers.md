@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states vegf, tie2, ang2, fgf23 (+2 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="lenvatinib" model-id="Lenvatinib_Majid2024_nlmixr2lib_biomarkers" status="needs_review" stale="false" population="patients with cancer (RR-DTC, RCC, HCC)" measured-compound="lenvatinib" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="lenvatinib" model-id="Lenvatinib_Majid2024_nlmixr2lib_biomarkers" status="needs_review" stale="false" population="" measured-compound="lenvatinib" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Majid O, Hayato S, Sreerama Reddy SH, Lalovic B, Hihara T, Hoshi T et al. Population pharmacokinetic-pharmacodynamic modeling of serum biomarkers as predictors of tumor dynamics following lenvatinib treatment in patients with radioiodine-refractory differentiated thyroid cancer (RR-DTC). CPT: pharmacometrics & systems pharmacology 13(6):954–969 (2024).
   ·  DOI: [10.1002/psp4.13130](https://doi.org/10.1002/psp4.13130)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Majid_2024_lenvatinib_biomarkers`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Majid_2024_lenvatinib_biomarkers.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AUC_LEN = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Majid_2024_lenvatinib_biomarkers`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Majid_2024_lenvatinib_biomarkers.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AUC_LEN = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,40 @@ Majid O, Hayato S, Sreerama Reddy SH, Lalovic B, Hihara T, Hoshi T et al. Popula
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Majid_2024_lenvatinib_biomarkers` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `hill_ang2` | 4.27 |  | as estimated |  |  |
+| `hill_fgf23` | 1 |  | as estimated | yes |  |
+| `hill_tie2` | 0.313 |  | as estimated |  |  |
+| `hill_vegf` | 1 |  | as estimated | yes |  |
+| `ldp_slope` | 2.93e-06 | 1/h | log (shown back-transformed) |  | 1579 |
+| `lec50` | 930 | ng*h/mL | log (shown back-transformed) |  | 115.2 |
+| `lemax` | 0.344 |  | log (shown back-transformed) |  | 48.9 |
+| `lmrt_ang2` | 173 | h | log (shown back-transformed) |  | 91.36 |
+| `lmrt_fgf23` | 265 | h | log (shown back-transformed) |  | 130.5 |
+| `lmrt_tie2` | 354 | h | log (shown back-transformed) |  | 19.28 |
+| `lmrt_vegf` | 58.3 | h | log (shown back-transformed) |  | 311.7 |
+| `lrbase_ang2` | 3.36 | ng/mL | log (shown back-transformed) |  | 39.3 |
+| `lrbase_fgf23` | 0.099 | ng/mL | log (shown back-transformed) |  | 53.41 |
+| `lrbase_tie2` | 14.6 | ng/mL | log (shown back-transformed) |  | 26.13 |
+| `lrbase_vegf` | 0.37 | ng/mL | log (shown back-transformed) |  | 70.07 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.75), qwen3.8-27b (not confirmed, agreement 0.769). Primary extraction retained.">cross-check: disputed 0/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,60 +69,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states vegf, tie2, ang2, fgf23 (+2 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states vegf, tie2, ang2, fgf23), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates AUC_LEN), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has lenvatinib → vegf (exposure_response); lenvatinib → ang-2 (exposure_response); lenvatinib → tie-2 (exposure_response) …, the second reading none; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Majid_2024_lenvatinib_biomarkers (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table psp413130-tbl-0001: unparsed_numeric_cell
-- LLM selected parameter table(s) 1
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.75 (21/28 fields) | 7 |
-| `qwen3.8-27b` | not confirmed | 0.769 (20/26 fields) | 6 |
-
-<details><summary>13 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['lenvatinib', 'vegf', 'exposure_response'], ['lenvatinib', 'ang-2', 'exposure_response'], ['lenvatinib', 'tie-2', 'exposure_response'], ['lenvatinib', 'fgf-23', 'exposure_response']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f].covariate_forms` | ['power'] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[cyp3a4_inhibitors_cl_f_ratio]` |  | 0.896 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[dtc population - cl/f]` | 0.951 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[healthy population - cl/f]` |  | 1.19 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_f_albumin_power]` | 0.900 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_ratio_albumin_power]` |  | 0.900 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[alp (&gt;uln) - cl/f]` | 0.910 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[cl/f].covariate_forms` | [] | ['power'] | mismatch |
-| `qwen3.8-27b` | `parameters[theta_cl_f_albumin_power]` |  | 0.900 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_cl_ratio_albumin_power]` | 0.900 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_cl_ratio_cyp3a4_power]` | 0.896 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q31_cyp3a4_power]` |  | 0.896 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -140,5 +122,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blenvatinib%5D%20Lenvatinib_Majid2024_nlmixr2lib_biomarkers&amp;body=Drug%3A%20lenvatinib%0ARecord%3A%20Lenvatinib_Majid2024_nlmixr2lib_biomarkers%0APaper%3A%20Majid_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lenvatinib%2FLenvatinib_Majid2024_nlmixr2lib_biomarkers%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 12:54 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blenvatinib%5D%20Lenvatinib_Majid2024_nlmixr2lib_biomarkers&amp;body=Drug%3A%20lenvatinib%0ARecord%3A%20Lenvatinib_Majid2024_nlmixr2lib_biomarkers%0APaper%3A%20Majid_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lenvatinib%2FLenvatinib_Majid2024_nlmixr2lib_biomarkers%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

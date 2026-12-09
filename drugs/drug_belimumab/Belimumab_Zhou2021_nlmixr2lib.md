@@ -5,15 +5,15 @@
 
 # belimumab — `Belimumab_Zhou2021_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="belimumab" model-id="Belimumab_Zhou2021_nlmixr2lib" status="accepted_with_caveats" stale="false" population="adults and pediatric patients with systemic lupus erythematosus" measured-compound="belimumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="belimumab" model-id="Belimumab_Zhou2021_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="belimumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Zhou X, Lee TI, Zhu M, Ma P. Prediction of Belimumab Pharmacokinetics in Chinese Pediatric Patients with Systemic Lupus Erythematosus. Drugs in R&D 21(4):407–417 (2021).
   ·  DOI: [10.1007/s40268-021-00363-2](https://doi.org/10.1007/s40268-021-00363-2)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhou_2021_belimumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhou_2021_belimumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 38, ALB = 40, FFM = 40.69, IGG = 14.8, RACE_ASIAN_NORTHEAST = 0, STUDY_LBSL = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhou_2021_belimumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhou_2021_belimumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 38, ALB = 40, FFM = 40.69, IGG = 14.8, RACE_ASIAN_NORTHEAST = 0, STUDY_LBSL = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Zhou X, Lee TI, Zhu M, Ma P. Prediction of Belimumab Pharmacokinetics in Chinese
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_belimumab/Belimumab_Zhou2021_nlmixr2lib/Belimumab_Zhou2021_nlmixr2lib.svg" alt="Belimumab_Zhou2021_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,13 +42,33 @@ Zhou X, Lee TI, Zhu M, Ma P. Prediction of Belimumab Pharmacokinetics in Chinese
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_belimumab/Belimumab_Zhou2021_nlmixr2lib/Belimumab_Zhou2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Zhou_2021_belimumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `age50_vc` | 1.58 | year | as estimated |
+| `e_alb_cl` | -1.12 |  | as estimated |
+| `e_ffm_cl` | 0.673 |  | as estimated |
+| `e_ffm_vc` | 0.891 |  | as estimated |
+| `e_igg_cl` | 0.293 |  | as estimated |
+| `e_neas_vc` | 1.07 |  | as estimated |
+| `e_stdy_cl` | 1.63 |  | as estimated |
+| `e_stdy_vc` | 1.26 |  | as estimated |
+| `lcl` | 0.238 | L/day | log (shown back-transformed) |
+| `lq` | 0.591 | L/day | log (shown back-transformed) |
+| `lvc` | 2.597 | L | log (shown back-transformed) |
+| `lvp` | 2.318 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.538). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,8 +81,6 @@ Zhou X, Lee TI, Zhu M, Ma P. Prediction of Belimumab Pharmacokinetics in Chinese
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].rse_percent`: this record has 26.1, the second reading 5.2; it also differs on 5 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -85,54 +103,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 **Interpretation flags:**
 - imported from nlmixr2lib model Zhou_2021_belimumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row1:col1 = 'θ1'
-- unparsed cell Tab2:row1:col4 = 'η1'
-- unparsed cell Tab2:row1:col5 = '0.0682c'
-- unparsed cell Tab2:row5:col1 = '× θ11INDR'
-- unparsed cell Tab2:row6:col1 = 'θ2'
-- unparsed cell Tab2:row6:col4 = 'η2'
-- unparsed cell Tab2:row6:col5 = '0.0079c'
-- unparsed cell Tab2:row8:col1 = '× θ12INDR'
-- unparsed cell Tab2:row9:col1 = '× θ12RAC4'
-- unparsed cell Tab2:row11:col1 = 'θ3'
-- unparsed cell Tab2:row11:col4 = 'η3'
-- unparsed cell Tab2:row12:col1 = 'θ4'
-- unparsed cell Tab2:row12:col4 = 'η4'
-- unparsed cell Tab2:row13:col1 = 'θ5'
-- unparsed cell Tab2:row13:col4 = 'η5'
-- unparsed cell Tab2:row14:col1 = 'θ6'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.538 (7/13 fields) | 6 |
-
-<details><summary>6 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl].rse_percent` | 26.1 | 5.2 | mismatch |
-| `gpt-oss-120b` | `parameters[ffm]` |  | 0.891 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q].value` | 591 | 0 | mismatch |
-| `gpt-oss-120b` | `parameters[v1].rse_percent` | 8.9 | 36.6 | mismatch |
-| `gpt-oss-120b` | `parameters[v2].rse_percent` | 28.5 | 23.9 | mismatch |
-| `gpt-oss-120b` | `parameters[v2].value` | 2318 | 0.0781 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -241,5 +214,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbelimumab%5D%20Belimumab_Zhou2021_nlmixr2lib&amp;body=Drug%3A%20belimumab%0ARecord%3A%20Belimumab_Zhou2021_nlmixr2lib%0APaper%3A%20Zhou_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_belimumab%2FBelimumab_Zhou2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 23:30 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbelimumab%5D%20Belimumab_Zhou2021_nlmixr2lib&amp;body=Drug%3A%20belimumab%0ARecord%3A%20Belimumab_Zhou2021_nlmixr2lib%0APaper%3A%20Zhou_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_belimumab%2FBelimumab_Zhou2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

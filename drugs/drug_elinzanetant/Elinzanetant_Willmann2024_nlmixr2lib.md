@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_c13, peripheral1_c13, central_m3034, peripheral1_m3034, central_m27, peripheral1_m27, central_m1821 (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="elinzanetant" model-id="Elinzanetant_Willmann2024_nlmixr2lib" status="needs_review" stale="false" population="healthy adults and women with vasomotor symptoms" measured-compound="elinzanetant" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="elinzanetant" model-id="Elinzanetant_Willmann2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="elinzanetant" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Willmann S, Lloyd A, Austin R, Joseph S, Solms A, Zhang Y et al. Population pharmacokinetic-pharmacodynamic model of elinzanetant based on integrated clinical phase I and II data. CPT: pharmacometrics & systems pharmacology 13(12):2137–2149 (2024).
   ·  DOI: [10.1002/psp4.13226](https://doi.org/10.1002/psp4.13226)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Willmann_2024_elinzanetant`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Willmann_2024_elinzanetant.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FED_HIGHFAT = 0, FORM_ELZ_HARDGEL = 0, T_FIRSTDOSE = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Willmann_2024_elinzanetant`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Willmann_2024_elinzanetant.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FED_HIGHFAT = 0, FORM_ELZ_HARDGEL = 0, T_FIRSTDOSE = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,18 +25,61 @@ Willmann S, Lloyd A, Austin R, Joseph S, Solms A, Zhang Y et al. Population phar
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 36 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Willmann_2024_elinzanetant` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `amp_diurnal` | 0.492 |  | as estimated |  |  |
+| `amp_diurnal_met` | 0.225 |  | as estimated |  |  |
+| `boxcox_lvc` | 2.07 |  | as estimated |  |  |
+| `e_fed_highfat_fdepot` | -0.227 |  | as estimated |  |  |
+| `e_fed_highfat_ka` | -0.911 |  | as estimated |  |  |
+| `e_fed_highfat_tlag` | 0.545 |  | as estimated |  |  |
+| `e_form_elz_hardgel_ka` | -0.264 |  | as estimated |  |  |
+| `e_form_elz_hardgel_tlag` | 0.548 |  | as estimated |  |  |
+| `fm_m27` | 0.3 |  | as estimated | yes |  |
+| `fm_m3034` | 0.6 |  | as estimated | yes |  |
+| `lcl` | 7.26 | L/h | log (shown back-transformed) |  | 48.98 |
+| `lcl_m1821` | 9.1 | L/h | log (shown back-transformed) |  |  |
+| `lcl_m27` | 4.11 | L/h | log (shown back-transformed) |  |  |
+| `lcl_m3034` | 4.14 | L/h | log (shown back-transformed) |  |  |
+| `lec50_nk1` | 0.97 | ug/L | log (shown back-transformed) | yes |  |
+| `lec50_nk3` | 9.7 | ug/L | log (shown back-transformed) | yes |  |
+| `lfdepot` | 0.367 |  | log (shown back-transformed) |  |  |
+| `lka` | 2.37 | 1/h | log (shown back-transformed) |  | 84.52 |
+| `lkm_m1821` | 45.8 | ug/L | log (shown back-transformed) |  |  |
+| `lkm_m27` | 17.7 | ug/L | log (shown back-transformed) |  |  |
+| `lkm_m3034` | 7.87 | ug/L | log (shown back-transformed) |  |  |
+| `lq` | 6.57 | L/h | log (shown back-transformed) |  |  |
+| `lq_m27` | 4.45 | L/h | log (shown back-transformed) |  |  |
+| `lq_m3034` | 3.65 | L/h | log (shown back-transformed) |  |  |
+| `ltlag` | 0.292 | h | log (shown back-transformed) |  | 32.24 |
+| `lvc` | 23.7 | L | log (shown back-transformed) |  | 49.73 |
+| `lvc_m1821` | 0.636 | L | log (shown back-transformed) |  |  |
+| `lvc_m27` | 1.85 | L | log (shown back-transformed) |  |  |
+| `lvc_m3034` | 3.58 | L | log (shown back-transformed) |  |  |
+| `lvmax_m1821` | 335 | ug/L/h | log (shown back-transformed) |  |  |
+| `lvmax_m27` | 42.6 | ug/L/h | log (shown back-transformed) |  |  |
+| `lvmax_m3034` | 24.1 | ug/L/h | log (shown back-transformed) |  |  |
+| `lvp` | 168 | L | log (shown back-transformed) |  |  |
+| `lvp_m27` | 40.4 | L | log (shown back-transformed) |  |  |
+| `lvp_m3034` | 15.6 | L | log (shown back-transformed) |  |  |
+| `shift_diurnal` | 8.05 | h | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.227). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,89 +89,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_c13, peripheral1_c13, central_m3034, peripheral1_m3034, central_m27, peripheral1_m27, central_m1821 (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_c13, peripheral1_c13, central_m3034, peripheral1_m3034, central_m27, peripheral1_m27, central_m1821), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates T_FIRSTDOSE), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has elinzanetant → m27 (metabolism); elinzanetant → m30/34 (metabolism); m27 → m18/21 (metabolism) …, the second reading none; it also differs on 33 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Willmann_2024_elinzanetant (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp413226-tbl-0002:row6:col1 = 'h−1'
-- unparsed cell psp413226-tbl-0002:row20:col6 = 'M27 clearance in typical subject at mid‐point of circadian variation'
-- unparsed cell psp413226-tbl-0002:row21:col6 = 'M27 volume of central compartment'
-- unparsed cell psp413226-tbl-0002:row22:col6 = 'M27 volume of peripheral compartment'
-- unparsed cell psp413226-tbl-0002:row23:col6 = 'M27 inter‐compartmental clearance'
-- unparsed cell psp413226-tbl-0002:row24:col6 = 'M27 Vmax at mid‐point of circadian variation'
-- unparsed cell psp413226-tbl-0002:row25:col6 = 'M27 Km'
-- unparsed cell psp413226-tbl-0002:row38:col6 = 'Variance of exponential IIV on metabolite clearances (CL27, CL3034, and CL1821)'
-- unparsed cell psp413226-tbl-0002:row56:col6 = 'Variance of additive residual error for log‐transformed [13C5]‐elinzanetant observations'
-- unparsed cell psp413226-tbl-0002:row60:col6 = 'Variance of additive residual error for log‐transformed M27 observations'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.227 (10/44 fields) | 34 |
-
-<details><summary>34 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['elinzanetant', 'm27', 'metabolism'], ['elinzanetant', 'm30/34', 'metabolism'], ['m27', 'm18/21', 'metabolism'], ['m30/34', 'm18/21', 'metabolism']] | [] | mismatch |
-| `gpt-oss-120b` | `model.parameterization` | mechanistic | apparent | mismatch |
-| `gpt-oss-120b` | `parameters[alagref d].covariate_forms` | [] | ['additive_shift'] | mismatch |
-| `gpt-oss-120b` | `parameters[alagref d].rse_percent` | 0.163 |  | mismatch |
-| `gpt-oss-120b` | `parameters[alfed2]` | 0.545 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ampmet]` |  | 0.225 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl1821pop]` | 9.10 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl27pop]` | 4.11 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl3034pop]` | 4.14 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clpop].rse_percent` | 4.94 |  | mismatch |
-| `gpt-oss-120b` | `parameters[fref e].parameter_id` | Q44 | Q87 | mismatch |
-| `gpt-oss-120b` | `parameters[fref e].rse_percent` | 1.78 |  | mismatch |
-| `gpt-oss-120b` | `parameters[karef d].rse_percent` | 7.22 |  | mismatch |
-| `gpt-oss-120b` | `parameters[km18/21]` | 45.8 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[km27]` | 17.7 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[km3034]` |  | 7.87 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q27]` |  | 4.45 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q27]` | 4.45 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q3034]` | 3.65 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q].rse_percent` | 2.56 |  | mismatch |
-| `gpt-oss-120b` | `parameters[theta_tlag_category]` |  | 8.05 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc1821]` | 0.636 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc27]` | 1.85 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc3034]` | 3.58 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vcpop].parameter_id` | Q61 | Q63 | mismatch |
-| `gpt-oss-120b` | `parameters[vcpop].rse_percent` | 4.64 |  | mismatch |
-| `gpt-oss-120b` | `parameters[vmax27]` | 42.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vmax3034]` |  | 24.1 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vmax3034]` | 24.1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp27]` | 40.4 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp3034]` | 15.6 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp].rse_percent` | 2.00 |  | mismatch |
-| `gpt-oss-120b` | `parameters[θshift]` | 8.05 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[λ].rse_percent` | 9.51 |  | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -169,5 +143,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Belinzanetant%5D%20Elinzanetant_Willmann2024_nlmixr2lib&amp;body=Drug%3A%20elinzanetant%0ARecord%3A%20Elinzanetant_Willmann2024_nlmixr2lib%0APaper%3A%20Willmann_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_elinzanetant%2FElinzanetant_Willmann2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 08:15 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Belinzanetant%5D%20Elinzanetant_Willmann2024_nlmixr2lib&amp;body=Drug%3A%20elinzanetant%0ARecord%3A%20Elinzanetant_Willmann2024_nlmixr2lib%0APaper%3A%20Willmann_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_elinzanetant%2FElinzanetant_Willmann2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

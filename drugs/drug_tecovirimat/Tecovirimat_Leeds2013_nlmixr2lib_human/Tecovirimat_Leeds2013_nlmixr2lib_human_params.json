@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 1200 mg oral (J05AX24)",
  "model_id": "Tecovirimat_Leeds2013_nlmixr2lib_human",
  "molar_masses": {
-  "C_central": 0.376335
+  "C_central": 0.376335,
+  "C_peripheral1": 0.376335
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 1.1430555555555555e-05,

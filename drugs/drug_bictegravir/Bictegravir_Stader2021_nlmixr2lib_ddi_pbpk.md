@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states lung_vas, lung_ew, lung_iw, adipose_vas, adipose_ew, adipose_iw, bone_vas, bone_ew … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Bictegravir" model-id="Bictegravir_Stader2021_nlmixr2lib_ddi_pbpk" status="needs_review" stale="false" population="" measured-compound="bictegravir" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -15,7 +15,7 @@
 Stader F, Battegay M, Marzolini C. Physiologically-Based Pharmacokinetic Modeling to Support the Clinical Management of Drug-Drug Interactions With Bictegravir. Clinical pharmacology and therapeutics 110(5):1231–1239 (2021).
   ·  DOI: [10.1002/cpt.2221](https://doi.org/10.1002/cpt.2221)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Stader_2021_bictegravir_ddi_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Stader_2021_bictegravir_ddi_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 0.00034, HT = 5.58, SEXF = 1.22, WT = 0.56, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Stader_2021_bictegravir_ddi_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Stader_2021_bictegravir_ddi_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 0.00034, HT = 5.58, SEXF = 1.22, WT = 0.56, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,197 @@ Stader F, Battegay M, Marzolini C. Physiologically-Based Pharmacokinetic Modelin
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 176 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Stader_2021_bictegravir_ddi_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `bp` | 0.64 |  | as estimated | yes |
+| `bp_perpetrator` | 1.23 |  | as estimated | yes |
+| `bp_perpetrator2` | 0.9 |  | as estimated | yes |
+| `clbile` | 0 | L/h | as estimated | yes |
+| `clbile_perpetrator` | 0 | L/h | as estimated | yes |
+| `clbile_perpetrator2` | 0 | L/h | as estimated | yes |
+| `clint_cyp1a2` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp1a2_perpetrator` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp1a2_perpetrator2` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2a6` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2a6_perpetrator` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2a6_perpetrator2` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2b6` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2b6_perpetrator` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2b6_perpetrator2` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2c19` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2c19_perpetrator` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2c19_perpetrator2` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2c8` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2c8_perpetrator` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2c8_perpetrator2` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2d6` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2d6_perpetrator` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2d6_perpetrator2` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2j2` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2j2_perpetrator` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp2j2_perpetrator2` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp3a4` | 0.114 | uL/min/pmol | as estimated | yes |
+| `clint_cyp3a4_perpetrator` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_cyp3a4_perpetrator2` | 0.0036 | uL/min/pmol | as estimated | yes |
+| `clint_hep` | 3.993 | uL/min/mg | as estimated | yes |
+| `clint_hep_perpetrator` | 0.346 | uL/min/mg | as estimated | yes |
+| `clint_hep_perpetrator2` | 6.55 | uL/min/mg | as estimated | yes |
+| `clint_ugt1a1` | 0.292 | uL/min/pmol | as estimated | yes |
+| `clint_ugt1a1_perpetrator` | 0 | uL/min/pmol | as estimated | yes |
+| `clint_ugt1a1_perpetrator2` | 0 | uL/min/pmol | as estimated | yes |
+| `clrenal` | 0.0043 | L/h | as estimated | yes |
+| `clrenal_perpetrator` | 0.096 | L/h | as estimated | yes |
+| `clrenal_perpetrator2` | 1.2 | L/h | as estimated | yes |
+| `ddi_on` | 1 |  | as estimated | yes |
+| `dtype` | 3 |  | as estimated | yes |
+| `dtype_perpetrator` | 1 |  | as estimated | yes |
+| `dtype_perpetrator2` | 6 |  | as estimated | yes |
+| `fabscolon` | 1 |  | as estimated | yes |
+| `fabscolon_perpetrator` | 1 |  | as estimated | yes |
+| `fabscolon_perpetrator2` | 1 |  | as estimated | yes |
+| `fgp` | 1 |  | as estimated | yes |
+| `fgp_perpetrator` | 1 |  | as estimated | yes |
+| `fgp_perpetrator2` | 1 |  | as estimated | yes |
+| `fin_all` | 1 |  | as estimated | yes |
+| `fin_all_perpetrator` | 1 |  | as estimated | yes |
+| `fin_all_perpetrator2` | 1 |  | as estimated | yes |
+| `fu` | 0.0025 |  | as estimated | yes |
+| `fu_perpetrator` | 0.42 |  | as estimated | yes |
+| `fu_perpetrator2` | 0.15 |  | as estimated | yes |
+| `fupref_perpetrator` | 1 |  | as estimated | yes |
+| `fupref_perpetrator2` | 0 |  | as estimated | yes |
+| `ic50_cyp2b6` | 1 | uM | as estimated | yes |
+| `ic50_cyp2b6_perpetrator` | 1 | uM | as estimated | yes |
+| `ic50_cyp2b6_perpetrator2` | 1 | uM | as estimated | yes |
+| `ic50_cyp3a4` | 1 | uM | as estimated | yes |
+| `ic50_cyp3a4_perpetrator` | 1 | uM | as estimated | yes |
+| `ic50_cyp3a4_perpetrator2` | 0.32 | uM | as estimated | yes |
+| `ic50_ugt1a1` | 1 | uM | as estimated | yes |
+| `ic50_ugt1a1_perpetrator` | 1 | uM | as estimated | yes |
+| `ic50_ugt1a1_perpetrator2` | 0.32 | uM | as estimated | yes |
+| `indmax_cyp2b6` | 0 |  | as estimated | yes |
+| `indmax_cyp2b6_perpetrator` | 0 |  | as estimated | yes |
+| `indmax_cyp2b6_perpetrator2` | 0 |  | as estimated | yes |
+| `indmax_cyp3a4` | 0 |  | as estimated | yes |
+| `indmax_cyp3a4_perpetrator` | 0 |  | as estimated | yes |
+| `indmax_cyp3a4_perpetrator2` | 16.68 |  | as estimated | yes |
+| `indmax_ugt1a1` | 0 |  | as estimated | yes |
+| `indmax_ugt1a1_perpetrator` | 0 |  | as estimated | yes |
+| `indmax_ugt1a1_perpetrator2` | 1.668 |  | as estimated | yes |
+| `jin_adipose` | 1 |  | as estimated | yes |
+| `jin_adipose_perpetrator` | 1 |  | as estimated | yes |
+| `jin_adipose_perpetrator2` | 1 |  | as estimated | yes |
+| `jin_all` | 0.7 |  | as estimated | yes |
+| `jin_all_perpetrator` | 1 |  | as estimated | yes |
+| `jin_all_perpetrator2` | 0.05 |  | as estimated | yes |
+| `jin_liver` | 2 |  | as estimated | yes |
+| `jin_liver_perpetrator` | 1 |  | as estimated | yes |
+| `jin_liver_perpetrator2` | 10 |  | as estimated | yes |
+| `jin_muscle` | 1 |  | as estimated | yes |
+| `jin_muscle_perpetrator` | 1 |  | as estimated | yes |
+| `jin_muscle_perpetrator2` | 1 |  | as estimated | yes |
+| `kapp_cyp2j2` | 1 | uM | as estimated | yes |
+| `kapp_cyp2j2_perpetrator` | 1 | uM | as estimated | yes |
+| `kapp_cyp2j2_perpetrator2` | 1 | uM | as estimated | yes |
+| `kapp_cyp3a4` | 1 | uM | as estimated | yes |
+| `kapp_cyp3a4_perpetrator` | 0.015 | uM | as estimated | yes |
+| `kapp_cyp3a4_perpetrator2` | 1 | uM | as estimated | yes |
+| `ki_cyp1a2` | 0 | uM | as estimated | yes |
+| `ki_cyp1a2_perpetrator` | 0 | uM | as estimated | yes |
+| `ki_cyp1a2_perpetrator2` | 0 | uM | as estimated | yes |
+| `ki_cyp2c19` | 0 | uM | as estimated | yes |
+| `ki_cyp2c19_perpetrator` | 5.1 | uM | as estimated | yes |
+| `ki_cyp2c19_perpetrator2` | 0 | uM | as estimated | yes |
+| `ki_cyp2c8` | 0 | uM | as estimated | yes |
+| `ki_cyp2c8_perpetrator` | 0 | uM | as estimated | yes |
+| `ki_cyp2c8_perpetrator2` | 0 | uM | as estimated | yes |
+| `ki_cyp2d6` | 0 | uM | as estimated | yes |
+| `ki_cyp2d6_perpetrator` | 0 | uM | as estimated | yes |
+| `ki_cyp2d6_perpetrator2` | 0 | uM | as estimated | yes |
+| `ki_cyp3a4` | 0 | uM | as estimated | yes |
+| `ki_cyp3a4_perpetrator` | 0.66 | uM | as estimated | yes |
+| `ki_cyp3a4_perpetrator2` | 10.5 | uM | as estimated | yes |
+| `ki_ugt1a1` | 0 | uM | as estimated | yes |
+| `ki_ugt1a1_perpetrator` | 0 | uM | as estimated | yes |
+| `ki_ugt1a1_perpetrator2` | 0 | uM | as estimated | yes |
+| `kinact_cyp2j2` | 0 | 1/h | as estimated | yes |
+| `kinact_cyp2j2_perpetrator` | 0 | 1/h | as estimated | yes |
+| `kinact_cyp2j2_perpetrator2` | 0 | 1/h | as estimated | yes |
+| `kinact_cyp3a4` | 0 | 1/h | as estimated | yes |
+| `kinact_cyp3a4_perpetrator` | 9.33 | 1/h | as estimated | yes |
+| `kinact_cyp3a4_perpetrator2` | 0 | 1/h | as estimated | yes |
+| `km1_cyp2c19` | 1 | uM | as estimated | yes |
+| `km1_cyp2c19_perpetrator` | 3.5 | uM | as estimated | yes |
+| `km1_cyp2c19_perpetrator2` | 1 | uM | as estimated | yes |
+| `km1_cyp2d6` | 1 | uM | as estimated | yes |
+| `km1_cyp2d6_perpetrator` | 1 | uM | as estimated | yes |
+| `km1_cyp2d6_perpetrator2` | 1 | uM | as estimated | yes |
+| `km1_cyp3a4` | 1 | uM | as estimated | yes |
+| `km1_cyp3a4_perpetrator` | 15 | uM | as estimated | yes |
+| `km1_cyp3a4_perpetrator2` | 1 | uM | as estimated | yes |
+| `km2_cyp3a4` | 1 | uM | as estimated | yes |
+| `km2_cyp3a4_perpetrator` | 1 | uM | as estimated | yes |
+| `km2_cyp3a4_perpetrator2` | 1 | uM | as estimated | yes |
+| `km_ugt1a4` | 1 | uM | as estimated | yes |
+| `km_ugt1a4_perpetrator` | 1 | uM | as estimated | yes |
+| `km_ugt1a4_perpetrator2` | 1 | uM | as estimated | yes |
+| `kperup` | 0 | 1/h | as estimated | yes |
+| `kperup_perpetrator` | 0 | 1/h | as estimated | yes |
+| `kperup_perpetrator2` | 3 | 1/h | as estimated | yes |
+| `kpscalar` | 1 |  | as estimated | yes |
+| `kpscalar_perpetrator` | 2.75 |  | as estimated | yes |
+| `kpscalar_perpetrator2` | 0.22 |  | as estimated | yes |
+| `lagtime` | 0 | h | as estimated | yes |
+| `lagtime_perpetrator` | 0 | h | as estimated | yes |
+| `lagtime_perpetrator2` | 0 | h | as estimated | yes |
+| `logp` | 1.28 |  | as estimated | yes |
+| `logp_perpetrator` | 1.8 |  | as estimated | yes |
+| `logp_perpetrator2` | 3.28 |  | as estimated | yes |
+| `mw` | 449.4 | g/mol | as estimated | yes |
+| `mw_perpetrator` | 349.3 | g/mol | as estimated | yes |
+| `mw_perpetrator2` | 823 | g/mol | as estimated | yes |
+| `on_perpetrator` | 1 |  | as estimated | yes |
+| `on_perpetrator2` | 1 |  | as estimated | yes |
+| `papp` | 24.6 | 1e-6 cm/s | as estimated | yes |
+| `papp_perpetrator` | 28.1 | 1e-6 cm/s | as estimated | yes |
+| `papp_perpetrator2` | 1.472 | 1e-6 cm/s | as estimated | yes |
+| `pb_aag` | 0 |  | as estimated | yes |
+| `pb_aag_perpetrator` | 0 |  | as estimated | yes |
+| `pb_aag_perpetrator2` | 0 |  | as estimated | yes |
+| `pka1` | 9.81 |  | as estimated | yes |
+| `pka1_perpetrator` | 1.76 |  | as estimated | yes |
+| `pka1_perpetrator2` | 1.7 |  | as estimated | yes |
+| `pka2` | 0 |  | as estimated | yes |
+| `pka2_perpetrator` | 0 |  | as estimated | yes |
+| `pka2_perpetrator2` | 7.9 |  | as estimated | yes |
+| `vmax1_cyp2c19` | 0 | pmol/min/pmol | as estimated | yes |
+| `vmax1_cyp2c19_perpetrator` | 4.19 | pmol/min/pmol | as estimated | yes |
+| `vmax1_cyp2c19_perpetrator2` | 0 | pmol/min/pmol | as estimated | yes |
+| `vmax1_cyp2d6` | 0 | pmol/min/pmol | as estimated | yes |
+| `vmax1_cyp2d6_perpetrator` | 0 | pmol/min/pmol | as estimated | yes |
+| `vmax1_cyp2d6_perpetrator2` | 0 | pmol/min/pmol | as estimated | yes |
+| `vmax1_cyp3a4` | 0 | pmol/min/pmol | as estimated | yes |
+| `vmax1_cyp3a4_perpetrator` | 1212 | pmol/min/pmol | as estimated | yes |
+| `vmax1_cyp3a4_perpetrator2` | 0 | pmol/min/pmol | as estimated | yes |
+| `vmax2_cyp3a4` | 0 | pmol/min/pmol | as estimated | yes |
+| `vmax2_cyp3a4_perpetrator` | 0 | pmol/min/pmol | as estimated | yes |
+| `vmax2_cyp3a4_perpetrator2` | 0 | pmol/min/pmol | as estimated | yes |
+| `vmax_ugt1a4` | 0 | pmol/min/pmol | as estimated | yes |
+| `vmax_ugt1a4_perpetrator` | 0 | pmol/min/pmol | as estimated | yes |
+| `vmax_ugt1a4_perpetrator2` | 0 | pmol/min/pmol | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,11 +230,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states lung_vas, lung_ew, lung_iw, adipose_vas, adipose_ew, adipose_iw, bone_vas, bone_ew … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states lung_vas, lung_ew, lung_iw, adipose_vas, adipose_ew, adipose_iw, bone_vas, bone_ew …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -60,7 +243,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +283,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbictegravir%5D%20Bictegravir_Stader2021_nlmixr2lib_ddi_pbpk&amp;body=Drug%3A%20bictegravir%0ARecord%3A%20Bictegravir_Stader2021_nlmixr2lib_ddi_pbpk%0APaper%3A%20Stader_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bictegravir%2FBictegravir_Stader2021_nlmixr2lib_ddi_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbictegravir%5D%20Bictegravir_Stader2021_nlmixr2lib_ddi_pbpk&amp;body=Drug%3A%20bictegravir%0ARecord%3A%20Bictegravir_Stader2021_nlmixr2lib_ddi_pbpk%0APaper%3A%20Stader_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bictegravir%2FBictegravir_Stader2021_nlmixr2lib_ddi_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_lung_bronchial, depot_lung_bronchiolar, depot_lung_alveolar, depot_oral, elf_bronchial, epi_bronchial, sub_bronchial, elf_bronchiolar ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="salbutamol" model-id="Salbutamol_Wen2026_nlmixr2lib_pbpk" status="needs_review" stale="false" population="healthy adults" measured-compound="salbutamol" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="salbutamol" model-id="Salbutamol_Wen2026_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="salbutamol" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Wen H, Sadiq MW, Fridén M, Hohlfeld JM, Friberg LE, Svensson EM. Informing Sampling Design for Lung Distribution Studies Using a Pulmonary Population Minimal PBPK Model. Clinical pharmacokinetics 65(8):1257-1272 (2026).
   ·  DOI: [10.1007/s40262-026-01664-y](https://doi.org/10.1007/s40262-026-01664-y)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wen_2026_salbutamol_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wen_2026_salbutamol_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wen_2026_salbutamol_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wen_2026_salbutamol_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,38 @@ Wen H, Sadiq MW, Fridén M, Hohlfeld JM, Friberg LE, Svensson EM. Informing Samp
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 13 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wen_2026_salbutamol_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `fdep_bronchial` | 0.0992 |  | as estimated | yes |  |
+| `fdep_bronchiolar` | 0.226 |  | as estimated | yes |  |
+| `lbp` | 0.96 |  | log (shown back-transformed) | yes |  |
+| `lcl` | 32.8 | L/h | log (shown back-transformed) |  | 19.48 |
+| `lfdepot_oral` | 0.418 |  | log (shown back-transformed) | yes |  |
+| `lfu` | 0.65 |  | log (shown back-transformed) | yes |  |
+| `lfuelf` | 0.74 |  | log (shown back-transformed) | yes |  |
+| `lka_oral` | 2.01 | 1/h | log (shown back-transformed) |  |  |
+| `lkdiss` | 1000 | 1/h | log (shown back-transformed) | yes |  |
+| `lkpulung` | 11 |  | log (shown back-transformed) |  |  |
+| `logitfdepot_lung` | 0.5 |  | logit (shown back-transformed) | yes | 205.3 |
+| `lpeff` | 0.543 | m/h | log (shown back-transformed) |  |  |
+| `lvc` | 211 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--green" title="re-read by gpt-oss-120b (confirmed, agreement 1.0). Primary extraction retained.">cross-checked ✓</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,13 +67,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_lung_bronchial, depot_lung_bronchiolar, depot_lung_alveolar, depot_oral, elf_bronchial, epi_bronchial, sub_bronchial, elf_bronchiolar ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot_lung_bronchial, depot_lung_bronchiolar, depot_lung_alveolar, depot_oral, elf_bronchial, epi_bronchial, sub_bronchial, elf_bronchiolar …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-Independently confirmed by `gpt-oss-120b`.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -62,22 +80,7 @@ Independently confirmed by `gpt-oss-120b`.
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--green">cross-checked ✓</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | confirmed | 1.0 (4/4 fields) | none |
-
-_All readers agree on the compared fields of this record._
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -117,5 +120,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsalbutamol%5D%20Salbutamol_Wen2026_nlmixr2lib_pbpk&amp;body=Drug%3A%20salbutamol%0ARecord%3A%20Salbutamol_Wen2026_nlmixr2lib_pbpk%0APaper%3A%20Wen_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_salbutamol%2FSalbutamol_Wen2026_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-20 03:24 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsalbutamol%5D%20Salbutamol_Wen2026_nlmixr2lib_pbpk&amp;body=Drug%3A%20salbutamol%0ARecord%3A%20Salbutamol_Wen2026_nlmixr2lib_pbpk%0APaper%3A%20Wen_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_salbutamol%2FSalbutamol_Wen2026_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

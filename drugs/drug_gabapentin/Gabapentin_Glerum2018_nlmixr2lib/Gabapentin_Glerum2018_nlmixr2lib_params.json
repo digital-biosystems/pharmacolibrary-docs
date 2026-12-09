@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 1800 mg oral (N02BF01)",
  "model_id": "Gabapentin_Glerum2018_nlmixr2lib",
  "molar_masses": {
-  "C_central": 0.1712368
+  "C_central": 0.1712368,
+  "C_peripheral1": 0.1712368
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 8.000000000000001e-06,

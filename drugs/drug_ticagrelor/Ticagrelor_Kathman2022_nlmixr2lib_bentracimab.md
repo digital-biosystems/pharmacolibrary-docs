@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, central_tam, peripheral1_tam, target, complex, complex_tam, target_peripheral1 … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="ticagrelor" model-id="Ticagrelor_Kathman2022_nlmixr2lib_bentracimab" status="needs_review" stale="false" population="healthy volunteers" measured-compound="ticagrelor" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="ticagrelor" model-id="Ticagrelor_Kathman2022_nlmixr2lib_bentracimab" status="needs_review" stale="false" population="" measured-compound="ticagrelor" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Kathman SJ, Wheeler JJ, Bhatt DL, Arnold SE, Lee JS. Population pharmacokinetic-pharmacodynamic modeling of PB2452, a monoclonal antibody fragment being developed as a ticagrelor reversal agent, in healthy volunteers. CPT: pharmacometrics & systems pharmacology 11(1):68–81 (2022).
   ·  DOI: [10.1002/psp4.12734](https://doi.org/10.1002/psp4.12734)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kathman_2022_bentracimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kathman_2022_bentracimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BL_PRU = None, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kathman_2022_bentracimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kathman_2022_bentracimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at BL_PRU = None, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -23,23 +23,58 @@ Kathman SJ, Wheeler JJ, Bhatt DL, Arnold SE, Lee JS. Population pharmacokinetic-
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed ticagrelor, PB2452, measured ticagrelor.
-
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 30 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kathman_2022_bentracimab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_wt_cl_tam` | 1.31 |  | as estimated |  |  |
+| `e_wt_ec50_tam` | -0.965 |  | as estimated |  |  |
+| `e_wt_ktr` | 1.46 |  | as estimated |  |  |
+| `fm` | 0.3 |  | as estimated | yes |  |
+| `hill` | 2 |  | as estimated | yes |  |
+| `hill_fm` | 2 |  | as estimated | yes |  |
+| `lcl` | 16.61 | L/h | log (shown back-transformed) | yes | 10.03 |
+| `lcl_tam` | 6.89 | L/h | log (shown back-transformed) |  | 24.25 |
+| `lcl_target` | 1.879 | L/h | log (shown back-transformed) | yes | 5.003 |
+| `lec50` | 4.013e+04 | nmol/L | log (shown back-transformed) |  | 23.62 |
+| `lec50_fm` | 1.161e+04 | nmol/L | log (shown back-transformed) |  | 65.57 |
+| `lec50_tam` | 98.49 | nmol/L | log (shown back-transformed) |  | 25.71 |
+| `lemax` | 0.9048 |  | log (shown back-transformed) | yes |  |
+| `lemax_fm` | 19.69 |  | log (shown back-transformed) |  | 23.93 |
+| `lemax_tam` | 1.018 |  | log (shown back-transformed) |  | 20.92 |
+| `lk1` | 0.003849 |  | log (shown back-transformed) |  | 45.76 |
+| `lk1_tam` | 0.02375 |  | log (shown back-transformed) |  | 31.12 |
+| `lka` | 9.974 | 1/h | log (shown back-transformed) | yes | 10.03 |
+| `lkd` | 0.01832 | nmol/L | log (shown back-transformed) | yes |  |
+| `lkd2` | 7.691 | nmol/L | log (shown back-transformed) |  | 26.34 |
+| `lktr` | 0.2952 | 1/h | log (shown back-transformed) |  | 25.4 |
+| `lq` | 10.38 | L/h | log (shown back-transformed) | yes | 10.03 |
+| `lq_tam` | 4.393 | L/h | log (shown back-transformed) | yes |  |
+| `lqp` | 0.4653 | L/h | log (shown back-transformed) | yes | 5.003 |
+| `lvc` | 154.5 | L | log (shown back-transformed) | yes |  |
+| `lvc_tam` | 7.029 | L | log (shown back-transformed) | yes |  |
+| `lvc_target` | 2.858 | L | log (shown back-transformed) | yes | 5.003 |
+| `lvp` | 55.7 | L | log (shown back-transformed) | yes |  |
+| `lvp_tam` | 42.1 | L | log (shown back-transformed) | yes | 10.03 |
+| `lvp_target` | 3.597 | L | log (shown back-transformed) | yes | 5.003 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.195). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -49,95 +84,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, central_tam, peripheral1_tam, target, complex, complex_tam, target_peripheral1 … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, transit2, central_tam, peripheral1_tam, target, complex, complex_tam, target_peripheral1 …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates BL_PRU), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has ticagrelor, PB2452, the second reading unknown; it also differs on 32 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Kathman_2022_bentracimab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp412734-tbl-0003:row3:col4 = '23.3%'
-- unparsed cell psp412734-tbl-0003:row7:col4 = '43.6%'
-- unparsed cell psp412734-tbl-0003:row11:col4 = '25.9%'
-- unparsed cell psp412734-tbl-0003:row13:col4 = '25.0%'
-- unparsed cell psp412734-tbl-0003:row16:col4 = '30.4%'
-- unparsed cell psp412734-tbl-0003:row18:col4 = '23.6%'
-- unparsed cell psp412734-tbl-0003:row20:col4 = '59.8%'
-- unparsed cell psp412734-tbl-0003:row22:col4 = '25.3%'
-- unparsed cell psp412734-tbl-0003:row25:col4 = '20.7%'
-- unparsed cell psp412734-tbl-0003:row37:col4 = '23.9%'
-- unparsed cell psp412734-tbl-0003:row41:col4 = '10% Fixed'
-- unparsed cell psp412734-tbl-0003:row45:col4 = '5% Fixed'
-- unparsed cell Kathman_2022_table_2:row2:col4 = '37.8%'
-- unparsed cell Kathman_2022_table_2:row4:col4 = '40.4%'
-- unparsed cell Kathman_2022_table_2:row6:col4 = '42.8%'
-- unparsed cell Kathman_2022_table_2:row8:col4 = '62.9%'
-- companion parameter table 2 transcribed (28 record(s), model stage 'final')
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.195 (8/41 fields) | 33 |
-
-<details><summary>33 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['ticagrelor', 'tam', 'metabolism']] | [['ticagrelor', 'ticagrelor metabolite', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f (l/h) = exp(2.81) clearance of tica]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl/f (l/h) = exp(2.81) clearance of tica]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cl_ant (l/h) = exp(0.631) clearance of pb2452]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clm (l/h) = exp(theta11 + theta10*(log(wt)-4.35)) clearance of tam]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[clm (l/h) = exp(theta11 + theta10*(log(wt)-4.35)) clearance of tam]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[koff2 = kon*kd2].parameter_id` | Q900 | Q330 | mismatch |
-| `gpt-oss-120b` | `parameters[q1/f l (h) = exp(2.34) intercompartmental clearance of tica]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q1/f l (h) = exp(2.34) intercompartmental clearance of tica]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q2m (l/h) = exp(1.48) intercompartment clearance of tam]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q_ant (l/h) = exp(-0.765) intercompartmental clearance of pb2452]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q_ant (l/h) = exp(-0.765) intercompartmental clearance of pb2452]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta2]` | 1.05 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta3]` |  | -0.770 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta4]` |  | 1.24 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta6]` |  | 2.98 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q45_category]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q45_category]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q49_category]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q49_category]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v1 (l) = exp]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v1/f (l) = exp(5.04) central volume of tica]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v1/f (l) = exp(5.04) central volume of tica]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v2/f (l) = exp(4.02) peripheral volume of tica]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v2/f (l) = exp(4.02) peripheral volume of tica]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v_ant (l) = exp(1.05) central volume of pb2452]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v_ant_perp (l) = exp(1.28) peripheral volume of pb2452]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vm1 (l) = exp(1.95) central volume of tam]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vm1 (l) = exp(1.95) central volume of tam]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vm2 (l) = exp(3.74) peripheral volume of tam]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vm2 (l) = exp(3.74) peripheral volume of tam]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | ticagrelor, PB2452 | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | PB2452 | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -178,5 +138,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bticagrelor%5D%20Ticagrelor_Kathman2022_nlmixr2lib_bentracimab&amp;body=Drug%3A%20ticagrelor%0ARecord%3A%20Ticagrelor_Kathman2022_nlmixr2lib_bentracimab%0APaper%3A%20Kathman_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ticagrelor%2FTicagrelor_Kathman2022_nlmixr2lib_bentracimab%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-05 16:24 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bticagrelor%5D%20Ticagrelor_Kathman2022_nlmixr2lib_bentracimab&amp;body=Drug%3A%20ticagrelor%0ARecord%3A%20Ticagrelor_Kathman2022_nlmixr2lib_bentracimab%0APaper%3A%20Kathman_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ticagrelor%2FTicagrelor_Kathman2022_nlmixr2lib_bentracimab%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

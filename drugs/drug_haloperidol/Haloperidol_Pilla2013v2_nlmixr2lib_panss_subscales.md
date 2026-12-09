@@ -5,7 +5,7 @@
 
 # haloperidol — `Haloperidol_Pilla2013v2_nlmixr2lib_panss_subscales`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span>
 
 <div class="pk-model-meta" hidden drug="haloperidol" model-id="Haloperidol_Pilla2013v2_nlmixr2lib_panss_subscales" status="curated_candidate" stale="false" population="" measured-compound="haloperidol" parameterization="apparent" topology="1C"></div>
 
@@ -13,7 +13,7 @@
 Pilla Reddy V, Kozielska M, Suleiman AA, Johnson M, Vermeulen A, Liu J et al. Pharmacokinetic-pharmacodynamic modelling of antipsychotic drugs in patients with schizophrenia: part II: the use of subscales of the PANSS score. Schizophrenia research 146(1-3):153–161 (2013).
   ·  DOI: [10.1016/j.schres.2013.02.010](https://doi.org/10.1016/j.schres.2013.02.010)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`PillaReddy_2013_haloperidol_panss_subscales`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/PillaReddy_2013_haloperidol_panss_subscales.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`PillaReddy_2013_haloperidol_panss_subscales`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/PillaReddy_2013_haloperidol_panss_subscales.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Pilla Reddy V, Kozielska M, Suleiman AA, Johnson M, Vermeulen A, Liu J et al. Ph
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 24 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_haloperidol/Haloperidol_Pilla2013v2_nlmixr2lib_panss_subscales/Haloperidol_Pilla2013v2_nlmixr2lib_panss_subscales.svg" alt="Haloperidol_Pilla2013v2_nlmixr2lib_panss_subscales diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -40,6 +40,38 @@ Pilla Reddy V, Kozielska M, Suleiman AA, Johnson M, Vermeulen A, Liu J et al. Ph
 | ka | kabs | 0.23 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_haloperidol/Haloperidol_Pilla2013v2_nlmixr2lib_panss_subscales/Haloperidol_Pilla2013v2_nlmixr2lib_panss_subscales_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `PillaReddy_2013_haloperidol_panss_subscales` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `basl_gen` | 45.1 |  | as estimated |  |
+| `basl_neg` | 24.1 |  | as estimated |  |
+| `basl_pos` | 23.3 |  | as estimated |  |
+| `ec50_gen` | 2.58 | ng/mL | as estimated |  |
+| `ec50_neg` | 6.4 | ng/mL | as estimated |  |
+| `ec50_pos` | 1.2 | ng/mL | as estimated |  |
+| `emax_gen` | 0.27 |  | as estimated |  |
+| `emax_neg` | 0.21 |  | as estimated |  |
+| `emax_pos` | 0.41 |  | as estimated |  |
+| `kt_gen` | 0.15 | 1/day | as estimated |  |
+| `kt_neg` | 0.19 | 1/day | as estimated |  |
+| `kt_pos` | 0.11 | 1/day | as estimated |  |
+| `lcl` | 88 | L/h | log (shown back-transformed) | yes |
+| `lka` | 0.23 | 1/h | log (shown back-transformed) | yes |
+| `lvc` | 669 | L | log (shown back-transformed) | yes |
+| `pmax_gen` | 0.048 |  | as estimated |  |
+| `pmax_neg` | 0.052 |  | as estimated |  |
+| `pmax_pos` | 0.094 |  | as estimated |  |
+| `pow_gen` | 1.32 |  | as estimated |  |
+| `pow_neg` | 1.39 |  | as estimated |  |
+| `pow_pos` | 1.26 |  | as estimated |  |
+| `td_gen` | 15 | day | as estimated |  |
+| `td_neg` | 19 | day | as estimated |  |
+| `td_pos` | 15 | day | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -81,7 +113,7 @@ Pilla Reddy V, Kozielska M, Suleiman AA, Johnson M, Vermeulen A, Liu J et al. Ph
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -189,5 +221,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhaloperidol%5D%20Haloperidol_Pilla2013v2_nlmixr2lib_panss_subscales&amp;body=Drug%3A%20haloperidol%0ARecord%3A%20Haloperidol_Pilla2013v2_nlmixr2lib_panss_subscales%0APaper%3A%20Pilla_2013_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_haloperidol%2FHaloperidol_Pilla2013v2_nlmixr2lib_panss_subscales%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 22:13 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bhaloperidol%5D%20Haloperidol_Pilla2013v2_nlmixr2lib_panss_subscales&amp;body=Drug%3A%20haloperidol%0ARecord%3A%20Haloperidol_Pilla2013v2_nlmixr2lib_panss_subscales%0APaper%3A%20Pilla_2013_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_haloperidol%2FHaloperidol_Pilla2013v2_nlmixr2lib_panss_subscales%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).
 
-<div class="pk-model-meta" hidden drug="dostarlimab" model-id="Dostarlimab_Melhem2022_nlmixr2lib" status="needs_review" stale="false" population="patients with advanced solid tumours" measured-compound="dostarlimab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="dostarlimab" model-id="Dostarlimab_Melhem2022_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="dostarlimab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Melhem M, Hanze E, Lu S, Alskär O, Visser S, Gandhi Y. Population pharmacokinetics and exposure-response of anti-programmed cell death protein-1 monoclonal antibody dostarlimab in advanced solid tumours. British journal of clinical pharmacology 88(9):4142–4154 (2022).
   ·  DOI: [10.1111/bcp.15339](https://doi.org/10.1111/bcp.15339)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Melhem_2022_dostarlimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Melhem_2022_dostarlimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 64, ALB = 39, ALT = 25, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Melhem_2022_dostarlimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Melhem_2022_dostarlimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 64, ALB = 39, ALT = 25, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Melhem M, Hanze E, Lu S, Alskär O, Visser S, Gandhi Y. Population pharmacokinet
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_dostarlimab v1_dostarlimab q_dostarlimab v2_dostarlimab"></div>
 
@@ -43,6 +43,29 @@ Melhem M, Hanze E, Lu S, Alskär O, Visser S, Gandhi Y. Population pharmacokinet
 | vp | V2 | 2.1 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_dostarlimab/Dostarlimab_Melhem2022_nlmixr2lib/Dostarlimab_Melhem2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Melhem_2022_dostarlimab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `cl_time_hill` | 5.29 |  | as estimated |
+| `cl_time_max` | -0.161 |  | as estimated |
+| `e_age_cl` | -0.227 |  | as estimated |
+| `e_alb_cl` | -1.01 |  | as estimated |
+| `e_alb_vc` | -0.153 |  | as estimated |
+| `e_alt_cl` | -0.0585 |  | as estimated |
+| `e_sex_cl` | 0.165 |  | as estimated |
+| `e_sex_vc` | 0.162 |  | as estimated |
+| `e_wt_cl` | 0.47 |  | as estimated |
+| `e_wt_vc_vp` | 0.419 |  | as estimated |
+| `lcl` | 0.179 | L/day | log (shown back-transformed) |
+| `lcl_t50` | 108 | day | log (shown back-transformed) |
+| `lq` | 0.547 | L/day | log (shown back-transformed) |
+| `lvc` | 2.98 | L | log (shown back-transformed) |
+| `lvp` | 2.1 | L | log (shown back-transformed) |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -81,33 +104,9 @@ Extracted — dostarlimab: CL 0.00852 L/h, V1 3.46 L, Q 0.0228 L/h, V2 2.1 L.
 **Interpretation flags:**
 - imported from nlmixr2lib model Melhem_2022_dostarlimab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell bcp15339-tbl-0003:row1:col3 = '0.173, 0.184'
-- unparsed cell bcp15339-tbl-0003:row2:col3 = '2.93, 3.03'
-- unparsed cell bcp15339-tbl-0003:row4:col3 = '2.02, 2.18'
-- unparsed cell bcp15339-tbl-0003:row5:col3 = '−0.187, −0.134'
-- unparsed cell bcp15339-tbl-0003:row6:col3 = '92.6, 124.0'
-- unparsed cell bcp15339-tbl-0003:row7:col3 = '4.34, 6.23'
-- unparsed cell bcp15339-tbl-0003:row8:col3 = '0.414, 0.527'
-- unparsed cell bcp15339-tbl-0003:row9:col3 = '0.376, 0.463'
-- unparsed cell bcp15339-tbl-0003:row10:col3 = '−0.360, −0.0951'
-- unparsed cell bcp15339-tbl-0003:row11:col3 = '−1.18, −0.835'
-- unparsed cell bcp15339-tbl-0003:row12:col3 = '−0.0956, −0.0213'
-- unparsed cell bcp15339-tbl-0003:row13:col3 = '0.106, 0.225'
-- unparsed cell bcp15339-tbl-0003:row14:col3 = '−0.261, −0.0461'
-- unparsed cell bcp15339-tbl-0003:row15:col3 = '0.122, 0.202'
-- unparsed cell bcp15339-tbl-0003:row16:col3 = '0.0470, 0.0632'
-- unparsed cell bcp15339-tbl-0003:row17:col3 = '0.0164, 0.0255'
-- unparsed cell bcp15339-tbl-0003:row18:col3 = '0.0220, 0.0296'
-- unparsed cell bcp15339-tbl-0003:row19:col3 = '0.365, 0.710'
-- unparsed cell bcp15339-tbl-0003:row20:col3 = '0.126, 0.139'
-- unparsed cell bcp15339-tbl-0003:row21:col3 = '1.98, 3.59'
-- companion parameter table 4 transcribed (24 record(s))
-- LLM selected parameter table(s) 3, 4
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -156,5 +155,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdostarlimab%5D%20Dostarlimab_Melhem2022_nlmixr2lib&amp;body=Drug%3A%20dostarlimab%0ARecord%3A%20Dostarlimab_Melhem2022_nlmixr2lib%0APaper%3A%20Melhem_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dostarlimab%2FDostarlimab_Melhem2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 12:09 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdostarlimab%5D%20Dostarlimab_Melhem2022_nlmixr2lib&amp;body=Drug%3A%20dostarlimab%0ARecord%3A%20Dostarlimab_Melhem2022_nlmixr2lib%0APaper%3A%20Melhem_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dostarlimab%2FDostarlimab_Melhem2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

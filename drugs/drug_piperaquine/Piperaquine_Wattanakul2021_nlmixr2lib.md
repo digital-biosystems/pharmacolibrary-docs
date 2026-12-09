@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, parasite_smallrings, parasite_mature, parasite_sequestered.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="Piperaquine" model-id="Piperaquine_Wattanakul2021_nlmixr2lib" status="needs_review" stale="false" population="healthy adults with induced P. falciparum malaria" measured-compound="piperaquine" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="Piperaquine" model-id="Piperaquine_Wattanakul2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="piperaquine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Wattanakul T, Baker M, Mohrle J, McWhinney B, Hoglund RM, McCarthy JS et al. Semimechanistic Pharmacokinetic and Pharmacodynamic Modeling of Piperaquine in a Volunteer Infection Study with Plasmodium falciparum Blood-Stage Malaria. Antimicrobial agents and chemotherapy 65(4) (2021).
   ·  DOI: [10.1128/AAC.01583-20](https://doi.org/10.1128/AAC.01583-20)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wattanakul_2021_piperaquine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wattanakul_2021_piperaquine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at OCC = 0, WT = 69.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wattanakul_2021_piperaquine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wattanakul_2021_piperaquine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at OCC = 0, WT = 69.3, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,46 @@ Wattanakul T, Baker M, Mohrle J, McWhinney B, Hoglund RM, McCarthy JS et al. Sem
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 21 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wattanakul_2021_piperaquine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_wt_cl` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc` | 1 |  | as estimated | yes |  |
+| `fsq` | 0.9 |  | as estimated | yes |  |
+| `fsur` | 0.05 |  | as estimated | yes |  |
+| `hill` | 2.8 |  | as estimated | yes |  |
+| `kmat` | 2 | 1/h | as estimated | yes |  |
+| `krup` | 2 | 1/h | as estimated | yes |  |
+| `lcl` | 52.4 | L/h | log (shown back-transformed) |  | 39.2 |
+| `lec50` | 5.43 | ng/mL | log (shown back-transformed) |  | 114 |
+| `lemax` | 0.289 | 1/h | log (shown back-transformed) |  | 23.6 |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 43.7 |
+| `lmtt` | 3.05 | h | log (shown back-transformed) |  |  |
+| `lpmr` | 15.7 |  | log (shown back-transformed) |  | 18.26 |
+| `lq` | 2400 | L/h | log (shown back-transformed) |  | 298 |
+| `lq2` | 152 | L/h | log (shown back-transformed) |  | 20.7 |
+| `ltpc` | 38.8 | h | log (shown back-transformed) | yes | 5.997 |
+| `lvc` | 542 | L | log (shown back-transformed) |  |  |
+| `lvp` | 3320 | L | log (shown back-transformed) |  | 27.4 |
+| `lvp2` | 1.35e+04 | L | log (shown back-transformed) |  | 18.8 |
+| `ninoc` | 1800 | parasites | as estimated | yes |  |
+| `tsq_delay` | 9.74 | h | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,54 +75,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, parasite_smallrings, parasite_mature, parasite_sequestered.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, transit2, parasite_smallrings, parasite_mature, parasite_sequestered), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of af, relative bioavailability: this record has none, the second reading none; it also differs on 2 more fields. That field does not shape the model.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Wattanakul_2021_piperaquine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell T2:row1:col3 = '43.7 (14.4), 19.0 (28.8)d'
-- unparsed cell T2:row1:col4 = '28.1–56.0, 5.98–29.1d'
-- unparsed cell T2:row1:col5 = '6.22, 64.2d'
-- unparsed cell T2:row2:col3 = '39.4 (29.7)d'
-- unparsed cell T2:row2:col4 = '12.3–64.5d'
-- unparsed cell T2:row2:col5 = '45.0d'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.667 (6/9 fields) | 3 |
-
-<details><summary>3 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[af, relative bioavailability]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[mean parasite clearance half-life for sensitive]` |  | 2.5 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[parasite clearance half-life for sensitive]` | 2.5 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -135,5 +129,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpiperaquine%5D%20Piperaquine_Wattanakul2021_nlmixr2lib&amp;body=Drug%3A%20piperaquine%0ARecord%3A%20Piperaquine_Wattanakul2021_nlmixr2lib%0APaper%3A%20Wattanakul_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_piperaquine%2FPiperaquine_Wattanakul2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 07:37 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpiperaquine%5D%20Piperaquine_Wattanakul2021_nlmixr2lib&amp;body=Drug%3A%20piperaquine%0ARecord%3A%20Piperaquine_Wattanakul2021_nlmixr2lib%0APaper%3A%20Wattanakul_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_piperaquine%2FPiperaquine_Wattanakul2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

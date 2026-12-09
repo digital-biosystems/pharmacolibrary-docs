@@ -14,7 +14,7 @@
 ## Citation
 not matched (stem Bajaj_2017)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Bajaj_2017_nivolumab_ddmore`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/ddmore/Bajaj_2017_nivolumab_ddmore.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 90, ECOG_GE1 = 0, RACE_ASIAN = 0, SEXF = 0, WT = 80, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Bajaj_2017_nivolumab_ddmore`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/ddmore/Bajaj_2017_nivolumab_ddmore.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 90, ECOG_GE1 = 0, RACE_ASIAN = 0, SEXF = 0, WT = 80, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ not matched (stem Bajaj_2017)
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_nivolumab v1_nivolumab q_nivolumab v2_nivolumab"></div>
 
@@ -42,6 +42,28 @@ not matched (stem Bajaj_2017)
 | vp | V2 | 2.78 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nivolumab/Nivolumab_Bajaj2017_nlmixr2lib_ddmore/Nivolumab_Bajaj2017_nlmixr2lib_ddmore_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Bajaj_2017_nivolumab_ddmore` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `cl_t50` | 1410 | h | as estimated |
+| `cl_time_hill` | 3.15 |  | as estimated |
+| `cl_time_max` | -0.295 |  | as estimated |
+| `e_crcl_cl` | 0.186 |  | as estimated |
+| `e_ecog_ge1_cl` | 0.172 |  | as estimated |
+| `e_race_asian_cl` | -0.125 |  | as estimated |
+| `e_sex_cl` | 0.165 |  | as estimated |
+| `e_sex_vc` | 0.152 |  | as estimated |
+| `e_wt_cl` | 0.566 |  | as estimated |
+| `e_wt_vc` | 0.597 |  | as estimated |
+| `lcl` | 0.0094 | L/h | log (shown back-transformed) |
+| `lq` | 0.0321 | L/h | log (shown back-transformed) |
+| `lvc` | 3.63 | L | log (shown back-transformed) |
+| `lvp` | 2.78 | L | log (shown back-transformed) |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -82,7 +104,7 @@ Extracted — nivolumab: CL 0.0111 L/h, V1 4.23 L, Q 0.0321 L/h, V2 2.78 L.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -131,5 +153,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnivolumab%5D%20Nivolumab_Bajaj2017_nlmixr2lib_ddmore&amp;body=Drug%3A%20nivolumab%0ARecord%3A%20Nivolumab_Bajaj2017_nlmixr2lib_ddmore%0APaper%3A%20Bajaj_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nivolumab%2FNivolumab_Bajaj2017_nlmixr2lib_ddmore%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnivolumab%5D%20Nivolumab_Bajaj2017_nlmixr2lib_ddmore&amp;body=Drug%3A%20nivolumab%0ARecord%3A%20Nivolumab_Bajaj2017_nlmixr2lib_ddmore%0APaper%3A%20Bajaj_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nivolumab%2FNivolumab_Bajaj2017_nlmixr2lib_ddmore%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

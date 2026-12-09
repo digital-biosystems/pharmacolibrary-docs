@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states total_target.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="erenumab" model-id="Erenumab_Vu2017_nlmixr2lib" status="needs_review" stale="false" population="healthy and migraine subjects" measured-compound="erenumab" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="erenumab" model-id="Erenumab_Vu2017_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="erenumab" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Vu T, Ma P, Chen JS, de Hoon J, Van Hecken A, Yan L et al. Pharmacokinetic-Pharmacodynamic Relationship of Erenumab (AMG 334) and Capsaicin-Induced Dermal Blood Flow in Healthy and Migraine Subjects. Pharmaceutical research 34(9):1784–1795 (2017).
   ·  DOI: [10.1007/s11095-017-2183-6](https://doi.org/10.1007/s11095-017-2183-6)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Vu_2017_erenumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Vu_2017_erenumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Vu_2017_erenumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Vu_2017_erenumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,18 +25,43 @@ Vu T, Ma P, Chen JS, de Hoon J, Van Hecken A, Yan L et al. Pharmacokinetic-Pharm
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 18 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Vu_2017_erenumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `addSd_cidbf` | 23.8 |  | as estimated |  |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc` | 1 |  | as estimated | yes |  |
+| `hill` | 3.08 |  | as estimated |  |  |
+| `lcl` | 0.214 | L/day | log (shown back-transformed) |  | 25.5 |
+| `lic50` | 255 | ng/mL | log (shown back-transformed) |  | 119.3 |
+| `limax` | 0.893 |  | log (shown back-transformed) |  |  |
+| `lka` | 0.432 | 1/day | log (shown back-transformed) |  | 65.18 |
+| `lkdeg` | 0.22 | 1/day | log (shown back-transformed) |  |  |
+| `lkint` | 0.0345 | 1/day | log (shown back-transformed) |  | 44.26 |
+| `lkss` | 18.8 | ng/mL | log (shown back-transformed) |  |  |
+| `lksyn` | 51.9 | ng/mL/day | log (shown back-transformed) |  |  |
+| `logitfdepot` | 0.74 |  | logit (shown back-transformed) |  |  |
+| `lq` | 3.34 | L/day | log (shown back-transformed) |  |  |
+| `lrbase_cidbf` | 398 |  | log (shown back-transformed) |  | 28.88 |
+| `lvc` | 4.27 | L | log (shown back-transformed) |  | 45.99 |
+| `lvp` | 2.73 | L | log (shown back-transformed) |  |  |
+| `propSd_cidbf` | 0.219 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.8). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,65 +71,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states total_target.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states total_target), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of central cl: this record has 0.0902, the second reading none; it also differs on 2 more fields. That field does not shape the model.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Vu_2017_erenumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row1:col3 = '0.213 (0.191, 0.243)'
-- unparsed cell Tab3:row2:col3 = '4.2 (3.4, 5.38)'
-- unparsed cell Tab3:row3:col3 = '3.25 (1.41, 6.79)'
-- unparsed cell Tab3:row4:col3 = '2.75 (2.2, 3.18)'
-- unparsed cell Tab3:row5:col3 = '0.428 (0.346, 0.519)'
-- unparsed cell Tab3:row6:col3 = '74 (66, 85)'
-- unparsed cell Tab3:row7:col3 = '53 (40.6, 65.4)'
-- unparsed cell Tab3:row8:col3 = '0.222 (0.144, 0.427)'
-- unparsed cell Tab3:row9:col3 = '18.1 (10.6, 30.6)'
-- unparsed cell Tab3:row10:col3 = '0.0347 (0.0251, 0.0442)'
-- unparsed cell Tab3:row11:col3 = '25 (21, 29.6)'
-- unparsed cell Tab3:row12:col3 = '43.8 (35.3, 53)'
-- unparsed cell Tab3:row13:col3 = '58.8 (45.6, 73.3)'
-- unparsed cell Tab3:row14:col3 = '42.1 (33.5, 51.7)'
-- unparsed cell Tab3:row15:col3 = '−0.0719 (−0.127, –0.0371)'
-- unparsed cell Tab3:row16:col3 = '0.0664 (0.0396, 0.101)'
-- unparsed cell Tab3:row17:col3 = '17.6 (15.9, 19.7)'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.8 (12/15 fields) | 3 |
-
-<details><summary>3 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[central cl]` | 0.0902 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[nonspecific linear clearance (cl)a]` |  | 0.214 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[receptor degradation rate]` |  | 0.22 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -145,5 +125,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Berenumab%5D%20Erenumab_Vu2017_nlmixr2lib&amp;body=Drug%3A%20erenumab%0ARecord%3A%20Erenumab_Vu2017_nlmixr2lib%0APaper%3A%20Vu_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_erenumab%2FErenumab_Vu2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 06:34 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Berenumab%5D%20Erenumab_Vu2017_nlmixr2lib&amp;body=Drug%3A%20erenumab%0ARecord%3A%20Erenumab_Vu2017_nlmixr2lib%0APaper%3A%20Vu_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_erenumab%2FErenumab_Vu2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

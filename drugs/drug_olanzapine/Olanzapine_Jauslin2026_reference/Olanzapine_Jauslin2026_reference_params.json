@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 10 mg oral (N05AH03)",
  "model_id": "Olanzapine_Jauslin2026_reference",
  "molar_masses": {
-  "C_central": 0.31243200000000004
+  "C_central": 0.31243200000000004,
+  "C_peripheral1": 0.31243200000000004
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 4.555555555555555e-06,

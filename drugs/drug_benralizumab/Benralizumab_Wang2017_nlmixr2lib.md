@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's terminal half-life (paper 44, model 334); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="benralizumab" model-id="Benralizumab_Wang2017_nlmixr2lib" status="needs_review" stale="false" population="healthy volunteers and patients with asthma" measured-compound="benralizumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="benralizumab" model-id="Benralizumab_Wang2017_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="benralizumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Wang B, Yan L, Yao Z, Roskos LK. Population Pharmacokinetics and Pharmacodynamics of Benralizumab in Healthy Volunteers and Patients With Asthma. CPT: pharmacometrics & systems pharmacology 6(4):249–257 (2017).
   ·  DOI: [10.1002/psp4.12160](https://doi.org/10.1002/psp4.12160)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2017_benralizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2017_benralizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, RACE_JAPANESE = 0, WT = 77, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wang_2017_benralizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wang_2017_benralizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, RACE_JAPANESE = 0, WT = 77, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Wang B, Yan L, Yao Z, Roskos LK. Population Pharmacokinetics and Pharmacodynamic
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_benralizumab/Benralizumab_Wang2017_nlmixr2lib/Benralizumab_Wang2017_nlmixr2lib.svg" alt="Benralizumab_Wang2017_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_benralizumab v1_benralizumab q_benralizumab v2_benralizumab kabs_benralizumab fab_benralizumab"></div>
 
@@ -48,13 +48,31 @@ Wang B, Yan L, Yao Z, Roskos LK. Population Pharmacokinetics and Pharmacodynamic
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_benralizumab/Benralizumab_Wang2017_nlmixr2lib/Benralizumab_Wang2017_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wang_2017_benralizumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_ada_cl` | 1.52 |  | as estimated |
+| `e_jpn_vc` | 1.34 |  | as estimated |
+| `e_wt_vc` | 0.651 |  | as estimated |
+| `e_wt_vp` | 0.576 |  | as estimated |
+| `lcl` | 0.323 | L/day | log (shown back-transformed) |
+| `lfdepot` | 0.526 |  | log (shown back-transformed) |
+| `lka` | 0.252 | 1/day | log (shown back-transformed) |
+| `lq` | 0.939 | L/day | log (shown back-transformed) |
+| `lvc` | 3.16 | L | log (shown back-transformed) |
+| `lvp` | 2.83 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.167). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -67,8 +85,6 @@ Wang B, Yan L, Yao Z, Roskos LK. Population Pharmacokinetics and Pharmacodynamic
 **The model does not reproduce the paper's terminal half-life (paper 44, model 334); the covariate scenarios were not simulated.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — benralizumab: CL 0.0135 L/h, V1 3.16 L, Q 0.0391 L/h, V2 2.83 L, kabs 0.0105 1/h, Fab 0.526.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has benralizumab, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -98,32 +114,7 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.167 (1/6 fields) | 5 |
-
-<details><summary>5 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.parameterization` | apparent_wrt_Fm | mechanistic | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f]` | 406.8 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vz/f]` | 8.9 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | benralizumab | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | benralizumab | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -237,5 +228,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbenralizumab%5D%20Benralizumab_Wang2017_nlmixr2lib&amp;body=Drug%3A%20benralizumab%0ARecord%3A%20Benralizumab_Wang2017_nlmixr2lib%0APaper%3A%20Wang_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_benralizumab%2FBenralizumab_Wang2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-08 00:22 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbenralizumab%5D%20Benralizumab_Wang2017_nlmixr2lib&amp;body=Drug%3A%20benralizumab%0ARecord%3A%20Benralizumab_Wang2017_nlmixr2lib%0APaper%3A%20Wang_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_benralizumab%2FBenralizumab_Wang2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

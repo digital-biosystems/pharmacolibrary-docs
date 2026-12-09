@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).
 
-<div class="pk-model-meta" hidden drug="avelumab" model-id="Avelumab_Masters2022_nlmixr2lib" status="needs_review" stale="false" population="patients with advanced renal cell carcinoma" measured-compound="avelumab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="avelumab" model-id="Avelumab_Masters2022_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="avelumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Masters JC, Khandelwal A, di Pietro A, Dai H, Brar S. Model-informed drug development supporting the approval of the avelumab flat-dose regimen in patients with advanced renal cell carcinoma. CPT: pharmacometrics & systems pharmacology 11(4):458–468 (2022).
   ·  DOI: [10.1002/psp4.12771](https://doi.org/10.1002/psp4.12771)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Masters_2022_avelumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Masters_2022_avelumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 80, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Masters_2022_avelumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Masters_2022_avelumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 80, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Masters JC, Khandelwal A, di Pietro A, Dai H, Brar S. Model-informed drug develo
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 10 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_avelumab v1_avelumab q_avelumab v2_avelumab"></div>
 
@@ -44,9 +44,27 @@ Masters JC, Khandelwal A, di Pietro A, Dai H, Brar S. Model-informed drug develo
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_avelumab/Avelumab_Masters2022_nlmixr2lib/Avelumab_Masters2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Masters_2022_avelumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `cl_time_hill` | 2.086 |  | as estimated |
+| `cl_time_max` | -0.08533 |  | as estimated |
+| `e_wt_cl` | 0.4714 |  | as estimated |
+| `e_wt_vc` | 0.4694 |  | as estimated |
+| `e_wt_vp` | 0.5826 |  | as estimated |
+| `lcl` | 0.6456 | L/day | log (shown back-transformed) |
+| `lcl_t50` | 99.24 | day | log (shown back-transformed) |
+| `lq` | 0.8045 | L/day | log (shown back-transformed) |
+| `lvc` | 3.196 | L | log (shown back-transformed) |
+| `lvp` | 0.7278 | L | log (shown back-transformed) |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.81), qwen3.8-27b (not confirmed, agreement 0.545). Primary extraction retained.">cross-check: disputed 0/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,8 +77,6 @@ Masters JC, Khandelwal A, di Pietro A, Dai H, Brar S. Model-informed drug develo
 **nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).**
 
 Extracted — avelumab: CL 0.0269 L/h, V1 3.2 L, Q 0.0335 L/h, V2 0.728 L.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of theta_v2_weight: this record has 0.5826, the second reading none; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -83,47 +99,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Masters_2022_avelumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 1
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.81 (17/21 fields) | 4 |
-| `qwen3.8-27b` | not confirmed | 0.545 (12/22 fields) | 10 |
-
-<details><summary>14 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[theta_v2_weight]` | 0.5826 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[weight_on_v2]` |  | 0.5826 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[θ cl].covariate_forms` | ['linear_fractional'] | ['linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[θ v2].covariate_forms` | ['linear_fractional'] | [] | mismatch |
-| `qwen3.8-27b` | `parameters[theta_cl_weight]` |  | 0.4714 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q319_weight]` | 0.4714 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_v1_weight]` |  | 0.4694 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_v2_weight]` |  | 0.5826 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[weight_on_v2]` | 0.5826 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θ v1].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `qwen3.8-27b` | `parameters[θ v2].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `qwen3.8-27b` | `parameters[θt50]` | 99.24 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[θγ]` |  | 2.086 | only_one_extracted |
-| `qwen3.8-27b` | `screen.dose_compound` | avelumab (with axitinib) | avelumab | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -172,5 +150,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bavelumab%5D%20Avelumab_Masters2022_nlmixr2lib&amp;body=Drug%3A%20avelumab%0ARecord%3A%20Avelumab_Masters2022_nlmixr2lib%0APaper%3A%20Masters_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_avelumab%2FAvelumab_Masters2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 11:23 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bavelumab%5D%20Avelumab_Masters2022_nlmixr2lib&amp;body=Drug%3A%20avelumab%0ARecord%3A%20Avelumab_Masters2022_nlmixr2lib%0APaper%3A%20Masters_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_avelumab%2FAvelumab_Masters2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

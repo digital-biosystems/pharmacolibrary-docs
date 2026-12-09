@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states damage, mpp, cmp, mep, precursor1_anc, precursor2_anc, precursor3_anc, precursor1_mono ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="carboplatin" model-id="Carboplatin_Fornari2019_nlmixr2lib_rat" status="needs_review" stale="false" population="" measured-compound="carboplatin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Fornari_2019)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Fornari_2019_carboplatin_rat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Fornari_2019_carboplatin_rat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Fornari_2019_carboplatin_rat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Fornari_2019_carboplatin_rat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,57 @@ not matched (stem Fornari_2019)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 36 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Fornari_2019_carboplatin_rat` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `delta_plt` | 0.54 |  | as estimated |  |
+| `delta_ret` | 2.8 |  | as estimated |  |
+| `gamma_mat_cmp` | 0.6 |  | as estimated | yes |
+| `gamma_mat_mep` | 0.3 |  | as estimated | yes |
+| `gamma_prol_trans` | 0.7 |  | as estimated | yes |
+| `gamma_stem` | 0.07 |  | as estimated | yes |
+| `lambda_cmp` | 1.8 |  | as estimated | yes |
+| `lambda_mep` | 1.8 |  | as estimated | yes |
+| `lambda_mpp` | 1.8 |  | as estimated | yes |
+| `lambda_t2t1_plt` | 2 |  | as estimated | yes |
+| `lambda_t2t1_ret` | 2 |  | as estimated | yes |
+| `lbl_anc` | 1.32 | 10^9 cells/L | log (shown back-transformed) |  |
+| `lbl_cmp` | 214 | 10^9 cells/L | log (shown back-transformed) |  |
+| `lbl_mep` | 156 | 10^9 cells/L | log (shown back-transformed) |  |
+| `lbl_mono` | 0.16 | 10^9 cells/L | log (shown back-transformed) |  |
+| `lbl_mpp` | 69 | 10^9 cells/L | log (shown back-transformed) |  |
+| `lbl_plt` | 967 | 10^9 cells/L | log (shown back-transformed) |  |
+| `lbl_rbc` | 8161 | 10^9 cells/L | log (shown back-transformed) |  |
+| `lbl_ret` | 235 | 10^9 cells/L | log (shown back-transformed) |  |
+| `lcl` | 0.42 | L/h/kg | log (shown back-transformed) |  |
+| `lkcirc_anc` | 0.17 | 1/h | log (shown back-transformed) | yes |
+| `lkcirc_mono` | 0.06 | 1/h | log (shown back-transformed) | yes |
+| `lkcirc_plt` | 0.01 | 1/h | log (shown back-transformed) | yes |
+| `lkcirc_rbc` | 0.0007 | 1/h | log (shown back-transformed) | yes |
+| `lkdam` | 0.017 | 1/h | log (shown back-transformed) | yes |
+| `lkrep` | 0.017 | 1/h | log (shown back-transformed) | yes |
+| `lmtt_anc` | 61.5 | h | log (shown back-transformed) |  |
+| `lmtt_mono` | 62.2 | h | log (shown back-transformed) |  |
+| `lmtt_plt` | 74 | h | log (shown back-transformed) |  |
+| `lmtt_ret` | 75 | h | log (shown back-transformed) |  |
+| `lq` | 0.06 | L/h/kg | log (shown back-transformed) |  |
+| `lvc` | 0.26 | L/kg | log (shown back-transformed) |  |
+| `lvp` | 0.3 | L/kg | log (shown back-transformed) |  |
+| `slope_cmp` | 1.47 | 1/uM | as estimated |  |
+| `slope_mep` | 2.19 | 1/uM | as estimated |  |
+| `slope_mpp` | 2.05 | 1/uM | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +89,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states damage, mpp, cmp, mep, precursor1_anc, precursor2_anc, precursor3_anc, precursor1_mono ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states damage, mpp, cmp, mep, precursor1_anc, precursor2_anc, precursor3_anc, precursor1_mono …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +102,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +142,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcarboplatin%5D%20Carboplatin_Fornari2019_nlmixr2lib_rat&amp;body=Drug%3A%20carboplatin%0ARecord%3A%20Carboplatin_Fornari2019_nlmixr2lib_rat%0APaper%3A%20Fornari_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_carboplatin%2FCarboplatin_Fornari2019_nlmixr2lib_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcarboplatin%5D%20Carboplatin_Fornari2019_nlmixr2lib_rat&amp;body=Drug%3A%20carboplatin%0ARecord%3A%20Carboplatin_Fornari2019_nlmixr2lib_rat%0APaper%3A%20Fornari_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_carboplatin%2FCarboplatin_Fornari2019_nlmixr2lib_rat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

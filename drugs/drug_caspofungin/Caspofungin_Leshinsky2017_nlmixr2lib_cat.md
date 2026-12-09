@@ -14,7 +14,7 @@
 ## Citation
 not matched (stem Leshinsky_2017)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Leshinsky_2017_caspofungin_cat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/pharmacokinetics/Leshinsky_2017_caspofungin_cat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 4, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Leshinsky_2017_caspofungin_cat`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/pharmacokinetics/Leshinsky_2017_caspofungin_cat.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 4, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ not matched (stem Leshinsky_2017)
 
 **Structure:** 2-compartment; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Rejected": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Rejected": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_caspofungin v1_caspofungin q_caspofungin v2_caspofungin"></div>
 
@@ -42,6 +42,21 @@ not matched (stem Leshinsky_2017)
 | vp | V2 | 0.143 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_caspofungin/Caspofungin_Leshinsky2017_nlmixr2lib_cat/Caspofungin_Leshinsky2017_nlmixr2lib_cat_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Leshinsky_2017_caspofungin_cat` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |
+| `lcl` | 0.0175 | L/h | log (shown back-transformed) |  |
+| `lq` | 0.15 | L/h | log (shown back-transformed) |  |
+| `lvc` | 0.214 | L | log (shown back-transformed) |  |
+| `lvp` | 0.143 | L | log (shown back-transformed) |  |
+| `scale_etalvc` | 1.05 |  | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -82,7 +97,7 @@ Extracted — caspofungin: CL 0.0175 L/h, V1 0.214 L, Q 0.15 L/h, V2 0.143 L.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -120,5 +135,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcaspofungin%5D%20Caspofungin_Leshinsky2017_nlmixr2lib_cat&amp;body=Drug%3A%20caspofungin%0ARecord%3A%20Caspofungin_Leshinsky2017_nlmixr2lib_cat%0APaper%3A%20Leshinsky_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_caspofungin%2FCaspofungin_Leshinsky2017_nlmixr2lib_cat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcaspofungin%5D%20Caspofungin_Leshinsky2017_nlmixr2lib_cat&amp;body=Drug%3A%20caspofungin%0ARecord%3A%20Caspofungin_Leshinsky2017_nlmixr2lib_cat%0APaper%3A%20Leshinsky_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_caspofungin%2FCaspofungin_Leshinsky2017_nlmixr2lib_cat%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

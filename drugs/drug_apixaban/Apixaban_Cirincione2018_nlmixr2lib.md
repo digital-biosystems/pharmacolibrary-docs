@@ -5,7 +5,7 @@
 
 # apixaban — `Apixaban_Cirincione2018_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="apixaban" model-id="Apixaban_Cirincione2018_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="apixaban" parameterization="apparent" topology="2C"></div>
 
@@ -13,7 +13,7 @@
 Cirincione B, Kowalski K, Nielsen J, Roy A, Thanneer N, Byon W et al. Population Pharmacokinetics of Apixaban in Subjects With Nonvalvular Atrial Fibrillation. CPT: pharmacometrics & systems pharmacology (2018).
   ·  DOI: [10.1002/psp4.12347](https://doi.org/10.1002/psp4.12347)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Cirincione_2018_apixaban`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Cirincione_2018_apixaban.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 65, CONMED_CYP3A4_PGP_INH = 0, CRCL = 100, DIS_ACS = 0, DIS_NVAF = 0, DOSETIME_EVENING = 0, DOSE_APIXABAN_MG = 2.5, RACE_ASIAN = 0, SEXF = 0, STUDY_APPRAISE1 = 0, STUDY_ARISTOTLE = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Cirincione_2018_apixaban`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Cirincione_2018_apixaban.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 65, CONMED_CYP3A4_PGP_INH = 0, CRCL = 100, DIS_ACS = 0, DIS_NVAF = 0, DOSETIME_EVENING = 0, DOSE_APIXABAN_MG = 2.5, RACE_ASIAN = 0, SEXF = 0, STUDY_APPRAISE1 = 0, STUDY_ARISTOTLE = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Cirincione B, Kowalski K, Nielsen J, Roy A, Thanneer N, Byon W et al. Population
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 22 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_apixaban/Apixaban_Cirincione2018_nlmixr2lib/Apixaban_Cirincione2018_nlmixr2lib.svg" alt="Apixaban_Cirincione2018_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,6 +42,36 @@ Cirincione B, Kowalski K, Nielsen J, Roy A, Thanneer N, Byon W et al. Population
 | ka | kabs | 0.473 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_apixaban/Apixaban_Cirincione2018_nlmixr2lib/Apixaban_Cirincione2018_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Cirincione_2018_apixaban` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_cl_nonren` | -0.429 |  | as estimated |  |
+| `e_conmed_cyp3a4_pgp_inh_cl` | -0.146 |  | as estimated |  |
+| `e_crcl_cl_renal` | 1 |  | as estimated | yes |
+| `e_dis_acs_cl` | -0.215 |  | as estimated |  |
+| `e_dis_acs_vc` | -0.18 |  | as estimated |  |
+| `e_dis_nvaf_cl` | -0.139 |  | as estimated |  |
+| `e_dis_nvaf_vc` | -0.0405 |  | as estimated |  |
+| `e_dosetime_evening_ka` | -0.433 |  | as estimated |  |
+| `e_race_asian_cl` | -0.119 |  | as estimated |  |
+| `e_sexf_cl_nonren` | -0.216 |  | as estimated |  |
+| `e_wt_vc` | 0.79 |  | as estimated |  |
+| `expSdAppraise1` | 0.668 |  | as estimated |  |
+| `expSdAristotle` | 0.46 |  | as estimated |  |
+| `expSdHvJapan` | 0.31 |  | as estimated |  |
+| `lcl_nonren` | 2.02 | L/h | log (shown back-transformed) |  |
+| `lcl_renal` | 1.57 | L/h | log (shown back-transformed) |  |
+| `lgamma` | 0.857 |  | log (shown back-transformed) |  |
+| `lka` | 0.473 | 1/h | log (shown back-transformed) |  |
+| `logitifdepot50` | 0.4202 |  | logit (shown back-transformed) |  |
+| `lq` | 1.91 | L/h | log (shown back-transformed) |  |
+| `lvc` | 30 | L | log (shown back-transformed) |  |
+| `lvp` | 27 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -91,7 +121,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -205,5 +235,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bapixaban%5D%20Apixaban_Cirincione2018_nlmixr2lib&amp;body=Drug%3A%20apixaban%0ARecord%3A%20Apixaban_Cirincione2018_nlmixr2lib%0APaper%3A%20Cirincione_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_apixaban%2FApixaban_Cirincione2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bapixaban%5D%20Apixaban_Cirincione2018_nlmixr2lib&amp;body=Drug%3A%20apixaban%0ARecord%3A%20Apixaban_Cirincione2018_nlmixr2lib%0APaper%3A%20Cirincione_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_apixaban%2FApixaban_Cirincione2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

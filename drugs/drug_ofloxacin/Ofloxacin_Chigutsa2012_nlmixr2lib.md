@@ -14,7 +14,7 @@
 ## Citation
 not matched (stem Chigutsa_2012)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chigutsa_2012_ofloxacin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chigutsa_2012_ofloxacin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 68, FED = 0, LBM = 46, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chigutsa_2012_ofloxacin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chigutsa_2012_ofloxacin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 68, FED = 0, LBM = 46, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ not matched (stem Chigutsa_2012)
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_ofloxacin v1_ofloxacin q_ofloxacin v2_ofloxacin fab_ofloxacin"></div>
 
@@ -43,6 +43,26 @@ not matched (stem Chigutsa_2012)
 | fdepot | Fab | 1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ofloxacin/Ofloxacin_Chigutsa2012_nlmixr2lib/Ofloxacin_Chigutsa2012_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chigutsa_2012_ofloxacin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `allo_cl_q` | 0.75 |  | as estimated | yes |  |
+| `e_fed_mtt` | 1.378 |  | as estimated |  |  |
+| `e_lbm_vc` | 1 |  | as estimated | yes |  |
+| `e_wt_vp` | 1 |  | as estimated | yes |  |
+| `lcl_nonren` | 4.7 | L/h | log (shown back-transformed) |  |  |
+| `lcl_renal` | 3.7 | L/h | log (shown back-transformed) |  |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |  |
+| `lmtt` | 0.74 | h | log (shown back-transformed) |  | 54 |
+| `lnn` | 6 |  | log (shown back-transformed) |  |  |
+| `lq` | 59 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 52 | L | log (shown back-transformed) |  |  |
+| `lvp` | 40 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -84,7 +104,7 @@ Extracted — ofloxacin: CL 8.4 L/h, V1 52 L, Q 59 L/h, V2 40 L, Fab 1.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -133,5 +153,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bofloxacin%5D%20Ofloxacin_Chigutsa2012_nlmixr2lib&amp;body=Drug%3A%20ofloxacin%0ARecord%3A%20Ofloxacin_Chigutsa2012_nlmixr2lib%0APaper%3A%20Chigutsa_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ofloxacin%2FOfloxacin_Chigutsa2012_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bofloxacin%5D%20Ofloxacin_Chigutsa2012_nlmixr2lib&amp;body=Drug%3A%20ofloxacin%0ARecord%3A%20Ofloxacin_Chigutsa2012_nlmixr2lib%0APaper%3A%20Chigutsa_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ofloxacin%2FOfloxacin_Chigutsa2012_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

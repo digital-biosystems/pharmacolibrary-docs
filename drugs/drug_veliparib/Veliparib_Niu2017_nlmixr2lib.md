@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_m8, peripheral1_m8.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="veliparib" model-id="Veliparib_Niu2017_nlmixr2lib" status="needs_review" stale="false" population="patients with BRCA 1/2-mutated cancer or PARP-sensitive tumor types" measured-compound="veliparib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="veliparib" model-id="Veliparib_Niu2017_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="veliparib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Niu J, Scheuerell C, Mehrotra S, Karan S, Puhalla S, Kiesel BF et al. Parent-Metabolite Pharmacokinetic Modeling and Pharmacodynamics of Veliparib (ABT-888), a PARP Inhibitor, in Patients With BRCA 1/2-Mutated Cancer or PARP-Sensitive Tumor Types. Journal of clinical pharmacology 57(8):977–987 (2017).
   ·  DOI: [10.1002/jcph.892](https://doi.org/10.1002/jcph.892)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Niu_2017_veliparib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Niu_2017_veliparib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 95, LBM = 48, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Niu_2017_veliparib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Niu_2017_veliparib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 95, LBM = 48, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,38 @@ Niu J, Scheuerell C, Mehrotra S, Karan S, Puhalla S, Kiesel BF et al. Parent-Met
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 13 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Niu_2017_veliparib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_crcl_cl_renal` | 0.903 |  | as estimated |  |  |
+| `e_lbm_vc` | 1.21 |  | as estimated |  |  |
+| `fm` | 0.3 |  | as estimated | yes |  |
+| `lcl` | 17.3 | L/h | log (shown back-transformed) |  | 35.77 |
+| `lcl_m8` | 22.8 | L/h | log (shown back-transformed) |  | 33.7 |
+| `lka` | 2.02 | 1/h | log (shown back-transformed) |  | 91.67 |
+| `lq` | 17.9 | L/h | log (shown back-transformed) |  |  |
+| `lq_m8` | 29 | L/h | log (shown back-transformed) |  |  |
+| `ltlag` | 0.272 | h | log (shown back-transformed) |  | 48.19 |
+| `lvc` | 99.2 | L | log (shown back-transformed) |  | 27.18 |
+| `lvc_m8` | 23.6 | L | log (shown back-transformed) |  | 68.33 |
+| `lvp` | 47.8 | L | log (shown back-transformed) |  | 39.75 |
+| `lvp_m8` | 51.4 | L | log (shown back-transformed) |  | 74.3 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.375). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,50 +67,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_m8, peripheral1_m8.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_m8, peripheral1_m8), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has veliparib, the second reading unknown; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Niu_2017_veliparib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- no GROBID TEI available — transcribed from abstract in Niu_2017_metadata.yaml (10 record(s)); values are summary statistics, not a fitted model
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.375 (3/8 fields) | 5 |
-
-<details><summary>5 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[central and peripheral volume of distribution]` | 98.7 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[central volume of distribution]` |  | 98.7 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[peripheral volume of distribution]` |  | 48.3 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | veliparib | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | veliparib | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -131,5 +121,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bveliparib%5D%20Veliparib_Niu2017_nlmixr2lib&amp;body=Drug%3A%20veliparib%0ARecord%3A%20Veliparib_Niu2017_nlmixr2lib%0APaper%3A%20Niu_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_veliparib%2FVeliparib_Niu2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 21:50 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bveliparib%5D%20Veliparib_Niu2017_nlmixr2lib&amp;body=Drug%3A%20veliparib%0ARecord%3A%20Veliparib_Niu2017_nlmixr2lib%0APaper%3A%20Niu_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_veliparib%2FVeliparib_Niu2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

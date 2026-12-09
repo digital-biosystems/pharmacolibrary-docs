@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's terminal half-life (paper 37, model 18.6); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="panobinostat" model-id="Panobinostat_Savelieva2015_nlmixr2lib_allometric" status="needs_review" stale="false" population="patients with hematologic and solid tumors" measured-compound="panobinostat" parameterization="mechanistic" topology="3C"></div>
+<div class="pk-model-meta" hidden drug="panobinostat" model-id="Panobinostat_Savelieva2015_nlmixr2lib_allometric" status="needs_review" stale="false" population="" measured-compound="panobinostat" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 Savelieva M, Woo MM, Schran H, Mu S, Nedelman J, Capdeville R. Population pharmacokinetics of intravenous and oral panobinostat in patients with hematologic and solid tumors. European journal of clinical pharmacology 71(6):663–672 (2015).
   ·  DOI: [10.1007/s00228-015-1846-7](https://doi.org/10.1007/s00228-015-1846-7)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Savelieva_2015_panobinostat_allometric`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Savelieva_2015_panobinostat_allometric.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 61, FORM_PANO_CSF = 0, RACE_ASIAN = 0, RACE_BLACK = 0, RACE_OTHER = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Savelieva_2015_panobinostat_allometric`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Savelieva_2015_panobinostat_allometric.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 61, FORM_PANO_CSF = 0, RACE_ASIAN = 0, RACE_BLACK = 0, RACE_OTHER = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Savelieva M, Woo MM, Schran H, Mu S, Nedelman J, Capdeville R. Population pharma
 
 **Structure:** 3-compartment, oral mammillary model — template `PK_3C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 9 extracted.  
+**Parameters:** 9 mapped to a Modelica template; the nlmixr2lib model has 25 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_panobinostat/Panobinostat_Savelieva2015_nlmixr2lib_allometric/Panobinostat_Savelieva2015_nlmixr2lib_allometric.svg" alt="Panobinostat_Savelieva2015_nlmixr2lib_allometric diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_panobinostat v1_panobinostat q_panobinostat v2_panobinostat q2_panobinostat v3_panobinostat kabs_panobinostat tlag_panobinostat fab_panobinostat"></div>
 
@@ -51,13 +51,46 @@ Savelieva M, Woo MM, Schran H, Mu S, Nedelman J, Capdeville R. Population pharma
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_panobinostat/Panobinostat_Savelieva2015_nlmixr2lib_allometric/Panobinostat_Savelieva2015_nlmixr2lib_allometric_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Savelieva_2015_panobinostat_allometric` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_cl` | 0.137 |  | as estimated |  |
+| `e_age_q` | 0.41 |  | as estimated |  |
+| `e_age_q2` | 0.212 |  | as estimated |  |
+| `e_age_vc` | -0.005 |  | as estimated |  |
+| `e_age_vp` | 0.713 |  | as estimated |  |
+| `e_age_vp2` | 0.53 |  | as estimated |  |
+| `e_race_asian_cl` | 1.203 |  | as estimated |  |
+| `e_race_asian_vc` | 2.06 |  | as estimated |  |
+| `e_race_black_cl` | 0.941 |  | as estimated |  |
+| `e_race_black_vc` | 1.817 |  | as estimated |  |
+| `e_race_other_cl` | 0.665 |  | as estimated |  |
+| `e_race_other_vc` | 0.835 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `lcl` | 28.83 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 0.194 |  | log (shown back-transformed) |  |
+| `lka_csf` | 0.631 | 1/h | log (shown back-transformed) |  |
+| `lka_fmi` | 0.42 | 1/h | log (shown back-transformed) |  |
+| `lq` | 32.75 | L/h | log (shown back-transformed) |  |
+| `lq2` | 31.09 | L/h | log (shown back-transformed) |  |
+| `ltlag_csf` | 0.296 | h | log (shown back-transformed) |  |
+| `ltlag_fmi` | 0.162 | h | log (shown back-transformed) |  |
+| `lvc` | 30.86 | L | log (shown back-transformed) |  |
+| `lvp` | 71.87 | L | log (shown back-transformed) |  |
+| `lvp2` | 803.2 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.2). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -70,8 +103,6 @@ Savelieva M, Woo MM, Schran H, Mu S, Nedelman J, Capdeville R. Population pharma
 **The model does not reproduce the paper's terminal half-life (paper 37, model 18.6); the covariate scenarios were not simulated.**
 
 Simulated as the paper dosed it, the model's terminal half-life differs from the value the paper reports by more than the tolerance. The base model was simulated, not the covariate effects the record defines. Extracted — panobinostat: CL 28.8 L/h, V1 30.9 L, Q 32.8 L/h, V2 71.9 L, Q2 31.1 L/h, V3 803 L, kabs 0.42 1/h, tlag 0.162 h, … (+1).
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has panobinostat, the second reading unknown; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -99,40 +130,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Savelieva_2015_panobinostat_allometric (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- no LLM table selection; kept 2 deterministically-scored parameter table(s)
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.2 (2/10 fields) | 8 |
-
-<details><summary>8 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[1.8]` |  | 61 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[1.9]` | 116.3 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[1._final_1_add_dependence_on_bsa_age_and_race_to_cl_and_v2_add_dependence_on_formulation_to_k_a]` | 33851 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[median cl]` | 33.1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q77_age]` | 32723 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q83_formulation_2._add_dependent_absorption_lag]` | 33799 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | panobinostat | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | panobinostat | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -253,5 +253,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpanobinostat%5D%20Panobinostat_Savelieva2015_nlmixr2lib_allometric&amp;body=Drug%3A%20panobinostat%0ARecord%3A%20Panobinostat_Savelieva2015_nlmixr2lib_allometric%0APaper%3A%20Savelieva_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_panobinostat%2FPanobinostat_Savelieva2015_nlmixr2lib_allometric%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 22:35 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpanobinostat%5D%20Panobinostat_Savelieva2015_nlmixr2lib_allometric&amp;body=Drug%3A%20panobinostat%0ARecord%3A%20Panobinostat_Savelieva2015_nlmixr2lib_allometric%0APaper%3A%20Savelieva_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_panobinostat%2FPanobinostat_Savelieva2015_nlmixr2lib_allometric%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

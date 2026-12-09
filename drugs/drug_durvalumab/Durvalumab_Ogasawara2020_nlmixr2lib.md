@@ -5,15 +5,15 @@
 
 # durvalumab — `Durvalumab_Ogasawara2020_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="durvalumab" model-id="Durvalumab_Ogasawara2020_nlmixr2lib" status="accepted_with_caveats" stale="false" population="patients with hematologic malignancies" measured-compound="durvalumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="durvalumab" model-id="Durvalumab_Ogasawara2020_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="durvalumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Ogasawara K, Newhall K, Maxwell SE, Dell'Aringa J, Komashko V, Kilavuz N et al. Population Pharmacokinetics of an Anti-PD-L1 Antibody, Durvalumab in Patients with Hematologic Malignancies. Clinical pharmacokinetics 59(2):217–227 (2020).
   ·  DOI: [10.1007/s40262-019-00804-x](https://doi.org/10.1007/s40262-019-00804-x)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ogasawara_2020_durvalumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ogasawara_2020_durvalumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 40, DIS_MDS_AML = 0, DIS_MM = 0, IGG = 7.6, LDH = 216, SEXF = 0, SPDL1 = 173.8, WT = 74.7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ogasawara_2020_durvalumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ogasawara_2020_durvalumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 40, DIS_MDS_AML = 0, DIS_MM = 0, IGG = 7.6, LDH = 216, SEXF = 0, SPDL1 = 173.8, WT = 74.7, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Ogasawara K, Newhall K, Maxwell SE, Dell'Aringa J, Komashko V, Kilavuz N et al. 
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_durvalumab/Durvalumab_Ogasawara2020_nlmixr2lib/Durvalumab_Ogasawara2020_nlmixr2lib.svg" alt="Durvalumab_Ogasawara2020_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,13 +42,36 @@ Ogasawara K, Newhall K, Maxwell SE, Dell'Aringa J, Komashko V, Kilavuz N et al. 
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_durvalumab/Durvalumab_Ogasawara2020_nlmixr2lib/Durvalumab_Ogasawara2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ogasawara_2020_durvalumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_alb_cl` | -1.58 |  | as estimated |
+| `e_alb_vc` | -0.566 |  | as estimated |
+| `e_igg_cl` | 0.258 |  | as estimated |
+| `e_ldh_cl` | 0.115 |  | as estimated |
+| `e_mdsaml_cl` | 1.26 |  | as estimated |
+| `e_mm_vc` | 0.82 |  | as estimated |
+| `e_sex_cl` | 0.791 |  | as estimated |
+| `e_sex_vc` | 0.79 |  | as estimated |
+| `e_spdl1_cl` | 0.0617 |  | as estimated |
+| `e_wt_cl` | 0.581 |  | as estimated |
+| `e_wt_vc` | 0.451 |  | as estimated |
+| `lcl` | 0.0107 | L/h | log (shown back-transformed) |
+| `lq` | 0.0376 | L/h | log (shown back-transformed) |
+| `lvc` | 4.63 | L | log (shown back-transformed) |
+| `lvp` | 2.68 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by qwen3.8-27b (not confirmed, agreement 0.522). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,8 +84,6 @@ Ogasawara K, Newhall K, Maxwell SE, Dell'Aringa J, Komashko V, Kilavuz N et al. 
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of alb on clb: this record has -1.58, the second reading none; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -85,61 +106,9 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 **Interpretation flags:**
 - imported from nlmixr2lib model Ogasawara_2020_durvalumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row2:col2 = '0.0107 (0.0100–0.0113)'
-- unparsed cell Tab3:row3:col2 = '4.62 (4.43–4.84)'
-- unparsed cell Tab3:row4:col2 = '0.0375 (0.0298–0.0468)'
-- unparsed cell Tab3:row5:col2 = '2.69 (2.43–2.98)'
-- unparsed cell Tab3:row6:col2 = '−1.58 (−1.81 to −1.36)'
-- unparsed cell Tab3:row7:col2 = '0.258 (0.193–0.317)'
-- unparsed cell Tab3:row8:col2 = '0.0597 (0.0198–0.116)'
-- unparsed cell Tab3:row9:col2 = '0.117 (0.0423–0.199)'
-- unparsed cell Tab3:row10:col2 = '0.581 (0.385–0.766)'
-- unparsed cell Tab3:row11:col2 = '0.789 (0.724–0.857)'
-- unparsed cell Tab3:row12:col2 = '1.26 (1.15–1.37)'
-- unparsed cell Tab3:row13:col2 = '−0.561 (−0.800 to −0.363)'
-- unparsed cell Tab3:row14:col2 = '0.448 (0.284–0.591)'
-- unparsed cell Tab3:row15:col2 = '0.790 (0.726–0.859)'
-- unparsed cell Tab3:row16:col2 = '0.822 (0.756–0.893)'
-- unparsed cell Tab3:row19:col2 = '25.3 (21.6–29.5)'
-- unparsed cell Tab3:row20:col2 = '24.5 (22.1–26.8)'
-- unparsed cell Tab3:row22:col2 = '0.197 (0.179–0.215)'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | not confirmed | 0.522 (12/23 fields) | 11 |
-
-<details><summary>11 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[alb on clb]` | -1.58 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[igg on clb]` |  | 0.258 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[sex_on_clb]` |  | 0.791 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_clb_sex]` | 0.791 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_clb_wt]` |  | 0.581 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q319_wt]` | 0.581 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q40_sex]` |  | 0.790 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q61_wt]` |  | 0.451 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_v1_sex]` | 0.790 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[tvcl].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `qwen3.8-27b` | `parameters[tvvc].covariate_forms` | ['linear_fractional'] | [] | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -248,5 +217,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdurvalumab%5D%20Durvalumab_Ogasawara2020_nlmixr2lib&amp;body=Drug%3A%20durvalumab%0ARecord%3A%20Durvalumab_Ogasawara2020_nlmixr2lib%0APaper%3A%20Ogasawara_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_durvalumab%2FDurvalumab_Ogasawara2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 12:18 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdurvalumab%5D%20Durvalumab_Ogasawara2020_nlmixr2lib&amp;body=Drug%3A%20durvalumab%0ARecord%3A%20Durvalumab_Ogasawara2020_nlmixr2lib%0APaper%3A%20Ogasawara_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_durvalumab%2FDurvalumab_Ogasawara2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

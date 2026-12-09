@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_ohsal, urine, urine_ohsal, urine_vol.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="salmeterol" model-id="Salmeterol_Thoueille2026_nlmixr2lib" status="needs_review" stale="false" population="healthy participants, chronic asthmatics, and athletes" measured-compound="salmeterol" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="salmeterol" model-id="Salmeterol_Thoueille2026_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="salmeterol" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Thoueille P, Danion A, Hostrup M, Petrou M, Deventer K, Buclin T et al. Pharmacometric-Based Evaluation of Salmeterol and Its Metabolite α-Hydroxysalmeterol in Plasma and Urine: Practical Implications for Doping Control. CPT: pharmacometrics & systems pharmacology 15(2):e70187 (2026).
   ·  DOI: [10.1002/psp4.70187](https://doi.org/10.1002/psp4.70187)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Thoueille_2026_salmeterol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Thoueille_2026_salmeterol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ATHLETE = 0, STUDY_SALM = 0, USG_CORRECTED = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Thoueille_2026_salmeterol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Thoueille_2026_salmeterol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ATHLETE = 0, STUDY_SALM = 0, USG_CORRECTED = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,41 @@ Thoueille P, Danion A, Hostrup M, Petrou M, Deventer K, Buclin T et al. Pharmaco
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 16 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Thoueille_2026_salmeterol` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_athlete_cl` | 1.63 |  | as estimated |  |
+| `e_athlete_kurine` | 2.91 |  | as estimated |  |
+| `expSdUrineOhsalHigh` | 0.5138 |  | as estimated |  |
+| `expSdUrineOhsalMid` | 0.3795 |  | as estimated |  |
+| `expSdUrineSalHigh` | 0.5675 |  | as estimated |  |
+| `expSdUrineSalLow` | 0.291 |  | as estimated |  |
+| `expSdUrineSalMid` | 0.4074 |  | as estimated |  |
+| `lcl` | 193 | L/h | log (shown back-transformed) | 32.94 |
+| `lcl_ohsal` | 233 | L/h | log (shown back-transformed) |  |
+| `lkmet` | 0.3 | 1/h | log (shown back-transformed) | 41.23 |
+| `lkurine` | 0.000943 | 1/h | log (shown back-transformed) | 29.05 |
+| `lkurine_ohsal` | 0.0147 | 1/h | log (shown back-transformed) |  |
+| `lq` | 1490 | L/h | log (shown back-transformed) | 86.03 |
+| `lurprod` | 0.079 | L/h | log (shown back-transformed) | 73.19 |
+| `lvc` | 446 | L | log (shown back-transformed) | 16.29 |
+| `lvp` | 871 | L | log (shown back-transformed) | 43.18 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,81 +70,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_ohsal, urine, urine_ohsal, urine_vol.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_ohsal, urine, urine_ohsal, urine_vol), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has salmeterol → α-hydroxysalmeterol (metabolism), the second reading none; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Thoueille_2026_salmeterol (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp470187-tbl-0002:row2:col2 = '446 [356–524]'
-- unparsed cell psp470187-tbl-0002:row3:col2 = '16 [5–22]'
-- unparsed cell psp470187-tbl-0002:row4:col2 = '1443 [1121–2144]'
-- unparsed cell psp470187-tbl-0002:row5:col2 = '81 [33–174]'
-- unparsed cell psp470187-tbl-0002:row6:col2 = '873 [766–985]'
-- unparsed cell psp470187-tbl-0002:row7:col2 = '43 [28–62]'
-- unparsed cell psp470187-tbl-0002:row8:col2 = '192 [154–231]'
-- unparsed cell psp470187-tbl-0002:row9:col2 = '31 [16–44]'
-- unparsed cell psp470187-tbl-0002:row10:col2 = '1.64 [1.23–2.16]'
-- unparsed cell psp470187-tbl-0002:row11:col2 = '0.30 [0.23–0.39]'
-- unparsed cell psp470187-tbl-0002:row12:col2 = '41 [25–54]'
-- unparsed cell psp470187-tbl-0002:row13:col2 = '232 [177–293]'
-- unparsed cell psp470187-tbl-0002:row14:col2 = '0.00095 [0.00075–0.0012]'
-- unparsed cell psp470187-tbl-0002:row15:col2 = '27 [19–37]'
-- unparsed cell psp470187-tbl-0002:row16:col2 = '2.91 [2.28–3.70]'
-- unparsed cell psp470187-tbl-0002:row17:col2 = '0.015 [0.012–0.017]'
-- unparsed cell psp470187-tbl-0002:row18:col2 = '0.080 [0.062–0.100]'
-- unparsed cell psp470187-tbl-0002:row19:col2 = '72 [40–109]'
-- unparsed cell psp470187-tbl-0002:row20:col2 = '22 [19–24]'
-- unparsed cell psp470187-tbl-0002:row21:col2 = '38 [31–45]'
-- unparsed cell psp470187-tbl-0002:row22:col2 = '52 [33–65]'
-- unparsed cell psp470187-tbl-0002:row23:col2 = '29 [22–35]'
-- unparsed cell psp470187-tbl-0002:row24:col2 = '40 [36–46]'
-- unparsed cell psp470187-tbl-0002:row25:col2 = '38 [31–45]'
-- unparsed cell psp470187-tbl-0002:row26:col2 = '57 [41–75]'
-- unparsed cell psp470187-tbl-0002:row27:col2 = '51 [41–61]'
-- unparsed cell psp470187-tbl-0002:row28:col2 = '60 [44–73]'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.5 (9/18 fields) | 9 |
-
-<details><summary>9 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['salmeterol', 'α-hydroxysalmeterol', 'metabolism']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[clα/f]` | 233 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k13]` |  | 0.30 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k13]` | 0.30 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k14].parameter_id` | Q47 | Q347 | mismatch |
-| `gpt-oss-120b` | `parameters[k35]` |  | 0.015 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[k35]` | 0.015 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka]` | -0.89 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ur_prod]` |  | 0.079 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -161,5 +123,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsalmeterol%5D%20Salmeterol_Thoueille2026_nlmixr2lib&amp;body=Drug%3A%20salmeterol%0ARecord%3A%20Salmeterol_Thoueille2026_nlmixr2lib%0APaper%3A%20Thoueille_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_salmeterol%2FSalmeterol_Thoueille2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 14:51 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsalmeterol%5D%20Salmeterol_Thoueille2026_nlmixr2lib&amp;body=Drug%3A%20salmeterol%0ARecord%3A%20Salmeterol_Thoueille2026_nlmixr2lib%0APaper%3A%20Thoueille_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_salmeterol%2FSalmeterol_Thoueille2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

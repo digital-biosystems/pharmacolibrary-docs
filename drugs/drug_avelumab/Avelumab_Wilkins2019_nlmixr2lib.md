@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates TUMSZ.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="avelumab" model-id="Avelumab_Wilkins2019_nlmixr2lib" status="needs_review" stale="false" population="patients with Merkel cell carcinoma and urothelial carcinoma" measured-compound="avelumab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="avelumab" model-id="Avelumab_Wilkins2019_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="avelumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Wilkins JJ, Brockhaus B, Dai H, Vugmeyster Y, White JT, Brar S et al. Time-Varying Clearance and Impact of Disease State on the Pharmacokinetics of Avelumab in Merkel Cell Carcinoma and Urothelial Carcinoma. CPT: pharmacometrics & systems pharmacology 8(6):415–427 (2019).
   ·  DOI: [10.1002/psp4.12406](https://doi.org/10.1002/psp4.12406)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wilkins_2019_avelumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wilkins_2019_avelumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, AGE = 63, ALB = 4.2, AST = 25, CONMED_OPIOID = 0, CRCL = 100, CRP = 5, PLT = 250, PRIOR_BIO = 0, RACE_BLACK = 0, SEXF = 0, TUMSZ = None, TUMTP_MCC = 0, TUMTP_SCCHN = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wilkins_2019_avelumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wilkins_2019_avelumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_POS = 0, AGE = 63, ALB = 4.2, AST = 25, CONMED_OPIOID = 0, CRCL = 100, CRP = 5, PLT = 250, PRIOR_BIO = 0, RACE_BLACK = 0, SEXF = 0, TUMSZ = None, TUMTP_MCC = 0, TUMTP_SCCHN = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,54 @@ Wilkins JJ, Brockhaus B, Dai H, Vugmeyster Y, White JT, Brar S et al. Time-Varyi
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 29 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wilkins_2019_avelumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `cl_time_max` | 0 |  | as estimated | yes |  |
+| `cl_time_max_mcc` | -0.387 |  | as estimated |  |  |
+| `cl_time_max_scchn` | -0.284 |  | as estimated |  |  |
+| `e_ada_pos_cl` | 0.123 |  | as estimated |  |  |
+| `e_age_cl` | -0.12 |  | as estimated |  |  |
+| `e_alb_cl` | -0.438 |  | as estimated |  |  |
+| `e_alb_vc` | -0.278 |  | as estimated |  |  |
+| `e_ast_cl` | -0.0514 |  | as estimated |  |  |
+| `e_crcl_cl` | 0.0579 |  | as estimated |  |  |
+| `e_crp_cl` | 0.0677 |  | as estimated |  |  |
+| `e_no_opioid_cl` | -0.0445 |  | as estimated |  |  |
+| `e_plt_cl` | 0.0603 |  | as estimated |  |  |
+| `e_prior_bio_cl` | -0.0508 |  | as estimated |  |  |
+| `e_prior_bio_vc` | -0.0526 |  | as estimated |  |  |
+| `e_race_black_cl` | -0.12 |  | as estimated |  |  |
+| `e_sexf_cl` | -0.15 |  | as estimated |  |  |
+| `e_sexf_vc` | -0.16 |  | as estimated |  |  |
+| `e_tumsz_cl` | 0.0592 |  | as estimated |  |  |
+| `e_wt_cl` | 0.324 |  | as estimated |  |  |
+| `e_wt_vc` | 0.362 |  | as estimated |  |  |
+| `lcl` | 0.0308 | L/h | log (shown back-transformed) |  | 23.44 |
+| `lcl_t50` | 68.4 | day | log (shown back-transformed) |  |  |
+| `lcl_t50_mcc` | 131 | day | log (shown back-transformed) |  |  |
+| `lcl_time_hill` | 2.91 |  | log (shown back-transformed) |  |  |
+| `lcl_time_hill_mcc` | 1.68 |  | log (shown back-transformed) |  |  |
+| `lcl_time_hill_scchn` | 0.73 |  | log (shown back-transformed) |  |  |
+| `lq` | 0.0313 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 3.42 | L | log (shown back-transformed) |  | 18.37 |
+| `lvp` | 0.918 | L | log (shown back-transformed) |  | 116.6 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.694), qwen3.8-27b (not confirmed, agreement 0.568). Primary extraction retained.">cross-check: disputed 0/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,77 +83,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates TUMSZ.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates TUMSZ), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of age_on_cl_cl_age_1: this record has -0.12, the second reading none; it also differs on 10 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Wilkins_2019_avelumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table psp412406-tbl-0002: unparsed_numeric_cell
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.694 (25/36 fields) | 11 |
-| `qwen3.8-27b` | not confirmed | 0.568 (25/44 fields) | 19 |
-
-<details><summary>30 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[age_on_cl_cl_age_1]` | -0.12 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[albumin_on_cl_cl_alb_1]` | -0.438 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[central volume].covariate_forms` | ['linear_fractional', 'linear_fractional'] | ['linear_fractional', 'linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[cl].covariate_forms` | ['additive_shift', 'additive_shift', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional'] | ['additive_shift', 'additive_shift', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[egfr_on_cl_cl_egfr_1]` | 0.0579 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_age]` |  | -0.12 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_albumin]` |  | -0.438 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_body_weight]` |  | 0.324 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_egfr]` |  | 0.0579 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q319_body_weight]` | 0.324 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_v1_body_weight]` |  | 0.362 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[age_on_cl_cl_age_1]` |  | -0.12 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[albumin_on_cl_cl_alb_1]` | -0.438 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[crp on cl (θcl,crp)1]` | 0.0677 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[intercompartmental cl]` | 0.0313 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[t_50_for_all_other_tumor_types].covariate_forms` | ['linear_fractional', 'linear_fractional'] | [] | mismatch |
-| `qwen3.8-27b` | `parameters[theta_cl_ada].covariate_forms` | ['linear_fractional', 'linear_fractional'] | [] | mismatch |
-| `qwen3.8-27b` | `parameters[theta_cl_race].covariate_forms` | ['linear_fractional', 'linear_fractional'] | [] | mismatch |
-| `qwen3.8-27b` | `parameters[theta_cl_sex].covariate_forms` | ['linear_fractional', 'linear_fractional'] | [] | mismatch |
-| `qwen3.8-27b` | `parameters[theta_equation_variable_age]` | -0.12 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_equation_variable_egfr]` | 0.0579 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q1_body_weight]` |  | 0.324 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q319_body_weight].covariate_forms` | ['linear_fractional', 'linear_fractional'] | [] | mismatch |
-| `qwen3.8-27b` | `parameters[theta_q319_body_weight].rse_percent` | 10.1 | 8.50 | mismatch |
-| `qwen3.8-27b` | `parameters[theta_q319_body_weight].value` | 0.324 | 0.362 | mismatch |
-| `qwen3.8-27b` | `parameters[theta_q31_egfr]` |  | 0.0579 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q323_category].covariate_forms` | ['linear_fractional', 'linear_fractional'] | [] | mismatch |
-| `qwen3.8-27b` | `parameters[theta_q900_albumin]` |  | -0.438 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_v1_albumin].covariate_forms` | ['linear_fractional', 'linear_fractional'] | [] | mismatch |
-| `qwen3.8-27b` | `parameters[theta_v1_sex].covariate_forms` | ['linear_fractional', 'linear_fractional'] | [] | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -157,5 +136,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bavelumab%5D%20Avelumab_Wilkins2019_nlmixr2lib&amp;body=Drug%3A%20avelumab%0ARecord%3A%20Avelumab_Wilkins2019_nlmixr2lib%0APaper%3A%20Wilkins_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_avelumab%2FAvelumab_Wilkins2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 11:26 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bavelumab%5D%20Avelumab_Wilkins2019_nlmixr2lib&amp;body=Drug%3A%20avelumab%0ARecord%3A%20Avelumab_Wilkins2019_nlmixr2lib%0APaper%3A%20Wilkins_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_avelumab%2FAvelumab_Wilkins2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

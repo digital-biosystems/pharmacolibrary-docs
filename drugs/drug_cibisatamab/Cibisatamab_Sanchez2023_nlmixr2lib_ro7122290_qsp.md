@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_cibisatamab, peripheral1_cibisatamab, tumor_cibisatamab, transit1, transit2, transit3, transit4, transit5 … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Cibisatamab" model-id="Cibisatamab_Sanchez2023_nlmixr2lib_ro7122290_qsp" status="needs_review" stale="false" population="" measured-compound="cibisatamab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Sanchez_2023)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sanchez_2023_ro7122290_cibisatamab_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sanchez_2023_ro7122290_cibisatamab_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sanchez_2023_ro7122290_cibisatamab_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sanchez_2023_ro7122290_cibisatamab_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,65 @@ not matched (stem Sanchez_2023)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 44 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Sanchez_2023_ro7122290_cibisatamab_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `added_value` | 1 |  | as estimated | yes |  |
+| `cd8_frac` | 0.4 |  | as estimated | yes |  |
+| `et_ratio` | 0.1 |  | as estimated | yes |  |
+| `fap_per_fib` | 1.2e+04 | receptors/cell | as estimated | yes |  |
+| `fap_pos_pct` | 12 | % | as estimated | yes |  |
+| `fib_frac` | 0.15 |  | as estimated | yes |  |
+| `hill_fap` | 0.86 |  | as estimated | yes |  |
+| `hill_kill` | 1.16 |  | as estimated | yes |  |
+| `kd_41bb` | 0.2 | nM | as estimated | yes |  |
+| `kd_fap` | 0.7 | nM | as estimated | yes |  |
+| `kill_base` | 1.04 |  | as estimated | yes |  |
+| `kill_max` | 4.37 |  | as estimated | yes |  |
+| `kill_maxdec` | 67.4 | % | as estimated | yes |  |
+| `kill_nofap` | 101.9 | % | as estimated | yes |  |
+| `koff_41bb` | 0.1 | 1/h | as estimated | yes |  |
+| `koff_fap` | 0.1 | 1/h | as estimated | yes |  |
+| `ktum_in` | 0.06 | 1/h | as estimated | yes |  |
+| `ktum_in_cibisatamab` | 0.06 | 1/h | as estimated | yes |  |
+| `ktum_out` | 0.137 | 1/h | as estimated | yes |  |
+| `ktum_out_cibisatamab` | 0.137 | 1/h | as estimated | yes |  |
+| `lcl` | 0.0154 | L/h | log (shown back-transformed) | yes | 33.11 |
+| `lcl_cibisatamab` | 0.063 | L/h | log (shown back-transformed) | yes |  |
+| `lec50` | 16 | nM | log (shown back-transformed) | yes |  |
+| `lemax` | 537.7 | receptors/cell | log (shown back-transformed) | yes |  |
+| `lhill` | 0.21 |  | log (shown back-transformed) | yes |  |
+| `lkin` | 2.952 | receptors/cell/h | log (shown back-transformed) | yes |  |
+| `lkm` | 5.18 | mg/L | log (shown back-transformed) | yes | 110.5 |
+| `lkout` | 0.2832 | 1/h | log (shown back-transformed) | yes |  |
+| `lktr` | 0.2801 | 1/h | log (shown back-transformed) | yes |  |
+| `logit_fap50` | -1.1 |  | logit; inverse logit 0.2497 | yes |  |
+| `lq` | 0.0219 | L/h | log (shown back-transformed) | yes |  |
+| `lq_cibisatamab` | 0.039 | L/h | log (shown back-transformed) | yes |  |
+| `lt_stop` | 16.18 | h | log (shown back-transformed) | yes |  |
+| `lvc` | 3.77 | L | log (shown back-transformed) | yes | 79 |
+| `lvc_cibisatamab` | 3.95 | L | log (shown back-transformed) | yes |  |
+| `lvmax` | 0.455 | mg/h | log (shown back-transformed) | yes | 59.83 |
+| `lvp` | 0.83 | L | log (shown back-transformed) | yes | 189 |
+| `lvp_cibisatamab` | 4.38 | L | log (shown back-transformed) | yes |  |
+| `mw` | 1.77e+05 | g/mol | as estimated | yes |  |
+| `mw_cibisatamab` | 1.94e+05 | g/mol | as estimated | yes |  |
+| `tcell_pct` | 40 | % | as estimated | yes |  |
+| `trimer50` | 0.00391 | complexes/cell | as estimated | yes |  |
+| `tumor_cells_cm3` | 1e+07 | cells/cm^3 | as estimated | yes |  |
+| `tumor_ldiam` | 50 | mm | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +96,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_cibisatamab, peripheral1_cibisatamab, tumor_cibisatamab, transit1, transit2, transit3, transit4, transit5 … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_cibisatamab, peripheral1_cibisatamab, tumor_cibisatamab, transit1, transit2, transit3, transit4, transit5 …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +109,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +149,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcibisatamab%5D%20Cibisatamab_Sanchez2023_nlmixr2lib_ro7122290_qsp&amp;body=Drug%3A%20cibisatamab%0ARecord%3A%20Cibisatamab_Sanchez2023_nlmixr2lib_ro7122290_qsp%0APaper%3A%20Sanchez_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cibisatamab%2FCibisatamab_Sanchez2023_nlmixr2lib_ro7122290_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcibisatamab%5D%20Cibisatamab_Sanchez2023_nlmixr2lib_ro7122290_qsp&amp;body=Drug%3A%20cibisatamab%0ARecord%3A%20Cibisatamab_Sanchez2023_nlmixr2lib_ro7122290_qsp%0APaper%3A%20Sanchez_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cibisatamab%2FCibisatamab_Sanchez2023_nlmixr2lib_ro7122290_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

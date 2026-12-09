@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4, transit5, transit6, urine, transit1_enaat ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="enalapril" model-id="Enalapril_Faisal2019v2_nlmixr2lib_odmt" status="needs_review" stale="false" population="healthy adults" measured-compound="enalapril" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="enalapril" model-id="Enalapril_Faisal2019v2_nlmixr2lib_odmt" status="needs_review" stale="false" population="" measured-compound="enalapril" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Faisal M, Cawello W, Burckhardt BB, de Hoon J, Laer S. Simultaneous Semi-Mechanistic Population Pharmacokinetic Modeling Analysis of Enalapril and Enalaprilat Serum and Urine Concentrations From Child Appropriate Orodispersible Minitablets. Frontiers in pediatrics 7:281 (2019).
   ·  DOI: [10.3389/fped.2019.00281](https://doi.org/10.3389/fped.2019.00281)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Faisal_2019_enalapril_odmt`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Faisal_2019_enalapril_odmt.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 67.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Faisal_2019_enalapril_odmt`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Faisal_2019_enalapril_odmt.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 67.6, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,37 @@ Faisal M, Cawello W, Burckhardt BB, de Hoon J, Laer S. Simultaneous Semi-Mechani
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Faisal_2019_enalapril_odmt` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_wt_vc` | 1 |  | as estimated | yes |  |
+| `lfdepot` | 0.589 |  | log (shown back-transformed) |  | 15.91 |
+| `lk12_enaat` | 0.06 | 1/h | log (shown back-transformed) |  |  |
+| `lk21_enaat` | 0.051 | 1/h | log (shown back-transformed) |  |  |
+| `lka` | 7.71 | 1/h | log (shown back-transformed) |  | 108.6 |
+| `lkmet` | 0.693 | 1/h | log (shown back-transformed) |  | 26.32 |
+| `lkurine` | 0.298 | 1/h | log (shown back-transformed) |  | 24 |
+| `lkurine_enaat` | 0.175 | 1/h | log (shown back-transformed) |  | 27.13 |
+| `lmtt` | 0.484 | h | log (shown back-transformed) |  | 55.56 |
+| `lmtt_enaat` | 0.873 | h | log (shown back-transformed) |  | 31.39 |
+| `lvc` | 50.7 | L | log (shown back-transformed) |  | 21.94 |
+| `lvc_enaat` | 47.6 | L | log (shown back-transformed) |  | 30.15 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.857). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,127 +66,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4, transit5, transit6, urine, transit1_enaat ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, transit2, transit3, transit4, transit5, transit6, urine, transit1_enaat …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of ka: this record has 5.0, the second reading none. That field does not shape the model.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Faisal_2019_enalapril_odmt (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell T1:row3:col1 = '6.010 (15.0%)'
-- unparsed cell T1:row4:col1 = '51.10 (4.00%)'
-- unparsed cell T1:row5:col1 = '0.606 (3.00%)'
-- unparsed cell T1:row6:col1 = '0.558 (9.00%)'
-- unparsed cell T1:row7:col1 = '0.305 (4.00%)'
-- unparsed cell T1:row8:col1 = '0.688 (4.00%)'
-- unparsed cell T1:row9:col1 = '46.10 (4.00%)'
-- unparsed cell T1:row10:col1 = '0.060 (4.00%)'
-- unparsed cell T1:row11:col1 = '0.054 (10.0%)'
-- unparsed cell T1:row12:col1 = '0.184 (4.00%)'
-- unparsed cell T1:row13:col1 = '0.910 (8.00%)'
-- unparsed cell T1:row16:col1 = '0.688 (31.0%)'
-- unparsed cell T1:row17:col1 = '0.058 (24.0%)'
-- unparsed cell T1:row18:col1 = '0.041 (22.0%)'
-- unparsed cell T1:row19:col1 = '0.151 (22.0%)'
-- unparsed cell T1:row20:col1 = '0.058 (24.0%)'
-- unparsed cell T1:row21:col1 = '0.078 (22.0%)'
-- unparsed cell T1:row22:col1 = '0.069 (23.0%)'
-- unparsed cell T1:row23:col1 = '0.063 (23.0%)'
-- unparsed cell T1:row24:col1 = '0.296 (22.0%)'
-- unparsed cell T1:row27:col1 = '0.010 (8.00%)'
-- unparsed cell T1:row28:col1 = '0.188 (15.0%)'
-- unparsed cell T1:row30:col1 = '0.018 (9.00%)'
-- unparsed cell T1:row31:col1 = '0.220 (13.0%)'
-- unparsed cell T1:row33:col1 = '0.019 (9.00%)'
-- unparsed cell T1:row35:col1 = '0.005 (11.0%)'
-- unparsed cell Faisal_2019_2_table_S1:row2:col1 = '7.780 (37.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row3:col1 = '51.60 (6.00 %)'
-- unparsed cell Faisal_2019_2_table_S1:row4:col1 = '0.630 (5.00 %)'
-- unparsed cell Faisal_2019_2_table_S1:row5:col1 = '0.570 (10.00 %)'
-- unparsed cell Faisal_2019_2_table_S1:row6:col1 = '0.312 (5.00 %)'
-- unparsed cell Faisal_2019_2_table_S1:row7:col1 = '0.683 (7.00 %)'
-- unparsed cell Faisal_2019_2_table_S1:row8:col1 = '44.70 (5.00 %)'
-- unparsed cell Faisal_2019_2_table_S1:row9:col1 = '0.060 (6.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row10:col1 = '0.057 (15.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row11:col1 = '0.192 (6.00 %)'
-- unparsed cell Faisal_2019_2_table_S1:row12:col1 = '0.942 (13.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row14:col1 = '1.310 (53.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row15:col1 = '0.069 (34.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row16:col1 = '0.057 (31.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row17:col1 = '0.203 (31.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row18:col1 = '0.056 (33.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row19:col1 = '0.088 (32.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row20:col1 = '0.048 (35.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row21:col1 = '0.053 (33.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row22:col1 = '0.330 (32.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row25:col1 = '0.010 (12.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row26:col1 = '0.189 (21.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row28:col1 = '0.021 (14.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row29:col1 = '0.220 (22.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row31:col1 = '0.011 (14.0 %)'
-- unparsed cell Faisal_2019_2_table_S1:row33:col1 = '0.005 (16.0 %)'
-- companion parameter table S1 transcribed (52 record(s))
-- unparsed cell Faisal_2019_2_table_S2:row2:col1 = '7.71 (26.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row3:col1 = '50.70 (5.00 %)'
-- unparsed cell Faisal_2019_2_table_S2:row4:col1 = '0.589 (4.00 %)'
-- unparsed cell Faisal_2019_2_table_S2:row5:col1 = '0.484 (7.00 %)'
-- unparsed cell Faisal_2019_2_table_S2:row6:col1 = '0.298 (5.00 %)'
-- unparsed cell Faisal_2019_2_table_S2:row7:col1 = '0.693 (6.00 %)'
-- unparsed cell Faisal_2019_2_table_S2:row8:col1 = '47.60 (7.00 %)'
-- unparsed cell Faisal_2019_2_table_S2:row9:col1 = '0.060 (5.00 %)'
-- unparsed cell Faisal_2019_2_table_S2:row10:col1 = '0.051 (14.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row11:col1 = '0.175 (6.00 %)'
-- unparsed cell Faisal_2019_2_table_S2:row12:col1 = '0.873 (11.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row14:col1 = '0.779 (50.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row15:col1 = '0.047 (34.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row16:col1 = '0.025 (31.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row17:col1 = '0.269 (30.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row18:col1 = '0.056 (31.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row19:col1 = '0.067 (31.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row20:col1 = '0.087 (32.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row21:col1 = '0.071(31.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row22:col1 = '0.094 (31.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row25:col1 = '0.010 (12.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row26:col1 = '0.186 (23.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row28:col1 = '0.016 (13.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row29:col1 = '0.220 (17.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row31:col1 = '0.026 (13.0 %)'
-- unparsed cell Faisal_2019_2_table_S2:row33:col1 = '0.005 (15.0 %)'
-- companion parameter table S2 transcribed (52 record(s))
-- LLM selected parameter table(s) S1, S2
-- dropped sensitivity-analysis table(s) 2 from the LLM selection — perturbations of a model, not a model
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.857 (6/7 fields) | 1 |
-
-<details><summary>1 field discrepancy</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[ka]` | 5.0 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -207,5 +119,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Benalapril%5D%20Enalapril_Faisal2019v2_nlmixr2lib_odmt&amp;body=Drug%3A%20enalapril%0ARecord%3A%20Enalapril_Faisal2019v2_nlmixr2lib_odmt%0APaper%3A%20Faisal_2019_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_enalapril%2FEnalapril_Faisal2019v2_nlmixr2lib_odmt%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 05:42 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Benalapril%5D%20Enalapril_Faisal2019v2_nlmixr2lib_odmt&amp;body=Drug%3A%20enalapril%0ARecord%3A%20Enalapril_Faisal2019v2_nlmixr2lib_odmt%0APaper%3A%20Faisal_2019_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_enalapril%2FEnalapril_Faisal2019v2_nlmixr2lib_odmt%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

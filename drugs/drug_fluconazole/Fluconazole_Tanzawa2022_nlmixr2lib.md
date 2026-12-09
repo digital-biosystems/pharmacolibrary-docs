@@ -5,15 +5,15 @@
 
 # fluconazole — `Fluconazole_Tanzawa2022_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="fluconazole" model-id="Fluconazole_Tanzawa2022_nlmixr2lib" status="accepted_with_caveats" stale="false" population="extremely low-birth-weight infants" measured-compound="fluconazole" parameterization="apparent" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="fluconazole" model-id="Fluconazole_Tanzawa2022_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="fluconazole" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 Tanzawa A, Saito J, Shoji K, Kojo Y, Funaki T, Maruyama H et al. Fluconazole Population Pharmacokinetics after Fosfluconazole Administration and Dosing Optimization in Extremely Low-Birth-Weight Infants. Microbiology spectrum 10(2):e0195221 (2022).
   ·  DOI: [10.1128/spectrum.01952-21](https://doi.org/10.1128/spectrum.01952-21)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tanzawa_2022_fluconazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tanzawa_2022_fluconazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALP = 958, CREAT = 0.64, PAGE = 29, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tanzawa_2022_fluconazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tanzawa_2022_fluconazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALP = 958, CREAT = 0.64, PAGE = 29, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -21,13 +21,11 @@ Tanzawa A, Saito J, Shoji K, Kojo Y, Funaki T, Maruyama H et al. Fluconazole Pop
 
 **Dosing:** oral.
 
-**Dosed compound ≠ measured compound:** dosed fosfluconazole, measured fluconazole.
-
 ## Model
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_fluconazole/Fluconazole_Tanzawa2022_nlmixr2lib/Fluconazole_Tanzawa2022_nlmixr2lib.svg" alt="Fluconazole_Tanzawa2022_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,6 +40,22 @@ Tanzawa A, Saito J, Shoji K, Kojo Y, Funaki T, Maruyama H et al. Fluconazole Pop
 | ka | kabs | 0.43 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_fluconazole/Fluconazole_Tanzawa2022_nlmixr2lib/Fluconazole_Tanzawa2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Tanzawa_2022_fluconazole` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_alp_cl` | 0.1 |  | as estimated |  |
+| `e_creat_cl` | -0.17 |  | as estimated |  |
+| `e_page_cl` | 1.52 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `lcl` | 0.011 | L/h/kg^0.75 | log (shown back-transformed) |  |
+| `lka` | 0.43 | 1/h | log (shown back-transformed) | yes |
+| `lvc` | 0.95 | L/kg | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -87,38 +101,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Tanzawa_2022_fluconazole (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell tab3:row3:col2 = '(10.59)'
-- unparsed cell tab3:row3:col4 = '(10.59)'
-- unparsed cell tab3:row3:col6 = '0.0091 to 0.015'
-- unparsed cell tab3:row4:col6 = '1.28 to 3.31'
-- unparsed cell tab3:row5:col6 = '−0.31 to −0.08'
-- unparsed cell tab3:row6:col6 = '0.018 to 0.24'
-- unparsed cell tab3:row8:col2 = '(5.40)'
-- unparsed cell tab3:row8:col4 = '(5.40)'
-- unparsed cell tab3:row8:col6 = '0.86 to 1.04'
-- unparsed cell tab3:row10:col4 = '(5.40)'
-- unparsed cell tab3:row10:col6 = '0.43 to 0.43'
-- unparsed cell tab3:row13:col2 = '(34.8)'
-- unparsed cell tab3:row13:col4 = '(34.8)'
-- unparsed cell tab3:row13:col6 = '13.4 to 35.2'
-- unparsed cell tab3:row14:col2 = '(49.2)'
-- unparsed cell tab3:row14:col4 = '(49.2)'
-- unparsed cell tab3:row14:col6 = '2.8 to 21.1'
-- unparsed cell tab3:row17:col2 = '(12.8)'
-- unparsed cell tab3:row17:col4 = '(12.8)'
-- unparsed cell tab3:row17:col6 = '10.5 to 17.5'
-- unparsed cell tab3:row18:col2 = '(70.7)'
-- unparsed cell tab3:row18:col4 = '(70.7)'
-- unparsed cell tab3:row18:col6 = '0.0011 to 0.16'
-- LLM selected parameter table(s) 3
-- captured model equation CL = θCL * (SCr/0.64)^θCL-SCr * (WT)^0.75
-- captured model equation V = θV * (SCr/0.64)^θV-SCr * (WT)^1.0
-- captured model equation aCL = θCL * (PMA/29)^θPMA * (SCr/0.64)^θSCr * (ALP/958)^θALP.bV (L/kg) = θV.ckc (per h) = θkc.dCV, coefficient of variation.eRSE, residual standard error.fCI, confidence interval
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -226,5 +211,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluconazole%5D%20Fluconazole_Tanzawa2022_nlmixr2lib&amp;body=Drug%3A%20fluconazole%0ARecord%3A%20Fluconazole_Tanzawa2022_nlmixr2lib%0APaper%3A%20Tanzawa_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fluconazole%2FFluconazole_Tanzawa2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 12:53 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfluconazole%5D%20Fluconazole_Tanzawa2022_nlmixr2lib&amp;body=Drug%3A%20fluconazole%0ARecord%3A%20Fluconazole_Tanzawa2022_nlmixr2lib%0APaper%3A%20Tanzawa_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fluconazole%2FFluconazole_Tanzawa2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

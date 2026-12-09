@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_taz.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="piperacillin" model-id="Piperacillin_Sulaiman2026_nlmixr2lib_tazobactam" status="needs_review" stale="false" population="critically ill adults with sepsis or septic shock" measured-compound="piperacillin" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="piperacillin" model-id="Piperacillin_Sulaiman2026_nlmixr2lib_tazobactam" status="needs_review" stale="false" population="" measured-compound="piperacillin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Sulaiman H, Wölky SA, Rozali MA, Adiraju SKS, Hasan MS, Hernandez-Mitre MP et al. A multicentre evaluation of pharmacokinetic/pharmacodynamic target attainment of piperacillin and tazobactam and the association with clinical outcomes in critically ill patients with sepsis and septic shock. The Journal of antimicrobial chemotherapy 81(7) (2026).
   ·  DOI: [10.1093/jac/dkag199](https://doi.org/10.1093/jac/dkag199)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sulaiman_2026_piperacillin_tazobactam`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sulaiman_2026_piperacillin_tazobactam.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sulaiman_2026_piperacillin_tazobactam`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sulaiman_2026_piperacillin_tazobactam.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,32 @@ Sulaiman H, Wölky SA, Rozali MA, Adiraju SKS, Hasan MS, Hernandez-Mitre MP et a
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Sulaiman_2026_piperacillin_tazobactam` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `crcl_ref_cl` | 71 | mL/min | as estimated | yes |  |
+| `e_crcl_cl` | 0.87 |  | as estimated |  |  |
+| `e_crcl_cl_taz` | 0.9 |  | as estimated |  |  |
+| `lcl` | 8.78 | L/h | log (shown back-transformed) |  | 24.35 |
+| `lcl_taz` | 8.74 | L/h | log (shown back-transformed) |  | 30.69 |
+| `lvc` | 25.53 | L | log (shown back-transformed) |  | 42.78 |
+| `lvc_taz` | 27.15 | L | log (shown back-transformed) |  | 42.78 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,68 +61,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_taz.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_taz), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has piperacillin, the second reading piperacillin/tazobactam; it also differs on 4 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Sulaiman_2026_piperacillin_tazobactam (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell dkag199-T2:row2:col2 = '8.73 (7.78–9.92)'
-- unparsed cell dkag199-T2:row3:col2 = '25.73 (2.17–31.59)'
-- unparsed cell dkag199-T2:row4:col2 = '0.89 (0.74–1.09)'
-- unparsed cell dkag199-T2:row5:col2 = '8.7 (7.65–9.87)'
-- unparsed cell dkag199-T2:row6:col2 = '27.88 (15.95–34.47)'
-- unparsed cell dkag199-T2:row7:col2 = '0.96 (0.77–1.18)'
-- unparsed cell dkag199-T2:row9:col2 = '20.20 (0–41.65)'
-- unparsed cell dkag199-T2:row10:col2 = '42.78 (0–64.53)'
-- unparsed cell dkag199-T2:row11:col2 = '26.45 (0–48.54)'
-- unparsed cell dkag199-T2:row12:col2 = '45.07 (0–69.80)'
-- unparsed cell dkag199-T2:row14:col2 = '32.84 (14.07–48.54)'
-- unparsed cell dkag199-T2:row15:col2 = '25.40 (17.12–100)'
-- unparsed cell dkag199-T2:row16:col2 = '35.01 (12.04–55.72)'
-- unparsed cell dkag199-T2:row17:col2 = '24.35 (16.10–100)'
-- unparsed cell dkag199-T2:row19:col2 = '2.54 (0.71–4.78)'
-- unparsed cell dkag199-T2:row20:col2 = '17 (12–22)'
-- unparsed cell dkag199-T2:row21:col2 = '0.43 (0.2–0.8)'
-- unparsed cell dkag199-T2:row22:col2 = '16 (1–20)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.5 (5/10 fields) | 5 |
-
-<details><summary>5 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[additivetaz]` |  | 0.4 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[average vd for piperacillin]` | 24.1 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vpip]` |  | 25.53 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vtaz]` | 27.15 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | piperacillin | piperacillin/tazobactam | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -148,5 +114,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpiperacillin%5D%20Piperacillin_Sulaiman2026_nlmixr2lib_tazobactam&amp;body=Drug%3A%20piperacillin%0ARecord%3A%20Piperacillin_Sulaiman2026_nlmixr2lib_tazobactam%0APaper%3A%20Sulaiman_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_piperacillin%2FPiperacillin_Sulaiman2026_nlmixr2lib_tazobactam%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 10:15 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpiperacillin%5D%20Piperacillin_Sulaiman2026_nlmixr2lib_tazobactam&amp;body=Drug%3A%20piperacillin%0ARecord%3A%20Piperacillin_Sulaiman2026_nlmixr2lib_tazobactam%0APaper%3A%20Sulaiman_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_piperacillin%2FPiperacillin_Sulaiman2026_nlmixr2lib_tazobactam%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

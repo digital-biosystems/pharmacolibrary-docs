@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states mucus_free_slab2, mucus_free_slab3, mucus_free_slab4, mucus_free_slab5, mucus_free_slab6, mucus_free_slab7, mucus_free_slab8, mucus_free_slab9 ….
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Imipenem" model-id="Imipenem_Guo2025_nlmixr2lib_mucus" status="needs_review" stale="false" population="" measured-compound="imipenem" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -15,7 +15,7 @@
 Guo Y, Yin J, Yonucu S, Knibbe CAJ, Guo T, van Hasselt JGC. Spatial Pharmacokinetic and Pharmacodynamic Modeling in Airway Mucus. Clinical pharmacokinetics 64(12):1869–1883 (2025).
   ·  DOI: [10.1007/s40262-025-01575-4](https://doi.org/10.1007/s40262-025-01575-4)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Guo_2025_imipenem_mucus`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Guo_2025_imipenem_mucus.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Guo_2025_imipenem_mucus`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Guo_2025_imipenem_mucus.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,64 @@ Guo Y, Yin J, Yonucu S, Knibbe CAJ, Guo T, van Hasselt JGC. Spatial Pharmacokine
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 43 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Guo_2025_imipenem_mucus` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `dlog10b0_slab1` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab10` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab11` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab12` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab13` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab14` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab15` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab16` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab17` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab18` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab19` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab2` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab20` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab3` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab4` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab5` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab6` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab7` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab8` | 0 | log10 CFU/mL | as estimated | yes |
+| `dlog10b0_slab9` | 0 | log10 CFU/mL | as estimated | yes |
+| `kboltz` | 1.381e-23 | J/K | as estimated | yes |
+| `kel_mcc` | 0 | 1/h | as estimated | yes |
+| `kgr` | 0 | 1/s | as estimated | yes |
+| `kgs` | 0.000167 | 1/s | as estimated | yes |
+| `koff` | 0.1 | 1/s | as estimated | yes |
+| `kon` | 100 |  | as estimated | yes |
+| `ksr` | 9.86e-06 | 1/s | as estimated | yes |
+| `lcl` | 11.52 | L/h | log (shown back-transformed) | yes |
+| `log10b0` | 5.67 | log10 CFU/mL | as estimated | yes |
+| `log10bmax` | 9.52 | log10 CFU/mL | as estimated | yes |
+| `lq` | 13.68 | L/h | log (shown back-transformed) | yes |
+| `lvc` | 9.37 | L | log (shown back-transformed) | yes |
+| `lvp` | 6.41 | L | log (shown back-transformed) | yes |
+| `mucin` | 2e-05 | mol/L | as estimated | yes |
+| `mw` | 500 | g/mol | as estimated | yes |
+| `r_hyd` | 1 | nm | as estimated | yes |
+| `relf` | 0.444 |  | as estimated | yes |
+| `slope_r` | 3.78e-05 |  | as estimated | yes |
+| `slope_s` | 0.000238 |  | as estimated | yes |
+| `temp_k` | 310 | K | as estimated | yes |
+| `thick_mucus` | 500 | um | as estimated | yes |
+| `visc_int` | 0.00176 | Pa*s | as estimated | yes |
+| `visc_slope` | 128.9 |  | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,11 +97,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states mucus_free_slab2, mucus_free_slab3, mucus_free_slab4, mucus_free_slab5, mucus_free_slab6, mucus_free_slab7, mucus_free_slab8, mucus_free_slab9 ….**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states mucus_free_slab2, mucus_free_slab3, mucus_free_slab4, mucus_free_slab5, mucus_free_slab6, mucus_free_slab7, mucus_free_slab8, mucus_free_slab9 …), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -60,7 +110,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +150,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bimipenem%5D%20Imipenem_Guo2025_nlmixr2lib_mucus&amp;body=Drug%3A%20imipenem%0ARecord%3A%20Imipenem_Guo2025_nlmixr2lib_mucus%0APaper%3A%20Guo_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_imipenem%2FImipenem_Guo2025_nlmixr2lib_mucus%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 11:16 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bimipenem%5D%20Imipenem_Guo2025_nlmixr2lib_mucus&amp;body=Drug%3A%20imipenem%0ARecord%3A%20Imipenem_Guo2025_nlmixr2lib_mucus%0APaper%3A%20Guo_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_imipenem%2FImipenem_Guo2025_nlmixr2lib_mucus%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_tfv, central_tfv, peripheral1_tfv, depot_ftc, central_ftc, peripheral1_ftc, inf_wt, inf_k103n … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="efavirenz" model-id="Efavirenz_Sanche2017_nlmixr2lib_tenofovir_emtricitabine_qsp" status="needs_review" stale="false" population="" measured-compound="efavirenz" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Sanche_2017)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sanche_2017_efavirenz_tenofovir_emtricitabine_qsp_tauleap`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sanche_2017_efavirenz_tenofovir_emtricitabine_qsp_tauleap.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 104.5, HIV_VLOAD = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sanche_2017_efavirenz_tenofovir_emtricitabine_qsp_tauleap`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sanche_2017_efavirenz_tenofovir_emtricitabine_qsp_tauleap.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 104.5, HIV_VLOAD = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,92 @@ not matched (stem Sanche_2017)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 71 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Sanche_2017_efavirenz_tenofovir_emtricitabine_qsp_tauleap` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `acute_phase` | 0 |  | as estimated | yes |  |
+| `atot` | 3000 | cells/day | as estimated | yes |  |
+| `cells_per_copy` | 1500 |  | as estimated | yes |  |
+| `di_efv_ftc` | 0.71 |  | as estimated | yes |  |
+| `di_efv_tfv` | 0.46 |  | as estimated | yes |  |
+| `di_tfv_ftc` | 0.33 |  | as estimated | yes |  |
+| `dt_leap` | 0.004167 | day | as estimated | yes |  |
+| `dy` | 1 | 1/day | as estimated | yes |  |
+| `e_crcl_cl_ftc` | 0.278 |  | as estimated | yes |  |
+| `hill_efv` | 1.69 |  | as estimated | yes |  |
+| `hill_ftc` | 1.2 |  | as estimated | yes |  |
+| `hill_tfv` | 0.97 |  | as estimated | yes |  |
+| `kl_efv` | 16.7 |  | as estimated | yes |  |
+| `kl_ftc` | 2.9 |  | as estimated | yes |  |
+| `kl_tfv` | 5 |  | as estimated | yes |  |
+| `kp_efv` | 27 |  | as estimated | yes |  |
+| `kp_ftc` | 1 |  | as estimated | yes |  |
+| `kp_tfv` | 1 |  | as estimated | yes |  |
+| `lcl` | 9.61 | L/h | log (shown back-transformed) | yes | 45.87 |
+| `lcl_ftc` | 15.1 | L/h | log (shown back-transformed) | yes | 17.53 |
+| `lcl_tfv` | 42.1 | L/h | log (shown back-transformed) | yes | 37.09 |
+| `lic50_efv` | -7.49 | mg/L | as estimated | yes | 42.78 |
+| `lic50_ftc` | -4.98 | mg/L | as estimated | yes | 123 |
+| `lic50_tfv` | -1.79 | mg/L | as estimated | yes | 97.93 |
+| `lka` | 0.3 | 1/h | log (shown back-transformed) | yes |  |
+| `lka_ftc` | 0.53 | 1/h | log (shown back-transformed) | yes |  |
+| `lka_tfv` | 0.822 | 1/h | log (shown back-transformed) | yes |  |
+| `lq_ftc` | 5.75 | L/h | log (shown back-transformed) | yes |  |
+| `lq_tfv` | 175 | L/h | log (shown back-transformed) | yes |  |
+| `lr_acute` | -0.07 | 1/day | as estimated | yes |  |
+| `lr_chronic` | -0.78 | 1/day | as estimated | yes |  |
+| `lrsd_acute` | 0.44 | 1/day | as estimated | yes |  |
+| `lrsd_chronic` | 0.52 | 1/day | as estimated | yes |  |
+| `lvc` | 291 | L | log (shown back-transformed) | yes | 133.2 |
+| `lvc_ftc` | 42.3 | L | log (shown back-transformed) | yes |  |
+| `lvc_tfv` | 224 | L | log (shown back-transformed) | yes | 93.72 |
+| `lvp_ftc` | 55.4 | L | log (shown back-transformed) | yes |  |
+| `lvp_tfv` | 512 | L | log (shown back-transformed) | yes | 43.58 |
+| `mrg_seed1` | 1.234e+04 |  | as estimated | yes |  |
+| `mrg_seed2` | 1.234e+04 |  | as estimated | yes |  |
+| `mrg_seed3` | 1.234e+04 |  | as estimated | yes |  |
+| `mrg_seed4` | 1.234e+04 |  | as estimated | yes |  |
+| `mrg_seed5` | 1.234e+04 |  | as estimated | yes |  |
+| `mrg_seed6` | 1.234e+04 |  | as estimated | yes |  |
+| `rho_g190s_efv` | 70 |  | as estimated | yes |  |
+| `rho_k103n_efv` | 85 |  | as estimated | yes |  |
+| `rho_k65r_ftc` | 29 |  | as estimated | yes |  |
+| `rho_k65r_tfv` | 43 |  | as estimated | yes |  |
+| `rho_m184v_ftc` | 1186 |  | as estimated | yes |  |
+| `rho_m184v_tfv` | 3 |  | as estimated | yes |  |
+| `rho_y181c_efv` | 2.6 |  | as estimated | yes |  |
+| `s_g190s` | 0.79 |  | as estimated | yes |  |
+| `s_k103n` | 0.3 |  | as estimated | yes |  |
+| `s_k65r` | 0.41 |  | as estimated | yes |  |
+| `s_m184v` | 0.46 |  | as estimated | yes |  |
+| `s_y181c` | 0.26 |  | as estimated | yes |  |
+| `sigma_g190s_efv` | -0.4 |  | as estimated | yes |  |
+| `sigma_k103n_efv` | -0.17 |  | as estimated | yes |  |
+| `sigma_k65r_ftc` | -0.04 |  | as estimated | yes |  |
+| `sigma_k65r_tfv` | 0 |  | as estimated | yes |  |
+| `sigma_m184v_ftc` | -0.49 |  | as estimated | yes |  |
+| `sigma_m184v_tfv` | -0.27 |  | as estimated | yes |  |
+| `sigma_y181c_efv` | -0.11 |  | as estimated | yes |  |
+| `start_suppressed` | 0 |  | as estimated | yes |  |
+| `tau_ecl` | 1 | day | as estimated | yes |  |
+| `tend` | 336 | day | as estimated | yes |  |
+| `u_g190s` | 2.2e-05 |  | as estimated | yes |  |
+| `u_k103n` | 1.5e-06 |  | as estimated | yes |  |
+| `u_k65r` | 1.1e-05 |  | as estimated | yes |  |
+| `u_m184v` | 1.1e-05 |  | as estimated | yes |  |
+| `u_y181c` | 1.1e-05 |  | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +124,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_tfv, central_tfv, peripheral1_tfv, depot_ftc, central_ftc, peripheral1_ftc, inf_wt, inf_k103n … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot_tfv, central_tfv, peripheral1_tfv, depot_ftc, central_ftc, peripheral1_ftc, inf_wt, inf_k103n …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates HIV_VLOAD), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +137,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +178,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Befavirenz%5D%20Efavirenz_Sanche2017_nlmixr2lib_tenofovir_emtricitabine_qsp&amp;body=Drug%3A%20efavirenz%0ARecord%3A%20Efavirenz_Sanche2017_nlmixr2lib_tenofovir_emtricitabine_qsp%0APaper%3A%20Sanche_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_efavirenz%2FEfavirenz_Sanche2017_nlmixr2lib_tenofovir_emtricitabine_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Befavirenz%5D%20Efavirenz_Sanche2017_nlmixr2lib_tenofovir_emtricitabine_qsp&amp;body=Drug%3A%20efavirenz%0ARecord%3A%20Efavirenz_Sanche2017_nlmixr2lib_tenofovir_emtricitabine_qsp%0APaper%3A%20Sanche_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_efavirenz%2FEfavirenz_Sanche2017_nlmixr2lib_tenofovir_emtricitabine_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -5,15 +5,15 @@
 
 # upadacitinib — `Upadacitinib_Klnder2018_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="upadacitinib" model-id="Upadacitinib_Klnder2018_nlmixr2lib" status="accepted_with_caveats" stale="false" population="healthy subjects and subjects with rheumatoid arthritis" measured-compound="upadacitinib" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="upadacitinib" model-id="Upadacitinib_Klnder2018_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="upadacitinib" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Klünder B, Mohamed MF, Othman AA. Population Pharmacokinetics of Upadacitinib in Healthy Subjects and Subjects with Rheumatoid Arthritis: Analyses of Phase I and II Clinical Trials. Clinical pharmacokinetics 57(8):977–988 (2018).
   ·  DOI: [10.1007/s40262-017-0605-6](https://doi.org/10.1007/s40262-017-0605-6)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Klunder_2017_upadacitinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Klunder_2017_upadacitinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, DIS_HEALTHY = 0, SEXF = 0, WT = 76, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Klunder_2017_upadacitinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Klunder_2017_upadacitinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, DIS_HEALTHY = 0, SEXF = 0, WT = 76, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Klünder B, Mohamed MF, Othman AA. Population Pharmacokinetics of Upadacitinib i
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_upadacitinib/Upadacitinib_Klnder2018_nlmixr2lib/Upadacitinib_Klnder2018_nlmixr2lib.svg" alt="Upadacitinib_Klnder2018_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +44,33 @@ Klünder B, Mohamed MF, Othman AA. Population Pharmacokinetics of Upadacitinib i
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_upadacitinib/Upadacitinib_Klnder2018_nlmixr2lib/Upadacitinib_Klnder2018_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Klunder_2017_upadacitinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_crcl_cl` | 0.32 |  | as estimated |  |
+| `e_sexf_cl` | -0.1508 |  | as estimated |  |
+| `e_sexf_vc` | -0.2877 |  | as estimated |  |
+| `e_wt_vc` | 0.5 |  | as estimated |  |
+| `lcl_h` | 3.681 | L/h | as estimated | 16.1 |
+| `lcl_ra` | 3.407 | L/h | as estimated | 26.45 |
+| `lka` | 12.3 | 1/h | log (shown back-transformed) |  |
+| `lq` | 3.23 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.48 | h | log (shown back-transformed) |  |
+| `lvc_h` | 4.984 | L | as estimated | 14.07 |
+| `lvc_ra` | 4.984 | L | as estimated | 27.5 |
+| `lvp` | 64.3 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.25). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +83,6 @@ Klünder B, Mohamed MF, Othman AA. Population Pharmacokinetics of Upadacitinib i
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[alag1].value`: this record has 0.48, the second reading 0.47; it also differs on 11 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -92,44 +110,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 **Interpretation flags:**
 - imported from nlmixr2lib model Klunder_2017_upadacitinib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.25 (4/16 fields) | 12 |
-
-<details><summary>12 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[alag1].value` | 0.48 | 0.47 | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f].covariate_forms` | [] | ['power'] | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f].value` | 39.7 | 37.8 | mismatch |
-| `gpt-oss-120b` | `parameters[isvvc in healthy subjects]` |  | 10 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka (1/h)b].value` | 12.3 | 8.37 | mismatch |
-| `gpt-oss-120b` | `parameters[q/f].value` | 3.23 | 2.79 | mismatch |
-| `gpt-oss-120b` | `parameters[ratio of cl/f in ra patients compared with healthy subjects (θ1)c].value` | 0.76 | 0.7 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_f_crcl_power]` |  | 0.23 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q314_crcl_power]` | 0.32 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q319_body_weight_power].value` | 0.50 | 0.36 | mismatch |
-| `gpt-oss-120b` | `parameters[vc/f].value` | 146 | 139 | mismatch |
-| `gpt-oss-120b` | `parameters[vp/f].value` | 64.3 | 53.9 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -244,5 +227,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bupadacitinib%5D%20Upadacitinib_Klnder2018_nlmixr2lib&amp;body=Drug%3A%20upadacitinib%0ARecord%3A%20Upadacitinib_Klnder2018_nlmixr2lib%0APaper%3A%20Kl%C3%BCnder_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_upadacitinib%2FUpadacitinib_Klnder2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 01:01 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bupadacitinib%5D%20Upadacitinib_Klnder2018_nlmixr2lib&amp;body=Drug%3A%20upadacitinib%0ARecord%3A%20Upadacitinib_Klnder2018_nlmixr2lib%0APaper%3A%20Kl%C3%BCnder_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_upadacitinib%2FUpadacitinib_Klnder2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -5,14 +5,14 @@
 
 # Propylene glycol — `PropyleneGlycol_DeCock2012_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="Propylene glycol" model-id="PropyleneGlycol_DeCock2012_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="propylene glycol" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 not matched (stem DeCock_2012)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`DeCock_2012_propyleneGlycol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/DeCock_2012_propyleneGlycol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_PB = 0, PNA = 0.0986, WT = 2.72, WT_BIRTH = 2.72, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`DeCock_2012_propyleneGlycol`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/DeCock_2012_propyleneGlycol.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_PB = 0, PNA = 0.0986, WT = 2.72, WT_BIRTH = 2.72, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem DeCock_2012)
 
 **Structure:** 1-compartment, IV mammillary model — template `PK_1C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 2 extracted.  
+**Parameters:** 2 mapped to a Modelica template; the nlmixr2lib model has 6 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_propylene_glycol/PropyleneGlycol_DeCock2012_nlmixr2lib/PropyleneGlycol_DeCock2012_nlmixr2lib.svg" alt="PropyleneGlycol_DeCock2012_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -38,6 +38,20 @@ not matched (stem DeCock_2012)
 | vc | V1 | 0.967 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_propylene_glycol/PropyleneGlycol_DeCock2012_nlmixr2lib/PropyleneGlycol_DeCock2012_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `DeCock_2012_propyleneGlycol` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_conmedpb_vc` | 0.571 |  | as estimated |
+| `e_pna_cl` | 0.201 |  | as estimated |
+| `e_wt_vc` | 1.45 |  | as estimated |
+| `e_wtbirth_cl` | 1.69 |  | as estimated |
+| `lcl` | 0.0849 | L/h | log (shown back-transformed) |
+| `lvc` | 0.967 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -80,7 +94,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -181,5 +195,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpropylene_glycol%5D%20PropyleneGlycol_DeCock2012_nlmixr2lib&amp;body=Drug%3A%20propylene_glycol%0ARecord%3A%20PropyleneGlycol_DeCock2012_nlmixr2lib%0APaper%3A%20DeCock_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_propylene_glycol%2FPropyleneGlycol_DeCock2012_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpropylene_glycol%5D%20PropyleneGlycol_DeCock2012_nlmixr2lib&amp;body=Drug%3A%20propylene_glycol%0ARecord%3A%20PropyleneGlycol_DeCock2012_nlmixr2lib%0APaper%3A%20DeCock_2012%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_propylene_glycol%2FPropyleneGlycol_DeCock2012_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

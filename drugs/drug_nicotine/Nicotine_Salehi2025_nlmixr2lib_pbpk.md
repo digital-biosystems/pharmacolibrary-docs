@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states effect, buccal_slab1, buccal_slab2, buccal_slab3, buccal_slab4, buccal_slab5, buccal_slab6, buccal_slab7 … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="nicotine" model-id="Nicotine_Salehi2025_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="nicotine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Salehi_2025)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Salehi_2025_nicotine_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Salehi_2025_nicotine_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 92, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Salehi_2025_nicotine_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Salehi_2025_nicotine_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 92, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,93 @@ not matched (stem Salehi_2025)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 72 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Salehi_2025_nicotine_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `BMHRC` | 0.00427 | mg/L | as estimated | yes |
+| `BMLURC` | 0.00235 | mg/L | as estimated | yes |
+| `CANT50` | 0.0152 | mg/L | as estimated | yes |
+| `CLKC` | 0.21 | L/h/kg^0.75 | as estimated | yes |
+| `CLKMC` | 0.0125 | L/h/kg^0.75 | as estimated | yes |
+| `CLLMC` | 0.07 | L/h/kg^0.75 | as estimated | yes |
+| `CLMC` | 1.35 | L/h/kg | as estimated | yes |
+| `DBUC` | 1.2e-05 | cm^2/s | as estimated |  |
+| `FA` | 0.67 |  | as estimated | yes |
+| `FNC` | 0.8 |  | as estimated | yes |
+| `FNG` | 0.1 |  | as estimated | yes |
+| `FSWAL` | 1 |  | as estimated | yes |
+| `FTISE` | 0.46 |  | as estimated |  |
+| `FTISM` | 0.46 |  | as estimated |  |
+| `GCLC` | 0.1 | L/h/kg^0.75 | as estimated | yes |
+| `HRO` | 61.1 | beats/min | as estimated | yes |
+| `KA1` | 0.8 | 1/h | as estimated |  |
+| `KANT` | 1.662 | 1/h | as estimated | yes |
+| `KBH` | 0 | mg/L | as estimated | yes |
+| `KBLU` | 0 | mg/L | as estimated | yes |
+| `KREL` | 1.883 | 1/h | as estimated |  |
+| `LBUC` | 0.175 | cm | as estimated |  |
+| `MW` | 162.2 | g/mol | as estimated | yes |
+| `MWCOT` | 178 | g/mol | as estimated | yes |
+| `MWGLU` | 338 | g/mol | as estimated | yes |
+| `PBR` | 3 |  | as estimated | yes |
+| `PF` | 0.8 |  | as estimated | yes |
+| `PH` | 1.6 |  | as estimated | yes |
+| `PL` | 7.5 |  | as estimated | yes |
+| `PLU` | 0.9 |  | as estimated | yes |
+| `PM` | 1.5 |  | as estimated | yes |
+| `PMF` | 0.5 |  | as estimated | yes |
+| `PML` | 2 |  | as estimated | yes |
+| `PMM` | 1.5 |  | as estimated | yes |
+| `PMR` | 1.5 |  | as estimated | yes |
+| `PMS` | 1 |  | as estimated | yes |
+| `PR` | 7.5 |  | as estimated | yes |
+| `PS` | 1.5 |  | as estimated | yes |
+| `PSK` | 1.5 |  | as estimated | yes |
+| `QBC` | 0.12 |  | as estimated | yes |
+| `QBUC` | 0.0215 |  | as estimated | yes |
+| `QCAC` | 0.025 |  | as estimated | yes |
+| `QCC` | 16 | L/h/kg^0.75 | as estimated | yes |
+| `QFC` | 0.068 |  | as estimated | yes |
+| `QHC` | 0.04 |  | as estimated | yes |
+| `QLC` | 0.26 |  | as estimated | yes |
+| `QMC` | 0.14 |  | as estimated | yes |
+| `QRC` | 0.19 |  | as estimated | yes |
+| `QSC` | 0.08 |  | as estimated | yes |
+| `QSKC` | 0.05 |  | as estimated | yes |
+| `QTAC` | 0.007 |  | as estimated | yes |
+| `SABU` | 103.1 | cm^2 | as estimated | yes |
+| `SACA` | 199.5 | cm^2 | as estimated | yes |
+| `SAPUL` | 5.4e+05 | cm^2 | as estimated | yes |
+| `SATA` | 163.6 | cm^2 | as estimated | yes |
+| `SPD` | 933.7 |  | as estimated | yes |
+| `TUSE` | 0.5 | h | as estimated |  |
+| `VABC` | 0.02 |  | as estimated | yes |
+| `VBC` | 0.02 |  | as estimated | yes |
+| `VFC` | 0.258 |  | as estimated | yes |
+| `VGDC` | 1 | L/kg | as estimated | yes |
+| `VHC` | 0.0044 |  | as estimated | yes |
+| `VLC` | 0.024 |  | as estimated | yes |
+| `VMC` | 0.34 |  | as estimated | yes |
+| `VRC` | 0.03 |  | as estimated | yes |
+| `VSKC` | 0.042 |  | as estimated | yes |
+| `VSLOWC` | 0.08 |  | as estimated | yes |
+| `VVBC` | 0.05 |  | as estimated | yes |
+| `WTBU` | 0.0065 | cm | as estimated | yes |
+| `WTCA` | 0.0065 | cm | as estimated | yes |
+| `WTPUL` | 3.6e-05 | cm | as estimated | yes |
+| `WTTA` | 0.0065 | cm | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +125,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states effect, buccal_slab1, buccal_slab2, buccal_slab3, buccal_slab4, buccal_slab5, buccal_slab6, buccal_slab7 … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states effect, buccal_slab1, buccal_slab2, buccal_slab3, buccal_slab4, buccal_slab5, buccal_slab6, buccal_slab7 …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +138,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +179,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnicotine%5D%20Nicotine_Salehi2025_nlmixr2lib_pbpk&amp;body=Drug%3A%20nicotine%0ARecord%3A%20Nicotine_Salehi2025_nlmixr2lib_pbpk%0APaper%3A%20Salehi_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nicotine%2FNicotine_Salehi2025_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnicotine%5D%20Nicotine_Salehi2025_nlmixr2lib_pbpk&amp;body=Drug%3A%20nicotine%0ARecord%3A%20Nicotine_Salehi2025_nlmixr2lib_pbpk%0APaper%3A%20Salehi_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nicotine%2FNicotine_Salehi2025_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot2, depot3, central_m3g, central_m6g (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="morphine" model-id="Morphine_Franken2016_nlmixr2lib" status="needs_review" stale="false" population="terminally ill adult patients" measured-compound="morphine" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="morphine" model-id="Morphine_Franken2016_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="morphine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Franken LG, Masman AD, de Winter BC, Koch BC, Baar FP, Tibboel D et al. Pharmacokinetics of Morphine, Morphine-3-Glucuronide and Morphine-6-Glucuronide in Terminally Ill Adult Patients. Clinical pharmacokinetics 55(6):697–709 (2016).
   ·  DOI: [10.1007/s40262-015-0345-4](https://doi.org/10.1007/s40262-015-0345-4)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Franken_2015_morphine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Franken_2015_morphine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, CRCL = 100, TTD = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Franken_2015_morphine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Franken_2015_morphine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, CRCL = 100, TTD = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,41 @@ Franken LG, Masman AD, de Winter BC, Koch BC, Baar FP, Tibboel D et al. Pharmaco
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 20 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Franken_2015_morphine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_alb_cl_m3g` | 1.1 |  | as estimated |  |  |
+| `e_alb_cl_m6g` | 1.1 |  | as estimated |  |  |
+| `e_crcl_cl_m3g` | 0.673 |  | as estimated |  |  |
+| `e_crcl_cl_m6g` | 0.673 |  | as estimated |  |  |
+| `fm_m3g` | 0.55 |  | as estimated | yes |  |
+| `fm_m6g` | 0.1 |  | as estimated | yes |  |
+| `lcl` | 47.5 | L/h | log (shown back-transformed) |  | 53.4 |
+| `lcl_m3g` | 1.44 | L/h | log (shown back-transformed) |  | 29.3 |
+| `lcl_m6g` | 1.78 | L/h | log (shown back-transformed) |  | 34.3 |
+| `lfdepot` | 0.3 |  | log (shown back-transformed) |  | 37.8 |
+| `lka_oral_cr` | 0.8 | 1/h | log (shown back-transformed) | yes |  |
+| `lka_oral_ir` | 6 | 1/h | log (shown back-transformed) | yes |  |
+| `lka_sc` | 10 | 1/h | log (shown back-transformed) | yes |  |
+| `lq` | 76.1 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 190 | L | log (shown back-transformed) |  |  |
+| `lvc_m3g` | 8.02 | L | log (shown back-transformed) |  | 151.7 |
+| `lvc_m6g` | 8.24 | L | log (shown back-transformed) |  | 143 |
+| `lvp` | 243 | L | log (shown back-transformed) |  |  |
+| `ttd_d` | 17.6 | L/h | as estimated |  |  |
+| `ttd_rate` | 0.13 | 1/day | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,26 +74,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot2, depot3, central_m3g, central_m6g (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot2, depot3, central_m3g, central_m6g), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates TTD), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Franken_2015_morphine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table Tab2: unbound_uncertainty
-- table Tab2: unparsed_numeric_cell
-- table Tab2: representations disagree; selected evidence retained, not merged
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -107,5 +128,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmorphine%5D%20Morphine_Franken2016_nlmixr2lib&amp;body=Drug%3A%20morphine%0ARecord%3A%20Morphine_Franken2016_nlmixr2lib%0APaper%3A%20Franken_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_morphine%2FMorphine_Franken2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-20 07:14 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmorphine%5D%20Morphine_Franken2016_nlmixr2lib&amp;body=Drug%3A%20morphine%0ARecord%3A%20Morphine_Franken2016_nlmixr2lib%0APaper%3A%20Franken_2016%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_morphine%2FMorphine_Franken2016_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

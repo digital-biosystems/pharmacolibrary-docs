@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 5 mg oral (L04AD02)",
  "model_id": "Tacrolimus_Quintairos2021_nlmixr2lib",
  "molar_masses": {
-  "C_central": 0.8040182
+  "C_central": 0.8040182,
+  "C_peripheral1": 0.8040182
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 4.583333333333333e-06,

@@ -5,7 +5,7 @@
 
 # siltuximab — `Siltuximab_Nikanjam2019_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="siltuximab" model-id="Siltuximab_Nikanjam2019_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="siltuximab" parameterization="mechanistic" topology="2C"></div>
 
@@ -13,7 +13,7 @@
 Nikanjam M, Yang J, Capparelli EV. Population pharmacokinetics of siltuximab: impact of disease state. Cancer chemotherapy and pharmacology 84(5):993–1001 (2019).
   ·  DOI: [10.1007/s00280-019-03939-7](https://doi.org/10.1007/s00280-019-03939-7)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Nikanjam_2019_siltuximab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Nikanjam_2019_siltuximab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, ALT = 19, CREAT = 0.9, DIS_CASTLEMAN = 0, DIS_HEALTHY = 0, DIS_SMM = 0, WT = 73, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Nikanjam_2019_siltuximab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Nikanjam_2019_siltuximab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 4.2, ALT = 19, CREAT = 0.9, DIS_CASTLEMAN = 0, DIS_HEALTHY = 0, DIS_SMM = 0, WT = 73, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Nikanjam M, Yang J, Capparelli EV. Population pharmacokinetics of siltuximab: im
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 13 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_siltuximab/Siltuximab_Nikanjam2019_nlmixr2lib/Siltuximab_Nikanjam2019_nlmixr2lib.svg" alt="Siltuximab_Nikanjam2019_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -41,6 +41,27 @@ Nikanjam M, Yang J, Capparelli EV. Population pharmacokinetics of siltuximab: im
 | vp | V2 | 6.94835 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_siltuximab/Siltuximab_Nikanjam2019_nlmixr2lib/Siltuximab_Nikanjam2019_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Nikanjam_2019_siltuximab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_alb_cl` | -0.84 |  | as estimated |
+| `e_alb_vc_vp` | -0.35 |  | as estimated |
+| `e_alt_cl` | -0.096 |  | as estimated |
+| `e_cd_cl` | 1.24 |  | as estimated |
+| `e_creat_vc_vp` | 0.16 |  | as estimated |
+| `e_healthy_cl` | 0.77 |  | as estimated |
+| `e_healthy_vc_vp` | 0.83 |  | as estimated |
+| `e_smm_vc_vp` | 0.77 |  | as estimated |
+| `e_wt_vc_vp` | 0.65 |  | as estimated |
+| `lcl` | 0.214 | L/day | log (shown back-transformed) |
+| `lq` | 0.624 | L/day | log (shown back-transformed) |
+| `lvc` | 3.66 | L | log (shown back-transformed) |
+| `lvp` | 3.13 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -85,7 +106,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -194,5 +215,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsiltuximab%5D%20Siltuximab_Nikanjam2019_nlmixr2lib&amp;body=Drug%3A%20siltuximab%0ARecord%3A%20Siltuximab_Nikanjam2019_nlmixr2lib%0APaper%3A%20Nikanjam_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_siltuximab%2FSiltuximab_Nikanjam2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 00:33 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsiltuximab%5D%20Siltuximab_Nikanjam2019_nlmixr2lib&amp;body=Drug%3A%20siltuximab%0ARecord%3A%20Siltuximab_Nikanjam2019_nlmixr2lib%0APaper%3A%20Nikanjam_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_siltuximab%2FSiltuximab_Nikanjam2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

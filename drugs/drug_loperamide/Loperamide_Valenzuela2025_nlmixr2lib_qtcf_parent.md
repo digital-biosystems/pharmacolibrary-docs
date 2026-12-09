@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states effect (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="loperamide" model-id="Loperamide_Valenzuela2025_nlmixr2lib_qtcf_parent" status="needs_review" stale="false" population="healthy adults" measured-compound="loperamide" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="loperamide" model-id="Loperamide_Valenzuela2025_nlmixr2lib_qtcf_parent" status="needs_review" stale="false" population="" measured-compound="loperamide" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Valenzuela B, Gisleskog PO, Cirillo I, Coenen E, Ariyawansa J, Ali SR et al. Evaluation of the Effect of Loperamide on the Cardiac Repolarization Interval Using Exposure-Response Analysis. Clinical and translational science 18(2):e70114 (2025).
   ·  DOI: [10.1111/cts.70114](https://doi.org/10.1111/cts.70114)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Valenzuela_2025_loperamide_QTcF_parent`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Valenzuela_2025_loperamide_QTcF_parent.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_HIGH = 0, OCC = 0, QTC_BL = 400, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Valenzuela_2025_loperamide_QTcF_parent`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Valenzuela_2025_loperamide_QTcF_parent.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_HIGH = 0, OCC = 0, QTC_BL = 400, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,36 @@ Valenzuela B, Gisleskog PO, Cirillo I, Coenen E, Ariyawansa J, Ali SR et al. Eva
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Valenzuela_2025_loperamide_QTcF_parent` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e0` | -1.76 | ms | as estimated |  |  |
+| `e_qtc_bl_e0` | -0.173 | ms/ms | as estimated |  |  |
+| `lcl` | 293 | L/h | log (shown back-transformed) |  |  |
+| `ld1` | 0.551 | h | log (shown back-transformed) |  |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 43.5 |
+| `lfdepot_highdose` | 0.1823 |  | as estimated |  |  |
+| `lka` | 1.19 | 1/h | log (shown back-transformed) |  | 98.6 |
+| `lka_highdose` | 1.437 | 1/h | as estimated |  |  |
+| `lke0` | 0.024 | 1/h | log (shown back-transformed) |  | 125.6 |
+| `lq` | 219 | L/h | log (shown back-transformed) |  |  |
+| `ltlag` | 0.149 | h | log (shown back-transformed) |  |  |
+| `ltlag_highdose` | -1.306 | h | as estimated |  |  |
+| `lvc` | 3380 | L | log (shown back-transformed) |  | 19.6 |
+| `lvp` | 1770 | L | log (shown back-transformed) |  |  |
+| `slope` | 2.91 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,67 +69,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states effect (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states effect), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Valenzuela_2025_loperamide_QTcF_parent (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell cts70114-tbl-0002:row9:col2 = '0.00001 (−)'
-- unparsed cell Valenzuela_2025_table_1:row1:col2 = '(5.3)'
-- unparsed cell Valenzuela_2025_table_1:row1:col6 = '(5.12)'
-- unparsed cell Valenzuela_2025_table_1:row2:col2 = '(6.8)'
-- unparsed cell Valenzuela_2025_table_1:row2:col3 = '19.6%'
-- unparsed cell Valenzuela_2025_table_1:row2:col4 = '(16.2)'
-- unparsed cell Valenzuela_2025_table_1:row2:col6 = '(5.98)'
-- unparsed cell Valenzuela_2025_table_1:row2:col7 = '32.3%'
-- unparsed cell Valenzuela_2025_table_1:row2:col8 = '(13.3)'
-- unparsed cell Valenzuela_2025_table_1:row3:col2 = '(6.2)'
-- unparsed cell Valenzuela_2025_table_1:row3:col6 = '(11.2)'
-- unparsed cell Valenzuela_2025_table_1:row4:col2 = '(10.9)'
-- unparsed cell Valenzuela_2025_table_1:row4:col6 = '(14.7)'
-- unparsed cell Valenzuela_2025_table_1:row5:col3 = '43.5%'
-- unparsed cell Valenzuela_2025_table_1:row5:col4 = '(7.51)'
-- unparsed cell Valenzuela_2025_table_1:row5:col7 = '20.8%'
-- unparsed cell Valenzuela_2025_table_1:row5:col8 = '(11.8)'
-- unparsed cell Valenzuela_2025_table_1:row6:col2 = '(3.26)'
-- unparsed cell Valenzuela_2025_table_1:row6:col6 = '(3.13)'
-- unparsed cell Valenzuela_2025_table_1:row7:col2 = '(10.2)'
-- unparsed cell Valenzuela_2025_table_1:row7:col3 = '98.6%'
-- unparsed cell Valenzuela_2025_table_1:row7:col4 = '(10.9)'
-- unparsed cell Valenzuela_2025_table_1:row7:col6 = '(7.98)'
-- unparsed cell Valenzuela_2025_table_1:row7:col7 = '40.6%'
-- unparsed cell Valenzuela_2025_table_1:row7:col8 = '(11.7)'
-- unparsed cell Valenzuela_2025_table_1:row8:col2 = '(12.1)'
-- unparsed cell Valenzuela_2025_table_1:row8:col6 = '(12.9)'
-- unparsed cell Valenzuela_2025_table_1:row9:col2 = '(14.7)'
-- unparsed cell Valenzuela_2025_table_1:row9:col3 = '76.2% a'
-- unparsed cell Valenzuela_2025_table_1:row9:col4 = '(9.91)'
-- unparsed cell Valenzuela_2025_table_1:row9:col6 = '(12.0)'
-- unparsed cell Valenzuela_2025_table_1:row9:col7 = '59.3% a'
-- unparsed cell Valenzuela_2025_table_1:row9:col8 = '(9.10)'
-- unparsed cell Valenzuela_2025_table_1:row10:col2 = '(10.2)'
-- unparsed cell Valenzuela_2025_table_1:row10:col6 = '(6.86)'
-- unparsed cell Valenzuela_2025_table_1:row11:col2 = '(4.34)'
-- unparsed cell Valenzuela_2025_table_1:row11:col3 = '72.9% a'
-- unparsed cell Valenzuela_2025_table_1:row11:col4 = '(9.51)'
-- unparsed cell Valenzuela_2025_table_1:row11:col6 = '(10.7)'
-- unparsed cell Valenzuela_2025_table_1:row11:col7 = '97.1% a'
-- unparsed cell Valenzuela_2025_table_1:row11:col8 = '(9.33)'
-- unparsed cell Valenzuela_2025_table_1:row12:col2 = '(5.8)'
-- unparsed cell Valenzuela_2025_table_1:row12:col6 = '(4.29)'
-- companion parameter table 1 transcribed (24 record(s))
-- LLM selected parameter table(s) 1, 2
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -148,5 +123,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bloperamide%5D%20Loperamide_Valenzuela2025_nlmixr2lib_qtcf_parent&amp;body=Drug%3A%20loperamide%0ARecord%3A%20Loperamide_Valenzuela2025_nlmixr2lib_qtcf_parent%0APaper%3A%20Valenzuela_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_loperamide%2FLoperamide_Valenzuela2025_nlmixr2lib_qtcf_parent%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-04 19:01 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bloperamide%5D%20Loperamide_Valenzuela2025_nlmixr2lib_qtcf_parent&amp;body=Drug%3A%20loperamide%0ARecord%3A%20Loperamide_Valenzuela2025_nlmixr2lib_qtcf_parent%0APaper%3A%20Valenzuela_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_loperamide%2FLoperamide_Valenzuela2025_nlmixr2lib_qtcf_parent%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

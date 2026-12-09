@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_mefloquine, central_mefloquine, peripheral1_mefloquine, depot_artesunate, central_artesunate, peripheral1_artesunate, parasites (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="mefloquine" model-id="Mefloquine_Mim2026_nlmixr2lib_artesunate_mouse" status="needs_review" stale="false" population="P. berghei-infected mice" measured-compound="mefloquine" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="mefloquine" model-id="Mefloquine_Mim2026_nlmixr2lib_artesunate_mouse" status="needs_review" stale="false" population="" measured-compound="mefloquine" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Mim SR, Vieira Santos V, Pereira LC, Pica K, Miranda ALLdS, Quadros HC et al. Pharmacokinetic and pharmacodynamic modeling of anti-plasmodial drugs mefloquine plus artesunate: insights on translational application. Antimicrobial agents and chemotherapy 70(3):e0171725 (2026).
   ·  DOI: [10.1128/aac.01717-25](https://doi.org/10.1128/aac.01717-25)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mim_2026_mefloquine_artesunate_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Mim_2026_mefloquine_artesunate_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mim_2026_mefloquine_artesunate_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Mim_2026_mefloquine_artesunate_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -23,25 +23,44 @@ Mim SR, Vieira Santos V, Pereira LC, Pica K, Miranda ALLdS, Quadros HC et al. Ph
 
 **Dosing:** iv.
 
-**Dosed compound ≠ measured compound:** dosed mefloquine + artesunate (ASMQ, oral), measured mefloquine.
-
 > **Species: mouse.** This record comes from an animal study (mouse), not from people. The values, the model and its simulation are shown as the paper reports them — they describe that system, not human pharmacology (read from the LLM relevance screen, p(non-human) 1.00).
 
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 14 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Mim_2026_mefloquine_artesunate_mouse` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `lcl_artesunate` | 3.286 | L/h/kg | log (shown back-transformed) |  | 0.1 |
+| `lcl_mefloquine` | 0.286 | L/h/kg | log (shown back-transformed) |  | 0.1 |
+| `lic50_artesunate` | 0.0044 | mg/L | log (shown back-transformed) |  | 0.1 |
+| `lic50_mefloquine` | 0.011 | mg/L | log (shown back-transformed) |  | 0.1 |
+| `lka_artesunate` | 0.6 | 1/h | log (shown back-transformed) | yes | 0.1 |
+| `lka_mefloquine` | 0.28 | 1/h | log (shown back-transformed) |  | 0.1 |
+| `lkout` | 0.08 | 1/h | log (shown back-transformed) | yes | 0.1 |
+| `lq_artesunate` | 19.21 | L/h/kg | log (shown back-transformed) |  | 0.1 |
+| `lq_mefloquine` | 20.64 | L/h/kg | log (shown back-transformed) |  | 0.1 |
+| `lrbase` | 17.8 | % | log (shown back-transformed) | yes | 0.1 |
+| `lvc_artesunate` | 1.921 | L/kg | log (shown back-transformed) |  | 0.1 |
+| `lvc_mefloquine` | 4.04 | L/kg | log (shown back-transformed) |  | 0.1 |
+| `lvp_artesunate` | 11.34 | L/kg | log (shown back-transformed) | yes | 0.1 |
+| `lvp_mefloquine` | 41.82 | L/kg | log (shown back-transformed) |  | 0.1 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.5). Primary extraction retained.">cross-check: disputed</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="Animal study (mouse), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">mouse</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -51,54 +70,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_mefloquine, central_mefloquine, peripheral1_mefloquine, depot_artesunate, central_artesunate, peripheral1_artesunate, parasites (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot_mefloquine, central_mefloquine, peripheral1_mefloquine, depot_artesunate, central_artesunate, peripheral1_artesunate, parasites), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has mefloquine + artesunate (ASMQ, oral), the second reading mefloquine; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Mim_2026_mefloquine_artesunate_mouse (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Mim_2026_table_1:row2:col1 = '4039.63 11.2'
-- unparsed cell Mim_2026_table_1:row3:col1 = '41817.36 25.7'
-- companion parameter table 1 transcribed (14 record(s))
-- unparsed cell Mim_2026_table_2:row1:col2 = '0.6 (fixed) NA a'
-- companion parameter table 2 transcribed (12 record(s))
-- LLM selected parameter table(s) 1, 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `glm-5.3-flash`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.5 (4/8 fields) | 4 |
-
-<details><summary>4 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['artesunate', 'dihydroartemisinin', 'hydrolysis']] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[inter-compartmental clearance, q].value` | 16954.46 |  | mismatch |
-| `gpt-oss-120b` | `parameters[volume of central compartment, v1 ml/kg]` | 1921.4 |  | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | mefloquine + artesunate (ASMQ, oral) | mefloquine | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -138,5 +123,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmefloquine%5D%20Mefloquine_Mim2026_nlmixr2lib_artesunate_mouse&amp;body=Drug%3A%20mefloquine%0ARecord%3A%20Mefloquine_Mim2026_nlmixr2lib_artesunate_mouse%0APaper%3A%20Mim_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mefloquine%2FMefloquine_Mim2026_nlmixr2lib_artesunate_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 07:25 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmefloquine%5D%20Mefloquine_Mim2026_nlmixr2lib_artesunate_mouse&amp;body=Drug%3A%20mefloquine%0ARecord%3A%20Mefloquine_Mim2026_nlmixr2lib_artesunate_mouse%0APaper%3A%20Mim_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mefloquine%2FMefloquine_Mim2026_nlmixr2lib_artesunate_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

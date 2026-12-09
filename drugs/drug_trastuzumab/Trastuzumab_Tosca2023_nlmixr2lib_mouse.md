@@ -14,7 +14,7 @@
 ## Citation
 not matched (stem Tosca_2023)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tosca_2023_trastuzumab_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tosca_2023_trastuzumab_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tosca_2023_trastuzumab_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tosca_2023_trastuzumab_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ not matched (stem Tosca_2023)
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 6 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_trastuzumab v1_f_trastuzumab q_f_trastuzumab v2_f_trastuzumab kabs_trastuzumab"></div>
 
@@ -43,6 +43,20 @@ not matched (stem Tosca_2023)
 | ka | kabs | 0.151 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_trastuzumab/Trastuzumab_Tosca2023_nlmixr2lib_mouse/Trastuzumab_Tosca2023_nlmixr2lib_mouse_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Tosca_2023_trastuzumab_mouse` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `lcl` | 1.53e-05 | L/h | log (shown back-transformed) |
+| `lfdepot` | 0.5557 |  | log (shown back-transformed) |
+| `lka` | 0.151 | 1/h | log (shown back-transformed) |
+| `lq` | 0.000258 | L/h | log (shown back-transformed) |
+| `lvc` | 0.00245 | L | log (shown back-transformed) |
+| `lvp` | 0.00222 | L | log (shown back-transformed) |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -84,7 +98,7 @@ No model template covers this structure. Extracted — trastuzumab: CL/F 1.53e-0
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -134,5 +148,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrastuzumab%5D%20Trastuzumab_Tosca2023_nlmixr2lib_mouse&amp;body=Drug%3A%20trastuzumab%0ARecord%3A%20Trastuzumab_Tosca2023_nlmixr2lib_mouse%0APaper%3A%20Tosca_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trastuzumab%2FTrastuzumab_Tosca2023_nlmixr2lib_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrastuzumab%5D%20Trastuzumab_Tosca2023_nlmixr2lib_mouse&amp;body=Drug%3A%20trastuzumab%0ARecord%3A%20Trastuzumab_Tosca2023_nlmixr2lib_mouse%0APaper%3A%20Tosca_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trastuzumab%2FTrastuzumab_Tosca2023_nlmixr2lib_mouse%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

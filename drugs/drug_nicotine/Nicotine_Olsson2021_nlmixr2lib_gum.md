@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_oral, transit1, transit2, transit3, depot_buccal (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="nicotine" model-id="Nicotine_Olsson2021_nlmixr2lib_gum" status="needs_review" stale="false" population="healthy smokers" measured-compound="nicotine" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="nicotine" model-id="Nicotine_Olsson2021_nlmixr2lib_gum" status="needs_review" stale="false" population="" measured-compound="nicotine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine Population Pharmacokinetics in Healthy Smokers After Intravenous, Oral, Buccal and Transdermal Administration. Clinical pharmacokinetics 60(4):541–561 (2021).
   ·  DOI: [10.1007/s40262-020-00960-5](https://doi.org/10.1007/s40262-020-00960-5)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`OlssonGisleskog_2021_nicotine_gum`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/OlssonGisleskog_2021_nicotine_gum.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_NICOTINE_MG = 2, DOSE_NICOTINE_RELEASED_MG = None, FORM_NICOTINE_FRESHMINT = 0, OCC = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`OlssonGisleskog_2021_nicotine_gum`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/OlssonGisleskog_2021_nicotine_gum.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_NICOTINE_MG = 2, DOSE_NICOTINE_RELEASED_MG = None, FORM_NICOTINE_FRESHMINT = 0, OCC = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,42 @@ Olsson Gisleskog PO, Perez Ruixo JJ, Westin Å, Hansson AC, Soons PA. Nicotine P
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 21 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `OlssonGisleskog_2021_nicotine_gum` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_dose_nicotine_mg_ka` | 0.507 |  | as estimated |  |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |  |
+| `fdepot_oral_time_hill` | 6.75 |  | as estimated |  |  |
+| `lcl` | 67.41 | L/h | log (shown back-transformed) | yes | 27.03 |
+| `lfcentral` | 6.93 | mg | log (shown back-transformed) |  | 85.53 |
+| `lfdepot_buccal` | 1 |  | log (shown back-transformed) | yes |  |
+| `lfdepot_oral` | 0.395 |  | log (shown back-transformed) | yes | 71.3 |
+| `lfdepot_oral_t50` | 0.636 | h | log (shown back-transformed) |  | 56.26 |
+| `lfdepot_oral_time_dur` | 13.9 | h | log (shown back-transformed) |  | 84.31 |
+| `lka_classic` | 3.277 | 1/h | as estimated |  |  |
+| `lka_freshmint` | 2.229 | 1/h | as estimated |  |  |
+| `lktr` | 5.53 | 1/h | log (shown back-transformed) |  |  |
+| `logitfdepot_oral_time_max` | 1.109 |  | logit; inverse logit 0.752 |  | 366.6 |
+| `logitfsw` | 0.1886 |  | logit; inverse logit 0.547 |  |  |
+| `lq` | 38.62 | L/h | log (shown back-transformed) | yes |  |
+| `lq2` | 216.3 | L/h | log (shown back-transformed) | yes |  |
+| `ltlag` | 0.0531 | h | log (shown back-transformed) |  | 37.56 |
+| `lvc` | 117.4 | L | log (shown back-transformed) | yes | 68.11 |
+| `lvp` | 130.4 | L | log (shown back-transformed) | yes | 229.5 |
+| `lvp2` | 53.42 | L | log (shown back-transformed) | yes | 75.42 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,61 +75,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_oral, transit1, transit2, transit3, depot_buccal (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot_oral, transit1, transit2, transit3, depot_buccal), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates DOSE_NICOTINE_RELEASED_MG), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model OlssonGisleskog_2021_nicotine_gum (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab5:row5:col2 = '3.4, 17'
-- unparsed cell Tab5:row5:col5 = '1.0, 0.4'
-- unparsed cell Tab5:row8:col4 = '− 75.2'
-- unparsed cell Olsson_2021_table_3:row1:col3 = '62.1 to 72.7'
-- unparsed cell Olsson_2021_table_3:row2:col3 = '91.8 to 143'
-- unparsed cell Olsson_2021_table_3:row3:col3 = '34.8 to 42.4'
-- unparsed cell Olsson_2021_table_3:row4:col3 = '76.8 to 184'
-- unparsed cell Olsson_2021_table_3:row5:col3 = '197 to 236'
-- unparsed cell Olsson_2021_table_3:row6:col3 = '42.6 to 64.2'
-- unparsed cell Olsson_2021_table_3:row7:col3 = '3.94 to 5.86'
-- unparsed cell Olsson_2021_table_3:row9:col3 = '22.2 to 31.2'
-- unparsed cell Olsson_2021_table_3:row10:col3 = '46.4 to 87.3'
-- unparsed cell Olsson_2021_table_3:row11:col1 = '− 0.231'
-- unparsed cell Olsson_2021_table_3:row11:col3 = '− 0.431 to − 0.0303'
-- unparsed cell Olsson_2021_table_3:row12:col3 = '50.6 to 98'
-- unparsed cell Olsson_2021_table_3:row13:col3 = '0.317 to 0.789'
-- unparsed cell Olsson_2021_table_3:row14:col3 = '142 to 346'
-- unparsed cell Olsson_2021_table_3:row15:col3 = '56.5 to 107'
-- unparsed cell Olsson_2021_table_3:row17:col3 = '0.0896 to 0.0957'
-- unparsed cell Olsson_2021_table_3:row18:col3 = '0.204 to 0.221'
-- companion parameter table 3 transcribed (37 record(s), model stage 'final')
-- unparsed cell Olsson_2021_table_4:row1:col3 = '0.978 to 2.12'
-- unparsed cell Olsson_2021_table_4:row2:col3 = '32.8 to 46.1'
-- unparsed cell Olsson_2021_table_4:row3:col3 = '14.4 to 30.1'
-- unparsed cell Olsson_2021_table_4:row4:col3 = '0.771 to 6.42'
-- unparsed cell Olsson_2021_table_4:row5:col3 = '4.83 to 5.75'
-- unparsed cell Olsson_2021_table_4:row6:col3 = '0.646 to 3.19'
-- unparsed cell Olsson_2021_table_4:row7:col3 = '35.6 to 119'
-- unparsed cell Olsson_2021_table_4:row8:col3 = '4.74 to 19.9'
-- unparsed cell Olsson_2021_table_4:row9:col3 = '2.92 to 6.93'
-- unparsed cell Olsson_2021_table_4:row11:col3 = '0 to 36.7'
-- unparsed cell Olsson_2021_table_4:row12:col3 = '0 to 94'
-- unparsed cell Olsson_2021_table_4:row13:col3 = '27 to 147'
-- unparsed cell Olsson_2021_table_4:row14:col3 = '0 to 106'
-- unparsed cell Olsson_2021_table_4:row16:col3 = '8.38 to 11.4'
-- unparsed cell Olsson_2021_table_4:row17:col3 = '− 0.0103 to 0.335'
-- companion parameter table 4 transcribed (35 record(s), model stage 'final')
-- companion parameter table 6 transcribed (68 record(s), model stage 'final')
-- LLM selected parameter table(s) 3, 4, 5, 6
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -142,5 +129,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnicotine%5D%20Nicotine_Olsson2021_nlmixr2lib_gum&amp;body=Drug%3A%20nicotine%0ARecord%3A%20Nicotine_Olsson2021_nlmixr2lib_gum%0APaper%3A%20Olsson_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nicotine%2FNicotine_Olsson2021_nlmixr2lib_gum%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 03:40 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnicotine%5D%20Nicotine_Olsson2021_nlmixr2lib_gum&amp;body=Drug%3A%20nicotine%0ARecord%3A%20Nicotine_Olsson2021_nlmixr2lib_gum%0APaper%3A%20Olsson_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nicotine%2FNicotine_Olsson2021_nlmixr2lib_gum%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

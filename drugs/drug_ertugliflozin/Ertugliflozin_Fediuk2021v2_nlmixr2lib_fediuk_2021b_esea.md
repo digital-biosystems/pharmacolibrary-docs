@@ -5,7 +5,7 @@
 
 # ertugliflozin — `Ertugliflozin_Fediuk2021v2_nlmixr2lib_fediuk_2021b_esea`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="ertugliflozin" model-id="Ertugliflozin_Fediuk2021v2_nlmixr2lib_fediuk_2021b_esea" status="accepted_with_caveats" stale="false" population="" measured-compound="ertugliflozin" parameterization="mechanistic" topology="2C"></div>
 
@@ -13,7 +13,7 @@
 Fediuk DJ, Sahasrabudhe V, Dawra VK, Zhou S, Sweeney K. Population Pharmacokinetic Analyses of Ertugliflozin in Select Ethnic Populations. Clinical pharmacology in drug development 10(11):1297–1306 (2021).
   ·  DOI: [10.1002/cpdd.970](https://doi.org/10.1002/cpdd.970)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Fediuk_2021b_ertugliflozin_esea`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Fediuk_2021b_ertugliflozin_esea.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 65, CRCL = 100, DIS_DIAB = 0, FED = 0, FED_MISSING = 0, RACE_ASIAN = 0, REGION_EASTASIA = 0, REGION_SOUTHEASTASIA = 0, SEXF = 0, STUDY_PHASE2 = 0, STUDY_PHASE3 = 0, WT = 85, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Fediuk_2021b_ertugliflozin_esea`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Fediuk_2021b_ertugliflozin_esea.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 65, CRCL = 100, DIS_DIAB = 0, FED = 0, FED_MISSING = 0, RACE_ASIAN = 0, REGION_EASTASIA = 0, REGION_SOUTHEASTASIA = 0, SEXF = 0, STUDY_PHASE2 = 0, STUDY_PHASE3 = 0, WT = 85, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Fediuk DJ, Sahasrabudhe V, Dawra VK, Zhou S, Sweeney K. Population Pharmacokinet
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 22 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_ertugliflozin/Ertugliflozin_Fediuk2021v2_nlmixr2lib_fediuk_2021b_esea/Ertugliflozin_Fediuk2021v2_nlmixr2lib_fediuk_2021b_esea.svg" alt="Ertugliflozin_Fediuk2021v2_nlmixr2lib_fediuk_2021b_esea diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,6 +44,36 @@ Fediuk DJ, Sahasrabudhe V, Dawra VK, Zhou S, Sweeney K. Population Pharmacokinet
 | fdepot | Fab | 1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ertugliflozin/Ertugliflozin_Fediuk2021v2_nlmixr2lib_fediuk_2021b_esea/Ertugliflozin_Fediuk2021v2_nlmixr2lib_fediuk_2021b_esea_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Fediuk_2021b_ertugliflozin_esea` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_vc` | -0.192 |  | as estimated |  |
+| `e_asian_esea_cl` | 1.17 |  | as estimated |  |
+| `e_asian_esea_vc` | 2.48 |  | as estimated |  |
+| `e_crcl_cl` | 0.458 |  | as estimated |  |
+| `e_dis_diab_cl` | 0.921 |  | as estimated |  |
+| `e_fed_fdepot` | 0.0702 |  | as estimated |  |
+| `e_fed_ka` | 0.725 |  | as estimated |  |
+| `e_fed_missing_fdepot` | 0.0681 |  | as estimated |  |
+| `e_fed_missing_ka` | 0.654 |  | as estimated |  |
+| `e_sexf_cl` | 0.96 |  | as estimated |  |
+| `e_sexf_vc` | 1.46 |  | as estimated |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |
+| `expSd_Cc_phase1` | 0.389 |  | as estimated |  |
+| `expSd_Cc_phase23` | 0.837 |  | as estimated |  |
+| `lcl` | 11.9 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 0.329 | 1/h | log (shown back-transformed) |  |
+| `lq` | 7.76 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.226 | h | log (shown back-transformed) |  |
+| `lvc` | 6.51 | L | log (shown back-transformed) |  |
+| `lvp` | 107 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -91,7 +121,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -205,5 +235,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bertugliflozin%5D%20Ertugliflozin_Fediuk2021v2_nlmixr2lib_fediuk_2021b_esea&amp;body=Drug%3A%20ertugliflozin%0ARecord%3A%20Ertugliflozin_Fediuk2021v2_nlmixr2lib_fediuk_2021b_esea%0APaper%3A%20Fediuk_2021_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ertugliflozin%2FErtugliflozin_Fediuk2021v2_nlmixr2lib_fediuk_2021b_esea%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-04 23:46 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bertugliflozin%5D%20Ertugliflozin_Fediuk2021v2_nlmixr2lib_fediuk_2021b_esea&amp;body=Drug%3A%20ertugliflozin%0ARecord%3A%20Ertugliflozin_Fediuk2021v2_nlmixr2lib_fediuk_2021b_esea%0APaper%3A%20Fediuk_2021_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ertugliflozin%2FErtugliflozin_Fediuk2021v2_nlmixr2lib_fediuk_2021b_esea%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

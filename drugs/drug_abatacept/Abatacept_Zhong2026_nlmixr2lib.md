@@ -12,7 +12,7 @@
 ## Citation
 not matched (stem Zhong_2026)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhong_2026_abatacept`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhong_2026_abatacept.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 49, AST = 20, CRCL = 103, DIS_PJIA = 0, HSCT_URD_7OF8 = 0, HSCT_URD_8OF8 = 0, SEXF = 0, WT = 67.9, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhong_2026_abatacept`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhong_2026_abatacept.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 49, AST = 20, CRCL = 103, DIS_PJIA = 0, HSCT_URD_7OF8 = 0, HSCT_URD_8OF8 = 0, SEXF = 0, WT = 67.9, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,13 +24,13 @@ not matched (stem Zhong_2026)
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 19 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_abatacept/Abatacept_Zhong2026_nlmixr2lib/Abatacept_Zhong2026_nlmixr2lib.svg" alt="Abatacept_Zhong2026_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Not simulated": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Not simulated": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_abatacept v1_abatacept q_abatacept v2_abatacept kabs_abatacept fab_abatacept"></div>
 
@@ -44,6 +44,33 @@ not matched (stem Zhong_2026)
 | fdepot | Fab | 0.770299 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abatacept/Abatacept_Zhong2026_nlmixr2lib/Abatacept_Zhong2026_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Zhong_2026_abatacept` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_age_f` | 0.487 |  | as estimated |  |
+| `e_ast_cl` | -0.115 |  | as estimated |  |
+| `e_co7_cl` | -0.326 |  | as estimated |  |
+| `e_co8_cl` | -0.0934 |  | as estimated |  |
+| `e_co8_vc` | 0.257 |  | as estimated |  |
+| `e_crcl_cl` | 0.279 |  | as estimated |  |
+| `e_jia_f` | 3.08 |  | as estimated |  |
+| `e_sexf_cl` | -0.0572 |  | as estimated |  |
+| `e_sexf_vc` | -0.0967 |  | as estimated |  |
+| `e_wt_cl` | 0.876 |  | as estimated |  |
+| `e_wt_f` | -0.506 |  | as estimated |  |
+| `e_wt_vc` | 0.712 |  | as estimated |  |
+| `e_wt_vp` | 0.839 |  | as estimated |  |
+| `lcl` | 0.552 | L/day | log (shown back-transformed) |  |
+| `lka` | 0.1692 | 1/day | log (shown back-transformed) |  |
+| `logitfdepot` | 1.21 |  | logit; inverse logit 0.7703 | 82.18 |
+| `lq` | 0.7272 | L/day | log (shown back-transformed) |  |
+| `lvc` | 3.19 | L | log (shown back-transformed) |  |
+| `lvp` | 5.07 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -93,7 +120,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -198,5 +225,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Babatacept%5D%20Abatacept_Zhong2026_nlmixr2lib&amp;body=Drug%3A%20abatacept%0ARecord%3A%20Abatacept_Zhong2026_nlmixr2lib%0APaper%3A%20Zhong_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_abatacept%2FAbatacept_Zhong2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Babatacept%5D%20Abatacept_Zhong2026_nlmixr2lib&amp;body=Drug%3A%20abatacept%0ARecord%3A%20Abatacept_Zhong2026_nlmixr2lib%0APaper%3A%20Zhong_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_abatacept%2FAbatacept_Zhong2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

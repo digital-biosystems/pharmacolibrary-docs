@@ -5,14 +5,14 @@
 
 # Avibactam — `Avibactam_Dimelow2018_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green">Reproduces paper</span>
+> ## <span class="pk-badge pk-badge--green">Reproduces the nlmixr2lib model</span>
 
 <div class="pk-model-meta" hidden drug="Avibactam" model-id="Avibactam_Dimelow2018_nlmixr2lib" status="curated_candidate" stale="false" population="" measured-compound="avibactam" parameterization="mechanistic" topology="3C"></div>
 
 ## Citation
 not matched (stem Dimelow_2018)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Dimelow_2018_avibactam`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Dimelow_2018_avibactam.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Dimelow_2018_avibactam`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Dimelow_2018_avibactam.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Dimelow_2018)
 
 **Structure:** 3-compartment, IV mammillary model — template `PK_3C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_avibactam/Avibactam_Dimelow2018_nlmixr2lib/Avibactam_Dimelow2018_nlmixr2lib.svg" alt="Avibactam_Dimelow2018_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -42,6 +42,23 @@ not matched (stem Dimelow_2018)
 | vp2 | V3 | 1.58 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_avibactam/Avibactam_Dimelow2018_nlmixr2lib/Avibactam_Dimelow2018_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Dimelow_2018_avibactam` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `lcl` | 12.5 | L/h | log (shown back-transformed) |  |
+| `lpow_elf` | 0.86 |  | log (shown back-transformed) | 23 |
+| `lq` | 5.43 | L/h | log (shown back-transformed) |  |
+| `lq2` | 0.14 | L/h | log (shown back-transformed) |  |
+| `lrelf` | 0.472 |  | log (shown back-transformed) | 68 |
+| `lvc` | 15.1 | L | log (shown back-transformed) |  |
+| `lvp` | 6.52 | L | log (shown back-transformed) |  |
+| `lvp2` | 1.58 | L | log (shown back-transformed) |  |
+| `propSd` | 0.117 |  | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -82,7 +99,7 @@ not matched (stem Dimelow_2018)
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -194,5 +211,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bavibactam%5D%20Avibactam_Dimelow2018_nlmixr2lib&amp;body=Drug%3A%20avibactam%0ARecord%3A%20Avibactam_Dimelow2018_nlmixr2lib%0APaper%3A%20Dimelow_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_avibactam%2FAvibactam_Dimelow2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bavibactam%5D%20Avibactam_Dimelow2018_nlmixr2lib&amp;body=Drug%3A%20avibactam%0ARecord%3A%20Avibactam_Dimelow2018_nlmixr2lib%0APaper%3A%20Dimelow_2018%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_avibactam%2FAvibactam_Dimelow2018_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

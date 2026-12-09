@@ -1,21 +1,19 @@
 <div class="pk-crumbs" data-crumbs="[{&quot;label&quot;:&quot;Drugs&quot;,&quot;href&quot;:&quot;README.md&quot;},{&quot;label&quot;:&quot;B01A&quot;,&quot;href&quot;:&quot;atc/B01A.md&quot;},{&quot;label&quot;:&quot;edoxaban&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/&quot;},{&quot;label&quot;:&quot;Zou_2025 \u00b7 nlmixr2lib&quot;}]"></div>
-<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Edoxaban_Niebecker2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Niebecker_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/Edoxaban_Niebecker2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Edoxaban_Ueshima2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Ueshima_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/Edoxaban_Ueshima2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Edoxaban_Zou2025_reference&quot;,&quot;label&quot;:&quot;Zou_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/Edoxaban_Zou2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Edoxaban_Edwina2025_reference&quot;,&quot;label&quot;:&quot;Edwina_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/Edoxaban_Edwina2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zou_2025_anti_FXa&quot;,&quot;label&quot;:&quot;Zou_2025 \u00b7 anti-FXa&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/pd_Zou_2025_anti_FXa.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zou_2025_PT&quot;,&quot;label&quot;:&quot;Zou_2025 \u00b7 PT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/pd_Zou_2025_PT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zou_2025_aPTT&quot;,&quot;label&quot;:&quot;Zou_2025 \u00b7 aPTT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/pd_Zou_2025_aPTT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
+<div class="pk-recnav" data-items="[{&quot;id&quot;:&quot;Edoxaban_Niebecker2015_nlmixr2lib&quot;,&quot;label&quot;:&quot;Niebecker_2015_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/Edoxaban_Niebecker2015_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Edoxaban_Ueshima2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Ueshima_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/Edoxaban_Ueshima2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Edoxaban_Zou2025_nlmixr2lib&quot;,&quot;label&quot;:&quot;Zou_2025_nlmixr2lib&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/Edoxaban_Zou2025_nlmixr2lib.md&quot;,&quot;status&quot;:&quot;Reproduces with caveats&quot;,&quot;css&quot;:&quot;pk-badge--green&quot;,&quot;here&quot;:true},{&quot;id&quot;:&quot;Edoxaban_Zou2025_reference&quot;,&quot;label&quot;:&quot;Zou_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/Edoxaban_Zou2025_reference.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;Edoxaban_Edwina2025_reference&quot;,&quot;label&quot;:&quot;Edwina_2025_reference&quot;,&quot;group&quot;:&quot;popPK&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/Edoxaban_Edwina2025_reference.md&quot;,&quot;status&quot;:&quot;Rejected&quot;,&quot;css&quot;:&quot;pk-badge--red&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zou_2025_anti_FXa&quot;,&quot;label&quot;:&quot;Zou_2025 \u00b7 anti-FXa&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/pd_Zou_2025_anti_FXa.md&quot;,&quot;status&quot;:&quot;Simulated&quot;,&quot;css&quot;:&quot;pk-badge--blue&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zou_2025_PT&quot;,&quot;label&quot;:&quot;Zou_2025 \u00b7 PT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/pd_Zou_2025_PT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false},{&quot;id&quot;:&quot;pd_Zou_2025_aPTT&quot;,&quot;label&quot;:&quot;Zou_2025 \u00b7 aPTT&quot;,&quot;group&quot;:&quot;PD&quot;,&quot;href&quot;:&quot;drugs/drug_edoxaban/pd_Zou_2025_aPTT.md&quot;,&quot;status&quot;:&quot;Needs review&quot;,&quot;css&quot;:&quot;pk-badge--orange&quot;,&quot;here&quot;:false}]"></div>
 
 <div class="pk-tab-mark" data-tab="Information"></div>
 
 # edoxaban — `Edoxaban_Zou2025_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--orange">Needs review</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4, transit5, transit6, transit7, transit8 ….
-
-<div class="pk-model-meta" hidden drug="edoxaban" model-id="Edoxaban_Zou2025_nlmixr2lib" status="needs_review" stale="false" population="pediatric patients" measured-compound="edoxaban" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="edoxaban" model-id="Edoxaban_Zou2025_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="edoxaban" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Zou P, Atluri A, Chang P, Goedecke M, Leil TA. Population pharmacokinetics and pharmacodynamics of edoxaban in pediatric patients. CPT: pharmacometrics & systems pharmacology 14(1):118–129 (2025).
   ·  DOI: [10.1002/psp4.13248](https://doi.org/10.1002/psp4.13248)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zou_2025_edoxaban`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zou_2025_edoxaban.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 110, PAGE = 316.202, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zou_2025_edoxaban`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zou_2025_edoxaban.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 110, PAGE = 316.202, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,19 +23,60 @@ Zou P, Atluri A, Chang P, Goedecke M, Leil TA. Population pharmacokinetics and p
 
 ## Model
 
-**Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
-**Availability:** No model was generated from this record.
+**Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
+**Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 18 estimated parameters (listed under Parameters).  
+**Availability:** Model and browser simulation available in **Models** and **Simulation**.
+
+<figure class="pk-models-diagram"><img src="drugs/drug_edoxaban/Edoxaban_Zou2025_nlmixr2lib/Edoxaban_Zou2025_nlmixr2lib.svg" alt="Edoxaban_Zou2025_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+<div class="pk-prov-rows" hidden data-keys="cl_f_edoxaban v1_f_edoxaban q_f_edoxaban v2_f_edoxaban kabs_edoxaban ktr_edoxaban"></div>
 
-_No resolved parameters._
+| label | parameter | value | unit |
+|---|---|---|---|
+| cl | CL/F | 42.801 | L/h |
+| vc | V1/F | 261 | L |
+| q | Q/F | 8.59 | L/h |
+| vp | V2/F | 343.5 | L |
+| ka | kabs | 3.71 | 1/h |
+| ktr | ktr | 47.5 | 1/h |
+
+<details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_edoxaban/Edoxaban_Zou2025_nlmixr2lib/Edoxaban_Zou2025_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Zou_2025_edoxaban` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_crcl_cl` | 0.268 |  | as estimated |  |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |  |
+| `hill_mat` | 3.4 |  | as estimated | yes |  |
+| `lcl` | 42.87 | L/h | log (shown back-transformed) |  |  |
+| `lec50_antiFXa` | 631 | ng/mL | log (shown back-transformed) |  |  |
+| `lemax_antiFXa` | 8.65 | IU/mL | log (shown back-transformed) |  | 14.8 |
+| `lka` | 3.71 | 1/h | log (shown back-transformed) |  |  |
+| `lktr` | 47.5 | 1/h | log (shown back-transformed) |  | 79.6 |
+| `lq` | 8.59 | L/h | log (shown back-transformed) |  |  |
+| `lrbase_PT` | 14.9 | s | log (shown back-transformed) |  | 14.5 |
+| `lrbase_aPTT` | 35.5 | s | log (shown back-transformed) |  | 30.7 |
+| `lrbase_antiFXa` | 0.1 | IU/mL | log (shown back-transformed) | yes |  |
+| `lslope_PT` | 0.0415 |  | log (shown back-transformed) |  |  |
+| `lslope_aPTT` | 0.0467 |  | log (shown back-transformed) |  |  |
+| `lvc` | 261 | L | log (shown back-transformed) |  |  |
+| `lvp` | 343.5 | L | log (shown back-transformed) |  |  |
+| `tmat50` | 47.7 | week | as estimated | yes |  |
+
+
+## Caveats
+
+- Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.55). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,68 +86,75 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4, transit5, transit6, transit7, transit8 ….**
+**Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The base model was simulated, not the covariate effects the record defines.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[absorption rate constant, ka].rse_percent`: this record has none, the second reading 0.6; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
+<sub>reviewed by rule template (no LLM)</sub>
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+### All parameter columns
+
+| label (paper) | Q-code · name | value | unit | value_si | unit_si | unit_canonical | link | source |
+|---|---|---|---|---|---|---|---|---|
+| cl | `Q27` · CL/F | 42.801 | L/h | 1.189e-05 | m3/s | L/h | nlmixr2lib_llm_read (1) | nlmixr2lib:model:cl |
+| vc | `Q290` · V1/F | 261 | L | 0.261 | m3 | L | nlmixr2lib_llm_read (1) | nlmixr2lib:model:vc |
+| q | `Q69` · Q/F | 8.59 | L/h | 2.386e-06 | m3/s | L/h | nlmixr2lib_llm_read (1) | nlmixr2lib:model:q |
+| vp | `Q82` · V2/F | 343.5 | L | 0.3435 | m3 | L | nlmixr2lib_llm_read (1) | nlmixr2lib:model:vp |
+| ka | `Q49` · kabs | 3.71 | 1/h | 0.001031 | 1/s | 1/h | nlmixr2lib_llm_read (1) | nlmixr2lib:model:ka |
+| ktr | `Q306` · ktr | 47.5 | 1/h | 0.01319 | 1/s | 1/h | nlmixr2lib_llm_read (1) | nlmixr2lib:model:ktr |
+
+<details class="legend">
+<summary>Parameter definitions</summary>
+<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>label (paper)</code></td><td>Verbatim source label (label_verbatim).</td></tr><tr><td><code>Q-code · name</code></td><td>Matched ontology identifier and parameter name; e.g. Q22: clearance, Q27: CL/F, Q49: ka.</td></tr><tr><td><code>value</code></td><td>Reported parameter estimate.</td></tr><tr><td><code>unit</code></td><td>Verbatim source unit (unit_verbatim).</td></tr><tr><td><code>value_si</code></td><td>Normalised estimate in SI base units, 4 significant figures; absent when unit conversion is unavailable.</td></tr><tr><td><code>unit_si</code></td><td>SI unit of value_si (m3/s for a clearance, m3 for a volume, 1/s for a rate constant, s for a time).</td></tr><tr><td><code>unit_canonical</code></td><td>Canonical unit associated with the parameter's Q-code.</td></tr><tr><td><code>link</code></td><td>Ontology-mapping method and confidence. exact/boundary/fuzzy/tv_prefix/caption_compartment/special_case: deterministic; llm/llm_confirmed/llm_corrected: LLM-assisted; review/review_gapfill: secondary-review source; boundary_relink: corrected mapping.</td></tr><tr><td><code>source</code></td><td>Source location: colN (table column), other_prose (text), review (secondary source), or pgx (PGx record).</td></tr><tr><th colspan="2" style="text-align:left;padding-top:10px">placeholders</th></tr><tr><td><code>(empty cell)</code></td><td>Not recorded; not equivalent to zero. A column empty in every row is not shown.</td></tr><tr><td><code>—</code></td><td>Not applicable or not displayed.</td></tr><tr><td><code>not verified</code></td><td>Record not accepted; displayed estimates remain unverified.</td></tr></tbody></table>
+</details>
 
 ## Departures & gaps
 
+**Deviations:**
+- `defaulted_parameters`: ['Tlag']
+- `apparent_assumption`: F=1, Fm=1, no molar correction (parameterization=apparent)
+
 **Interpretation flags:**
 - imported from nlmixr2lib model Zou_2025_edoxaban (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
-
-**Extraction notes:**
-- unparsed cell psp413248-tbl-0001:row1:col2 = '3%'
-- unparsed cell psp413248-tbl-0001:row2:col2 = '0.6%'
-- unparsed cell psp413248-tbl-0001:row3:col2 = '0.9%'
-- unparsed cell psp413248-tbl-0001:row4:col2 = '2.3%'
-- unparsed cell psp413248-tbl-0001:row5:col2 = '10.7%'
-- unparsed cell psp413248-tbl-0001:row6:col2 = '1%'
-- unparsed cell psp413248-tbl-0001:row10:col2 = '16%'
-- LLM selected parameter table(s) 1
+- structure and parameter roles read by an LLM (ollama:glm-5.3) from the nlmixr2lib model code and confirmed by rules against the model and its rxode2 solve (pk.nlmixr2_read K1–K6)
 
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
+**Import checks (closed-form rules on the imported values):**
 
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.55 (11/20 fields) | 9 |
-
-<details><summary>9 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
+| check | status | expected | obtained | source |
 |---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[absorption rate constant, ka].rse_percent` |  | 0.6 | mismatch |
-| `gpt-oss-120b` | `parameters[apparent central compartment volume, vc/f].rse_percent` |  | 0.9 | mismatch |
-| `gpt-oss-120b` | `parameters[apparent clearance, cl/f (l/h) a].covariate_forms` | [] | ['linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[apparent clearance, cl/f (l/h) a].rse_percent` |  | 3 | mismatch |
-| `gpt-oss-120b` | `parameters[apparent inter‐compartmental clearance, q/f].rse_percent` |  | 2.3 | mismatch |
-| `gpt-oss-120b` | `parameters[apparent peripheral compartment volume, vp/f].rse_percent` |  | 10.7 | mismatch |
-| `gpt-oss-120b` | `parameters[egfr_effect_on_clearance]` |  | 0.268 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q22_egfr]` | 0.268 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[transit rate constant, ktr].rse_percent` |  | 1 | mismatch |
+| C0_has_structural_params | pass |  | 6 |  |
+| C0b_disposition_core | pass |  |  |  |
+| C0c_disposition_complete | pass |  |  |  |
+| C5_dimension_Q27 | pass |  |  | ['nlmixr2lib:model:cl'] |
+| C5_dimension_Q290 | pass |  |  | ['nlmixr2lib:model:vc'] |
+| C5_dimension_Q306 | pass |  |  | ['nlmixr2lib:model:ktr'] |
+| C5_dimension_Q49 | pass |  |  | ['nlmixr2lib:model:ka'] |
+| C5_dimension_Q69 | pass |  |  | ['nlmixr2lib:model:q'] |
+| C5_dimension_Q82 | pass |  |  | ['nlmixr2lib:model:vp'] |
+| C7_apparent_coherence | pass |  |  |  |
+| C8_topology | pass |  |  |  |
+| C9_phys_window_Q27 | pass | clearance within physiological range | 42.8 L/h | ['nlmixr2lib:model:cl'] |
+| C9_phys_window_Q290 | pass | volume within physiological range | 261 L | ['nlmixr2lib:model:vc'] |
+| C9_phys_window_Q82 | pass | volume within physiological range | 344 L | ['nlmixr2lib:model:vp'] |
 
-</details>
+**Reviewer per-scenario checks:**
 
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
-
-| check | status | obtained |
-|---|---|---|
-| C0_has_structural_params | fail | 0 |
-| C0b_disposition_core | fail |  |
-| C7_apparent_coherence | pass |  |
-| C8_topology | fail |  |
+| check | scenario | status | expected | obtained | ratio | note |
+|---|---|---|---|---|---|---|
+| T2_covariates_not_exercised | (all) | fail |  |  |  | record has covariate_effects but the engineer simulated only the reference individual — covariate scenarios were not exercised |
+| T0_analyte_identity |  | pass |  |  |  | V/CL labels are the drug's (or a metabolite's), no biomarker signal |
+| T3_apparent_invariant |  | pass |  | F=Fm=1, no molar correction |  | apparent params must not be double-corrected |
+| T3_output_variable |  | pass | C_central (measured=edoxaban) | C_central |  | output must be the measured/analyte compartment |
+| T3_param_coverage |  | pass | 5 scholar param(s) emitted or defaulted | 5 covered |  | all structural parameters accounted for |
+| T3_topology_template |  | pass | 2C → PK_2C* | PK_2C_enteral |  | engineer template must match the scholar topology |
+| T6_deviations |  | pass |  | all deviations documented+quantified |  | LLM adjudication → deterministic rule |
+| X1_cross_check |  | skipped |  |  |  | no second reading of this record |
+| T1_cmax | reference | skipped | 30 | 0.0001949 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
+| T1_cmax | reference | skipped | 50 | 0.0001949 |  | unresolved concentration unit (exp '%', sim 'kg/m3') |
+| T1_nlmixr2lib_auc | reference | pass | 1.211 | 1.213 | 1.001 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 60 mg and pulse), over the Modelica run |
+| T1_nlmixr2lib_cmax | reference | pass | 0.1943 | 0.1949 | 1.003 | Modelica vs the nlmixr2lib model solved in rxode2 (typical subject, same dose 60 mg and pulse), over the Modelica run |
 
 <details class="legend">
 <summary>Validation definitions</summary>
@@ -124,23 +170,72 @@ Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check v
 
 <div class="pk-models-grid"><div class="pk-models-table">
 <table class="pk-models"><thead><tr><th>format</th><th>archive contents</th><th>download</th></tr></thead><tbody>
-<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>FMI 2.0 (FMU)</b></td><td><code>.fmu</code> + fmpy driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><span class="pk-missing">unavailable</span></td></tr>
-<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><span class="pk-missing">unavailable</span></td></tr>
+<tr><td><b>Modelica</b></td><td><code>.mo</code> + Modelica script</td><td><a href="drugs/drug_edoxaban/Edoxaban_Zou2025_nlmixr2lib/Edoxaban_Zou2025_nlmixr2lib_modelica.zip" download>Edoxaban_Zou2025_nlmixr2lib_modelica.zip</a> <span class="pk-size">(4.3 kB)</span></td></tr>
+<tr><td><b>FMI 2.0 (FMU)</b></td><td>parameters + fmpy driver (FMU below)</td><td><a href="drugs/drug_edoxaban/Edoxaban_Zou2025_nlmixr2lib/Edoxaban_Zou2025_nlmixr2lib_fmi.zip" download>Edoxaban_Zou2025_nlmixr2lib_fmi.zip</a> <span class="pk-size">(4.3 kB)</span><br><a href="models/fmu/PK_2C_enteral.fmu" download>PK_2C_enteral.fmu</a> <span class="pk-size">(1.3 MB, shared)</span></td></tr>
+<tr><td><b>MATLAB &amp; GNU Octave</b></td><td><code>.m</code> ODE function + driver</td><td><a href="drugs/drug_edoxaban/Edoxaban_Zou2025_nlmixr2lib/Edoxaban_Zou2025_nlmixr2lib_matlab.zip" download>Edoxaban_Zou2025_nlmixr2lib_matlab.zip</a> <span class="pk-size">(4.1 kB)</span></td></tr>
+<tr><td><b>MATLAB (SimBiology)</b></td><td><code>.sbproj</code> + driver</td><td><a href="drugs/drug_edoxaban/Edoxaban_Zou2025_nlmixr2lib/Edoxaban_Zou2025_nlmixr2lib_matlab_simbio.zip" download>Edoxaban_Zou2025_nlmixr2lib_matlab_simbio.zip</a> <span class="pk-size">(3.1 kB)</span></td></tr>
+<tr><td><b>SBML</b></td><td><code>.xml</code> (L3V2) + Python driver</td><td><a href="drugs/drug_edoxaban/Edoxaban_Zou2025_nlmixr2lib/Edoxaban_Zou2025_nlmixr2lib_sbml.zip" download>Edoxaban_Zou2025_nlmixr2lib_sbml.zip</a> <span class="pk-size">(2.9 kB)</span></td></tr>
+<tr><td><b>CellML</b></td><td><code>.cellml</code> + Python driver</td><td><a href="drugs/drug_edoxaban/Edoxaban_Zou2025_nlmixr2lib/Edoxaban_Zou2025_nlmixr2lib_cellml.zip" download>Edoxaban_Zou2025_nlmixr2lib_cellml.zip</a> <span class="pk-size">(3.5 kB)</span></td></tr>
+<tr><td><b>nlmixr2 (R)</b></td><td>model function (typical values) + rxode2 driver</td><td><a href="drugs/drug_edoxaban/Edoxaban_Zou2025_nlmixr2lib/Edoxaban_Zou2025_nlmixr2lib_nlmixr2.zip" download>Edoxaban_Zou2025_nlmixr2lib_nlmixr2.zip</a> <span class="pk-size">(2.3 kB)</span></td></tr>
 </tbody></table>
-<p>No model archives available.</p>
+<p>Archives contain model source, a simulation script, and execution instructions.</p>
+<p><b>FMI requires two downloads:</b> the record-specific parameters/driver archive and the shared <code>PK_2C_enteral.fmu</code>. Place the FMU beside the script or specify <code>--fmu PATH</code>.</p>
 </div></div>
+
+## Model interface
+
+The parameters this record sets on the template, in the template's SI units, and the outputs the simulator reads.
+
+| direction | role | name | value | unit (SI) |
+|---|---|---|---|---|
+| input | compound | `MM` | 0.5481 | kg/mol |
+| input | dosing | `F` | 1 | 1 |
+| input | dosing | `Tlag` | 0 | s |
+| input | dosing | `adminCount` | 1 | 1 |
+| input | dosing | `adminDuration` | 600 | s |
+| input | dosing | `adminMass` | 6e-05 | kg |
+| input | model | `Cl` | 1.189e-05 | m3/s |
+| input | model | `VdPerKg` | 0.003729 | m3/kg |
+| input | model | `VdpPerKg` | 0.004907 | m3/kg |
+| input | model | `k12` | 2.386e-06 | m3/s |
+| input | model | `k21` | 2.386e-06 | m3/s |
+| input | model | `ka` | 0.001031 | 1/s |
+| input | subject | `weight` | 70 | kg |
+| output | concentration | `C_central` |  | kg/m3 |
+
+## Tested with
+
+- Template `Pharmacolibrary.Pharmacokinetic.Models.PK_2C_enteral`, compiled by OpenModelica Compiler OpenModelica 1.26.7~1-g2b913cc.
+- Reference peak computed with FMPy from the compiled FMU; the Simulation tab re-runs the same FMU in the browser and compares its peak with it.
+- No automated comparison across the download formats runs for this template yet; the FMI archive is the reference implementation.
+
+## How to cite
+
+**Source paper** (the parameters are its): Zou P, Atluri A, Chang P, Goedecke M, Leil TA. Population pharmacokinetics and pharmacodynamics of edoxaban in pediatric patients. CPT: pharmacometrics & systems pharmacology 14(1):118–129 (2025). [doi:10.1002/psp4.13248](https://doi.org/10.1002/psp4.13248)
+
+**This record:** Pharmacolibrary, model `Edoxaban_Zou2025_nlmixr2lib`. <https://pharmacolibrary.github.io/#/drugs/drug_edoxaban/Edoxaban_Zou2025_nlmixr2lib>
+
+```bibtex
+@misc{pharmacolibrary_EdoxabanZou2025nlmixr2lib,
+  title  = {{Pharmacolibrary model Edoxaban_Zou2025_nlmixr2lib}},
+  author = {{Pharmacolibrary}},
+  url    = {https://pharmacolibrary.github.io/#/drugs/drug_edoxaban/Edoxaban_Zou2025_nlmixr2lib},
+  note   = {Parameters from doi:10.1002/psp4.13248},
+}
+```
+
+Licence of the model files: not set yet. The parameter values belong to the cited paper.
 
 <div class="pk-tab-mark" data-tab="Simulation"></div>
 
-_Browser simulation unavailable: no model was built for this record. The engineer builds a model only from a record that passed validation; see the record's status and the checks that blocked it._
+**Administration: oral** — 60 mg, single dose, first-order absorption (ka 3.71 /h, F 1). _The paper's dose was not captured; the default is the WHO ATC DDD 60 mg oral (B01AF03) (defined daily dose)._
+
+<dbs-fmusim paramsurl="drugs/drug_edoxaban/Edoxaban_Zou2025_nlmixr2lib/Edoxaban_Zou2025_nlmixr2lib_params.json" metaurl="assets/fmu/PK_2C_enteral.vr.json" wasmurl="assets/fmu/PK_2C_enteral.js" controlsurl="drugs/drug_edoxaban/Edoxaban_Zou2025_nlmixr2lib/Edoxaban_Zou2025_nlmixr2lib_sim_controls.json"></dbs-fmusim>
+
+<sub>WebAssembly simulation using extracted parameters. The reference check compares the browser peak with the recorded FMPy result and is disabled after parameter edits. Template `PK_2C_enteral` · parameters `Edoxaban_Zou2025_nlmixr2lib_params.json` · controls `Edoxaban_Zou2025_nlmixr2lib_sim_controls.json`. *Simulator value* denotes a template default, not an extracted estimate.</sub>
 
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bedoxaban%5D%20Edoxaban_Zou2025_nlmixr2lib&amp;body=Drug%3A%20edoxaban%0ARecord%3A%20Edoxaban_Zou2025_nlmixr2lib%0APaper%3A%20Zou_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_edoxaban%2FEdoxaban_Zou2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-05 14:43 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bedoxaban%5D%20Edoxaban_Zou2025_nlmixr2lib&amp;body=Drug%3A%20edoxaban%0ARecord%3A%20Edoxaban_Zou2025_nlmixr2lib%0APaper%3A%20Zou_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_edoxaban%2FEdoxaban_Zou2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

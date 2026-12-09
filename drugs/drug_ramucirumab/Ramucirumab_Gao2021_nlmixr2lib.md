@@ -15,7 +15,7 @@
 Gao L, Lau YK, Wei R, O'Brien L, Long A, Piao Y et al. Evaluating clinical impact of a shortened infusion duration for ramucirumab: a model-based approach. Cancer chemotherapy and pharmacology 87(5):635–645 (2021).
   ·  DOI: [10.1007/s00280-020-04223-9](https://doi.org/10.1007/s00280-020-04223-9)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gao_2021_ramucirumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gao_2021_ramucirumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 68, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gao_2021_ramucirumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gao_2021_ramucirumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 68, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Gao L, Lau YK, Wei R, O'Brien L, Long A, Piao Y et al. Evaluating clinical impac
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_ramucirumab v1_ramucirumab q_ramucirumab v2_ramucirumab"></div>
 
@@ -43,6 +43,23 @@ Gao L, Lau YK, Wei R, O'Brien L, Long A, Piao Y et al. Evaluating clinical impac
 | vp | V2 | 1.23 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_ramucirumab/Ramucirumab_Gao2021_nlmixr2lib/Ramucirumab_Gao2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Gao_2021_ramucirumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `cl_time_max` | -0.418 |  | as estimated |
+| `e_wt_cl` | 0.487 |  | as estimated |
+| `e_wt_vc` | 0.572 |  | as estimated |
+| `lcl` | 0.0205 | L/h | log (shown back-transformed) |
+| `lcl_t50` | 647 | h | log (shown back-transformed) |
+| `lcl_time_hill` | 1.67 |  | log (shown back-transformed) |
+| `lq` | 0.0269 | L/h | log (shown back-transformed) |
+| `lvc` | 3.31 | L | log (shown back-transformed) |
+| `lvp` | 1.23 | L | log (shown back-transformed) |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -83,7 +100,7 @@ Extracted — ramucirumab: CL 0.0205 L/h, V1 3.31 L, Q 0.0269 L/h, V2 1.23 L.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -132,5 +149,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bramucirumab%5D%20Ramucirumab_Gao2021_nlmixr2lib&amp;body=Drug%3A%20ramucirumab%0ARecord%3A%20Ramucirumab_Gao2021_nlmixr2lib%0APaper%3A%20Gao_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ramucirumab%2FRamucirumab_Gao2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 19:22 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bramucirumab%5D%20Ramucirumab_Gao2021_nlmixr2lib&amp;body=Drug%3A%20ramucirumab%0ARecord%3A%20Ramucirumab_Gao2021_nlmixr2lib%0APaper%3A%20Gao_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_ramucirumab%2FRamucirumab_Gao2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

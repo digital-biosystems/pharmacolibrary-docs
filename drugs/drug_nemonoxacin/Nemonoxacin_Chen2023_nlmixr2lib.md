@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's peak concentration (Cmax) (paper 0.151, model 0.000802); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="nemonoxacin" model-id="Nemonoxacin_Chen2023_nlmixr2lib" status="needs_review" stale="false" population="Chinese patients with community-acquired pneumonia and healthy subjects" measured-compound="nemonoxacin" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="nemonoxacin" model-id="Nemonoxacin_Chen2023_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="nemonoxacin" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Chen Y, Wu X, Tsai C, Chang L, Yu J, Cao G et al. Integrative population pharmacokinetic/pharmacodynamic analysis of nemonoxacin capsule in Chinese patients with community-acquired pneumonia. Frontiers in pharmacology 14:912962 (2023).
   ·  DOI: [10.3389/fphar.2023.912962](https://doi.org/10.3389/fphar.2023.912962)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chen_2023_nemonoxacin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chen_2023_nemonoxacin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, DIS_HEALTHY = 0, FED = 0, OCC = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chen_2023_nemonoxacin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chen_2023_nemonoxacin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 100, DIS_HEALTHY = 0, FED = 0, OCC = 0, SEXF = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Chen Y, Wu X, Tsai C, Chang L, Yu J, Cao G et al. Integrative population pharmac
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_nemonoxacin/Nemonoxacin_Chen2023_nlmixr2lib/Nemonoxacin_Chen2023_nlmixr2lib.svg" alt="Nemonoxacin_Chen2023_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_nemonoxacin v1_nemonoxacin q_nemonoxacin v2_nemonoxacin kabs_nemonoxacin tlag_nemonoxacin fab_nemonoxacin"></div>
 
@@ -48,6 +48,29 @@ Chen Y, Wu X, Tsai C, Chang L, Yu J, Cao G et al. Integrative population pharmac
 | fdepot | Fab | 1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nemonoxacin/Nemonoxacin_Chen2023_nlmixr2lib/Nemonoxacin_Chen2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chen_2023_nemonoxacin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_crcl_cl` | 0.026 |  | as estimated |  |
+| `e_dis_healthy_vp` | 0.813 |  | as estimated |  |
+| `e_fed_fdepot` | 0.88 |  | as estimated |  |
+| `e_fed_ka` | 0.44 |  | as estimated |  |
+| `e_fed_tlag` | 1.6 |  | as estimated |  |
+| `e_sexf_vc` | 0.89 |  | as estimated |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |
+| `lcl` | 10.3 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lka` | 2.2 | 1/h | log (shown back-transformed) |  |
+| `lq` | 2 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.19 | h | log (shown back-transformed) |  |
+| `lvc` | 103 | L | log (shown back-transformed) |  |
+| `lvp` | 34.44 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -93,17 +116,9 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 **Interpretation flags:**
 - imported from nlmixr2lib model Chen_2023_nemonoxacin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell T2:row8:col1 = '1000/60'
-- unparsed cell T2:row10:col2 = 'Power exponent of sex on V2'
-- unparsed cell T2:row12:col2 = 'Power exponent of disease status on V3'
-- unparsed cell T2:row15:col2 = 'Inter-individual variability of V2'
-- unparsed cell T2:row16:col2 = 'Inter-individual variability of V3'
-- unparsed cell T2:row18:col3 = '0.017 (45 or 20) b'
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -234,5 +249,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnemonoxacin%5D%20Nemonoxacin_Chen2023_nlmixr2lib&amp;body=Drug%3A%20nemonoxacin%0ARecord%3A%20Nemonoxacin_Chen2023_nlmixr2lib%0APaper%3A%20Chen_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nemonoxacin%2FNemonoxacin_Chen2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 12:37 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnemonoxacin%5D%20Nemonoxacin_Chen2023_nlmixr2lib&amp;body=Drug%3A%20nemonoxacin%0ARecord%3A%20Nemonoxacin_Chen2023_nlmixr2lib%0APaper%3A%20Chen_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nemonoxacin%2FNemonoxacin_Chen2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

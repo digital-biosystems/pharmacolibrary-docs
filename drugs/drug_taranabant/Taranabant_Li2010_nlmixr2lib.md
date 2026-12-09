@@ -4,14 +4,14 @@
 
 # Taranabant — `Taranabant_Li2010_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="Taranabant" model-id="Taranabant_Li2010_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="taranabant" parameterization="apparent" topology="3C"></div>
 
 ## Citation
 not matched (stem Li_2010)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Li_2010_taranabant`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Li_2010_taranabant.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 39, BMI = 31.5, CRCL = 80.6, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Li_2010_taranabant`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Li_2010_taranabant.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 39, BMI = 31.5, CRCL = 80.6, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -23,7 +23,7 @@ not matched (stem Li_2010)
 
 **Structure:** 3-compartment; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, Q2/F, V1/F, V2/F, V3/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
@@ -40,6 +40,29 @@ not matched (stem Li_2010)
 | ka | kabs | 2.73 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_taranabant/Taranabant_Li2010_nlmixr2lib/Taranabant_Li2010_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Li_2010_taranabant` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_age_q2` | 0.357 |  | as estimated |
+| `e_age_vp2` | 2.1 |  | as estimated |
+| `e_bmi_cl` | -1.11 |  | as estimated |
+| `e_bmi_vp2` | 1.38 |  | as estimated |
+| `e_crcl_cl` | 0.0668 |  | as estimated |
+| `e_crcl_vp2` | 12.5 |  | as estimated |
+| `e_sexf_vp2` | 643 | L | as estimated |
+| `lcl` | 25.4 | L/h | log (shown back-transformed) |
+| `lka` | 2.73 | 1/h | log (shown back-transformed) |
+| `lq` | 24.6 | L/h | log (shown back-transformed) |
+| `lq2` | 30.4 | L/h | log (shown back-transformed) |
+| `lvc` | 175 | L | log (shown back-transformed) |
+| `lvp` | 273 | L | log (shown back-transformed) |
+| `lvp2` | 2130 | L | log (shown back-transformed) |
+| `lvp2_age` | 752 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -87,7 +110,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -154,5 +177,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btaranabant%5D%20Taranabant_Li2010_nlmixr2lib&amp;body=Drug%3A%20taranabant%0ARecord%3A%20Taranabant_Li2010_nlmixr2lib%0APaper%3A%20Li_2010%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_taranabant%2FTaranabant_Li2010_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btaranabant%5D%20Taranabant_Li2010_nlmixr2lib&amp;body=Drug%3A%20taranabant%0ARecord%3A%20Taranabant_Li2010_nlmixr2lib%0APaper%3A%20Li_2010%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_taranabant%2FTaranabant_Li2010_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4, transit5, transit6, central_m21, peripheral1_m21 (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="momelotinib" model-id="Momelotinib_Rich2026_nlmixr2lib" status="needs_review" stale="false" population="patients with myelofibrosis and healthy or special-population participants" measured-compound="momelotinib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="momelotinib" model-id="Momelotinib_Rich2026_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="momelotinib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Rich B, Srinivasan M, Ho YL, Visser SAG, Ferron-Brady G, Vlasakakis G. Population Pharmacokinetics and Exposure-Response Analyses of Momelotinib, Its Active Metabolite (M21), and Total Active Moiety in Myelofibrosis. Clinical pharmacology and therapeutics 119(3):629–640 (2026).
   ·  DOI: [10.1002/cpt.70076](https://doi.org/10.1002/cpt.70076)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Rich_2026_momelotinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Rich_2026_momelotinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_CYP3A4_IND_MOD = 0, CONMED_CYP3A4_IND_STRONG = 0, CONMED_OATP1B_INH = 0, CRCL_BASE = None, HEPIMP_MILD = 0, HEPIMP_MOD = 0, HEPIMP_SEV = 0, STUDY_PHASE3 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Rich_2026_momelotinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Rich_2026_momelotinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_CYP3A4_IND_MOD = 0, CONMED_CYP3A4_IND_STRONG = 0, CONMED_OATP1B_INH = 0, CRCL_BASE = None, HEPIMP_MILD = 0, HEPIMP_MOD = 0, HEPIMP_SEV = 0, STUDY_PHASE3 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,18 +25,54 @@ Rich B, Srinivasan M, Ho YL, Visser SAG, Ferron-Brady G, Vlasakakis G. Populatio
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 29 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Rich_2026_momelotinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `addSd_Cc_phase12` | 1.47 | ng/mL | as estimated |  |  |
+| `addSd_m21_phase12` | 1.86 | ng/mL | as estimated |  |  |
+| `e_clmmb_cl_m21` | 0.481 |  | as estimated |  |  |
+| `e_crcl_base_cl_m21` | 0.418 |  | as estimated |  |  |
+| `e_cyp3a4_ind_mod_cl` | 0.3293 |  | as estimated |  |  |
+| `e_cyp3a4_ind_strong_cl` | 0.6981 |  | as estimated |  |  |
+| `e_hepimp_mild_cl` | -0.08992 |  | as estimated |  |  |
+| `e_hepimp_mild_fm` | -0.359 |  | as estimated |  |  |
+| `e_hepimp_mod_cl` | -0.2497 |  | as estimated |  |  |
+| `e_hepimp_mod_fm` | -0.679 |  | as estimated |  |  |
+| `e_hepimp_sev_cl` | -0.7402 |  | as estimated |  |  |
+| `e_hepimp_sev_fm` | -1.84 |  | as estimated |  |  |
+| `e_oatp1b_inh_fdepot` | 0.4947 |  | as estimated |  |  |
+| `lcl` | 64.7 | L/h | log (shown back-transformed) |  | 72.51 |
+| `lcl_m21` | 24.9 | L/h | log (shown back-transformed) |  | 38.41 |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |  |
+| `lka` | 0.303 | 1/h | log (shown back-transformed) |  | 57.2 |
+| `lktr` | 8.63 | 1/h | log (shown back-transformed) |  | 113.5 |
+| `logitfm` | 0.64 |  | logit (shown back-transformed) | yes |  |
+| `lq` | 36.1 | L/h | log (shown back-transformed) |  |  |
+| `lq_m21` | 8.84 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 110.7 | L | log (shown back-transformed) |  | 50.43 |
+| `lvc_m21` | 2.77 | L | log (shown back-transformed) |  | 1736 |
+| `lvp` | 272.3 | L | log (shown back-transformed) |  |  |
+| `lvp_m21` | 45.7 | L | log (shown back-transformed) |  |  |
+| `propSd_Cc_phase12` | 0.343 |  | as estimated |  |  |
+| `propSd_Cc_phase3` | 0.584 |  | as estimated |  |  |
+| `propSd_m21_phase12` | 0.337 |  | as estimated |  |  |
+| `propSd_m21_phase3` | 0.517 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by qwen3.8-27b (partly confirmed, agreement 0.676). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,129 +82,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, transit2, transit3, transit4, transit5, transit6, central_m21, peripheral1_m21 (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, transit2, transit3, transit4, transit5, transit6, central_m21, peripheral1_m21), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates CRCL_BASE), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of median a: this record has none, the second reading none; it also differs on 11 more fields. That field does not shape the model.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Rich_2026_momelotinib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell cpt70076-tbl-0001:row4:col3 = '60.3 to 69.2'
-- unparsed cell cpt70076-tbl-0001:row4:col5 = '60.2 to 69.5'
-- unparsed cell cpt70076-tbl-0001:row5:col3 = '30.7 to 41.4'
-- unparsed cell cpt70076-tbl-0001:row5:col5 = '28.3 to 43.3'
-- unparsed cell cpt70076-tbl-0001:row6:col3 = '339 to 427'
-- unparsed cell cpt70076-tbl-0001:row6:col5 = '325 to 507'
-- unparsed cell cpt70076-tbl-0001:row7:col3 = '0.234 to 0.343'
-- unparsed cell cpt70076-tbl-0001:row7:col5 = '0.182 to 0.538'
-- unparsed cell cpt70076-tbl-0001:row8:col3 = '7.46 to 9.79'
-- unparsed cell cpt70076-tbl-0001:row8:col5 = '7.09 to 10.0'
-- unparsed cell cpt70076-tbl-0001:row9:col3 = '0.253 to 0.354'
-- unparsed cell cpt70076-tbl-0001:row9:col5 = '0.235 to 0.665'
-- unparsed cell cpt70076-tbl-0001:row11:col3 = '0.798 to 1.05'
-- unparsed cell cpt70076-tbl-0001:row11:col5 = '0.807 to 1.05'
-- unparsed cell cpt70076-tbl-0001:row12:col3 = '0.600 to 1.01'
-- unparsed cell cpt70076-tbl-0001:row12:col5 = '0.587 to 1.03'
-- unparsed cell cpt70076-tbl-0001:row13:col3 = '0.311 to 0.731'
-- unparsed cell cpt70076-tbl-0001:row13:col5 = '0.310 to 0.805'
-- unparsed cell cpt70076-tbl-0001:row14:col3 = '1.86 to 2.17'
-- unparsed cell cpt70076-tbl-0001:row14:col5 = '1.69 to 2.32'
-- unparsed cell cpt70076-tbl-0001:row15:col3 = '1.09 to 1.78'
-- unparsed cell cpt70076-tbl-0001:row15:col5 = '1.25 to 2.56'
-- unparsed cell cpt70076-tbl-0001:row16:col3 = '1.51 to 1.78'
-- unparsed cell cpt70076-tbl-0001:row16:col5 = '1.26 to 2.11'
-- unparsed cell cpt70076-tbl-0001:row18:col3 = '0.605 to 0.694'
-- unparsed cell cpt70076-tbl-0001:row18:col5 = '0.592 to 0.703'
-- unparsed cell cpt70076-tbl-0001:row18:col6 = '9.02%'
-- unparsed cell cpt70076-tbl-0001:row19:col3 = '0.384 to 0.567'
-- unparsed cell cpt70076-tbl-0001:row19:col5 = '0.357 to 0.662'
-- unparsed cell cpt70076-tbl-0001:row19:col6 = '48.1%'
-- unparsed cell cpt70076-tbl-0001:row20:col3 = '0.802 to 1.02'
-- unparsed cell cpt70076-tbl-0001:row20:col5 = '0.771 to 1.04'
-- unparsed cell cpt70076-tbl-0001:row20:col6 = '52.5%'
-- unparsed cell cpt70076-tbl-0001:row21:col3 = '0.445 to 0.618'
-- unparsed cell cpt70076-tbl-0001:row21:col5 = '0.441 to 0.793'
-- unparsed cell cpt70076-tbl-0001:row21:col6 = '49.6%'
-- unparsed cell cpt70076-tbl-0001:row23:col3 = '56.0 to 60.9'
-- unparsed cell cpt70076-tbl-0001:row23:col5 = '55.2 to 61.3'
-- unparsed cell cpt70076-tbl-0001:row24:col3 = '33.0 to 35.6'
-- unparsed cell cpt70076-tbl-0001:row24:col5 = '32.0 to 35.9'
-- unparsed cell cpt70076-tbl-0001:row25:col3 = '1.15 to 1.79'
-- unparsed cell cpt70076-tbl-0001:row25:col5 = '0.869 to 2.05'
-- unparsed cell cpt70076-tbl-0001:row28:col3 = '23.7 to 26.2'
-- unparsed cell cpt70076-tbl-0001:row28:col5 = '24.0 to 26.1'
-- unparsed cell cpt70076-tbl-0001:row29:col3 = '1.76 to 3.78'
-- unparsed cell cpt70076-tbl-0001:row29:col5 = '1.69 to 3.78'
-- unparsed cell cpt70076-tbl-0001:row30:col3 = '38.7 to 52.8'
-- unparsed cell cpt70076-tbl-0001:row30:col5 = '42.1 to 50.0'
-- unparsed cell cpt70076-tbl-0001:row31:col3 = '7.12 to 10.6'
-- unparsed cell cpt70076-tbl-0001:row31:col5 = '7.73 to 9.95'
-- unparsed cell cpt70076-tbl-0001:row33:col3 = '0.409 to 0.554'
-- unparsed cell cpt70076-tbl-0001:row33:col5 = '0.431 to 0.527'
-- unparsed cell cpt70076-tbl-0001:row34:col3 = '0.302 to 0.533'
-- unparsed cell cpt70076-tbl-0001:row34:col5 = '0.322 to 0.504'
-- unparsed cell cpt70076-tbl-0001:row35:col3 = '−0.627 to −0.0917'
-- unparsed cell cpt70076-tbl-0001:row35:col5 = '−0.553 to −0.135'
-- unparsed cell cpt70076-tbl-0001:row36:col3 = '−1.33 to −0.0244'
-- unparsed cell cpt70076-tbl-0001:row36:col5 = '−0.975 to −0.270'
-- unparsed cell cpt70076-tbl-0001:row37:col3 = '−2.21 to −1.47'
-- unparsed cell cpt70076-tbl-0001:row37:col5 = '−2.13 to −1.48'
-- unparsed cell cpt70076-tbl-0001:row39:col3 = '0.344 to 0.398'
-- unparsed cell cpt70076-tbl-0001:row39:col5 = '0.347 to 0.401'
-- unparsed cell cpt70076-tbl-0001:row39:col6 = '13.7%'
-- unparsed cell cpt70076-tbl-0001:row40:col3 = '2.06 to 2.73'
-- unparsed cell cpt70076-tbl-0001:row40:col5 = '2.08 to 2.87'
-- unparsed cell cpt70076-tbl-0001:row40:col6 = '52.8%'
-- unparsed cell cpt70076-tbl-0001:row42:col3 = '48.6 to 54.8'
-- unparsed cell cpt70076-tbl-0001:row42:col5 = '49.8 to 53.9'
-- unparsed cell cpt70076-tbl-0001:row43:col3 = '31.1 to 36.3'
-- unparsed cell cpt70076-tbl-0001:row43:col5 = '32.5 to 35.0'
-- unparsed cell cpt70076-tbl-0001:row44:col3 = '0.397 to 3.33'
-- unparsed cell cpt70076-tbl-0001:row44:col5 = '1.49 to 2.49'
-- LLM selected parameter table(s) 1
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | partly confirmed | 0.676 (25/37 fields) | 12 |
-
-<details><summary>12 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[cl/f of momelotinib on clm/f]` | 0.481 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[median a]` |  |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[mild_hepatic_dysfunction_nci_on_cl_f]` |  | 0.914 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[moderate_hepatic_dysfunction_nci_on_cl_f]` |  | 0.779 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[strong_cyp3a4_inducer_on_cl_f]` |  | 2.01 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_cl_f_cyp3a4].rse_percent` | 3.90 | 12.6 | mismatch |
-| `qwen3.8-27b` | `parameters[theta_cl_f_cyp3a4].value` | 2.01 | 1.39 | mismatch |
-| `qwen3.8-27b` | `parameters[theta_cl_f_hepatic].rse_percent` | 6.93 | 21.8 | mismatch |
-| `qwen3.8-27b` | `parameters[theta_cl_f_hepatic].value` | 0.914 | 0.477 | mismatch |
-| `qwen3.8-27b` | `parameters[theta_q351_crcl]` |  | 0.418 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q45_hepatic]` | -0.359 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q900_crcl]` | 0.418 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -209,5 +136,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmomelotinib%5D%20Momelotinib_Rich2026_nlmixr2lib&amp;body=Drug%3A%20momelotinib%0ARecord%3A%20Momelotinib_Rich2026_nlmixr2lib%0APaper%3A%20Rich_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_momelotinib%2FMomelotinib_Rich2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 03:02 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmomelotinib%5D%20Momelotinib_Rich2026_nlmixr2lib&amp;body=Drug%3A%20momelotinib%0ARecord%3A%20Momelotinib_Rich2026_nlmixr2lib%0APaper%3A%20Rich_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_momelotinib%2FMomelotinib_Rich2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="nemolizumab" model-id="Nemolizumab_Takechi2025_nlmixr2lib_mbma_ppnrs" status="needs_review" stale="false" population="adult patients with prurigo nodularis and atopic dermatitis" measured-compound="nemolizumab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="nemolizumab" model-id="Nemolizumab_Takechi2025_nlmixr2lib_mbma_ppnrs" status="needs_review" stale="false" population="" measured-compound="nemolizumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Takechi T, Shimizu J, Kabashima K, Ieiri I. Quantitative Evaluation of Nemolizumab Pharmacokinetics and Efficacy in Prurigo Nodularis: A Population Pharmacokinetics and Model-Based Meta-analysis Approach. Dermatology and therapy 15(12):3615–3632 (2025).
   ·  DOI: [10.1007/s13555-025-01554-4](https://doi.org/10.1007/s13555-025-01554-4)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Takechi_2025_nemolizumab_mbma_ppnrs`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Takechi_2025_nemolizumab_mbma_ppnrs.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_DUPILUMAB_MG = None, DOSE_NEMOLIZUMAB_MG = None, IGA_MOD_PCT = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Takechi_2025_nemolizumab_mbma_ppnrs`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Takechi_2025_nemolizumab_mbma_ppnrs.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_DUPILUMAB_MG = None, DOSE_NEMOLIZUMAB_MG = None, IGA_MOD_PCT = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,34 @@ Takechi T, Shimizu J, Kabashima K, Ieiri I. Quantitative Evaluation of Nemolizum
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Takechi_2025_nemolizumab_mbma_ppnrs` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `addSd` | 0.8591 |  | as estimated |
+| `e0` | -4.38 |  | as estimated |
+| `e_igamod_edrug_nemolizumab` | -1.84 |  | as estimated |
+| `edrug_dupilumab` | 1.93 |  | as estimated |
+| `edrug_nemolizumab` | 1.63 |  | as estimated |
+| `lkdrug_dupilumab` | 0.119 | 1/week | log (shown back-transformed) |
+| `lkdrug_nemolizumab` | 1.93 | 1/week | log (shown back-transformed) |
+| `lkp` | 0.277 | 1/week | log (shown back-transformed) |
+| `pmax_placebo` | 2.64 |  | as estimated |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by gpt-oss-120b (partly confirmed, agreement 0.643). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,51 +63,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no central compartment (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates DOSE_NEMOLIZUMAB_MG, DOSE_DUPILUMAB_MG, IGA_MOD_PCT), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl/f].rse_percent`: this record has none, the second reading 1.8; it also differs on 4 more fields. That field does not shape the model.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Takechi_2025_nemolizumab_mbma_ppnrs (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell tab_1:row4:col4 = '-1.78 to'
-- LLM selected parameter table(s) 1
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | partly confirmed | 0.643 (9/14 fields) | 5 |
-
-<details><summary>5 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl/f].rse_percent` |  | 1.8 | mismatch |
-| `gpt-oss-120b` | `parameters[k a].rse_percent` |  | 8.8 | mismatch |
-| `gpt-oss-120b` | `parameters[k d].rse_percent` |  | 13.8 | mismatch |
-| `gpt-oss-120b` | `parameters[k p].rse_percent` |  | 47.4 | mismatch |
-| `gpt-oss-120b` | `parameters[v/f].rse_percent` |  | 1.9 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -131,5 +116,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnemolizumab%5D%20Nemolizumab_Takechi2025_nlmixr2lib_mbma_ppnrs&amp;body=Drug%3A%20nemolizumab%0ARecord%3A%20Nemolizumab_Takechi2025_nlmixr2lib_mbma_ppnrs%0APaper%3A%20Takechi_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nemolizumab%2FNemolizumab_Takechi2025_nlmixr2lib_mbma_ppnrs%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 08:36 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnemolizumab%5D%20Nemolizumab_Takechi2025_nlmixr2lib_mbma_ppnrs&amp;body=Drug%3A%20nemolizumab%0ARecord%3A%20Nemolizumab_Takechi2025_nlmixr2lib_mbma_ppnrs%0APaper%3A%20Takechi_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nemolizumab%2FNemolizumab_Takechi2025_nlmixr2lib_mbma_ppnrs%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

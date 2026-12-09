@@ -5,15 +5,15 @@
 
 # aripiprazole — `Aripiprazole_Koue2007_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="aripiprazole" model-id="Aripiprazole_Koue2007_nlmixr2lib" status="accepted_with_caveats" stale="false" population="healthy Japanese males" measured-compound="aripiprazole" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="aripiprazole" model-id="Aripiprazole_Koue2007_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="aripiprazole" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Koue T, Kubo M, Funaki T, Fukuda T, Azuma J, Takaai M et al. Nonlinear mixed effects model analysis of the pharmacokinetics of aripiprazole in healthy Japanese males. Biological & pharmaceutical bulletin 30(11):2154–2158 (2007).
   ·  DOI: [10.1248/bpb.30.2154](https://doi.org/10.1248/bpb.30.2154)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Koue_2007_aripiprazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Koue_2007_aripiprazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_AZOLE = 0, CYP2D6_EM = 0, CYP2D6_PM = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Koue_2007_aripiprazole`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Koue_2007_aripiprazole.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_AZOLE = 0, CYP2D6_EM = 0, CYP2D6_PM = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Koue T, Kubo M, Funaki T, Fukuda T, Azuma J, Takaai M et al. Nonlinear mixed eff
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_aripiprazole/Aripiprazole_Koue2007_nlmixr2lib/Aripiprazole_Koue2007_nlmixr2lib.svg" alt="Aripiprazole_Koue2007_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +44,30 @@ Koue T, Kubo M, Funaki T, Fukuda T, Azuma J, Takaai M et al. Nonlinear mixed eff
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_aripiprazole/Aripiprazole_Koue2007_nlmixr2lib/Aripiprazole_Koue2007_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Koue_2007_aripiprazole` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_2d6im_cl` | -0.0135 | L/h/kg | as estimated |
+| `e_2d6pm_cl` | -0.0293 | L/h/kg | as estimated |
+| `e_azole_cl` | -0.0181 | L/h/kg | as estimated |
+| `lcl` | 0.0645 | L/h/kg | log (shown back-transformed) |
+| `lka` | 2.65 | 1/h | log (shown back-transformed) |
+| `lq` | 0.168 | L/h/kg | log (shown back-transformed) |
+| `ltlag` | 0.805 | h | log (shown back-transformed) |
+| `lvc` | 3.84 | L/kg | log (shown back-transformed) |
+| `lvp` | 1.54 | L/kg | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.562). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +80,6 @@ Koue T, Kubo M, Funaki T, Fukuda T, Azuma J, Takaai M et al. Nonlinear mixed eff
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[θ1].parameter_id`: this record has Q67, the second reading Q57; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -92,39 +107,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 **Interpretation flags:**
 - imported from nlmixr2lib model Koue_2007_aripiprazole (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.562 (9/16 fields) | 7 |
-
-<details><summary>7 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[θ1].parameter_id` | Q67 | Q57 | mismatch |
-| `gpt-oss-120b` | `parameters[θ2].parameter_id` | Q68 | Q49 | mismatch |
-| `gpt-oss-120b` | `parameters[θ3].parameter_id` | Q64 | Q61 | mismatch |
-| `gpt-oss-120b` | `parameters[θ4].parameter_id` | Q30 | Q22 | mismatch |
-| `gpt-oss-120b` | `parameters[θ8]` | 1.54 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ω_cl/f]` |  | 0.397 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ω_q/f]` |  | 0.262 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -239,5 +224,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baripiprazole%5D%20Aripiprazole_Koue2007_nlmixr2lib&amp;body=Drug%3A%20aripiprazole%0ARecord%3A%20Aripiprazole_Koue2007_nlmixr2lib%0APaper%3A%20Koue_2007%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aripiprazole%2FAripiprazole_Koue2007_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 11:26 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Baripiprazole%5D%20Aripiprazole_Koue2007_nlmixr2lib&amp;body=Drug%3A%20aripiprazole%0ARecord%3A%20Aripiprazole_Koue2007_nlmixr2lib%0APaper%3A%20Koue_2007%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_aripiprazole%2FAripiprazole_Koue2007_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states fnor, finj1, finj2, finj3, mmp, atp, aemmp, aeaac … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="trametinib" model-id="Trametinib_Wan2025_nlmixr2lib_qsp" status="needs_review" stale="false" population="" measured-compound="trametinib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Wan_2025)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wan_2025_trametinib_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wan_2025_trametinib_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_DILATED_CARDIOMYOPATHY = 0, DIS_HYPERT = 0, HR_BL = None, LVEDV_BL = None, LVESV_BL = None, MAP_BL = 106.596, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wan_2025_trametinib_qsp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wan_2025_trametinib_qsp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_DILATED_CARDIOMYOPATHY = 0, DIS_HYPERT = 0, HR_BL = None, LVEDV_BL = None, LVESV_BL = None, MAP_BL = 106.596, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,53 @@ not matched (stem Wan_2025)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 32 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wan_2025_trametinib_qsp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_bslmap_fb` | -1.98 |  | as estimated | yes |  |
+| `emax_inj` | 1 |  | as estimated | yes |  |
+| `fu` | 0.026 |  | as estimated | yes |  |
+| `h_het` | 1 |  | as estimated | yes |  |
+| `hill_inj` | 2.61 |  | as estimated | yes |  |
+| `latp50_ref` | 1.35 |  | log (shown back-transformed) | yes |  |
+| `lcl` | 5.83 | L/h | log (shown back-transformed) | yes | 30 |
+| `lcth` | 15.4 | umol/L | log (shown back-transformed) | yes |  |
+| `lec50_inj` | 24.77 | umol/L | log (shown back-transformed) | yes |  |
+| `lec50_mmp` | 12.59 | umol/L | log (shown back-transformed) | yes |  |
+| `leec` | 0.94 | umol/L | log (shown back-transformed) | yes |  |
+| `lfb0` | 0.0029 | 1/mmHg | log (shown back-transformed) | yes |  |
+| `lfb_lvesv` | -5.473 | 1/mL | as estimated | yes | 12.4 |
+| `lfb_lvesv_dcm` | -5.878 | 1/mL | as estimated | yes |  |
+| `lfb_lvesv_hypert` | -5.404 | 1/mL | as estimated | yes |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |  |
+| `lka` | 0.91 | 1/h | log (shown back-transformed) | yes |  |
+| `lkin_atp` | 0.032 | 1/h | log (shown back-transformed) | yes |  |
+| `lkin_mmp` | 0.96 | 1/h | log (shown back-transformed) | yes |  |
+| `lkinj` | 0.013 | 1/h | log (shown back-transformed) | yes |  |
+| `lkout_edv` | 0.0308 | 1/h | log (shown back-transformed) | yes |  |
+| `lkout_hr` | 2.83 | 1/h | log (shown back-transformed) | yes |  |
+| `lkout_sv` | 0.0308 | 1/h | log (shown back-transformed) | yes |  |
+| `lkout_tpr` | 0.875 | 1/h | log (shown back-transformed) | yes |  |
+| `lkp_heart` | 3.26 |  | log (shown back-transformed) | yes |  |
+| `lq` | 64.9 | L/h | log (shown back-transformed) | yes | 80 |
+| `ltau_inj` | 4.9 | h | log (shown back-transformed) | yes |  |
+| `ltlag` | 0.71 | h | log (shown back-transformed) | yes |  |
+| `lvc` | 61.9 | L | log (shown back-transformed) | yes |  |
+| `lvp` | 417 | L | log (shown back-transformed) | yes |  |
+| `mw` | 615 | g/mol | as estimated | yes |  |
+| `n_atp` | 0.8 |  | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +85,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states fnor, finj1, finj2, finj3, mmp, atp, aemmp, aeaac … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states fnor, finj1, finj2, finj3, mmp, atp, aemmp, aeaac …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates LVEDV_BL, LVESV_BL, HR_BL), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +98,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +139,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrametinib%5D%20Trametinib_Wan2025_nlmixr2lib_qsp&amp;body=Drug%3A%20trametinib%0ARecord%3A%20Trametinib_Wan2025_nlmixr2lib_qsp%0APaper%3A%20Wan_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trametinib%2FTrametinib_Wan2025_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btrametinib%5D%20Trametinib_Wan2025_nlmixr2lib_qsp&amp;body=Drug%3A%20trametinib%0ARecord%3A%20Trametinib_Wan2025_nlmixr2lib_qsp%0APaper%3A%20Wan_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_trametinib%2FTrametinib_Wan2025_nlmixr2lib_qsp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

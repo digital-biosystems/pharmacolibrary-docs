@@ -5,7 +5,7 @@
 
 # Imipenem — `Imipenem_Chen2020_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from the LLM relevance screen, p(non-human) 1.00).">in vitro</span>
 
 <div class="pk-model-meta" hidden drug="Imipenem" model-id="Imipenem_Chen2020_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="imipenem" parameterization="mechanistic" topology="2C"></div>
 
@@ -13,7 +13,7 @@
 Chen IH, Nicolau DP, Kuti JL. Imipenem/Cilastatin/Relebactam Alone and in Combination against Pseudomonas aeruginosa in the In Vitro Pharmacodynamic Model. Antimicrobial agents and chemotherapy 64(12) (2020).
   ·  DOI: [10.1128/AAC.01764-20](https://doi.org/10.1128/AAC.01764-20)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chen_2020_imipenem`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chen_2020_imipenem.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 59.1, ECMO_STATUS = 0, WT = 65, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chen_2020_imipenem`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chen_2020_imipenem.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 59.1, ECMO_STATUS = 0, WT = 65, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,7 +27,7 @@ Chen IH, Nicolau DP, Kuti JL. Imipenem/Cilastatin/Relebactam Alone and in Combin
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 7 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_imipenem/Imipenem_Chen2020_nlmixr2lib/Imipenem_Chen2020_nlmixr2lib.svg" alt="Imipenem_Chen2020_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -43,6 +43,21 @@ Chen IH, Nicolau DP, Kuti JL. Imipenem/Cilastatin/Relebactam Alone and in Combin
 | vp | V2 | 8.86 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_imipenem/Imipenem_Chen2020_nlmixr2lib/Imipenem_Chen2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chen_2020_imipenem` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_crcl_cl` | 0.295 |  | as estimated |
+| `e_ecmo_cl` | 1.16 |  | as estimated |
+| `e_wt_cl` | 0.306 |  | as estimated |
+| `lcl` | 8.88 | L/h | log (shown back-transformed) |
+| `lq` | 1.74 | L/h | log (shown back-transformed) |
+| `lvc` | 20.5 | L | log (shown back-transformed) |
+| `lvp` | 8.86 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -87,7 +102,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -197,5 +212,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bimipenem%5D%20Imipenem_Chen2020_nlmixr2lib&amp;body=Drug%3A%20imipenem%0ARecord%3A%20Imipenem_Chen2020_nlmixr2lib%0APaper%3A%20Chen_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_imipenem%2FImipenem_Chen2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 11:16 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bimipenem%5D%20Imipenem_Chen2020_nlmixr2lib&amp;body=Drug%3A%20imipenem%0ARecord%3A%20Imipenem_Chen2020_nlmixr2lib%0APaper%3A%20Chen_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_imipenem%2FImipenem_Chen2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

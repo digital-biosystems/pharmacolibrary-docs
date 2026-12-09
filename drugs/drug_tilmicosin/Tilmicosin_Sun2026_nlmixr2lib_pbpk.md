@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states stomach, duodenum, a_small_intestine, a_large_intestine, a_oral_absorbed, liver, a_bile, venous … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Tilmicosin" model-id="Tilmicosin_Sun2026_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="tilmicosin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Sun_2026)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sun_2026_tilmicosin_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sun_2026_tilmicosin_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Sun_2026_tilmicosin_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Sun_2026_tilmicosin_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,41 @@ not matched (stem Sun_2026)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 20 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Sun_2026_tilmicosin_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `fu` | 0.812 |  | as estimated | yes |  |
+| `lcl_nonren` | 0.126 | L/h/kg | log (shown back-transformed) |  | 30 |
+| `lcl_renal` | 0.002 | L/h/kg | log (shown back-transformed) |  | 30 |
+| `lfb_lung` | 0.2 |  | log (shown back-transformed) |  |  |
+| `lk_blood_isf` | 2.636 | 1/h | log (shown back-transformed) |  |  |
+| `lk_isf_blood` | 0.03 | 1/h | log (shown back-transformed) |  |  |
+| `lk_isf_tissue` | 0.3 | 1/h | log (shown back-transformed) |  |  |
+| `lk_tissue_isf` | 9.645 | 1/h | log (shown back-transformed) |  |  |
+| `lka_duodenum` | 0.8 | 1/h | log (shown back-transformed) |  | 30 |
+| `lka_small_intestine` | 0.007 | 1/h | log (shown back-transformed) |  |  |
+| `lkf` | 0.05 | 1/h | log (shown back-transformed) |  |  |
+| `lkp_kidney` | 23 |  | log (shown back-transformed) |  | 20 |
+| `lkp_liver` | 20 |  | log (shown back-transformed) |  | 20 |
+| `lkp_lung` | 2.2 |  | log (shown back-transformed) |  | 20 |
+| `lkp_muscle` | 1.8 |  | log (shown back-transformed) |  | 20 |
+| `lkp_other` | 6.24 |  | log (shown back-transformed) |  |  |
+| `lkst` | 0.8 | 1/h | log (shown back-transformed) |  |  |
+| `lkt_duodenum` | 2.2 | 1/h | log (shown back-transformed) |  | 30 |
+| `lkt_ileocolic` | 2 | 1/h | log (shown back-transformed) |  |  |
+| `qcc` | 4.944 | L/h/kg | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +72,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states stomach, duodenum, a_small_intestine, a_large_intestine, a_oral_absorbed, liver, a_bile, venous … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states stomach, duodenum, a_small_intestine, a_large_intestine, a_oral_absorbed, liver, a_bile, venous …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +85,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +125,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btilmicosin%5D%20Tilmicosin_Sun2026_nlmixr2lib_pbpk&amp;body=Drug%3A%20tilmicosin%0ARecord%3A%20Tilmicosin_Sun2026_nlmixr2lib_pbpk%0APaper%3A%20Sun_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tilmicosin%2FTilmicosin_Sun2026_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btilmicosin%5D%20Tilmicosin_Sun2026_nlmixr2lib_pbpk&amp;body=Drug%3A%20tilmicosin%0ARecord%3A%20Tilmicosin_Sun2026_nlmixr2lib_pbpk%0APaper%3A%20Sun_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tilmicosin%2FTilmicosin_Sun2026_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

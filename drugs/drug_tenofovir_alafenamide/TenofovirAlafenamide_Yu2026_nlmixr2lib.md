@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, depot_tfv, central_tfv, peripheral1_tfv, pbmc_tfvdp, rbc_tfvdp (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="tenofovir alafenamide" model-id="TenofovirAlafenamide_Yu2026_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="tenofovir alafenamide" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Yu_2026)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yu_2026_tenofovir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yu_2026_tenofovir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at EGA = None, TPP = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yu_2026_tenofovir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yu_2026_tenofovir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at EGA = None, TPP = None, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,43 @@ not matched (stem Yu_2026)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 22 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yu_2026_tenofovir` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_pp_cl_tfv` | -0.093 |  | as estimated |  |
+| `e_pp_fdepot` | 0.18 |  | as estimated |  |
+| `e_tri2_cl_tfv` | 0.249 |  | as estimated |  |
+| `e_tri2_fdepot` | -0.173 |  | as estimated |  |
+| `e_tri3_cl_tfv` | 0.131 |  | as estimated |  |
+| `e_tri3_fdepot` | -0.051 |  | as estimated |  |
+| `lcl` | 140 | L/h | log (shown back-transformed) | 30.3 |
+| `lcl_tfv` | 52.7 | L/h | log (shown back-transformed) | 28.6 |
+| `lfm` | 0.826 |  | log (shown back-transformed) |  |
+| `lfrac` | 0.278 |  | log (shown back-transformed) | 45.5 |
+| `lka` | 2.44 | 1/h | log (shown back-transformed) | 34.1 |
+| `lka_tfv` | 0.911 | 1/h | log (shown back-transformed) | 106.8 |
+| `lkeff_pbmc` | 0.0127 | 1/h | log (shown back-transformed) | 32.6 |
+| `lkeff_rbc` | 0.0016 | 1/h | log (shown back-transformed) |  |
+| `lkinf_pbmc` | 1.59 | 1/h | log (shown back-transformed) | 31.4 |
+| `lkinf_pbmc_tfv` | 0.0116 | 1/h | log (shown back-transformed) | 49.2 |
+| `lkinf_rbc` | 0.0068 | 1/h | log (shown back-transformed) |  |
+| `lktr` | 0.0212 | 1/h | log (shown back-transformed) |  |
+| `lq_tfv` | 77.9 | L/h | log (shown back-transformed) |  |
+| `lvc` | 47.7 | L | log (shown back-transformed) | 34.2 |
+| `lvc_tfv` | 425 | L | log (shown back-transformed) | 28.1 |
+| `lvp_tfv` | 690 | L | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +75,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1, depot_tfv, central_tfv, peripheral1_tfv, pbmc_tfvdp, rbc_tfvdp (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1, depot_tfv, central_tfv, peripheral1_tfv, pbmc_tfvdp, rbc_tfvdp), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates TPP, EGA), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +88,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +129,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btenofovir_alafenamide%5D%20TenofovirAlafenamide_Yu2026_nlmixr2lib&amp;body=Drug%3A%20tenofovir_alafenamide%0ARecord%3A%20TenofovirAlafenamide_Yu2026_nlmixr2lib%0APaper%3A%20Yu_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tenofovir_alafenamide%2FTenofovirAlafenamide_Yu2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Btenofovir_alafenamide%5D%20TenofovirAlafenamide_Yu2026_nlmixr2lib&amp;body=Drug%3A%20tenofovir_alafenamide%0ARecord%3A%20TenofovirAlafenamide_Yu2026_nlmixr2lib%0APaper%3A%20Yu_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_tenofovir_alafenamide%2FTenofovirAlafenamide_Yu2026_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1_11oh, central_11oh, peripheral1_11oh, effect.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="dronabinol" model-id="Dronabinol_Wolowich2025_nlmixr2lib_gedm" status="needs_review" stale="false" population="" measured-compound="dronabinol" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Wolowich_2025)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wolowich_2025_thc_gedm`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wolowich_2025_thc_gedm.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wolowich_2025_thc_gedm`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wolowich_2025_thc_gedm.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,40 @@ not matched (stem Wolowich_2025)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 19 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wolowich_2025_thc_gedm` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `gedm_alpha` | 0.74 |  | as estimated |  |  |
+| `gedm_beta` | 0.94 |  | as estimated |  |  |
+| `gedm_delta` | 0.48 |  | as estimated |  |  |
+| `gedm_gamma` | 0.5 |  | as estimated |  |  |
+| `lcl` | 59.4 | L/h | log (shown back-transformed) |  | 8.1 |
+| `lcl_11oh` | 223 | L/h | log (shown back-transformed) |  | 12 |
+| `lec50` | 1.24 | uM | log (shown back-transformed) |  | 200 |
+| `lec50_11oh` | 0.12 | uM | log (shown back-transformed) |  | 0 |
+| `lemax` | 1 |  | log (shown back-transformed) | yes |  |
+| `lke0` | 0.26 | 1/h | log (shown back-transformed) |  | 0 |
+| `lktr_11oh` | 56.2 | 1/h | log (shown back-transformed) |  | 0 |
+| `lq` | 43.7 | L/h | log (shown back-transformed) |  | 0 |
+| `lq2` | 16.3 | L/h | log (shown back-transformed) |  | 19 |
+| `lq_11oh` | 208 | L/h | log (shown back-transformed) |  | 26 |
+| `lvc` | 5.2 | L | log (shown back-transformed) |  | 0.6 |
+| `lvc_11oh` | 65.3 | L | log (shown back-transformed) |  | 37 |
+| `lvp` | 14.9 | L | log (shown back-transformed) |  | 0 |
+| `lvp2` | 37.6 | L | log (shown back-transformed) |  | 9.8 |
+| `lvp_11oh` | 222 | L | log (shown back-transformed) |  | 0 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +71,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states transit1_11oh, central_11oh, peripheral1_11oh, effect.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states transit1_11oh, central_11oh, peripheral1_11oh, effect), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +84,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +124,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdronabinol%5D%20Dronabinol_Wolowich2025_nlmixr2lib_gedm&amp;body=Drug%3A%20dronabinol%0ARecord%3A%20Dronabinol_Wolowich2025_nlmixr2lib_gedm%0APaper%3A%20Wolowich_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dronabinol%2FDronabinol_Wolowich2025_nlmixr2lib_gedm%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdronabinol%5D%20Dronabinol_Wolowich2025_nlmixr2lib_gedm&amp;body=Drug%3A%20dronabinol%0ARecord%3A%20Dronabinol_Wolowich2025_nlmixr2lib_gedm%0APaper%3A%20Wolowich_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_dronabinol%2FDronabinol_Wolowich2025_nlmixr2lib_gedm%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

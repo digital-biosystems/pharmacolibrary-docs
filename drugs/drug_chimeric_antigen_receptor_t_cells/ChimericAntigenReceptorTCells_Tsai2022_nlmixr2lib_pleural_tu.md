@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states a_arterial, a_venous, vp_lung, is_lung, vp_other, is_other, lnode, pleural_space … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Chimeric antigen receptor T-cells" model-id="ChimericAntigenReceptorTCells_Tsai2022_nlmixr2lib_pleural_tu" status="needs_review" stale="false" population="" measured-compound="chimeric antigen receptor t-cells" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Tsai_2022)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tsai_2022_cart_pleural_tumor_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tsai_2022_cart_pleural_tumor_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tsai_2022_cart_pleural_tumor_mouse`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tsai_2022_cart_pleural_tumor_mouse.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,53 @@ not matched (stem Tsai_2022)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 32 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Tsai_2022_cart_pleural_tumor_mouse` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `b_bli_tumor` | 7.548e+05 | photons/s | as estimated | yes |
+| `f_isf_tumor` | 0.2 |  | as estimated | yes |
+| `j_lung` | 1843 | 1/h | as estimated | yes |
+| `j_other` | 41.4 | 1/h | as estimated | yes |
+| `kon` | 1e+06 | 1/M/s | as estimated | yes |
+| `l_lung` | 0.746 | mL/h | as estimated | yes |
+| `l_lymph` | 1.65 | mL/h | as estimated | yes |
+| `l_other` | 0.904 | mL/h | as estimated | yes |
+| `l_pleural` | 0.033 | mL/h | as estimated | yes |
+| `lj_pleural` | 0.119 | 1/h | log (shown back-transformed) |  |
+| `lkel` | 0.84 | 1/h | log (shown back-transformed) | yes |
+| `lkg` | 0.00385 | 1/h | log (shown back-transformed) |  |
+| `lki` | 3.84e+07 | cells | log (shown back-transformed) |  |
+| `lkkill` | 0.0733 | 1/h | log (shown back-transformed) |  |
+| `lkoff` | 6.85e-08 | 1/h | log (shown back-transformed) |  |
+| `lkpro` | 0.115 | 1/h | log (shown back-transformed) |  |
+| `lr_pleural` | 2.88 |  | log (shown back-transformed) |  |
+| `lv_lnode` | 0.113 | mL | log (shown back-transformed) | yes |
+| `q_blood` | 678 | mL/h | as estimated | yes |
+| `q_other` | 678 | mL/h | as estimated | yes |
+| `r_taa` | 1e+04 | copies/cell | as estimated | yes |
+| `s_bli_cart` | 0.3114 | photons/s/cell | as estimated | yes |
+| `s_bli_tumor` | 1 | photons/s/cell | as estimated | yes |
+| `tb0` | 1e+08 | cells | as estimated | yes |
+| `v_arterial` | 0.8585 | mL | as estimated | yes |
+| `v_cell_tumor` | 5.183e-10 | mL/cell | as estimated | yes |
+| `v_venous` | 0.8585 | mL | as estimated | yes |
+| `vi_lung` | 0.0384 | mL | as estimated | yes |
+| `vi_other` | 4.87 | mL | as estimated | yes |
+| `vi_pleural` | 0.00728 | mL | as estimated | yes |
+| `vv_lung` | 0.0536 | mL | as estimated | yes |
+| `vv_other` | 1.432 | mL | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +84,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states a_arterial, a_venous, vp_lung, is_lung, vp_other, is_other, lnode, pleural_space … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states a_arterial, a_venous, vp_lung, is_lung, vp_other, is_other, lnode, pleural_space …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +97,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +137,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bchimeric_antigen_receptor_t_cells%5D%20ChimericAntigenReceptorTCells_Tsai2022_nlmixr2lib_pleural_tu&amp;body=Drug%3A%20chimeric_antigen_receptor_t_cells%0ARecord%3A%20ChimericAntigenReceptorTCells_Tsai2022_nlmixr2lib_pleural_tu%0APaper%3A%20Tsai_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_chimeric_antigen_receptor_t_cells%2FChimericAntigenReceptorTCells_Tsai2022_nlmixr2lib_pleural_tu%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bchimeric_antigen_receptor_t_cells%5D%20ChimericAntigenReceptorTCells_Tsai2022_nlmixr2lib_pleural_tu&amp;body=Drug%3A%20chimeric_antigen_receptor_t_cells%0ARecord%3A%20ChimericAntigenReceptorTCells_Tsai2022_nlmixr2lib_pleural_tu%0APaper%3A%20Tsai_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_chimeric_antigen_receptor_t_cells%2FChimericAntigenReceptorTCells_Tsai2022_nlmixr2lib_pleural_tu%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

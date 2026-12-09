@@ -15,7 +15,7 @@
 Zhao Y, Vezina H, Hu Z, Kondic A, Zhu L, Roy A. Model-Informed Drug Development of Subcutaneous Nivolumab: Comparison of Pharmacokinetic Analysis Methodologies Using Clinical Trial Simulation. CPT: pharmacometrics & systems pharmacology 14(12):2107–2117 (2025).
   ·  DOI: [10.1002/psp4.70120](https://doi.org/10.1002/psp4.70120)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhao_2025_nivolumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhao_2025_nivolumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 90, ECOG_GE1 = 0, SEXF = 0, TUMTP_GASTRIC = 0, TUMTP_HODGKIN_CLASSICAL = 0, WT = 80, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Zhao_2025_nivolumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Zhao_2025_nivolumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 90, ECOG_GE1 = 0, SEXF = 0, TUMTP_GASTRIC = 0, TUMTP_HODGKIN_CLASSICAL = 0, WT = 80, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Zhao Y, Vezina H, Hu Z, Kondic A, Zhu L, Roy A. Model-Informed Drug Development 
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 19 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_nivolumab v1_nivolumab q_nivolumab v2_nivolumab kabs_nivolumab fab_nivolumab"></div>
 
@@ -45,6 +45,33 @@ Zhao Y, Vezina H, Hu Z, Kondic A, Zhu L, Roy A. Model-Informed Drug Development 
 | fdepot | Fab | 0.752 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_nivolumab/Nivolumab_Zhao2025_nlmixr2lib/Nivolumab_Zhao2025_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Zhao_2025_nivolumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `cl_t50` | 58.33 | day | as estimated |  |
+| `cl_time_hill` | 2.82 |  | as estimated |  |
+| `cl_time_max` | -0.303 |  | as estimated |  |
+| `e_crcl_cl` | 0.139 |  | as estimated |  |
+| `e_ecog_ge1_cl` | 0.174 |  | as estimated |  |
+| `e_ecog_ge1_fdepot` | 1.07 |  | as estimated |  |
+| `e_sex_cl` | -0.158 |  | as estimated |  |
+| `e_sex_fdepot` | 0.859 |  | as estimated |  |
+| `e_sex_vc` | -0.134 |  | as estimated |  |
+| `e_tumtp_gastric_cl` | 0.18 |  | as estimated |  |
+| `e_tumtp_hodgkin_classical_cl` | -0.33 |  | as estimated |  |
+| `e_wt_cl` | 0.622 |  | as estimated |  |
+| `e_wt_vc` | 0.63 |  | as estimated |  |
+| `lcl` | 0.2616 | L/day | log (shown back-transformed) |  |
+| `lka` | 0.307 | 1/day | log (shown back-transformed) |  |
+| `logitfdepot` | 0.752 |  | logit (shown back-transformed) | 117 |
+| `lq` | 0.7848 | L/day | log (shown back-transformed) |  |
+| `lvc` | 4.25 | L | log (shown back-transformed) |  |
+| `lvp` | 2.63 | L | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -87,7 +114,7 @@ Extracted — nivolumab: CL 0.0109 L/h, V1 4.25 L, Q 0.0327 L/h, V2 2.63 L, kabs
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -137,5 +164,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnivolumab%5D%20Nivolumab_Zhao2025_nlmixr2lib&amp;body=Drug%3A%20nivolumab%0ARecord%3A%20Nivolumab_Zhao2025_nlmixr2lib%0APaper%3A%20Zhao_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nivolumab%2FNivolumab_Zhao2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 17:34 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bnivolumab%5D%20Nivolumab_Zhao2025_nlmixr2lib&amp;body=Drug%3A%20nivolumab%0ARecord%3A%20Nivolumab_Zhao2025_nlmixr2lib%0APaper%3A%20Zhao_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_nivolumab%2FNivolumab_Zhao2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

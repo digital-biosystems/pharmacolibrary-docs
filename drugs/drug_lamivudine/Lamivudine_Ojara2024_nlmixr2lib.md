@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states milk.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="lamivudine" model-id="Lamivudine_Ojara2024_nlmixr2lib" status="needs_review" stale="false" population="breastfeeding HIV-infected mothers" measured-compound="lamivudine" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="lamivudine" model-id="Lamivudine_Ojara2024_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="lamivudine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Ojara FW, Kawuma AN, Nakalema S, Kyohairwe I, Nakijoba R, Lamorde M et al. Population pharmacokinetic modeling of paired plasma-breast milk lamivudine data for estimation of infant exposure in breastfeeding mother-infant pairs. CPT: pharmacometrics & systems pharmacology 13(11):1978–1989 (2024).
   ·  DOI: [10.1002/psp4.13274](https://doi.org/10.1002/psp4.13274)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ojara_2024_lamivudine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ojara_2024_lamivudine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Ojara_2024_lamivudine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Ojara_2024_lamivudine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,30 @@ Ojara FW, Kawuma AN, Nakalema S, Kyohairwe I, Nakijoba R, Lamorde M et al. Popul
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 5 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Ojara_2024_lamivudine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `lcl` | 19.4 | L/h | log (shown back-transformed) | 21.13 |
+| `lka` | 1.87 | 1/h | log (shown back-transformed) |  |
+| `lke0` | 0.245 | 1/h | log (shown back-transformed) |  |
+| `lppc` | 1.77 |  | log (shown back-transformed) | 16 |
+| `lvc` | 184 | L | log (shown back-transformed) | 89.03 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.769). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,59 +59,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states milk.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states milk), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has lamivudine, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Ojara_2024_lamivudine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp413274-tbl-0002:row1:col2 = '19.5 (17.5–21.5)'
-- unparsed cell psp413274-tbl-0002:row2:col2 = '180.1 (122.2–279.9)'
-- unparsed cell psp413274-tbl-0002:row3:col2 = '1.85 (1.25–2.53)'
-- unparsed cell psp413274-tbl-0002:row4:col2 = '0.251 (0.185–0.311)'
-- unparsed cell psp413274-tbl-0002:row5:col2 = '1.76 (1.58–1.95)'
-- unparsed cell psp413274-tbl-0002:row6:col2 = '20.2 (12.7–26.6)'
-- unparsed cell psp413274-tbl-0002:row7:col2 = '71.5 (15.5–137)'
-- unparsed cell psp413274-tbl-0002:row8:col1 = '42.0%'
-- unparsed cell psp413274-tbl-0002:row9:col2 = '16.0 (9.50–21.5)'
-- unparsed cell psp413274-tbl-0002:row10:col2 = '38.7 (33.2–43.5)'
-- unparsed cell psp413274-tbl-0002:row11:col2 = '31.1 (25.3–36.7)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.769 (10/13 fields) | 3 |
-
-<details><summary>3 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[kcb].parameter_id` | Q47 | Q301 | mismatch |
-| `gpt-oss-120b` | `screen.dose_compound` | lamivudine | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | lamivudine | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -140,5 +113,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blamivudine%5D%20Lamivudine_Ojara2024_nlmixr2lib&amp;body=Drug%3A%20lamivudine%0ARecord%3A%20Lamivudine_Ojara2024_nlmixr2lib%0APaper%3A%20Ojara_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lamivudine%2FLamivudine_Ojara2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 13:08 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Blamivudine%5D%20Lamivudine_Ojara2024_nlmixr2lib&amp;body=Drug%3A%20lamivudine%0ARecord%3A%20Lamivudine_Ojara2024_nlmixr2lib%0APaper%3A%20Ojara_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_lamivudine%2FLamivudine_Ojara2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

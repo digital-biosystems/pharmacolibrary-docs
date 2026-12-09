@@ -2,11 +2,17 @@
  "dose_source": "library default",
  "model_id": "Remimazolam_Chen2025v2_reference",
  "molar_masses": {
-  "C_central": 0.439313
+  "C_central": 0.439313,
+  "C_peripheral1": 0.439313
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 2.2166666666666666e-05,

@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates RRT_CRRT_EFFLUENT_FLOW.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="plazomicin" model-id="Plazomicin_Trang2019v2_nlmixr2lib" status="needs_review" stale="false" population="adult patients with cUTI/AP and serious infections caused by CRE" measured-compound="plazomicin" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="plazomicin" model-id="Plazomicin_Trang2019v2_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="plazomicin" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Trang M, Seroogy JD, Van Wart SA, Bhavnani SM, Kim A, Gibbons JA et al. Population Pharmacokinetic Analyses for Plazomicin Using Pooled Data from Phase 1, 2, and 3 Clinical Studies. Antimicrobial agents and chemotherapy 63(4) (2019).
   ·  DOI: [10.1128/AAC.02329-18](https://doi.org/10.1128/AAC.02329-18)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Trang_2019_plazomicin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Trang_2019_plazomicin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 39, BSA = 1.73, CONMED_INOTROPE = 0, CRCL = 100, DIS_AP = 0, DIS_BACTEREMIA = 0, DIS_CUTI = 0, DIS_HABP = 0, DIS_VABP = 0, HT = 170, OCC = 0, RRT_CRRT_ACTIVE = 0, RRT_CRRT_EFFLUENT_FLOW = None, STUDY_PHASE2 = 0, STUDY_PHASE3 = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Trang_2019_plazomicin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Trang_2019_plazomicin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 39, BSA = 1.73, CONMED_INOTROPE = 0, CRCL = 100, DIS_AP = 0, DIS_BACTEREMIA = 0, DIS_CUTI = 0, DIS_HABP = 0, DIS_VABP = 0, HT = 170, OCC = 0, RRT_CRRT_ACTIVE = 0, RRT_CRRT_EFFLUENT_FLOW = None, STUDY_PHASE2 = 0, STUDY_PHASE3 = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,14 +26,49 @@ Trang M, Seroogy JD, Van Wart SA, Bhavnani SM, Kim A, Gibbons JA et al. Populati
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 28 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Trang_2019_plazomicin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_age_vp` | 0.00954 | 1/year | as estimated |  |
+| `e_ap_cl` | 0.13 |  | as estimated |  |
+| `e_bsa_vc` | 1.23 |  | as estimated |  |
+| `e_bsa_vp` | 1.17 |  | as estimated |  |
+| `e_bsi_cl` | -0.189 |  | as estimated |  |
+| `e_bsihabp_q2` | 2.86 |  | as estimated |  |
+| `e_bsihabp_vc` | 1.55 |  | as estimated |  |
+| `e_cutiap_q` | -0.831 |  | as estimated |  |
+| `e_cutiap_q2` | -0.299 |  | as estimated |  |
+| `e_cutiap_vc` | 1.05 |  | as estimated |  |
+| `e_cutiap_vp` | -0.437 |  | as estimated |  |
+| `e_ht_q2` | 3.38 |  | as estimated |  |
+| `e_inotrope_vp2` | 3.9 |  | as estimated |  |
+| `e_wt_cl` | 0.529 |  | as estimated |  |
+| `e_wt_vp2` | 1.62 |  | as estimated |  |
+| `lcl_nonren` | 0.491 | L/h | log (shown back-transformed) |  |
+| `lcl_renal_max` | 4.8 | L/h | log (shown back-transformed) |  |
+| `lcrcl50` | 45.3 | mL/min/1.73 m^2 | log (shown back-transformed) |  |
+| `lhill` | 2.49 |  | log (shown back-transformed) |  |
+| `lq` | 8.05 | L/h | log (shown back-transformed) | 26.14 |
+| `lq2` | 0.199 | L/h | log (shown back-transformed) | 18.87 |
+| `lvc` | 9.1 | L | log (shown back-transformed) | 48.47 |
+| `lvp` | 8.71 | L | log (shown back-transformed) | 26.49 |
+| `lvp2` | 6.98 | L | log (shown back-transformed) | 43.05 |
+| `propSdPhase1` | 0.1723 |  | as estimated |  |
+| `propSdPhase2` | 0.4099 |  | as estimated |  |
+| `propSdPhase3` | 0.2909 |  | as estimated |  |
+| `sc_crrt` | 0.734 |  | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -47,63 +82,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: no reference value for covariates RRT_CRRT_EFFLUENT_FLOW.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates RRT_CRRT_EFFLUENT_FLOW), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Trang_2019_plazomicin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell T2:row3:col4 = '0.210 to 0.577'
-- unparsed cell T2:row4:col4 = '4.44 to 5.48'
-- unparsed cell T2:row5:col4 = '41.9 to 49.8'
-- unparsed cell T2:row6:col4 = '2.01 to 2.93'
-- unparsed cell T2:row7:col4 = '0.397 to 0.651'
-- unparsed cell T2:row8:col4 = '0.0776 to 0.179'
-- unparsed cell T2:row9:col4 = '–0.300 to 0.0648'
-- unparsed cell T2:row11:col4 = '8.54 to 9.64'
-- unparsed cell T2:row12:col4 = '0.869 to 1.59'
-- unparsed cell T2:row13:col4 = '0.867 to 1.23'
-- unparsed cell T2:row14:col4 = '1.14 to 1.99'
-- unparsed cell T2:row16:col4 = '7.09 to 9.15'
-- unparsed cell T2:row17:col4 = '–0.880 to 0.748'
-- unparsed cell T2:row19:col4 = '8.19 to 9.16'
-- unparsed cell T2:row20:col4 = '0.670 to 1.72'
-- unparsed cell T2:row21:col4 = '0.00796 to 0.0111'
-- unparsed cell T2:row22:col4 = '–0.530 to 0.309'
-- unparsed cell T2:row24:col4 = '0.186 to 0.215'
-- unparsed cell T2:row25:col4 = '2.15 to 4.43'
-- unparsed cell T2:row26:col4 = '–0.533 to 0.0699'
-- unparsed cell T2:row27:col4 = '1.62 to 5.00'
-- unparsed cell T2:row29:col4 = '5.99 to 8.23'
-- unparsed cell T2:row30:col4 = '0.881 to 2.13'
-- unparsed cell T2:row31:col4 = '2.05 to 6.99'
-- unparsed cell T2:row34:col4 = '0.405 to 0.999'
-- unparsed cell T2:row35:col4 = '0.0870 to 0.120'
-- unparsed cell T2:row36:col4 = '0.156 to 0.270'
-- unparsed cell T2:row37:col4 = '0.00196 to 0.120'
-- unparsed cell T2:row38:col4 = '0.0491 to 0.0998'
-- unparsed cell T2:row39:col4 = '0.0165 to 0.0469'
-- unparsed cell T2:row40:col4 = '0.0433 to 0.221'
-- unparsed cell T2:row41:col4 = '0.000413 to 0.00287'
-- unparsed cell T2:row42:col4 = '0.0701 to 0.122'
-- unparsed cell T2:row43:col4 = '0.0589 to 0.0952'
-- unparsed cell T2:row44:col4 = '0.0491 to 0.0906'
-- unparsed cell T2:row46:col4 = '0.0000511 to 0.000179'
-- unparsed cell T2:row47:col4 = '0.0256 to 0.0345'
-- unparsed cell T2:row48:col4 = '0.133 to 0.207'
-- unparsed cell T2:row49:col4 = '0.0727 to 0.0967'
-- companion parameter table 3 transcribed (32 record(s))
-- LLM selected parameter table(s) 2, 3
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -143,5 +135,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bplazomicin%5D%20Plazomicin_Trang2019v2_nlmixr2lib&amp;body=Drug%3A%20plazomicin%0ARecord%3A%20Plazomicin_Trang2019v2_nlmixr2lib%0APaper%3A%20Trang_2019_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_plazomicin%2FPlazomicin_Trang2019v2_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 15:58 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bplazomicin%5D%20Plazomicin_Trang2019v2_nlmixr2lib&amp;body=Drug%3A%20plazomicin%0ARecord%3A%20Plazomicin_Trang2019v2_nlmixr2lib%0APaper%3A%20Trang_2019_2%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_plazomicin%2FPlazomicin_Trang2019v2_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

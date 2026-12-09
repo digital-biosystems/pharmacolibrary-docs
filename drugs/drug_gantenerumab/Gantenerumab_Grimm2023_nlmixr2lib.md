@@ -6,14 +6,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states brain_cerebellum, brain_hippocampus, brain_striatum, brain_cortex, brain_choroid_plexus, csf.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="Gantenerumab" model-id="Gantenerumab_Grimm2023_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="gantenerumab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Grimm_2023)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Grimm_2023_gantenerumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Grimm_2023_gantenerumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Grimm_2023_gantenerumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Grimm_2023_gantenerumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at WT = 5, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,14 +24,45 @@ not matched (stem Grimm_2023)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 24 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Grimm_2023_gantenerumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_wt_cl_q` | 0.85 |  | as estimated | yes |  |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |  |
+| `fpla_csf` | 0 |  | as estimated | yes |  |
+| `kout_cerebellum` | 0.0624 | 1/h | as estimated |  |  |
+| `kout_choroid_plexus` | 0.0318 | 1/h | as estimated |  |  |
+| `kout_cortex` | 0.0344 | 1/h | as estimated |  |  |
+| `kout_csf` | 0.0134 | 1/h | as estimated |  |  |
+| `kout_hippocampus` | 0.0433 | 1/h | as estimated |  |  |
+| `kout_striatum` | 0.0371 | 1/h | as estimated |  |  |
+| `kp_cerebellum` | 0.000726 |  | as estimated |  |  |
+| `kp_choroid_plexus` | 0.00166 |  | as estimated |  |  |
+| `kp_cortex` | 0.000406 |  | as estimated |  |  |
+| `kp_csf` | 0.003 |  | as estimated |  |  |
+| `kp_hippocampus` | 0.000298 |  | as estimated |  |  |
+| `kp_striatum` | 0.000235 |  | as estimated |  |  |
+| `lcl` | 0.537 | mL/h/kg | log (shown back-transformed) |  |  |
+| `lfpla_cerebellum` | 0.00126 |  | log (shown back-transformed) |  | 242.7 |
+| `lfpla_choroid_plexus` | 0.0184 |  | log (shown back-transformed) |  | 140.5 |
+| `lfpla_cortex` | 0.000782 |  | log (shown back-transformed) |  | 195.1 |
+| `lfpla_hippocampus` | 0.000621 |  | log (shown back-transformed) |  | 135.2 |
+| `lfpla_striatum` | 0.000298 |  | log (shown back-transformed) |  | 247 |
+| `lq` | 2.86 | mL/h/kg | log (shown back-transformed) |  |  |
+| `lvc` | 50.8 | mL/kg | log (shown back-transformed) |  |  |
+| `lvp` | 97.1 | mL/kg | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -45,11 +76,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states brain_cerebellum, brain_hippocampus, brain_striatum, brain_cortex, brain_choroid_plexus, csf.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states brain_cerebellum, brain_hippocampus, brain_striatum, brain_cortex, brain_choroid_plexus, csf), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -58,7 +89,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -98,5 +129,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgantenerumab%5D%20Gantenerumab_Grimm2023_nlmixr2lib&amp;body=Drug%3A%20gantenerumab%0ARecord%3A%20Gantenerumab_Grimm2023_nlmixr2lib%0APaper%3A%20Grimm_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gantenerumab%2FGantenerumab_Grimm2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bgantenerumab%5D%20Gantenerumab_Grimm2023_nlmixr2lib&amp;body=Drug%3A%20gantenerumab%0ARecord%3A%20Gantenerumab_Grimm2023_nlmixr2lib%0APaper%3A%20Grimm_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_gantenerumab%2FGantenerumab_Grimm2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

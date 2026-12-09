@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_glar, central_glar, depot_regu100, depot_regu500, depot_nph, central_hum, depot_lis, depot_ilps … (+3 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="insulin glargine" model-id="InsulinGlargine_Tham2017_nlmixr2lib" status="needs_review" stale="false" population="healthy adults" measured-compound="insulin glargine" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="insulin glargine" model-id="InsulinGlargine_Tham2017_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="insulin glargine" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Tham LS, Schneck K, Ertekin A, Reviriego J. Modeling Pharmacokinetic Profiles of Insulin Regimens to Enhance Understanding of Subcutaneous Insulin Regimens. Journal of clinical pharmacology 57(9):1126–1137 (2017).
   ·  DOI: [10.1002/jcph.899](https://doi.org/10.1002/jcph.899)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tham_2017_insulin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tham_2017_insulin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_GLARGINE_U = None, DOSE_HUMANINSULIN_U = None, DOSE_REGULARU100_U = None, WT = 71.4, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tham_2017_insulin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tham_2017_insulin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DOSE_GLARGINE_U = None, DOSE_HUMANINSULIN_U = None, DOSE_REGULARU100_U = None, WT = 71.4, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,52 @@ Tham LS, Schneck K, Ertekin A, Reviriego J. Modeling Pharmacokinetic Profiles of
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 27 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Tham_2017_insulin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_dose_cl_hum` | -0.282 |  | as estimated |  |  |
+| `e_dose_fdepot_glar` | -0.3 |  | as estimated |  |  |
+| `e_dose_ka_regu100` | -0.275 |  | as estimated |  |  |
+| `e_wt_rbase` | 0.739 |  | as estimated |  |  |
+| `e_wt_vc_glar` | 0.00728 | 1/kg | as estimated |  |  |
+| `e_wt_vc_hum` | 1.62 |  | as estimated |  |  |
+| `e_wt_vc_lis` | 2.48 |  | as estimated |  |  |
+| `lcl_glar` | 74.5 | L/h | log (shown back-transformed) |  |  |
+| `lcl_hum` | 127 | L/h | log (shown back-transformed) |  |  |
+| `lcl_lis` | 30.5 | L/h | log (shown back-transformed) |  |  |
+| `ld1_glar` | 0.612 | h | log (shown back-transformed) |  |  |
+| `ld1_lis` | 1.06 | h | log (shown back-transformed) |  |  |
+| `lfdepot_glar` | 1 |  | log (shown back-transformed) | yes |  |
+| `lka_glar` | 0.083 | 1/h | log (shown back-transformed) |  |  |
+| `lka_ilps` | 0.0365 | 1/h | log (shown back-transformed) |  |  |
+| `lka_lis` | 0.989 | 1/h | log (shown back-transformed) |  | 74.85 |
+| `lka_nph` | 0.129 | 1/h | log (shown back-transformed) |  |  |
+| `lka_regu100` | 0.67 | 1/h | log (shown back-transformed) |  |  |
+| `lka_regu500` | 0.185 | 1/h | log (shown back-transformed) |  |  |
+| `logitffo_glar` | 0.822 |  | logit (shown back-transformed) |  |  |
+| `logitffo_lis` | 0.729 |  | logit (shown back-transformed) |  |  |
+| `lrbase` | 79.7 | pmol/L | log (shown back-transformed) |  |  |
+| `ltlag_lis` | 0.265 | h | log (shown back-transformed) |  |  |
+| `ltlag_nph` | 0.378 | h | log (shown back-transformed) |  |  |
+| `lvc_glar` | 768 | L | log (shown back-transformed) |  |  |
+| `lvc_hum` | 178 | L | log (shown back-transformed) |  | 83.28 |
+| `lvc_lis` | 43 | L | log (shown back-transformed) |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.438). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,54 +81,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot_glar, central_glar, depot_regu100, depot_regu500, depot_nph, central_hum, depot_lis, depot_ilps … (+3 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot_glar, central_glar, depot_regu100, depot_regu500, depot_nph, central_hum, depot_lis, depot_ilps …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no reference value for covariates DOSE_GLARGINE_U, DOSE_REGULARU100_U, DOSE_HUMANINSULIN_U), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[absorption lag, alag].value`: this record has 0.265, the second reading 0.378; it also differs on 8 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Tham_2017_insulin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.438 (7/16 fields) | 9 |
-
-<details><summary>9 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[absorption lag, alag].value` | 0.265 | 0.378 | mismatch |
-| `gpt-oss-120b` | `parameters[absorption rate constant, ka].value` | 0.0365 | 0.0830 | mismatch |
-| `gpt-oss-120b` | `parameters[apparent clearance].covariate_forms` | ['linear_fractional'] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[apparent clearance].value` | 30.5 | 74.5 | mismatch |
-| `gpt-oss-120b` | `parameters[apparent volume of distribution].value` | 43.0 | 768 | mismatch |
-| `gpt-oss-120b` | `parameters[covariate_of_body_weight_on_baseline_endogenous_insulin]` | 0.739 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[duration of 0‐order absorption]` |  | 0.612 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q324_body_weight]` |  | 0.739 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_q61_body_weight].value` | 2.48 | 0.00728 | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -134,5 +134,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binsulin_glargine%5D%20InsulinGlargine_Tham2017_nlmixr2lib&amp;body=Drug%3A%20insulin_glargine%0ARecord%3A%20InsulinGlargine_Tham2017_nlmixr2lib%0APaper%3A%20Tham_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_insulin_glargine%2FInsulinGlargine_Tham2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-04 22:02 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Binsulin_glargine%5D%20InsulinGlargine_Tham2017_nlmixr2lib&amp;body=Drug%3A%20insulin_glargine%0ARecord%3A%20InsulinGlargine_Tham2017_nlmixr2lib%0APaper%3A%20Tham_2017%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_insulin_glargine%2FInsulinGlargine_Tham2017_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

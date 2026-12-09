@@ -2,11 +2,17 @@
  "dose_source": "library default",
  "model_id": "Sufentanil_Khaowroongrueng2024_gepts_e_4",
  "molar_masses": {
-  "central.C": 0.38655399999999995
+  "central.C": 0.38655399999999995,
+  "peripheral.C": 0.38655399999999995
  },
  "note": "Values for the shared PK_2C.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "central.C": "central compartment",
+  "peripheral.C": "peripheral compartment"
+ },
  "observables": [
-  "central.C"
+  "central.C",
+  "peripheral.C"
  ],
  "parameters": {
   "Cl": 1.5333333333333334e-05,

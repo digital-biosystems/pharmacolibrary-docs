@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot2, feedback, lhpool, lh, testosterone.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="degarelix" model-id="Degarelix_Torne2007_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="degarelix" parameterization="apparent" topology="manual_model_class"></div>
 
@@ -14,7 +14,7 @@
 Tornøe CW, Agersø H, Senderovitz T, Nielsen HA, Madsen H, Karlsson MO et al. Population pharmacokinetic/pharmacodynamic (PK/PD) modelling of the hypothalamic-pituitary-gonadal axis following treatment with GnRH analogues. British journal of clinical pharmacology 63(6):648–664 (2007).
   ·  DOI: [10.1111/j.1365-2125.2006.02820.x](https://doi.org/10.1111/j.1365-2125.2006.02820.x)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tornoe_2006_degarelix`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tornoe_2006_degarelix.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Tornoe_2006_degarelix`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Tornoe_2006_degarelix.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,42 @@ Tornøe CW, Agersø H, Senderovitz T, Nielsen HA, Madsen H, Karlsson MO et al. P
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 21 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Tornoe_2006_degarelix` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `lcl` | 2.54 | L/h | log (shown back-transformed) | 28.1 |
+| `ldeltapd` | 1.97 |  | log (shown back-transformed) | 38.9 |
+| `lhbase` | 6.98 | IU/L | log (shown back-transformed) |  |
+| `lic50` | 1.49 | ng/mL | log (shown back-transformed) | 59.5 |
+| `limax` | 0.942 |  | log (shown back-transformed) |  |
+| `lkafast` | 0.01459 | 1/h | log (shown back-transformed) |  |
+| `lkappa` | 1.9 |  | log (shown back-transformed) |  |
+| `lkaslow` | 0.0003919 | 1/h | log (shown back-transformed) | 44.4 |
+| `lkef` | 0.00497 | 1/h | log (shown back-transformed) | 59.1 |
+| `lkelh` | 0.535 | 1/h | log (shown back-transformed) |  |
+| `lketet` | 0.0901 | 1/h | log (shown back-transformed) |  |
+| `lkrel` | 0.00241 | 1/h | log (shown back-transformed) | 83.4 |
+| `ll50` | 5.18 | IU/L | log (shown back-transformed) | 46 |
+| `llambda` | 0.56 |  | log (shown back-transformed) |  |
+| `llmax` | 77.5 |  | log (shown back-transformed) | 51.7 |
+| `logitfburst` | 0.0573 |  | logit (shown back-transformed) | 41.76 |
+| `logitfdeg` | 0.24 |  | logit (shown back-transformed) | 31.25 |
+| `lq` | 6.59 | L/h | log (shown back-transformed) |  |
+| `ltbase` | 3.21 | ng/mL | log (shown back-transformed) |  |
+| `lvc` | 13.2 | L | log (shown back-transformed) | 24.6 |
+| `lvp` | 36.1 | L | log (shown back-transformed) |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +74,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot2, feedback, lhpool, lh, testosterone.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot2, feedback, lhpool, lh, testosterone), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +87,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +128,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdegarelix%5D%20Degarelix_Torne2007_nlmixr2lib&amp;body=Drug%3A%20degarelix%0ARecord%3A%20Degarelix_Torne2007_nlmixr2lib%0APaper%3A%20Torn%C3%B8e_2007%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_degarelix%2FDegarelix_Torne2007_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 22:19 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdegarelix%5D%20Degarelix_Torne2007_nlmixr2lib&amp;body=Drug%3A%20degarelix%0ARecord%3A%20Degarelix_Torne2007_nlmixr2lib%0APaper%3A%20Torn%C3%B8e_2007%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_degarelix%2FDegarelix_Torne2007_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

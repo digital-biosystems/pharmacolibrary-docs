@@ -5,14 +5,14 @@
 
 # darunavir — `Darunavir_Stillemans2021_nlmixr2lib_stillemans_2021b`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="darunavir" model-id="Darunavir_Stillemans2021_nlmixr2lib_stillemans_2021b" status="accepted_with_caveats" stale="false" population="" measured-compound="darunavir" parameterization="apparent" topology="1C"></div>
 
 ## Citation
 not matched (stem Stillemans_2021b_darunavir)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Stillemans_2021b_darunavir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Stillemans_2021b_darunavir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP3A5_EXPR = 0, SEXF = 0, SNP_SLCO3A1_RS8027174 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Stillemans_2021b_darunavir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Stillemans_2021b_darunavir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP3A5_EXPR = 0, SEXF = 0, SNP_SLCO3A1_RS8027174 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Stillemans_2021b_darunavir)
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 6 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_darunavir/Darunavir_Stillemans2021_nlmixr2lib_stillemans_2021b/Darunavir_Stillemans2021_nlmixr2lib_stillemans_2021b.svg" alt="Darunavir_Stillemans2021_nlmixr2lib_stillemans_2021b diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -39,6 +39,20 @@ not matched (stem Stillemans_2021b_darunavir)
 | ka | kabs | 0.724 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_darunavir/Darunavir_Stillemans2021_nlmixr2lib_stillemans_2021b/Darunavir_Stillemans2021_nlmixr2lib_stillemans_2021b_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Stillemans_2021b_darunavir` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_cyp3a5_cl` | -0.126 |  | as estimated |
+| `e_sexf_cl` | -0.151 |  | as estimated |
+| `e_snp_slco3a1_rs8027174_vc` | 0.697 |  | as estimated |
+| `lcl` | 12.4 | L/h | log (shown back-transformed) |
+| `lka` | 0.724 | 1/h | log (shown back-transformed) |
+| `lvc` | 147 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -86,7 +100,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -191,5 +205,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdarunavir%5D%20Darunavir_Stillemans2021_nlmixr2lib_stillemans_2021b&amp;body=Drug%3A%20darunavir%0ARecord%3A%20Darunavir_Stillemans2021_nlmixr2lib_stillemans_2021b%0APaper%3A%20Stillemans_2021b_darunavir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_darunavir%2FDarunavir_Stillemans2021_nlmixr2lib_stillemans_2021b%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bdarunavir%5D%20Darunavir_Stillemans2021_nlmixr2lib_stillemans_2021b&amp;body=Drug%3A%20darunavir%0ARecord%3A%20Darunavir_Stillemans2021_nlmixr2lib_stillemans_2021b%0APaper%3A%20Stillemans_2021b_darunavir%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_darunavir%2FDarunavir_Stillemans2021_nlmixr2lib_stillemans_2021b%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

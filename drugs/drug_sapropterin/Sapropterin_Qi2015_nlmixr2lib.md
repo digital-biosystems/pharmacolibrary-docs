@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 0.0%, AUC 99.7%).
 
-<div class="pk-model-meta" hidden drug="sapropterin" model-id="Sapropterin_Qi2015_nlmixr2lib" status="needs_review" stale="false" population="pediatric and adult patients with phenylketonuria" measured-compound="sapropterin" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="sapropterin" model-id="Sapropterin_Qi2015_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="sapropterin" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Qi Y, Mould DR, Zhou H, Merilainen M, Musson DG. A prospective population pharmacokinetic analysis of sapropterin dihydrochloride in infants and young children with phenylketonuria. Clinical pharmacokinetics 54(2):195–207 (2015).
   ·  DOI: [10.1007/s40262-014-0196-4](https://doi.org/10.1007/s40262-014-0196-4)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Qi_2014_sapropterin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Qi_2014_sapropterin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at STUDY_PKU015 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Qi_2014_sapropterin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Qi_2014_sapropterin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at STUDY_PKU015 = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Qi Y, Mould DR, Zhou H, Merilainen M, Musson DG. A prospective population pharma
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_sapropterin v1_f_sapropterin kabs_sapropterin tlag_sapropterin"></div>
 
@@ -44,9 +44,26 @@ Qi Y, Mould DR, Zhou H, Merilainen M, Musson DG. A prospective population pharma
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sapropterin/Sapropterin_Qi2015_nlmixr2lib/Sapropterin_Qi2015_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Qi_2014_sapropterin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_wt_cl` | 0.864 |  | as estimated |  |
+| `e_wt_vc` | 0.644 |  | as estimated |  |
+| `expSdPKU004` | 0.211 |  | as estimated |  |
+| `expSdPKU015` | 0.302 |  | as estimated |  |
+| `lc0` | 16.6 | ug/L | log (shown back-transformed) | 36.47 |
+| `lcl` | 2710 | L/h | log (shown back-transformed) |  |
+| `lka` | 0.235 | 1/h | log (shown back-transformed) |  |
+| `ltlag` | 0.321 | h | log (shown back-transformed) |  |
+| `lvc` | 3010 | L | log (shown back-transformed) |  |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.857). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,8 +76,6 @@ Qi Y, Mould DR, Zhou H, Merilainen M, Musson DG. A prospective population pharma
 **nonlinear topology; nlmixr2lib_structure_unsupported: closed-form curve differs from R (Cmax 0.0%, AUC 99.7%).**
 
 Extracted — sapropterin: CL/F 8.78 L/h, V1/F 9.75 L, kabs 0.235 1/h, tlag 0.321 h.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which compound was dosed: this record has sapropterin, the second reading unknown; it also differs on 2 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -83,59 +98,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on which c
 **Interpretation flags:**
 - imported from nlmixr2lib model Qi_2014_sapropterin (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row1:col1 = 'θ1'
-- unparsed cell Tab3:row1:col3 = '2,708 (2,308–3,162)'
-- unparsed cell Tab3:row2:col1 = 'θ6'
-- unparsed cell Tab3:row2:col3 = '0.861 (0.751–0.980)'
-- unparsed cell Tab3:row3:col1 = 'θ2'
-- unparsed cell Tab3:row3:col3 = '3,967 (1,509–8,596)'
-- unparsed cell Tab3:row4:col1 = 'θ7'
-- unparsed cell Tab3:row4:col3 = '0.658 (0.399–0.827)'
-- unparsed cell Tab3:row5:col1 = 'θ3'
-- unparsed cell Tab3:row5:col3 = '0.284 (0.158–0.524)'
-- unparsed cell Tab3:row6:col1 = 'θ4'
-- unparsed cell Tab3:row6:col3 = '0.313 (0.246–0.400)'
-- unparsed cell Tab3:row7:col1 = 'θ5'
-- unparsed cell Tab3:row7:col3 = '16.39 (15.5–18.22)'
-- unparsed cell Tab3:row8:col1 = 'θ8'
-- unparsed cell Tab3:row8:col3 = '20.47 (17.95–26.0)'
-- unparsed cell Tab3:row9:col1 = 'θ9'
-- unparsed cell Tab3:row9:col3 = '30.312 (23.5–37.86)'
-- unparsed cell Tab3:row10:col1 = 'η1'
-- unparsed cell Tab3:row10:col3 = '45.85 (35.05–56.07)'
-- unparsed cell Tab3:row11:col1 = 'η2'
-- unparsed cell Tab3:row11:col3 = '54.67 (32.14–78.56)'
-- unparsed cell Tab3:row12:col1 = 'η3'
-- unparsed cell Tab3:row12:col3 = '36.16 (26.54–48.17)'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.857 (18/21 fields) | 3 |
-
-<details><summary>3 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[k a h-1].parameter_id` | Q95 | Q49 | mismatch |
-| `gpt-oss-120b` | `screen.dose_compound` | sapropterin | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | sapropterin | unknown | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -183,5 +148,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsapropterin%5D%20Sapropterin_Qi2015_nlmixr2lib&amp;body=Drug%3A%20sapropterin%0ARecord%3A%20Sapropterin_Qi2015_nlmixr2lib%0APaper%3A%20Qi_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sapropterin%2FSapropterin_Qi2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-05 11:23 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsapropterin%5D%20Sapropterin_Qi2015_nlmixr2lib&amp;body=Drug%3A%20sapropterin%0ARecord%3A%20Sapropterin_Qi2015_nlmixr2lib%0APaper%3A%20Qi_2015%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sapropterin%2FSapropterin_Qi2015_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

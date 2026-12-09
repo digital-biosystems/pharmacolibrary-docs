@@ -6,7 +6,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states gut_lumen, urine, urine_norflox, urine_noxpeflox (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="pefloxacin" model-id="Pefloxacin_Bulitta2019_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="pefloxacin" parameterization="apparent" topology="manual_model_class"></div>
 
@@ -14,7 +14,7 @@
 Bulitta JB, Jiao Y, Landersdorfer CB, Sutaria DS, Tao X, Shin E et al. Comparable Bioavailability and Disposition of Pefloxacin in Patients with Cystic Fibrosis and Healthy Volunteers Assessed via Population Pharmacokinetics. Pharmaceutics 11(7) (2019).
   ·  DOI: [10.3390/pharmaceutics11070323](https://doi.org/10.3390/pharmaceutics11070323)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Bulitta_2019_pefloxacin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Bulitta_2019_pefloxacin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_CF = 0, FFM = 56, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Bulitta_2019_pefloxacin`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Bulitta_2019_pefloxacin.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at DIS_CF = 0, FFM = 56, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,46 @@ Bulitta JB, Jiao Y, Landersdorfer CB, Sutaria DS, Tao X, Shin E et al. Comparabl
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 25 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Bulitta_2019_pefloxacin` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_ffm_cl` | 0.75 |  | as estimated | yes |  |
+| `e_ffm_vc` | 1 |  | as estimated | yes |  |
+| `e_ffm_vp` | 1 |  | as estimated | yes |  |
+| `fcyf_clnr` | 0.861 |  | as estimated |  |  |
+| `fcyf_clr` | 1.53 |  | as estimated |  |  |
+| `fcyf_vss` | 0.916 |  | as estimated |  |  |
+| `ffm_std` | 53 | kg | as estimated | yes |  |
+| `lcl_nonren` | 8.56 | L/h | log (shown back-transformed) |  | 24.14 |
+| `lcl_renal` | 0.705 | L/h | log (shown back-transformed) |  | 16.92 |
+| `lclgut` | 66 | L/h | log (shown back-transformed) | yes |  |
+| `lfdepot` | 0.02956 |  | as estimated |  | 12.75 |
+| `lfdepot_cf` | 0 |  | as estimated |  | 14.68 |
+| `lka` | 1.312 | 1/h | as estimated |  | 127.6 |
+| `lka_cf` | 0.7421 | 1/h | as estimated |  | 153.4 |
+| `lkm` | 1.44 | mg/L | log (shown back-transformed) |  | 10.03 |
+| `lkr` | 0.6929 | 1/h | as estimated |  | 95.33 |
+| `lkr_cf` | -0.4527 | 1/h | as estimated |  | 34.35 |
+| `logitfm_norflox` | -1.558 |  | as estimated |  |  |
+| `logitfm_norflox_cf` | -1.38 |  | logit; inverse logit 0.201 |  |  |
+| `logitfm_noxpeflox` | -1.53 |  | as estimated |  |  |
+| `logitfm_noxpeflox_cf` | -1.131 |  | logit; inverse logit 0.244 |  |  |
+| `lq` | 406 | L/h | log (shown back-transformed) |  | 176.7 |
+| `ltlag` | 0.2217 | h | log (shown back-transformed) |  | 7.129 |
+| `lvc` | 40.8 | L | log (shown back-transformed) |  | 45.64 |
+| `lvp` | 65.4 | L | log (shown back-transformed) |  | 13.16 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +78,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states gut_lumen, urine, urine_norflox, urine_noxpeflox (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states gut_lumen, urine, urine_norflox, urine_noxpeflox), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (Michaelis-Menten elimination), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +91,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +132,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpefloxacin%5D%20Pefloxacin_Bulitta2019_nlmixr2lib&amp;body=Drug%3A%20pefloxacin%0ARecord%3A%20Pefloxacin_Bulitta2019_nlmixr2lib%0APaper%3A%20Bulitta_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pefloxacin%2FPefloxacin_Bulitta2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpefloxacin%5D%20Pefloxacin_Bulitta2019_nlmixr2lib&amp;body=Drug%3A%20pefloxacin%0ARecord%3A%20Pefloxacin_Bulitta2019_nlmixr2lib%0APaper%3A%20Bulitta_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_pefloxacin%2FPefloxacin_Bulitta2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

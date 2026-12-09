@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 1.5 mg oral (L04AH02)",
  "model_id": "Everolimus_Moes2011_reference",
  "molar_masses": {
-  "C_central": 0.95824
+  "C_central": 0.95824,
+  "C_peripheral1": 0.95824
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 4.9722222222222224e-06,

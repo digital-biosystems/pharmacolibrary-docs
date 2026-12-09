@@ -5,15 +5,15 @@
 
 # sotatercept — `Sotatercept_AitOudhia2024_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="sotatercept" model-id="Sotatercept_AitOudhia2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="healthy participants and patients with pulmonary arterial hypertension" measured-compound="sotatercept" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="sotatercept" model-id="Sotatercept_AitOudhia2024_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="sotatercept" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Ait-Oudhia S, Jaworowicz D, Hu Z, Bihorel S, Hu S, Balasubrahmanyam B et al. Population pharmacokinetic modeling of sotatercept in healthy participants and patients with pulmonary arterial hypertension. CPT: pharmacometrics & systems pharmacology 13(8):1380–1393 (2024).
   ·  DOI: [10.1002/psp4.13166](https://doi.org/10.1002/psp4.13166)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`AitOudhia_2024_sotatercept`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/AitOudhia_2024_sotatercept.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 45, DIS_HEALTHY = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`AitOudhia_2024_sotatercept`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/AitOudhia_2024_sotatercept.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 45, DIS_HEALTHY = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Ait-Oudhia S, Jaworowicz D, Hu Z, Bihorel S, Hu S, Balasubrahmanyam B et al. Pop
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 11 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_sotatercept/Sotatercept_AitOudhia2024_nlmixr2lib/Sotatercept_AitOudhia2024_nlmixr2lib.svg" alt="Sotatercept_AitOudhia2024_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +44,32 @@ Ait-Oudhia S, Jaworowicz D, Hu Z, Bihorel S, Hu S, Balasubrahmanyam B et al. Pop
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sotatercept/Sotatercept_AitOudhia2024_nlmixr2lib/Sotatercept_AitOudhia2024_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `AitOudhia_2024_sotatercept` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_alb_cl` | -0.849 |  | as estimated |  |
+| `e_wt_cl` | 0.814 |  | as estimated |  |
+| `e_wt_vc` | 1.02 |  | as estimated |  |
+| `expSd_Cc_hv` | 0.2387 |  | as estimated |  |
+| `expSd_Cc_patient` | 0.1889 |  | as estimated |  |
+| `lcl` | 0.177 | L/day | log (shown back-transformed) |  |
+| `lka` | 0.273 | 1/day | log (shown back-transformed) |  |
+| `logitfdepot` | 0.6588 |  | logit; inverse logit 0.659 | 35.88 |
+| `lq` | 0.487 | L/day | log (shown back-transformed) |  |
+| `lvc` | 3.6 | L | log (shown back-transformed) |  |
+| `lvp` | 1.71 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.579). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +82,6 @@ Ait-Oudhia S, Jaworowicz D, Hu Z, Bihorel S, Hu S, Balasubrahmanyam B et al. Pop
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl].rse_percent`: this record has 16.9, the second reading none; it also differs on 7 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -92,65 +109,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 **Interpretation flags:**
 - imported from nlmixr2lib model AitOudhia_2024_sotatercept (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp413166-tbl-0002:row2:col4 = '0.176 (0.150, 0.200)'
-- unparsed cell psp413166-tbl-0002:row2:col5 = '28.3 %CV'
-- unparsed cell psp413166-tbl-0002:row2:col7 = '28.2 %CV (23.1%, 32.8%)'
-- unparsed cell psp413166-tbl-0002:row3:col3 = '0.809 (0.604, 1.00)'
-- unparsed cell psp413166-tbl-0002:row4:col3 = '−0.851 (−1.27, −0.454)'
-- unparsed cell psp413166-tbl-0002:row5:col4 = '3.61 (3.25, 4.11)'
-- unparsed cell psp413166-tbl-0002:row5:col5 = '24.7 %CV'
-- unparsed cell psp413166-tbl-0002:row5:col7 = '24.0 %CV (15.3%, 31.7%)'
-- unparsed cell psp413166-tbl-0002:row6:col3 = '0.999 (0.732, 1.25)'
-- unparsed cell psp413166-tbl-0002:row7:col4 = '0.476 (0.239, 0.677)'
-- unparsed cell psp413166-tbl-0002:row8:col4 = '1.66 (0.740, 2.24)'
-- unparsed cell psp413166-tbl-0002:row8:col5 = '73.3 %CV'
-- unparsed cell psp413166-tbl-0002:row8:col7 = '81.9 %CV (52.9%, 188.2%)'
-- unparsed cell psp413166-tbl-0002:row9:col4 = '0.275 (0.199, 0.371)'
-- unparsed cell psp413166-tbl-0002:row9:col5 = '60.4 %CV'
-- unparsed cell psp413166-tbl-0002:row9:col7 = '60.4 %CV (41.6%, 77.3%)'
-- unparsed cell psp413166-tbl-0002:row10:col4 = '0.657 (0.557, 0.745)'
-- unparsed cell psp413166-tbl-0002:row10:col5 = '11.9 %CV d'
-- unparsed cell psp413166-tbl-0002:row10:col7 = '11.9 %CV (5.8%, 19.8%)'
-- unparsed cell psp413166-tbl-0002:row11:col4 = '0.0574 (0.0376, 0.0838)'
-- unparsed cell psp413166-tbl-0002:row11:col5 = '0.239 SD e'
-- unparsed cell psp413166-tbl-0002:row11:col7 = '0.240 SD (0.194, 0.289)'
-- unparsed cell psp413166-tbl-0002:row12:col4 = '0.0357 (0.0279, 0.0456)'
-- unparsed cell psp413166-tbl-0002:row12:col5 = '0.189 SD e'
-- unparsed cell psp413166-tbl-0002:row12:col7 = '0.189 SD (0.167, 0.214)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.579 (11/19 fields) | 8 |
-
-<details><summary>8 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl].covariate_forms` | ['power'] | [] | mismatch |
-| `gpt-oss-120b` | `parameters[cl].rse_percent` | 16.9 |  | mismatch |
-| `gpt-oss-120b` | `parameters[exponent_of_baseline_albumin_effect_a]` | 24.2 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[f1].rse_percent` | 26.3 |  | mismatch |
-| `gpt-oss-120b` | `parameters[ka].rse_percent` | 24.2 |  | mismatch |
-| `gpt-oss-120b` | `parameters[theta_q38_albumin_power]` |  | 24.2 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc].rse_percent` | 31.0 |  | mismatch |
-| `gpt-oss-120b` | `parameters[vp].rse_percent` | 28.2 |  | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -267,5 +228,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsotatercept%5D%20Sotatercept_AitOudhia2024_nlmixr2lib&amp;body=Drug%3A%20sotatercept%0ARecord%3A%20Sotatercept_AitOudhia2024_nlmixr2lib%0APaper%3A%20Ait-Oudhia_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sotatercept%2FSotatercept_AitOudhia2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 15:30 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsotatercept%5D%20Sotatercept_AitOudhia2024_nlmixr2lib&amp;body=Drug%3A%20sotatercept%0ARecord%3A%20Sotatercept_AitOudhia2024_nlmixr2lib%0APaper%3A%20Ait-Oudhia_2024%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sotatercept%2FSotatercept_AitOudhia2024_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

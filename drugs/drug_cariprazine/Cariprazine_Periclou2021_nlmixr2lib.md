@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_dcar, peripheral1_dcar, transit1, central_ddcar, peripheral1_ddcar (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="cariprazine" model-id="Cariprazine_Periclou2021_nlmixr2lib" status="needs_review" stale="false" population="adults with schizophrenia or bipolar mania" measured-compound="cariprazine" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="cariprazine" model-id="Cariprazine_Periclou2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="cariprazine" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Periclou A, Phillips L, Ghahramani P, Kapás M, Carrothers T, Khariton T. Population Pharmacokinetics of Cariprazine and its Major Metabolites. European journal of drug metabolism and pharmacokinetics 46(1):53–69 (2021).
   ·  DOI: [10.1007/s13318-020-00650-4](https://doi.org/10.1007/s13318-020-00650-4)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Periclou_2021_cariprazine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Periclou_2021_cariprazine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at RACE_ASIAN = 0, RACE_BLACK = 0, RACE_JAPANESE = 0, SEXF = 0, WT = 79, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Periclou_2021_cariprazine`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Periclou_2021_cariprazine.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at RACE_ASIAN = 0, RACE_BLACK = 0, RACE_JAPANESE = 0, SEXF = 0, WT = 79, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,66 @@ Periclou A, Phillips L, Ghahramani P, Kapás M, Carrothers T, Khariton T. Popula
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 41 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Periclou_2021_cariprazine` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_asian_cl` | -0.178 |  | as estimated |  |  |
+| `e_asian_cl_dcar` | -0.0861 |  | as estimated |  |  |
+| `e_asian_cl_ddcar` | -0.194 |  | as estimated |  |  |
+| `e_asian_vc_ddcar` | -0.24 |  | as estimated |  |  |
+| `e_black_cl` | -0.0907 |  | as estimated |  |  |
+| `e_black_cl_dcar` | 0.249 |  | as estimated |  |  |
+| `e_black_cl_ddcar` | 0.547 |  | as estimated |  |  |
+| `e_black_vc_ddcar` | 0.676 |  | as estimated |  |  |
+| `e_fd_q` | 39.4 |  | as estimated | yes |  |
+| `e_fd_vc` | 2.84 |  | as estimated | yes |  |
+| `e_fd_vc_dcar` | 1.27 |  | as estimated | yes |  |
+| `e_fd_vp` | 2.61 |  | as estimated | yes |  |
+| `e_fd_vp_dcar` | 0.535 |  | as estimated | yes |  |
+| `e_japanese_cl` | -0.111 |  | as estimated |  |  |
+| `e_japanese_cl_dcar` | -0.145 |  | as estimated |  |  |
+| `e_japanese_cl_ddcar` | -0.156 |  | as estimated |  |  |
+| `e_japanese_vc_ddcar` | 0.0888 |  | as estimated |  |  |
+| `e_sexf_cl_dcar` | -0.16 |  | as estimated |  |  |
+| `e_wt_cl` | 0.0946 |  | as estimated |  |  |
+| `e_wt_cl_dcar` | 0.578 |  | as estimated |  |  |
+| `e_wt_cl_ddcar` | 0.427 |  | as estimated |  |  |
+| `e_wt_vc` | 1.66 |  | as estimated |  |  |
+| `e_wt_vc_dcar` | 1.18 |  | as estimated |  |  |
+| `e_wt_vc_ddcar` | 0.881 |  | as estimated |  |  |
+| `lcl` | 21.5 | L/h | log (shown back-transformed) |  | 32.4 |
+| `lcl_dcar` | 77.3 | L/h | log (shown back-transformed) |  | 42.4 |
+| `lcl_ddcar` | 9.24 | L/h | log (shown back-transformed) |  | 57.4 |
+| `ld1` | 2.57 | h | log (shown back-transformed) |  |  |
+| `lka` | 0.352 | 1/h | log (shown back-transformed) |  | 118 |
+| `lktr` | 0.0269 | 1/h | log (shown back-transformed) | yes |  |
+| `lq` | 0.431 | L/h | log (shown back-transformed) | yes |  |
+| `lq2` | 100 | L/h | log (shown back-transformed) | yes |  |
+| `lq_dcar` | 78.5 | L/h | log (shown back-transformed) |  |  |
+| `lq_ddcar` | 0.386 | L/h | log (shown back-transformed) | yes |  |
+| `lvc` | 266 | L | log (shown back-transformed) |  | 109 |
+| `lvc_dcar` | 128 | L | log (shown back-transformed) |  | 115 |
+| `lvc_ddcar` | 1310 | L | log (shown back-transformed) |  | 77.8 |
+| `lvp` | 149 | L | log (shown back-transformed) | yes |  |
+| `lvp2` | 501 | L | log (shown back-transformed) | yes |  |
+| `lvp_dcar` | 347 | L | log (shown back-transformed) |  |  |
+| `lvp_ddcar` | 258 | L | log (shown back-transformed) | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.133). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,88 +95,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_dcar, peripheral1_dcar, transit1, central_ddcar, peripheral1_ddcar (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_dcar, peripheral1_dcar, transit1, central_ddcar, peripheral1_ddcar), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the links between molecules: this record has cariprazine → desmethyl-cariprazine (dcar) (metabolism); desmethyl-cariprazine (dcar) → didesmethyl-cariprazine (ddcar) (metabolism), the second reading cariprazine → desmethyl-cariprazine (metabolism); desmethyl-cariprazine → didesmethyl-cariprazine (metabolism); it also differs on 12 more fields. That field shapes the model, so the record is marked disputed.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Periclou_2021_cariprazine (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row2:col2 = '2.57 (2.35, 2.79)'
-- unparsed cell Tab2:row3:col1 = 'First-order absorption rate constant (h−1)'
-- unparsed cell Tab2:row3:col2 = '0.352 (0.32, 0.39)'
-- unparsed cell Tab2:row3:col4 = '118% CVb (99.5, 138)'
-- unparsed cell Tab2:row4:col2 = '21.5 (21.1, 21.8)'
-- unparsed cell Tab2:row4:col4 = '32.4% CV (30.7, 33.9)'
-- unparsed cell Tab2:row5:col1 = '0.0946 (0.0341, 0.161)'
-- unparsed cell Tab2:row6:col1 = '− 0.0907 (− 0.114, − 0.0639)'
-- unparsed cell Tab2:row7:col1 = '− 0.178 (− 0.211, − 0.142)'
-- unparsed cell Tab2:row8:col1 = '− 0.111 (− 0.178, − 0.0401)'
-- unparsed cell Tab2:row9:col2 = '266 (241, 288)'
-- unparsed cell Tab2:row9:col4 = '109% CVb (90.2, 125)'
-- unparsed cell Tab2:row11:col1 = '1.66 (1.40, 1.96)'
-- unparsed cell Tab2:row19:col2 = '77.3 (75.3, 79.4)'
-- unparsed cell Tab2:row19:col4 = '42.4% CV (40.7, 44.1)'
-- unparsed cell Tab2:row20:col1 = '0.578 (0.488, 0.648)'
-- unparsed cell Tab2:row21:col1 = '0.249 (0.203, 0.292)'
-- unparsed cell Tab2:row22:col1 = '− 0.0861 (− 0.135, − 0.0432)'
-- unparsed cell Tab2:row23:col1 = '− 0.145 (− 0.218, − 0.0574)'
-- unparsed cell Tab2:row24:col1 = '− 0.160 (− 0.190, − 0.130)'
-- unparsed cell Tab2:row25:col2 = '128 (106, 150)'
-- unparsed cell Tab2:row25:col4 = '115% CVb (103, 130)'
-- unparsed cell Tab2:row27:col1 = '1.18 (0.604, 1.74)'
-- unparsed cell Tab2:row28:col2 = '78.5 (60.9, 105)'
-- unparsed cell Tab2:row29:col2 = '347 (292, 411)'
-- unparsed cell Tab2:row32:col2 = '9.24 (8.93, 9.57)'
-- unparsed cell Tab2:row32:col4 = '57.4% CV (54.3, 60.3)'
-- unparsed cell Tab2:row37:col2 = '1310 (1260, 1360)'
-- unparsed cell Tab2:row37:col4 = '77.8% CV (73.0, 82.7)'
-- unparsed cell Tab2:row44:col1 = 'Rate constant delaying DDCAR formation (h−1)'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.133 (2/15 fields) | 13 |
-
-<details><summary>13 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `model.links` | [['cariprazine', 'desmethyl-cariprazine (dcar)', 'metabolism'], ['desmethyl-cariprazine (dcar)', 'didesmethyl-cariprazine (ddcar)', 'metabolism']] | [['cariprazine', 'desmethyl-cariprazine', 'metabolism'], ['desmethyl-cariprazine', 'didesmethyl-cariprazine', 'metabolism']] | mismatch |
-| `gpt-oss-120b` | `model.parameterization` | apparent | mechanistic | mismatch |
-| `gpt-oss-120b` | `parameters[cl/f apparent elimination clearance]` | 21.5 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[dvc/f apparent dcar central volume]` | 128 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[effective t1/2]` |  |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[ka first-order absorption rate constant]` | 0.352 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[kafirst-order absorption rate constant]` |  | 0.352 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q3/f apparent first distribution clearance]` | 0.431 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[q3/fapparent first distribution clearance]` |  | 0.431 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc/f apparent central volume]` | 266 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vc/fapparent central volume e]` |  | 266 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp1/f apparent first peripheral volume]` | 149 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[vp1/fapparent first peripheral volume]` |  | 149 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -169,5 +149,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcariprazine%5D%20Cariprazine_Periclou2021_nlmixr2lib&amp;body=Drug%3A%20cariprazine%0ARecord%3A%20Cariprazine_Periclou2021_nlmixr2lib%0APaper%3A%20Periclou_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cariprazine%2FCariprazine_Periclou2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 15:24 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcariprazine%5D%20Cariprazine_Periclou2021_nlmixr2lib&amp;body=Drug%3A%20cariprazine%0ARecord%3A%20Cariprazine_Periclou2021_nlmixr2lib%0APaper%3A%20Periclou_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cariprazine%2FCariprazine_Periclou2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

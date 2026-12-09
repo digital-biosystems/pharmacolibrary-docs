@@ -6,15 +6,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_ac886, peripheral1_ac886 (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="quizartinib" model-id="Quizartinib_Kang2020_nlmixr2lib" status="needs_review" stale="false" population="healthy volunteers and patients with relapsed/refractory acute myeloid leukemia" measured-compound="quizartinib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="quizartinib" model-id="Quizartinib_Kang2020_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="quizartinib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Kang D, Ludwig E, Jaworowicz D, Huang H, Fiedler-Kelly J, Cortes J et al. Population Pharmacokinetic Analysis of Quizartinib in Healthy Volunteers and Patients With Relapsed/Refractory Acute Myeloid Leukemia. Journal of clinical pharmacology 60(12):1629–1641 (2020).
   ·  DOI: [10.1002/jcph.1680](https://doi.org/10.1002/jcph.1680)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kang_2020_quizartinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kang_2020_quizartinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 44, ALB = 4.2, BSA = 1.9, CONMED_CYP3A4_INH_STRONG = 0, DIS_AML = 0, FED = 0, OCC = 0, RACE_BLACK = 0, STUDY_AC220019 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kang_2020_quizartinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kang_2020_quizartinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 44, ALB = 4.2, BSA = 1.9, CONMED_CYP3A4_INH_STRONG = 0, DIS_AML = 0, FED = 0, OCC = 0, RACE_BLACK = 0, STUDY_AC220019 = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,18 +25,61 @@ Kang D, Ludwig E, Jaworowicz D, Huang H, Fiedler-Kelly J, Cortes J et al. Popula
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 36 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kang_2020_quizartinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_age_vp` | 0.453 |  | as estimated |  |  |
+| `e_alb_vc` | -0.725 |  | as estimated |  |  |
+| `e_bsa_cl_ac886` | 1.6 |  | as estimated |  |  |
+| `e_bsa_q` | 0.97 |  | as estimated |  |  |
+| `e_bsa_vc` | 1.46 |  | as estimated |  |  |
+| `e_bsa_vp` | 1.5 |  | as estimated |  |  |
+| `e_cyp3a4_inh_strong_cl` | -0.441 |  | as estimated |  |  |
+| `e_cyp3a4_inh_strong_cl_ac886` | 0.106 |  | as estimated |  |  |
+| `e_cyp3a4_inh_strong_fdepot` | 0.136 |  | as estimated |  |  |
+| `e_cyp3a4_inh_strong_vc_ac886` | 1.92 |  | as estimated |  |  |
+| `e_dis_aml_cl` | 0.082 |  | as estimated |  |  |
+| `e_dis_aml_fdepot` | 0.599 |  | as estimated |  |  |
+| `e_fed_fdepot` | 0.0509 |  | as estimated |  |  |
+| `e_fed_ka` | -0.512 |  | as estimated |  |  |
+| `e_race_black_cl_ac886` | 0.586 |  | as estimated |  |  |
+| `expSd_ac886` | 0.2627 |  | as estimated |  |  |
+| `expSd_ac886_aml` | 0.4111 |  | as estimated |  |  |
+| `fmet` | 0.5 |  | as estimated | yes |  |
+| `lcl` | 2.77 | L/h | log (shown back-transformed) |  | 59.56 |
+| `lcl_ac886` | 4.09 | L/h | log (shown back-transformed) |  |  |
+| `ld1` | 0.708 | h | log (shown back-transformed) |  | 78.51 |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 35.88 |
+| `lfdepot_ac220019` | 0.913 |  | log (shown back-transformed) |  |  |
+| `lka` | 0.874 | 1/h | log (shown back-transformed) |  | 39.97 |
+| `lka_aml` | 1.68 | 1/h | log (shown back-transformed) |  |  |
+| `lq` | 27.9 | L/h | log (shown back-transformed) |  | 25.19 |
+| `lq2` | 0.567 | L/h | log (shown back-transformed) |  |  |
+| `lq_ac886` | 3.29 | L/h | log (shown back-transformed) |  |  |
+| `ltlag` | 0.205 | h | log (shown back-transformed) |  | 68.46 |
+| `lvc` | 194 | L | log (shown back-transformed) |  | 28.13 |
+| `lvc_ac886` | 4.95 | L | log (shown back-transformed) |  | 171.2 |
+| `lvp` | 170 | L | log (shown back-transformed) |  | 41.32 |
+| `lvp2` | 39.3 | L | log (shown back-transformed) |  |  |
+| `lvp_ac886` | 70.6 | L | log (shown back-transformed) |  |  |
+| `propSd` | 0.07503 |  | as estimated |  |  |
+| `propSd_aml` | 0.1939 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by qwen3.8-27b (partly confirmed, agreement 0.938). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -46,55 +89,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_ac886, peripheral1_ac886 (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_ac886, peripheral1_ac886), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (modelled infusion duration or rate), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of theta_q61_category: this record has none, the second reading 19.3; it also differs on 1 more field. That field does not shape the model.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Kang_2020_quizartinib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table jcph1680-tbl-0003: unbound_uncertainty
-- table jcph1680-tbl-0003: missing_label
-- table jcph1680-tbl-0003: ragged_grid
-- table jcph1680-tbl-0003: unparsed_numeric_cell
-- table Kang_2020_table_4: unbound_uncertainty
-- table Kang_2020_table_4: ragged_grid
-- table Kang_2020_table_4: unparsed_numeric_cell
-- companion parameter table 4 transcribed (28 record(s))
-- LLM selected parameter table(s) 3, 4
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | partly confirmed | 0.938 (30/32 fields) | 2 |
-
-<details><summary>2 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[theta_q61_category]` |  | 19.3 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q63_category]` | 19.3 |  | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -135,5 +143,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquizartinib%5D%20Quizartinib_Kang2020_nlmixr2lib&amp;body=Drug%3A%20quizartinib%0ARecord%3A%20Quizartinib_Kang2020_nlmixr2lib%0APaper%3A%20Kang_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_quizartinib%2FQuizartinib_Kang2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-23 15:05 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bquizartinib%5D%20Quizartinib_Kang2020_nlmixr2lib&amp;body=Drug%3A%20quizartinib%0ARecord%3A%20Quizartinib_Kang2020_nlmixr2lib%0APaper%3A%20Kang_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_quizartinib%2FQuizartinib_Kang2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

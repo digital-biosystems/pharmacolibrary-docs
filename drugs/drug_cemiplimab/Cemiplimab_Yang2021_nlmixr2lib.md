@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).
 
-<div class="pk-model-meta" hidden drug="cemiplimab" model-id="Cemiplimab_Yang2021_nlmixr2lib" status="needs_review" stale="false" population="patients with advanced malignancies, including advanced cutaneous squamous cell carcinoma" measured-compound="cemiplimab" parameterization="mechanistic" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="cemiplimab" model-id="Cemiplimab_Yang2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="cemiplimab" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 Yang F, Paccaly AJ, Rippley RK, Davis JD, DiCioccio AT. Population pharmacokinetic characteristics of cemiplimab in patients with advanced malignancies. Journal of pharmacokinetics and pharmacodynamics 48(4):479–494 (2021).
   ·  DOI: [10.1007/s10928-021-09739-y](https://doi.org/10.1007/s10928-021-09739-y)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yang_2021_cemiplimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yang_2021_cemiplimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 38, ALT = 20, BMI = 26.5, IGG = 9.65, WT = 76.2, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yang_2021_cemiplimab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yang_2021_cemiplimab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 38, ALT = 20, BMI = 26.5, IGG = 9.65, WT = 76.2, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Yang F, Paccaly AJ, Rippley RK, Davis JD, DiCioccio AT. Population pharmacokinet
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 13 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_cemiplimab v1_cemiplimab q_cemiplimab v2_cemiplimab"></div>
 
@@ -44,9 +44,30 @@ Yang F, Paccaly AJ, Rippley RK, Davis JD, DiCioccio AT. Population pharmacokinet
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_cemiplimab/Cemiplimab_Yang2021_nlmixr2lib/Cemiplimab_Yang2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yang_2021_cemiplimab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `cl_time_hill` | 2.79 |  | as estimated |  |
+| `cl_time_max` | -0.41 |  | as estimated |  |
+| `e_alb_cl_q` | -0.926 |  | as estimated |  |
+| `e_alt_cl_q` | -0.0795 |  | as estimated |  |
+| `e_bmi_vc_vp` | -0.56 |  | as estimated |  |
+| `e_igg_cl_q` | 0.184 |  | as estimated |  |
+| `e_wt_cl_q` | 0.477 |  | as estimated |  |
+| `e_wt_vc_vp` | 0.97 |  | as estimated |  |
+| `lcl` | 0.29 | L/day | log (shown back-transformed) |  |
+| `lcl_t50` | 28.9 | day | log (shown back-transformed) | 91.68 |
+| `lq` | 0.638 | L/day | log (shown back-transformed) |  |
+| `lvc` | 3.32 | L | log (shown back-transformed) |  |
+| `lvp` | 1.65 | L | log (shown back-transformed) |  |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by qwen3.8-27b (partly confirmed, agreement 0.667). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -59,8 +80,6 @@ Yang F, Paccaly AJ, Rippley RK, Davis JD, DiCioccio AT. Population pharmacokinet
 **nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).**
 
 Extracted — cemiplimab: CL 0.0121 L/h, V1 3.32 L, Q 0.0266 L/h, V2 1.65 L.
-
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of auc6wk,ss, mean (sd): this record has none, the second reading none; it also differs on 3 more fields. That field does not shape the model.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -83,55 +102,9 @@ A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the valu
 **Interpretation flags:**
 - imported from nlmixr2lib model Yang_2021_cemiplimab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row16:col1 = 'Black (race) on T50'
-- unparsed cell Tab3:row20:col1 = 'IIV on T50'
-- unparsed cell Yang_2021_table_4:row1:col2 = '3280 (± 2220)'
-- unparsed cell Yang_2021_table_4:row1:col3 = '58.4 (± 51.6)'
-- unparsed cell Yang_2021_table_4:row1:col4 = '4510 (± 3180)'
-- unparsed cell Yang_2021_table_4:row1:col5 = '70.3 (± 72.6)'
-- unparsed cell Yang_2021_table_4:row2:col2 = '3750 (± 1330)'
-- unparsed cell Yang_2021_table_4:row2:col3 = '66.8 (± 28.2)'
-- unparsed cell Yang_2021_table_4:row2:col4 = '4100 (± 1440)'
-- unparsed cell Yang_2021_table_4:row2:col5 = '64.0 (± 29.1)'
-- unparsed cell Yang_2021_table_4:row3:col2 = '3960 (± 1220)'
-- unparsed cell Yang_2021_table_4:row3:col3 = '70.6 (± 26.3)'
-- unparsed cell Yang_2021_table_4:row3:col4 = '3760 (± 1190)'
-- unparsed cell Yang_2021_table_4:row3:col5 = '58.8 (± 24.5)'
-- unparsed cell Yang_2021_table_4:row4:col2 = '4200 (± 1430)'
-- unparsed cell Yang_2021_table_4:row4:col3 = '74.0 (± 30.5)'
-- unparsed cell Yang_2021_table_4:row4:col4 = '3190 (± 1110)'
-- unparsed cell Yang_2021_table_4:row4:col5 = '49.0 (± 22.3)'
-- companion parameter table 4 transcribed (5 record(s))
-- LLM selected parameter table(s) 3, 4
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | partly confirmed | 0.667 (8/12 fields) | 4 |
-
-<details><summary>4 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[auc6wk,ss, mean (sd)]` |  |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[volume of distribution]` | 5.89 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[wgt_on_clq]` | 0.477 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[wgt_on_vss]` |  | 0.970 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -180,5 +153,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcemiplimab%5D%20Cemiplimab_Yang2021_nlmixr2lib&amp;body=Drug%3A%20cemiplimab%0ARecord%3A%20Cemiplimab_Yang2021_nlmixr2lib%0APaper%3A%20Yang_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cemiplimab%2FCemiplimab_Yang2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 10:52 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bcemiplimab%5D%20Cemiplimab_Yang2021_nlmixr2lib&amp;body=Drug%3A%20cemiplimab%0ARecord%3A%20Cemiplimab_Yang2021_nlmixr2lib%0APaper%3A%20Yang_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_cemiplimab%2FCemiplimab_Yang2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

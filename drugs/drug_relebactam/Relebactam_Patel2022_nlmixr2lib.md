@@ -5,15 +5,15 @@
 
 # Relebactam — `Relebactam_Patel2022_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="Relebactam" model-id="Relebactam_Patel2022_nlmixr2lib" status="accepted_with_caveats" stale="false" population="adults with hospital-acquired/ventilator-associated bacterial pneumonia" measured-compound="relebactam" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="Relebactam" model-id="Relebactam_Patel2022_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="relebactam" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Patel M, Bellanti F, Daryani NM, Noormohamed N, Hilbert DW, Young K et al. Population pharmacokinetic/pharmacodynamic assessment of imipenem/cilastatin/relebactam in patients with hospital-acquired/ventilator-associated bacterial pneumonia. Clinical and translational science 15(2):396–408 (2022).
   ·  DOI: [10.1111/cts.13158](https://doi.org/10.1111/cts.13158)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Patel_2022_relebactam`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Patel_2022_relebactam.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 105.5, DIS_HABP = 0, DIS_VABP = 0, MECH_VENT = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Patel_2022_relebactam`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Patel_2022_relebactam.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CRCL = 105.5, DIS_HABP = 0, DIS_VABP = 0, MECH_VENT = 0, WT = 75, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -21,13 +21,11 @@ Patel M, Bellanti F, Daryani NM, Noormohamed N, Hilbert DW, Young K et al. Popul
 
 **Dosing:** iv.
 
-**Dosed compound ≠ measured compound:** dosed imipenem/cilastatin/relebactam, measured relebactam.
-
 ## Model
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 9 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_relebactam/Relebactam_Patel2022_nlmixr2lib/Relebactam_Patel2022_nlmixr2lib.svg" alt="Relebactam_Patel2022_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +42,30 @@ Patel M, Bellanti F, Daryani NM, Noormohamed N, Hilbert DW, Young K et al. Popul
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_relebactam/Relebactam_Patel2022_nlmixr2lib/Relebactam_Patel2022_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Patel_2022_relebactam` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_crcl_cl` | 0.75 |  | as estimated |
+| `e_habp_vabp_cl` | -0.43 |  | as estimated |
+| `e_habp_vabp_vc` | -0.29 |  | as estimated |
+| `e_mech_vent_vc` | 0.36 |  | as estimated |
+| `e_wt_vc` | 0.65 |  | as estimated |
+| `lcl` | 7.23 | L/h | log (shown back-transformed) |
+| `lq` | 10.93 | L/h | log (shown back-transformed) |
+| `lvc` | 11.21 | L | log (shown back-transformed) |
+| `lvp` | 6.15 | L | log (shown back-transformed) |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by kimi-k3.1-pro (not confirmed, agreement 0.5), gpt-oss-120b (not confirmed, agreement 0.4). Primary extraction retained.">cross-check: disputed 0/2</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +78,6 @@ Patel M, Bellanti F, Daryani NM, Noormohamed N, Hilbert DW, Young K et al. Popul
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on which compound was dosed: this record has imipenem/cilastatin/relebactam, the second reading relebactam; it also differs on 6 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -87,87 +100,9 @@ A second, independent reading of the paper (`kimi-k3.1-pro`) disagrees on which 
 **Interpretation flags:**
 - imported from nlmixr2lib model Patel_2022_relebactam (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell cts13158-tbl-0003:row3:col2 = '12.3 to 13.1'
-- unparsed cell cts13158-tbl-0003:row3:col4 = '12.3 to 13.1'
-- unparsed cell cts13158-tbl-0003:row3:col6 = '7.00 to 7.47'
-- unparsed cell cts13158-tbl-0003:row3:col8 = '7.03 to 7.45'
-- unparsed cell cts13158-tbl-0003:row4:col2 = '10.5 to 12.3'
-- unparsed cell cts13158-tbl-0003:row4:col4 = '10.3 to 12.7'
-- unparsed cell cts13158-tbl-0003:row4:col6 = '10.6 to 11.8'
-- unparsed cell cts13158-tbl-0003:row4:col8 = '10.6 to 11.9'
-- unparsed cell cts13158-tbl-0003:row5:col2 = '6.90 to 8.68'
-- unparsed cell cts13158-tbl-0003:row5:col4 = '6.58 to 8.74'
-- unparsed cell cts13158-tbl-0003:row5:col6 = '5.68 to 6.62'
-- unparsed cell cts13158-tbl-0003:row5:col8 = '5.66 to 6.69'
-- unparsed cell cts13158-tbl-0003:row6:col2 = '18.0 to 28.1'
-- unparsed cell cts13158-tbl-0003:row6:col4 = '16.2 to 29.8'
-- unparsed cell cts13158-tbl-0003:row6:col6 = '9.22 to 12.6'
-- unparsed cell cts13158-tbl-0003:row6:col8 = '8.82 to 13.1'
-- unparsed cell cts13158-tbl-0003:row8:col2 = '0.44 to 0.52'
-- unparsed cell cts13158-tbl-0003:row8:col4 = '0.44 to 0.52'
-- unparsed cell cts13158-tbl-0003:row8:col6 = '0.68 to 0.81'
-- unparsed cell cts13158-tbl-0003:row8:col8 = '0.68 to 0.81'
-- unparsed cell cts13158-tbl-0003:row9:col2 = '0.19 to 0.39'
-- unparsed cell cts13158-tbl-0003:row9:col4 = '0.13 to 0.43'
-- unparsed cell cts13158-tbl-0003:row10:col2 = '–0.44 to –0.32'
-- unparsed cell cts13158-tbl-0003:row10:col4 = '–0.44 to–0.32'
-- unparsed cell cts13158-tbl-0003:row10:col6 = '–0.48 to–0.39'
-- unparsed cell cts13158-tbl-0003:row10:col8 = '–0.47 to–0.39'
-- unparsed cell cts13158-tbl-0003:row12:col2 = '0.83 to 1.23'
-- unparsed cell cts13158-tbl-0003:row12:col4 = '0.75 to 1.31'
-- unparsed cell cts13158-tbl-0003:row12:col6 = '0.51 to 0.79'
-- unparsed cell cts13158-tbl-0003:row12:col8 = '0.49 to 0.83'
-- unparsed cell cts13158-tbl-0003:row13:col2 = '–0.52 to–0.27'
-- unparsed cell cts13158-tbl-0003:row13:col4 = '–0.50 to–0.25'
-- unparsed cell cts13158-tbl-0003:row13:col6 = '–0.38 to–0.19'
-- unparsed cell cts13158-tbl-0003:row13:col8 = '–0.38 to–0.18'
-- unparsed cell cts13158-tbl-0003:row14:col2 = '0.02 to 0.45'
-- unparsed cell cts13158-tbl-0003:row14:col4 = '0.02 to 0.48'
-- unparsed cell cts13158-tbl-0003:row14:col6 = '0.13 to 0.58'
-- unparsed cell cts13158-tbl-0003:row14:col8 = '0.15 to 0.58'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  ·  0 of 2 readers agree  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `kimi-k3.1-pro` | not confirmed | 0.5 (7/14 fields) | 7 |
-| `gpt-oss-120b` | not confirmed | 0.4 (6/15 fields) | 9 |
-
-<details><summary>16 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl].covariate_forms` | [] | ['power'] | mismatch |
-| `gpt-oss-120b` | `parameters[cl].rse_percent` |  | 1.6 | mismatch |
-| `gpt-oss-120b` | `parameters[q].rse_percent` |  | 7.8 | mismatch |
-| `gpt-oss-120b` | `parameters[theta_cl_wt_power]` |  | 0.65 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[v1].rse_percent` |  | 2.7 | mismatch |
-| `gpt-oss-120b` | `parameters[v2].rse_percent` |  | 3.8 | mismatch |
-| `gpt-oss-120b` | `parameters[ventilation g]` |  | 0.36 | only_one_extracted |
-| `gpt-oss-120b` | `screen.dose_compound` | imipenem/cilastatin/relebactam | unknown | mismatch |
-| `gpt-oss-120b` | `screen.primary_analyte` | relebactam | unknown | mismatch |
-| `kimi-k3.1-pro` | `parameters[cl].rse_percent` |  | 1.6 | mismatch |
-| `kimi-k3.1-pro` | `parameters[q].rse_percent` |  | 7.8 | mismatch |
-| `kimi-k3.1-pro` | `parameters[theta_q26_crcl_power]` |  | 0.75 | only_one_extracted |
-| `kimi-k3.1-pro` | `parameters[theta_q319_wt_power]` |  | 0.65 | only_one_extracted |
-| `kimi-k3.1-pro` | `parameters[v1].rse_percent` |  | 2.7 | mismatch |
-| `kimi-k3.1-pro` | `parameters[v2].rse_percent` |  | 3.8 | mismatch |
-| `kimi-k3.1-pro` | `screen.dose_compound` | imipenem/cilastatin/relebactam | relebactam | mismatch |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -277,5 +212,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brelebactam%5D%20Relebactam_Patel2022_nlmixr2lib&amp;body=Drug%3A%20relebactam%0ARecord%3A%20Relebactam_Patel2022_nlmixr2lib%0APaper%3A%20Patel_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_relebactam%2FRelebactam_Patel2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 11:44 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brelebactam%5D%20Relebactam_Patel2022_nlmixr2lib&amp;body=Drug%3A%20relebactam%0ARecord%3A%20Relebactam_Patel2022_nlmixr2lib%0APaper%3A%20Patel_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_relebactam%2FRelebactam_Patel2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

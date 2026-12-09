@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_m2, peripheral1_m2.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="bedaquiline" model-id="Bedaquiline_Svensson2014_nlmixr2lib_nvp" status="needs_review" stale="false" population="" measured-compound="bedaquiline" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Svensson_2014)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Svensson_2014_bedaquiline_nvp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Svensson_2014_bedaquiline_nvp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_NVP = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Svensson_2014_bedaquiline_nvp`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Svensson_2014_bedaquiline_nvp.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_NVP = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,38 @@ not matched (stem Svensson_2014)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 17 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Svensson_2014_bedaquiline_nvp` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_nvp_cl` | 0.915 |  | as estimated |  |  |
+| `e_nvp_cl_m2` | 1.05 |  | as estimated |  |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |  |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |  |
+| `lcl` | 3.34 | L/h | log (shown back-transformed) |  | 20.4 |
+| `lcl_m2` | 16 | L/h | log (shown back-transformed) |  | 22.6 |
+| `lka` | 0.131 | 1/h | log (shown back-transformed) |  |  |
+| `lmtt` | 3.37 | h | log (shown back-transformed) |  |  |
+| `lnn` | 4.48 |  | log (shown back-transformed) |  |  |
+| `lq` | 7.03 | L/h | log (shown back-transformed) |  | 17.7 |
+| `lq2` | 5.26 | L/h | log (shown back-transformed) |  |  |
+| `lq_m2` | 131 | L/h | log (shown back-transformed) |  |  |
+| `lvc` | 11.2 | L | log (shown back-transformed) |  | 98 |
+| `lvc_m2` | 824 | L | log (shown back-transformed) |  | 9.43 |
+| `lvp` | 4000 | L | log (shown back-transformed) |  |  |
+| `lvp2` | 164 | L | log (shown back-transformed) |  |  |
+| `lvp_m2` | 3090 | L | log (shown back-transformed) |  | 9.9 |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +70,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states central_m2, peripheral1_m2.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states central_m2, peripheral1_m2), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +83,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +124,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbedaquiline%5D%20Bedaquiline_Svensson2014_nlmixr2lib_nvp&amp;body=Drug%3A%20bedaquiline%0ARecord%3A%20Bedaquiline_Svensson2014_nlmixr2lib_nvp%0APaper%3A%20Svensson_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bedaquiline%2FBedaquiline_Svensson2014_nlmixr2lib_nvp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bbedaquiline%5D%20Bedaquiline_Svensson2014_nlmixr2lib_nvp&amp;body=Drug%3A%20bedaquiline%0ARecord%3A%20Bedaquiline_Svensson2014_nlmixr2lib_nvp%0APaper%3A%20Svensson_2014%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_bedaquiline%2FBedaquiline_Svensson2014_nlmixr2lib_nvp%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

@@ -7,7 +7,7 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--species" title="In-vitro data (cells, tissue or microsomes), not measured in people (from an LLM reading of the title and abstract by gpt-6-luna, p(non-human) 1.00).">in vitro</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states bact_intermediate_intermediate_intermediate1, bact_intermediate_intermediate_intermediate2, bact_resistant_resistant_resistant1, bact_resistant_resistant_resistant2, cpmb, cmem, cfof (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="polymyxin B" model-id="PolymyxinB_Mahadevan2026_nlmixr2lib_meropenem_fosfomycin_brk" status="needs_review" stale="false" population="" measured-compound="polymyxin b" parameterization="mechanistic" topology="manual_model_class"></div>
 
@@ -15,7 +15,7 @@
 Mahadevan R, Garcia E, Sharma R, Qiu H, Elsheikh A, Parambi R et al. A mechanism-based pharmacokinetic/pharmacodynamic analysis of polymyxin B-based combination therapy against carbapenem-resistant. Antimicrobial agents and chemotherapy 70(2):e0078225 (2026).
   ·  DOI: [10.1128/aac.00782-25](https://doi.org/10.1128/aac.00782-25)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mahadevan_2026_polymyxinB_meropenem_fosfomycin_BRKP76`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Mahadevan_2026_polymyxinB_meropenem_fosfomycin_BRKP76.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Mahadevan_2026_polymyxinB_meropenem_fosfomycin_BRKP76`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Mahadevan_2026_polymyxinB_meropenem_fosfomycin_BRKP76.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -28,14 +28,45 @@ Mahadevan R, Garcia E, Sharma R, Qiu H, Elsheikh A, Parambi R et al. A mechanism
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 24 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Mahadevan_2026_polymyxinB_meropenem_fosfomycin_BRKP76` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `hill_fof` | 0.64 |  | as estimated |  |
+| `hill_mem` | 1.26 |  | as estimated |  |
+| `hill_pmb` | 1.01 |  | as estimated |  |
+| `hill_syn_fof` | 0.52 |  | as estimated |  |
+| `hill_syn_mem` | 0.54 |  | as estimated |  |
+| `ic50_fof_pmb` | 0.58 | mg/L | as estimated |  |
+| `ic50_mem_pmb` | 0.49 | mg/L | as estimated |  |
+| `imax_fof_pmb` | 0.81 |  | as estimated |  |
+| `imax_mem_pmb` | 0.83 |  | as estimated |  |
+| `kc50_fof_i` | 21.1 | mg/L | as estimated |  |
+| `kc50_fof_r` | 647.5 | mg/L | as estimated |  |
+| `kc50_mem_i` | 18.9 | mg/L | as estimated |  |
+| `kc50_mem_r` | 328 | mg/L | as estimated |  |
+| `kc50_pmb_i` | 2.2 | mg/L | as estimated |  |
+| `kc50_pmb_r` | 79.2 | mg/L | as estimated |  |
+| `kmax_fof` | 3.03 | 1/h | as estimated |  |
+| `kmax_mem` | 5.41 | 1/h | as estimated |  |
+| `kmax_pmb` | 11.2 | 1/h | as estimated |  |
+| `lk21` | 50 | 1/h | log (shown back-transformed) | yes |
+| `log10cfu0` | 6.18 | log10 CFU/mL | as estimated |  |
+| `log10cfumax` | 9.05 | log10 CFU/mL | as estimated |  |
+| `log10mf_rrr` | -5.48 |  | as estimated |  |
+| `mgt_iii` | 72.1 | min | as estimated |  |
+| `mgt_rrr` | 30.92 | min | as estimated |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -49,11 +80,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states bact_intermediate_intermediate_intermediate1, bact_intermediate_intermediate_intermediate2, bact_resistant_resistant_resistant1, bact_resistant_resistant_resistant2, cpmb, cmem, cfof (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states bact_intermediate_intermediate_intermediate1, bact_intermediate_intermediate_intermediate2, bact_resistant_resistant_resistant1, bact_resistant_resistant_resistant2, cpmb, cmem, cfof), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -62,7 +93,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -102,5 +133,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpolymyxin_b%5D%20PolymyxinB_Mahadevan2026_nlmixr2lib_meropenem_fosfomycin_brk&amp;body=Drug%3A%20polymyxin_b%0ARecord%3A%20PolymyxinB_Mahadevan2026_nlmixr2lib_meropenem_fosfomycin_brk%0APaper%3A%20Mahadevan_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_polymyxin_b%2FPolymyxinB_Mahadevan2026_nlmixr2lib_meropenem_fosfomycin_brk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 19:52 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpolymyxin_b%5D%20PolymyxinB_Mahadevan2026_nlmixr2lib_meropenem_fosfomycin_brk&amp;body=Drug%3A%20polymyxin_b%0ARecord%3A%20PolymyxinB_Mahadevan2026_nlmixr2lib_meropenem_fosfomycin_brk%0APaper%3A%20Mahadevan_2026%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_polymyxin_b%2FPolymyxinB_Mahadevan2026_nlmixr2lib_meropenem_fosfomycin_brk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

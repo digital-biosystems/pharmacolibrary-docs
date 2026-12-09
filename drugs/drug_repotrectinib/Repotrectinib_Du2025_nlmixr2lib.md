@@ -7,15 +7,15 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states ctroughHold.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
-<div class="pk-model-meta" hidden drug="repotrectinib" model-id="Repotrectinib_Du2025_nlmixr2lib" status="needs_review" stale="false" population="healthy volunteers and patients with advanced solid tumors harboring ALK, ROS1, or NTRK1-3 rearrangements" measured-compound="repotrectinib" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="repotrectinib" model-id="Repotrectinib_Du2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="repotrectinib" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Du S, Hu Z, Shen J, Hamuro L, Lam J, Lu M et al. A Novel Empirical Autoinduction Model to Characterize the Population Pharmacokinetics and Recommend Dose for Repotrectinib in Adult and Adolescents With Advanced Solid Tumors Harboring ALK, ROS1, or NTRK1-3 Rearrangements. CPT: pharmacometrics & systems pharmacology 14(7):1179–1190 (2025).
   ·  DOI: [10.1002/psp4.70036](https://doi.org/10.1002/psp4.70036)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Du_2025_repotrectinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Du_2025_repotrectinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 51.5, DIS_HEALTHY = 0, FASTED_STRICT = 0, FED = 0, FED_MISSING = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Du_2025_repotrectinib`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Du_2025_repotrectinib.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 51.5, DIS_HEALTHY = 0, FASTED_STRICT = 0, FED = 0, FED_MISSING = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,18 +26,50 @@ Du S, Hu Z, Shen J, Hamuro L, Lam J, Lu M et al. A Novel Empirical Autoinduction
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 25 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Du_2025_repotrectinib` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `addSd_Cc_hv` | 1e-05 | ng/mL | as estimated | yes |  |
+| `addSd_Cc_patient` | 10.6 | ng/mL | as estimated |  |  |
+| `cl_conc_hill` | 1 |  | as estimated | yes |  |
+| `cl_time_max` | 1.59 |  | as estimated |  |  |
+| `e_age_cl_time_max` | -0.292 |  | as estimated |  |  |
+| `e_dis_healthy_vc` | -0.854 |  | as estimated |  |  |
+| `e_wt_cl` | 0.477 |  | as estimated |  |  |
+| `e_wt_vc` | 0.962 |  | as estimated |  |  |
+| `lcl` | 7.1 | L/h | log (shown back-transformed) |  |  |
+| `lcl_ec50` | 77 | ng/mL | log (shown back-transformed) |  |  |
+| `lcl_t50` | 47.2 | h | log (shown back-transformed) |  |  |
+| `lkaFasted` | -2.917 | 1/h | as estimated |  |  |
+| `lkaFed` | -2.087 | 1/h | as estimated |  |  |
+| `lkaModFasted` | -1.959 | 1/h | as estimated |  |  |
+| `lkaUnknown` | -1.645 | 1/h | as estimated |  |  |
+| `logitfdepotFasted` | 0.08004 |  | as estimated |  |  |
+| `logitfdepotFed` | 1.153 |  | logit; inverse logit 0.76 |  |  |
+| `logitfdepotModFasted` | 0.571 |  | logit; inverse logit 0.639 |  |  |
+| `logitfdepotUnknown` | 0.1322 |  | logit; inverse logit 0.533 |  |  |
+| `lq` | 4.98 | L/h | log (shown back-transformed) |  | 76.22 |
+| `ltlag` | 0.421 | h | log (shown back-transformed) |  |  |
+| `lvc` | 19.8 | L | log (shown back-transformed) |  | 107.5 |
+| `lvp` | 221 | L | log (shown back-transformed) |  |  |
+| `propSd_Cc_hv` | 0.335 |  | as estimated |  |  |
+| `propSd_Cc_patient` | 0.424 |  | as estimated |  |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--orange" title="re-read by qwen3.8-27b (partly confirmed, agreement 0.765). Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -47,82 +79,20 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states ctroughHold.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states ctroughHold), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-A second, independent reading of the paper (`qwen3.8-27b`) disagrees on the value of clmaxage_age_effect_on_clmax: this record has none, the second reading -0.292; it also differs on 7 more fields. That field does not shape the model.
-
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
 **Interpretation flags:**
 - imported from nlmixr2lib model Du_2025_repotrectinib (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell psp470036-tbl-0002:row2:col5 = '[6.471, 7.729]'
-- unparsed cell psp470036-tbl-0002:row3:col5 = '[16.12, 23.48]'
-- unparsed cell psp470036-tbl-0002:row4:col5 = '[203.7, 238.3]'
-- unparsed cell psp470036-tbl-0002:row5:col5 = '[4.347, 5.613]'
-- unparsed cell psp470036-tbl-0002:row6:col5 = '[0.0501, 0.0581]'
-- unparsed cell psp470036-tbl-0002:row7:col5 = '[0.1148, 0.1332]'
-- unparsed cell psp470036-tbl-0002:row8:col5 = '[0.125, 0.157]'
-- unparsed cell psp470036-tbl-0002:row9:col5 = '[0.1794, 0.2066]'
-- unparsed cell psp470036-tbl-0002:row10:col5 = '[0.4665, 0.5735]'
-- unparsed cell psp470036-tbl-0002:row11:col5 = '[0.6877, 0.8323]'
-- unparsed cell psp470036-tbl-0002:row12:col5 = '[0.5628, 0.7152]'
-- unparsed cell psp470036-tbl-0002:row13:col5 = '[0.4742, 0.5918]'
-- unparsed cell psp470036-tbl-0002:row14:col5 = '[0.4073, 0.4347]'
-- unparsed cell psp470036-tbl-0002:row15:col5 = '[0.3437, 0.6123]'
-- unparsed cell psp470036-tbl-0002:row16:col5 = '[0.8601, 1.062]'
-- unparsed cell psp470036-tbl-0002:row17:col5 = '[−0.8969, −0.8111]'
-- unparsed cell psp470036-tbl-0002:row18:col5 = '[1.464, 1.716]'
-- unparsed cell psp470036-tbl-0002:row19:col5 = '[62.93, 91.07]'
-- unparsed cell psp470036-tbl-0002:row21:col5 = '[26.23, 68.17]'
-- unparsed cell psp470036-tbl-0002:row22:col5 = '[−0.3445, −0.2395]'
-- unparsed cell psp470036-tbl-0002:row24:col5 = '[0.0233, 0.0549]'
-- unparsed cell psp470036-tbl-0002:row25:col5 = '[0.6161, 0.9199]'
-- unparsed cell psp470036-tbl-0002:row26:col5 = '[0.3416, 0.5744]'
-- unparsed cell psp470036-tbl-0002:row27:col5 = '[0.07121, 0.121]'
-- unparsed cell psp470036-tbl-0002:row28:col5 = '[0.2413, 0.4687]'
-- unparsed cell psp470036-tbl-0002:row29:col5 = '[0.2394, 0.3386]'
-- unparsed cell psp470036-tbl-0002:row31:col5 = '[0.3261, 0.3439]'
-- unparsed cell psp470036-tbl-0002:row33:col5 = '[0.4131, 0.4349]'
-- unparsed cell psp470036-tbl-0002:row34:col5 = '[9.497, 11.7]'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--orange">cross-check: partial</span>  
-Primary extraction: `gpt-6-luna`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `qwen3.8-27b` | partly confirmed | 0.765 (26/34 fields) | 8 |
-
-<details><summary>8 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `qwen3.8-27b` | `parameters[clmaxage_age_effect_on_clmax]` |  | -0.292 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[clqwt_body_weight_on_cl_and_q]` | 0.477 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[f1unknown; bioavailability at unknown food status]` | 0.533 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[tc50 (h); time to achieve half of clmax]` | 47.2 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_cl_age]` | -0.292 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q319_body_weight]` | 0.962 |  | only_one_extracted |
-| `qwen3.8-27b` | `parameters[theta_q31_body_weight]` |  | 0.477 | only_one_extracted |
-| `qwen3.8-27b` | `parameters[vcvpwt_body_weight_effect_on_v2_and_v3]` |  | 0.962 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -163,5 +133,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brepotrectinib%5D%20Repotrectinib_Du2025_nlmixr2lib&amp;body=Drug%3A%20repotrectinib%0ARecord%3A%20Repotrectinib_Du2025_nlmixr2lib%0APaper%3A%20Du_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_repotrectinib%2FRepotrectinib_Du2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 05:57 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brepotrectinib%5D%20Repotrectinib_Du2025_nlmixr2lib&amp;body=Drug%3A%20repotrectinib%0ARecord%3A%20Repotrectinib_Du2025_nlmixr2lib%0APaper%3A%20Du_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_repotrectinib%2FRepotrectinib_Du2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

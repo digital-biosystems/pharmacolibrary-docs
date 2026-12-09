@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's terminal half-life (paper 38.6, model 636); the model does not reproduce the paper's nlmixr2lib auc (paper 9.09e+03, model 8.58e+03) (+1 more).
 
-<div class="pk-model-meta" hidden drug="emicizumab" model-id="Emicizumab_Retout2020_nlmixr2lib" status="needs_review" stale="false" population="adult and pediatric persons with hemophilia A" measured-compound="emicizumab" parameterization="mechanistic" topology="1C"></div>
+<div class="pk-model-meta" hidden drug="emicizumab" model-id="Emicizumab_Retout2020_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="emicizumab" parameterization="mechanistic" topology="1C"></div>
 
 ## Citation
 Retout S, Schmitt C, Petry C, Mercier F, Frey N. Population Pharmacokinetic Analysis and Exploratory Exposure-Bleeding Rate Relationship of Emicizumab in Adult and Pediatric Persons with Hemophilia A. Clinical pharmacokinetics 59(12):1611–1625 (2020).
   ·  DOI: [10.1007/s40262-020-00904-z](https://doi.org/10.1007/s40262-020-00904-z)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Retout_2020_emicizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Retout_2020_emicizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 30, ALB = 45, RACE_BLACK = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Retout_2020_emicizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Retout_2020_emicizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 30, ALB = 45, RACE_BLACK = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Retout S, Schmitt C, Petry C, Mercier F, Frey N. Population Pharmacokinetic Anal
 
 **Structure:** 1-compartment, oral mammillary model — template `PK_1C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 8 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_emicizumab/Emicizumab_Retout2020_nlmixr2lib/Emicizumab_Retout2020_nlmixr2lib.svg" alt="Emicizumab_Retout2020_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_emicizumab v1_emicizumab kabs_emicizumab fab_emicizumab"></div>
 
@@ -45,6 +45,22 @@ Retout S, Schmitt C, Petry C, Mercier F, Frey N. Population Pharmacokinetic Anal
 | fdepot | Fab | 1 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_emicizumab/Emicizumab_Retout2020_nlmixr2lib/Emicizumab_Retout2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Retout_2020_emicizumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale |
+|---|---|---|---|
+| `e_age_fdepot` | 0.00651 | 1/year | as estimated |
+| `e_alb_cl` | 0.0157 |  | as estimated |
+| `e_race_black_vc` | -0.215 |  | as estimated |
+| `e_wt_cl` | 0.911 |  | as estimated |
+| `e_wt_vc` | 1 |  | as estimated |
+| `lcl` | 0.272 | L/day | log (shown back-transformed) |
+| `lka` | 0.536 | 1/day | log (shown back-transformed) |
+| `lvc` | 10.4 | L | log (shown back-transformed) |
+
 
 ## Caveats
 
@@ -90,48 +106,9 @@ Simulated as the paper dosed it, the model's terminal half-life differs from the
 **Interpretation flags:**
 - imported from nlmixr2lib model Retout_2020_emicizumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab4:row6:col3 = '8.6b'
-- unparsed cell Tab4:row7:col3 = '8.9b'
-- unparsed cell Tab4:row8:col3 = '14.7b'
-- unparsed cell Tab4:row9:col3 = '31.8c'
-- unparsed cell Tab4:row13:col2 = '1.57 × 10–2'
-- unparsed cell Tab4:row13:col4 = '0.696 × 10–2 to 2.44 × 10–2'
-- unparsed cell Tab4:row15:col2 = '− 0.215'
-- unparsed cell Tab4:row15:col4 = '− 0.298 to − 0.132'
-- unparsed cell Tab4:row16:col2 = '6.51 × 10–3'
-- unparsed cell Tab4:row16:col4 = '4.43 × 10–3 to 8.59 × 10–3'
-- unparsed cell Retout_2020_table_5:row1:col2 = '25.1 [13.9–41.4]'
-- unparsed cell Retout_2020_table_5:row1:col4 = '25.1 [13.9–41.4]'
-- unparsed cell Retout_2020_table_5:row1:col6 = '25.1 [13.9–41.4]'
-- unparsed cell Retout_2020_table_5:row2:col2 = '1.27 [0.897–3.80]'
-- unparsed cell Retout_2020_table_5:row2:col4 = '1.27 [0.897–3.80]'
-- unparsed cell Retout_2020_table_5:row2:col6 = '1.27 [0.897–3.80]'
-- unparsed cell Retout_2020_table_5:row3:col2 = '53.9 [30.9–82.4]'
-- unparsed cell Retout_2020_table_5:row3:col4 = '57.0 [33.6–85.9]'
-- unparsed cell Retout_2020_table_5:row3:col6 = '65.9 [40.4–97.7]'
-- unparsed cell Retout_2020_table_5:row4:col2 = '2.50 [2.25–3.00]'
-- unparsed cell Retout_2020_table_5:row4:col4 = '3.50 [3.00–5.25]'
-- unparsed cell Retout_2020_table_5:row4:col6 = '4.50 [2.50–10.0]'
-- unparsed cell Retout_2020_table_5:row5:col2 = '49.9 [28.4–78.7]'
-- unparsed cell Retout_2020_table_5:row5:col4 = '45.6 [24.9–75.0]'
-- unparsed cell Retout_2020_table_5:row5:col6 = '36.5 [17.7–64.7]'
-- unparsed cell Retout_2020_table_5:row6:col2 = '1.07 [1.03–1.15]'
-- unparsed cell Retout_2020_table_5:row6:col4 = '1.24 [1.12–1.49]'
-- unparsed cell Retout_2020_table_5:row6:col6 = '1.74 [1.36–2.85]'
-- unparsed cell Retout_2020_table_5:row7:col2 = '366 [211–568]'
-- unparsed cell Retout_2020_table_5:row7:col4 = '733 [423–1135]'
-- unparsed cell Retout_2020_table_5:row7:col6 = '1465 [845–2271]'
-- unparsed cell Retout_2020_table_5:row8:col2 = '52.3 [30.2–81.1]'
-- unparsed cell Retout_2020_table_5:row8:col4 = '52.3 [30.2–81.1]'
-- unparsed cell Retout_2020_table_5:row8:col6 = '52.3 [30.2–81.1]'
-- companion parameter table 5 transcribed (24 record(s), model stage 'final')
-- LLM selected parameter table(s) 4, 5
-- skipped illustrative/example figure caption(s) Fig2 — per-individual fit, not model parameters
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -243,5 +220,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bemicizumab%5D%20Emicizumab_Retout2020_nlmixr2lib&amp;body=Drug%3A%20emicizumab%0ARecord%3A%20Emicizumab_Retout2020_nlmixr2lib%0APaper%3A%20Retout_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_emicizumab%2FEmicizumab_Retout2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-05 18:44 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bemicizumab%5D%20Emicizumab_Retout2020_nlmixr2lib&amp;body=Drug%3A%20emicizumab%0ARecord%3A%20Emicizumab_Retout2020_nlmixr2lib%0APaper%3A%20Retout_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_emicizumab%2FEmicizumab_Retout2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

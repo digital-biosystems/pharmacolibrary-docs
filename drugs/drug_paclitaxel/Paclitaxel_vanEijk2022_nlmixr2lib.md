@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot1, depot2, liver, depot1_rtv, depot2_rtv, central_rtv, peripheral1_rtv, tsp1.
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="paclitaxel" model-id="Paclitaxel_vanEijk2022_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="paclitaxel" parameterization="mechanistic" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem vanEijk_2022)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`vanEijk_2022_paclitaxel`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/vanEijk_2022_paclitaxel.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FORM_CAPSULE = 0, FORM_RTV_TABLET = 0, FORM_TABLET = 0, OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`vanEijk_2022_paclitaxel`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/vanEijk_2022_paclitaxel.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FORM_CAPSULE = 0, FORM_RTV_TABLET = 0, FORM_TABLET = 0, OCC = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,50 @@ not matched (stem vanEijk_2022)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** mechanistic.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 29 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `vanEijk_2022_paclitaxel` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_dose2_fdepot` | 0.59 |  | as estimated |  |  |
+| `e_form_capsule_fdepot` | 0.46 |  | as estimated |  |  |
+| `e_form_tablet_fdepot` | 0.97 |  | as estimated |  |  |
+| `fu` | 0.13 |  | as estimated | yes |  |
+| `lcl_rtv` | 7.72 | L/h | log (shown back-transformed) | yes | 46.7 |
+| `lclint` | 746 | L/h | log (shown back-transformed) |  | 25.1 |
+| `lcvabs_rtv` | 1.23 |  | log (shown back-transformed) | yes | 12.8 |
+| `lec50` | 284 | ng/mL | log (shown back-transformed) |  |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes | 38.2 |
+| `lfdepot2_rtv` | 2.25 |  | log (shown back-transformed) | yes | 33.5 |
+| `lfdepot_rtv` | 1 |  | log (shown back-transformed) | yes | 52.2 |
+| `lftab_rtv` | 0.05827 |  | as estimated | yes | 30 |
+| `lgam1_asd` | 3.57 |  | log (shown back-transformed) |  |  |
+| `lgam1_sol` | 2.53 |  | log (shown back-transformed) |  |  |
+| `limax` | 570 | L/h | log (shown back-transformed) |  |  |
+| `lki` | 375 | ng/mL | log (shown back-transformed) |  |  |
+| `lkout` | 0.004292 | 1/h | log (shown back-transformed) | yes |  |
+| `lmat_rtv` | 8.45 | h | log (shown back-transformed) | yes |  |
+| `lq` | 33.4 | L/h | log (shown back-transformed) |  |  |
+| `lq_rtv` | 3.99 | L/h | log (shown back-transformed) | yes |  |
+| `lra_dose1` | 0.5952 | 1/h | log (shown back-transformed) |  |  |
+| `lra_dose2` | 0.5076 | 1/h | log (shown back-transformed) |  |  |
+| `lrbase` | 43.8 | ng/mL/10^6 cells | log (shown back-transformed) |  | 28.2 |
+| `lvc` | 128 | L | log (shown back-transformed) |  | 53.8 |
+| `lvc_rtv` | 23 | L | log (shown back-transformed) | yes | 93.5 |
+| `lvp` | 375 | L | log (shown back-transformed) |  |  |
+| `lvp_rtv` | 17.9 | L | log (shown back-transformed) | yes |  |
+| `qh` | 80 | L/h | as estimated | yes |  |
+| `vh` | 1 | L | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +82,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states depot1, depot2, liver, depot1_rtv, depot2_rtv, central_rtv, peripheral1_rtv, tsp1.**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states depot1, depot2, liver, depot1_rtv, depot2_rtv, central_rtv, peripheral1_rtv, tsp1), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +95,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -99,5 +135,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpaclitaxel%5D%20Paclitaxel_vanEijk2022_nlmixr2lib&amp;body=Drug%3A%20paclitaxel%0ARecord%3A%20Paclitaxel_vanEijk2022_nlmixr2lib%0APaper%3A%20vanEijk_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paclitaxel%2FPaclitaxel_vanEijk2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bpaclitaxel%5D%20Paclitaxel_vanEijk2022_nlmixr2lib&amp;body=Drug%3A%20paclitaxel%0ARecord%3A%20Paclitaxel_vanEijk2022_nlmixr2lib%0APaper%3A%20vanEijk_2022%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_paclitaxel%2FPaclitaxel_vanEijk2022_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

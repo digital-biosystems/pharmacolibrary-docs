@@ -9,13 +9,13 @@
 
 > nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).
 
-<div class="pk-model-meta" hidden drug="sparsentan" model-id="Sparsentan_Wada2023_nlmixr2lib" status="needs_review" stale="false" population="healthy volunteers and patients with focal segmental glomerulosclerosis" measured-compound="sparsentan" parameterization="apparent" topology="manual_model_class"></div>
+<div class="pk-model-meta" hidden drug="sparsentan" model-id="Sparsentan_Wada2023_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="sparsentan" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 Wada R, Kleijn HJ, Zhang L, Chen SC. Population pharmacokinetic analysis of sparsentan in healthy volunteers and patients with focal segmental glomerulosclerosis. CPT: pharmacometrics & systems pharmacology 12(8):1080–1092 (2023).
   ·  DOI: [10.1002/psp4.12996](https://doi.org/10.1002/psp4.12996)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wada_2023_sparsentan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wada_2023_sparsentan.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALP = 68, CONMED_CYP3A4_INH_MOD = 0, CONMED_CYP3A4_INH_STRONG = 0, CRCL = 112, DOSE = 1, FORM_CRUSHED_TABLET = 0, FORM_TABLET = 0, RACE_ASIAN = 0, RACE_BLACK = 0, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Wada_2023_sparsentan`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Wada_2023_sparsentan.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALP = 68, CONMED_CYP3A4_INH_MOD = 0, CONMED_CYP3A4_INH_STRONG = 0, CRCL = 112, DOSE = 1, FORM_CRUSHED_TABLET = 0, FORM_TABLET = 0, RACE_ASIAN = 0, RACE_BLACK = 0, SEXF = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,11 +27,11 @@ Wada R, Kleijn HJ, Zhang L, Chen SC. Population pharmacokinetic analysis of spar
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 20 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_sparsentan v1_f_sparsentan q_f_sparsentan v2_f_sparsentan kabs_sparsentan tlag_sparsentan"></div>
 
@@ -46,9 +46,37 @@ Wada R, Kleijn HJ, Zhang L, Chen SC. Population pharmacokinetic analysis of spar
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_sparsentan/Sparsentan_Wada2023_nlmixr2lib/Sparsentan_Wada2023_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Wada_2023_sparsentan` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_alp_cl` | -0.208 |  | as estimated |  |
+| `e_conmed_cyp3a4_inh_mod_cl` | -0.273 |  | as estimated |  |
+| `e_conmed_cyp3a4_inh_strong_cl` | -1.069 |  | as estimated |  |
+| `e_crcl_cl` | 0.222 |  | as estimated |  |
+| `e_dose_fdepot` | -0.495 |  | as estimated |  |
+| `e_form_crushed_tablet_ka` | 0.08 |  | as estimated |  |
+| `e_form_crushed_tablet_tlag` | -1.175 |  | as estimated |  |
+| `e_form_tablet_ka` | -0.306 |  | as estimated |  |
+| `e_form_tablet_tlag` | -0.269 |  | as estimated |  |
+| `e_race_asian_vc` | 0.265 |  | as estimated |  |
+| `e_race_black_vc` | 0.309 |  | as estimated |  |
+| `e_sexf_cl` | 0.139 |  | as estimated |  |
+| `lcl` | 3.88 | L/h | log (shown back-transformed) |  |
+| `lcl_time` | 1.23 | L/h | log (shown back-transformed) |  |
+| `lka` | 0.74 | 1/h | log (shown back-transformed) |  |
+| `lkdes` | 693.1 | 1/day | log (shown back-transformed) | yes |
+| `lq` | 2.03 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 0.32 | h | log (shown back-transformed) |  |
+| `lvc` | 49.3 | L | log (shown back-transformed) |  |
+| `lvp` | 12.1 | L | log (shown back-transformed) |  |
+
+
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.655). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--orange">Needs review</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -61,8 +89,6 @@ Wada R, Kleijn HJ, Zhang L, Chen SC. Population pharmacokinetic analysis of spar
 **nonlinear topology; nlmixr2lib_structure_unsupported: time-varying parameters: CL (cl).**
 
 Extracted — sparsentan: CL/F 4.46 L/h, V1/F 49.3 L, Q/F 2.03 L/h, V2/F 12.1 L, kabs 0.74 1/h, tlag 0.32 h.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parameters[cl/f].covariate_forms`: this record has ['linear_fractional', 'linear_fractional', 'power'], the second reading ['linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional']; it also differs on 9 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>the checker's own wording — not yet put into words by an LLM</sub>
 
@@ -87,42 +113,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on `parame
 **Interpretation flags:**
 - imported from nlmixr2lib model Wada_2023_sparsentan (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8:27b-mtp-q8_0`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.655 (19/29 fields) | 10 |
-
-<details><summary>10 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[cl/f].covariate_forms` | ['linear_fractional', 'linear_fractional', 'power'] | ['linear_fractional', 'linear_fractional', 'linear_fractional', 'linear_fractional'] | mismatch |
-| `gpt-oss-120b` | `parameters[crcl]` | 0.222 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[cyp3a4_inhibitor]` |  | 5.7 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[dose on f rel]` |  | -0.495 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[formulation]` |  | 0.74 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[moderate_cyp3a4]` | -0.273 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[race]` |  | 95 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[sex]` |  | 6.6 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[strong_cyp3a4]` | -1.069 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[typical v c /f]` |  | 69 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -173,5 +166,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsparsentan%5D%20Sparsentan_Wada2023_nlmixr2lib&amp;body=Drug%3A%20sparsentan%0ARecord%3A%20Sparsentan_Wada2023_nlmixr2lib%0APaper%3A%20Wada_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sparsentan%2FSparsentan_Wada2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 09:44 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bsparsentan%5D%20Sparsentan_Wada2023_nlmixr2lib&amp;body=Drug%3A%20sparsentan%0ARecord%3A%20Sparsentan_Wada2023_nlmixr2lib%0APaper%3A%20Wada_2023%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_sparsentan%2FSparsentan_Wada2023_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

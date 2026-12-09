@@ -5,14 +5,14 @@
 
 # vancomycin — `Vancomycin_Hughes2021_nlmixr2lib_m2_50e`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
 <div class="pk-model-meta" hidden drug="vancomycin" model-id="Vancomycin_Hughes2021_nlmixr2lib_m2_50e" status="accepted_with_caveats" stale="false" population="" measured-compound="vancomycin" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 not matched (stem Hughes_2021)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hughes_2021_vancomycin_m2_50e`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hughes_2021_vancomycin_m2_50e.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 3.5, CREAT = 0.9, PAGE = 182.625, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Hughes_2021_vancomycin_m2_50e`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Hughes_2021_vancomycin_m2_50e.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at AGE = 3.5, CREAT = 0.9, PAGE = 182.625, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -24,7 +24,7 @@ not matched (stem Hughes_2021)
 
 **Structure:** 2-compartment, IV mammillary model — template `PK_2C`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 4 extracted.  
+**Parameters:** 4 mapped to a Modelica template; the nlmixr2lib model has 12 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_vancomycin/Vancomycin_Hughes2021_nlmixr2lib_m2_50e/Vancomycin_Hughes2021_nlmixr2lib_m2_50e.svg" alt="Vancomycin_Hughes2021_nlmixr2lib_m2_50e diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -40,6 +40,26 @@ not matched (stem Hughes_2021)
 | vp | V2 | 5870 | L |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_vancomycin/Vancomycin_Hughes2021_nlmixr2lib_m2_50e/Vancomycin_Hughes2021_nlmixr2lib_m2_50e_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Hughes_2021_vancomycin_m2_50e` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_age_cl` | 0.0473 |  | as estimated |  |
+| `e_creat_cl` | 0.914 |  | as estimated |  |
+| `e_wt_cl` | 0.75 |  | as estimated | yes |
+| `e_wt_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc` | 1 |  | as estimated | yes |
+| `e_wt_vp` | 1 |  | as estimated | yes |
+| `hill_mat` | 3.33 |  | as estimated | yes |
+| `lcl` | 1.2 | L/h | log (shown back-transformed) |  |
+| `lq` | 2.63 | L/h | log (shown back-transformed) |  |
+| `lvc` | 56.9 | L | log (shown back-transformed) |  |
+| `lvp` | 5870 | L | log (shown back-transformed) |  |
+| `tmat50` | 55.4 | week | as estimated | yes |
+
 
 ## Caveats
 
@@ -84,7 +104,7 @@ The base model was simulated, not the covariate effects the record defines.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -191,5 +211,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvancomycin%5D%20Vancomycin_Hughes2021_nlmixr2lib_m2_50e&amp;body=Drug%3A%20vancomycin%0ARecord%3A%20Vancomycin_Hughes2021_nlmixr2lib_m2_50e%0APaper%3A%20Hughes_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vancomycin%2FVancomycin_Hughes2021_nlmixr2lib_m2_50e%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bvancomycin%5D%20Vancomycin_Hughes2021_nlmixr2lib_m2_50e&amp;body=Drug%3A%20vancomycin%0ARecord%3A%20Vancomycin_Hughes2021_nlmixr2lib_m2_50e%0APaper%3A%20Hughes_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_vancomycin%2FVancomycin_Hughes2021_nlmixr2lib_m2_50e%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

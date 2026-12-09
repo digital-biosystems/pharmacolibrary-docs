@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's nlmixr2lib auc (paper 10.8, model 10.2); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="mitotane" model-id="Mitotane_Yin2021_nlmixr2lib" status="needs_review" stale="false" population="adults with adrenocortical carcinoma" measured-compound="mitotane" parameterization="apparent" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="mitotane" model-id="Mitotane_Yin2021_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="mitotane" parameterization="apparent" topology="2C"></div>
 
 ## Citation
 Yin A, Ettaieb MHT, Swen JJ, van Deun L, Kerkhofs TMA, van der Straaten RJHM et al. Population Pharmacokinetic and Pharmacogenetic Analysis of Mitotane in Patients with Adrenocortical Carcinoma: Towards Individualized Dosing. Clinical pharmacokinetics 60(1):89–102 (2021).
   ·  DOI: [10.1007/s40262-020-00913-y](https://doi.org/10.1007/s40262-020-00913-y)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yin_2021_mitotane`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yin_2021_mitotane.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2C19_S2_CARRIER = 0, HT = 48.3, OCC = 0, SEXF = 0, SNP_SLCO1B1_RS4149057_CC = 0, SNP_SLCO1B1_RS4149057_TT = 0, SNP_SLCO1B3_RS7311358_G_CARRIER = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Yin_2021_mitotane`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Yin_2021_mitotane.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CYP2C19_S2_CARRIER = 0, HT = 48.3, OCC = 0, SEXF = 0, SNP_SLCO1B1_RS4149057_CC = 0, SNP_SLCO1B1_RS4149057_TT = 0, SNP_SLCO1B3_RS7311358_G_CARRIER = 0, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Yin A, Ettaieb MHT, Swen JJ, van Deun L, Kerkhofs TMA, van der Straaten RJHM et 
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** CL/F, Q/F, V1/F, V2/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 5 extracted.  
+**Parameters:** 5 mapped to a Modelica template; the nlmixr2lib model has 11 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_mitotane/Mitotane_Yin2021_nlmixr2lib/Mitotane_Yin2021_nlmixr2lib.svg" alt="Mitotane_Yin2021_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_mitotane v1_f_mitotane q_f_mitotane v2_f_mitotane kabs_mitotane"></div>
 
@@ -46,6 +46,25 @@ Yin A, Ettaieb MHT, Swen JJ, van Deun L, Kerkhofs TMA, van der Straaten RJHM et 
 | ka | kabs | 0.625 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mitotane/Mitotane_Yin2021_nlmixr2lib/Mitotane_Yin2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Yin_2021_mitotane` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `e_cyp2c19_s2_cl` | 0.551 |  | as estimated |  |
+| `e_fat_vc` | 1.22 |  | as estimated |  |
+| `e_lbw_cl` | 1.1 |  | as estimated |  |
+| `e_slco1b1_cc_cl` | 0.753 |  | as estimated |  |
+| `e_slco1b1_tt_cl` | 2.49 |  | as estimated |  |
+| `e_slco1b3_g_cl` | 0.601 |  | as estimated |  |
+| `lcl` | 298 | L/day | log (shown back-transformed) |  |
+| `lka` | 15 | 1/day | log (shown back-transformed) | yes |
+| `lq` | 883 | L/day | log (shown back-transformed) |  |
+| `lvc` | 6210 | L | log (shown back-transformed) |  |
+| `lvp` | 1.81e+04 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -93,20 +112,9 @@ Simulated as the paper dosed it, the model's nlmixr2lib auc differs from the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Yin_2021_mitotane (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab2:row3:col2 = '67.0 [8]'
-- unparsed cell Tab2:row3:col5 = '43.0 [16]'
-- unparsed cell Tab2:row9:col2 = '68.1 [53]'
-- unparsed cell Tab2:row9:col5 = '47.2 [55]'
-- unparsed cell Tab2:row11:col2 = '76.9 [17]'
-- unparsed cell Tab2:row11:col5 = '88.8 [15]'
-- unparsed cell Tab2:row12:col2 = '102 [34]'
-- unparsed cell Tab2:row12:col5 = '97.3 [34]'
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -221,5 +229,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmitotane%5D%20Mitotane_Yin2021_nlmixr2lib&amp;body=Drug%3A%20mitotane%0ARecord%3A%20Mitotane_Yin2021_nlmixr2lib%0APaper%3A%20Yin_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mitotane%2FMitotane_Yin2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-06 21:06 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmitotane%5D%20Mitotane_Yin2021_nlmixr2lib&amp;body=Drug%3A%20mitotane%0ARecord%3A%20Mitotane_Yin2021_nlmixr2lib%0APaper%3A%20Yin_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mitotane%2FMitotane_Yin2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

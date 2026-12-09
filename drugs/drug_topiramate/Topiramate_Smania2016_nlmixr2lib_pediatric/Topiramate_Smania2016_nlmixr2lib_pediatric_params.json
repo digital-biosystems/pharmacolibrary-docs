@@ -2,11 +2,17 @@
  "dose_source": "WHO ATC DDD 300 mg oral (N03AX11)",
  "model_id": "Topiramate_Smania2016_nlmixr2lib_pediatric",
  "molar_masses": {
-  "C_central": 0.339362
+  "C_central": 0.339362,
+  "C_peripheral1": 0.339362
  },
  "note": "Values for the shared PK_2C_enteral.fmu. Vd/Vdp appear as VdPerKg/VdpPerKg because the template computes the absolute volume from body weight and FMI cannot set a calculated parameter.",
+ "observable_labels": {
+  "C_central": "central compartment",
+  "C_peripheral1": "peripheral compartment"
+ },
  "observables": [
-  "C_central"
+  "C_central",
+  "C_peripheral1"
  ],
  "parameters": {
   "Cl": 3.361111111111111e-07,

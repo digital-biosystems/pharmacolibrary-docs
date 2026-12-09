@@ -5,15 +5,15 @@
 
 # risankizumab — `Risankizumab_Suleiman2019_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="risankizumab" model-id="Risankizumab_Suleiman2019_nlmixr2lib" status="accepted_with_caveats" stale="false" population="healthy volunteers and subjects with moderate to severe plaque psoriasis" measured-compound="risankizumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="risankizumab" model-id="Risankizumab_Suleiman2019_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="risankizumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Suleiman AA, Minocha M, Khatri A, Pang Y, Othman AA. Population Pharmacokinetics of Risankizumab in Healthy Volunteers and Subjects with Moderate to Severe Plaque Psoriasis: Integrated Analyses of Phase I-III Clinical Trials. Clinical pharmacokinetics 58(10):1309–1321 (2019).
   ·  DOI: [10.1007/s40262-019-00759-z](https://doi.org/10.1007/s40262-019-00759-z)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Suleiman_2019_risankizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Suleiman_2019_risankizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_TITER = 0, ALB = 44, CREAT = 76, CRP = 2.8, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Suleiman_2019_risankizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Suleiman_2019_risankizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ADA_TITER = 0, ALB = 44, CREAT = 76, CRP = 2.8, WT = 70, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Suleiman AA, Minocha M, Khatri A, Pang Y, Othman AA. Population Pharmacokinetics
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 13 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_risankizumab/Risankizumab_Suleiman2019_nlmixr2lib/Risankizumab_Suleiman2019_nlmixr2lib.svg" alt="Risankizumab_Suleiman2019_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -44,13 +44,34 @@ Suleiman AA, Minocha M, Khatri A, Pang Y, Othman AA. Population Pharmacokinetics
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_risankizumab/Risankizumab_Suleiman2019_nlmixr2lib/Risankizumab_Suleiman2019_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Suleiman_2019_risankizumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_ada_cl` | 0.428 |  | as estimated |  |
+| `e_alb_cl` | -0.715 |  | as estimated |  |
+| `e_creat_cl` | -0.253 |  | as estimated |  |
+| `e_crp_cl` | 0.044 |  | as estimated |  |
+| `e_wt_cl` | 0.933 |  | as estimated |  |
+| `e_wt_vc` | 1.17 |  | as estimated |  |
+| `e_wt_vp` | 0.377 |  | as estimated |  |
+| `lcl` | 0.243 | L/day | log (shown back-transformed) |  |
+| `lka` | 0.229 | 1/day | log (shown back-transformed) |  |
+| `logitfdepot` | 2.09 |  | logit; inverse logit 0.8899 | 79.72 |
+| `lq` | 0.656 | L/day | log (shown back-transformed) |  |
+| `lvc` | 4.86 | L | log (shown back-transformed) |  |
+| `lvp` | 4.25 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--red" title="re-read by gpt-oss-120b (not confirmed, agreement 0.846). Primary extraction retained.">cross-check: disputed</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -63,8 +84,6 @@ Suleiman AA, Minocha M, Khatri A, Pang Y, Othman AA. Population Pharmacokinetics
 **Reproduces with caveats; the covariate scenarios were not simulated (advisory).**
 
 The base model was simulated, not the covariate effects the record defines.
-
-A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the value of absolute sc bioavailability of formulation used in phase i and ii studiesc: this record has none, the second reading 0.710; it also differs on 3 more fields. That field shapes the model, so the record is marked disputed.
 
 <sub>reviewed by rule template (no LLM)</sub>
 
@@ -92,58 +111,9 @@ A second, independent reading of the paper (`gpt-oss-120b`) disagrees on the val
 **Interpretation flags:**
 - imported from nlmixr2lib model Suleiman_2019_risankizumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- unparsed cell Tab3:row2:col3 = '0.239 (0.217–0.263)'
-- unparsed cell Tab3:row3:col3 = '4.70 (3.95–5.53)'
-- unparsed cell Tab3:row4:col3 = '0.223 (0.179–0.296)'
-- unparsed cell Tab3:row5:col3 = '0.656 (0.540–0.783)'
-- unparsed cell Tab3:row6:col3 = '4.24 (3.85–4.65)'
-- unparsed cell Tab3:row7:col3 = '0.698 (0.624–0.781)'
-- unparsed cell Tab3:row8:col3 = '0.877 (0.791–0.960)'
-- unparsed cell Tab3:row9:col3 = '0.931 (0.862–0.995)'
-- unparsed cell Tab3:row10:col3 = '1.17 (0.979–1.35)'
-- unparsed cell Tab3:row11:col1 = '− 0.715'
-- unparsed cell Tab3:row11:col3 = '− 0.713 (− 0.886 to –0.516)'
-- unparsed cell Tab3:row12:col1 = '− 0.253'
-- unparsed cell Tab3:row12:col3 = '− 0.255 (− 0.308 to –0.203)'
-- unparsed cell Tab3:row13:col3 = '0.043 (0.034–0.054)'
-- unparsed cell Tab3:row14:col3 = '0.382 (0.245–0.520)'
-- unparsed cell Tab3:row15:col3 = '0.432 (0.287–0.766)'
-- unparsed cell Tab3:row17:col3 = '0.053 (0.038–0.067)'
-- unparsed cell Tab3:row18:col3 = '0.109 (0.052–0.158)'
-- unparsed cell Tab3:row19:col3 = '0.315 (0.129–0.578)'
-- unparsed cell Tab3:row20:col3 = '0.454 (0.269–0.795)'
-- unparsed cell Tab3:row21:col3 = '0.028 (− 0.003 to 0.051)'
-- unparsed cell Tab3:row22:col3 = '0.036 (0.033–0.039)'
-- LLM selected parameter table(s) 3
-
 ## Validation
 
-**Cross-check (independent readings):** <span class="pk-badge pk-badge--red">cross-check: disputed</span>  
-Primary extraction: `qwen3.8-27b`; retained regardless of cross-check verdict.
-
-| second reader | verdict | agreement | disagreements |
-|---|---|---|---|
-| `gpt-oss-120b` | not confirmed | 0.846 (22/26 fields) | 4 |
-
-<details><summary>4 field discrepancies</summary>
-
-| second reader | field | first reading | second reading | agreement |
-|---|---|---|---|---|
-| `gpt-oss-120b` | `parameters[absolute sc bioavailability of formulation used in phase i and ii studiesc]` |  | 0.710 | only_one_extracted |
-| `gpt-oss-120b` | `parameters[absolute sc bioavailability of formulation used in phase iii studiesd].parameter_id` | Q41 | Q87 | mismatch |
-| `gpt-oss-120b` | `parameters[exponent_for_the_effect_of_c_reactive_protein_on_risankizumab_cl]` | 0.044 |  | only_one_extracted |
-| `gpt-oss-120b` | `parameters[theta_cl_weight_power]` |  | 0.044 | only_one_extracted |
-
-</details>
-
-<details class="legend">
-<summary>Cross-check definitions</summary>
-<table><thead><tr><th>Field</th><th>Definition</th></tr></thead><tbody><tr><td><code>second reader</code></td><td>Additional extraction model; the default uses a different model family. Multiple readers are supported.</td></tr><tr><td><code>agreement</code></td><td>Proportion of compared fields in agreement.</td></tr><tr><td><code>verdict</code></td><td>confirmed: full agreement; partly confirmed: non-structural discrepancy; not confirmed: structural discrepancy; primary re-run: hinted retry after an empty primary extraction.</td></tr><tr><td><code>combined</code></td><td>Confirmed only when all responding readers agree; a structural discrepancy makes the result disputed.</td></tr><tr><td><code>kept</code></td><td>Primary extraction retained; discrepancies require review rather than automatic replacement.</td></tr></tbody></table>
-</details>
-
-
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -256,5 +226,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisankizumab%5D%20Risankizumab_Suleiman2019_nlmixr2lib&amp;body=Drug%3A%20risankizumab%0ARecord%3A%20Risankizumab_Suleiman2019_nlmixr2lib%0APaper%3A%20Suleiman_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_risankizumab%2FRisankizumab_Suleiman2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 00:20 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Brisankizumab%5D%20Risankizumab_Suleiman2019_nlmixr2lib&amp;body=Drug%3A%20risankizumab%0ARecord%3A%20Risankizumab_Suleiman2019_nlmixr2lib%0APaper%3A%20Suleiman_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_risankizumab%2FRisankizumab_Suleiman2019_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

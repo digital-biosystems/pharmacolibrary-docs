@@ -9,13 +9,13 @@
 
 > The model does not reproduce the paper's peak concentration (Cmax) (paper 0.332, model 0.00434); the covariate scenarios were not simulated.
 
-<div class="pk-model-meta" hidden drug="mirikizumab" model-id="Mirikizumab_Chua2025_nlmixr2lib" status="needs_review" stale="false" population="adults with moderately-to-severely active Crohn&#39;s disease" measured-compound="mirikizumab" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="mirikizumab" model-id="Mirikizumab_Chua2025_nlmixr2lib" status="needs_review" stale="false" population="" measured-compound="mirikizumab" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Chua L, Otani Y, Lin Z, Friedrich S, Durand F, Zhang XC. Mirikizumab Pharmacokinetics and Exposure-Response in Patients With Moderately-To-Severely Active Crohn's Disease: Results From Two Randomized Studies. Clinical and translational science 18(8):e70320 (2025).
   ·  DOI: [10.1111/cts.70320](https://doi.org/10.1111/cts.70320)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chua_2025_mirikizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chua_2025_mirikizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 44.57, BMI = 24.75, CRP = 7.41, WT = 65, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Chua_2025_mirikizumab`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Chua_2025_mirikizumab.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at ALB = 44.57, BMI = 24.75, CRP = 7.41, WT = 65, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -27,13 +27,13 @@ Chua L, Otani Y, Lin Z, Friedrich S, Durand F, Zhang XC. Mirikizumab Pharmacokin
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 6 extracted.  
+**Parameters:** 6 mapped to a Modelica template; the nlmixr2lib model has 11 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_mirikizumab/Mirikizumab_Chua2025_nlmixr2lib/Mirikizumab_Chua2025_nlmixr2lib.svg" alt="Mirikizumab_Chua2025_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_mirikizumab v1_mirikizumab q_mirikizumab v2_mirikizumab kabs_mirikizumab fab_mirikizumab"></div>
 
@@ -47,6 +47,25 @@ Chua L, Otani Y, Lin Z, Friedrich S, Durand F, Zhang XC. Mirikizumab Pharmacokin
 | fdepot | Fab | 0.388 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_mirikizumab/Mirikizumab_Chua2025_nlmixr2lib/Mirikizumab_Chua2025_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Chua_2025_mirikizumab` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | IIV (CV%) |
+|---|---|---|---|---|
+| `e_alb_cl` | -0.02 |  | as estimated |  |
+| `e_bmi_fdepot` | -0.0354 |  | as estimated |  |
+| `e_crp_cl` | 0.0853 |  | as estimated |  |
+| `e_wt_cl_q` | 0.268 |  | as estimated |  |
+| `e_wt_vc_vp` | 0.445 |  | as estimated |  |
+| `lcl` | 0.4728 | L/day | log (shown back-transformed) |  |
+| `lka` | 0.1663 | 1/day | log (shown back-transformed) |  |
+| `logitfdepot` | -0.4557 |  | logit; inverse logit 0.388 | 55.36 |
+| `lq` | 0.221 | L/day | log (shown back-transformed) |  |
+| `lvc` | 2.78 | L | log (shown back-transformed) |  |
+| `lvp` | 1.61 | L | log (shown back-transformed) |  |
+
 
 ## Caveats
 
@@ -94,12 +113,9 @@ Simulated as the paper dosed it, the model's peak concentration (Cmax) differs f
 **Interpretation flags:**
 - imported from nlmixr2lib model Chua_2025_mirikizumab (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- LLM selected parameter table(s) 2
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -218,5 +234,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmirikizumab%5D%20Mirikizumab_Chua2025_nlmixr2lib&amp;body=Drug%3A%20mirikizumab%0ARecord%3A%20Mirikizumab_Chua2025_nlmixr2lib%0APaper%3A%20Chua_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mirikizumab%2FMirikizumab_Chua2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 00:08 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmirikizumab%5D%20Mirikizumab_Chua2025_nlmixr2lib&amp;body=Drug%3A%20mirikizumab%0ARecord%3A%20Mirikizumab_Chua2025_nlmixr2lib%0APaper%3A%20Chua_2025%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_mirikizumab%2FMirikizumab_Chua2025_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

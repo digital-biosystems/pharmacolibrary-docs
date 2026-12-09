@@ -14,7 +14,7 @@
 Kapralos I, Dokoumetzidis A. Population Pharmacokinetic Modelling of the Complex Release Kinetics of Octreotide LAR: Defining Sub-Populations by Cluster Analysis. Pharmaceutics 13(10) (2021).
   ·  DOI: [10.3390/pharmaceutics13101578](https://doi.org/10.3390/pharmaceutics13101578)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kapralos_2021_octreotide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kapralos_2021_octreotide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at MIX_EARLY_REL = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Kapralos_2021_octreotide`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Kapralos_2021_octreotide.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at MIX_EARLY_REL = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ Kapralos I, Dokoumetzidis A. Population Pharmacokinetic Modelling of the Complex
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** CL/F, V1/F — apparent, F unknown (apparent — bioavailability not identifiable).  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 16 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_f_octreotide v1_f_octreotide kabs_octreotide"></div>
 
@@ -41,6 +41,30 @@ Kapralos I, Dokoumetzidis A. Population Pharmacokinetic Modelling of the Complex
 | ka | kabs | 0.27 | 1/h |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_octreotide/Octreotide_Kapralos2021_nlmixr2lib/Octreotide_Kapralos2021_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Kapralos_2021_octreotide` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed | IIV (CV%) |
+|---|---|---|---|---|---|
+| `e_mix_early_rel_cl` | -8.61 | L/h | as estimated |  |  |
+| `e_mix_early_rel_logitfdel1` | 3.06 |  | as estimated |  |  |
+| `e_mix_early_rel_logitfdel2` | -0.523 |  | as estimated |  |  |
+| `lcl` | 32.7 | L/h | log (shown back-transformed) |  |  |
+| `ldmtt2` | 181 | h | log (shown back-transformed) |  | 17.43 |
+| `ldmtt3` | 506 | h | log (shown back-transformed) |  | 20.41 |
+| `lka` | 0.27 | 1/h | log (shown back-transformed) |  |  |
+| `lnn1` | 3.42 |  | log (shown back-transformed) |  | 81.25 |
+| `lnn2` | 17.9 |  | log (shown back-transformed) |  | 26.66 |
+| `lnn3` | 5.08 |  | log (shown back-transformed) |  | 32.19 |
+| `logitfburst` | -5.18 |  | logit; inverse logit 0.005597 |  | 29.51 |
+| `logitfdel1` | -3.36 |  | logit; inverse logit 0.03357 |  | 206.2 |
+| `logitfdel2` | -1.54 |  | logit; inverse logit 0.1765 |  | 20.72 |
+| `logitmtt1` | -0.421 |  | logit; inverse logit 0.3963 |  | 65.96 |
+| `lvc` | 15.3 | L | log (shown back-transformed) |  |  |
+| `mtt1max` | 300 | h | as estimated | yes |  |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -80,7 +104,7 @@ Extracted — octreotide: CL/F 32.7 L/h, V1/F 15.3 L, kabs 0.27 1/h.
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -127,5 +151,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boctreotide%5D%20Octreotide_Kapralos2021_nlmixr2lib&amp;body=Drug%3A%20octreotide%0ARecord%3A%20Octreotide_Kapralos2021_nlmixr2lib%0APaper%3A%20Kapralos_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_octreotide%2FOctreotide_Kapralos2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-10-07 09:38 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Boctreotide%5D%20Octreotide_Kapralos2021_nlmixr2lib&amp;body=Drug%3A%20octreotide%0ARecord%3A%20Octreotide_Kapralos2021_nlmixr2lib%0APaper%3A%20Kapralos_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_octreotide%2FOctreotide_Kapralos2021_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

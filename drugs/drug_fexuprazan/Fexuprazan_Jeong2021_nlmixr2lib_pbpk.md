@@ -7,14 +7,14 @@
 
 > ## <span class="pk-badge pk-badge--orange">Needs review</span>
 
-> The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states adipose, adrenal, brain, heart, kidney, stomach, spleen, small_intestine … (+1 more).
+> No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.
 
 <div class="pk-model-meta" hidden drug="fexuprazan" model-id="Fexuprazan_Jeong2021_nlmixr2lib_pbpk" status="needs_review" stale="false" population="" measured-compound="fexuprazan" parameterization="apparent" topology="manual_model_class"></div>
 
 ## Citation
 not matched (stem Jeong_2021)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jeong_2021_fexuprazan_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jeong_2021_fexuprazan_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Jeong_2021_fexuprazan_pbpk`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Jeong_2021_fexuprazan_pbpk.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,14 +25,67 @@ not matched (stem Jeong_2021)
 ## Model
 
 **Structure:** nonlinear / manual; no model was built for this record.  
-**Parameterization:** apparent.  
-**Parameters:** 0 extracted.  
+**Parameters:** 0 mapped to a Modelica template; the nlmixr2lib model has 46 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
-_No resolved parameters._
+_No parameter of the nlmixr2lib model was mapped to a Modelica template (see the structure above); the model's own estimates follow._
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Jeong_2021_fexuprazan_pbpk` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `bpr` | 0.8 |  | as estimated | yes |
+| `fu` | 0.0645 |  | as estimated | yes |
+| `fumic` | 0.904 |  | as estimated | yes |
+| `lclint_add` | 1.29e+04 | mL/min | log (shown back-transformed) |  |
+| `lfdepot` | 0.761 |  | log (shown back-transformed) |  |
+| `lka` | 0.0606 | 1/min | log (shown back-transformed) | yes |
+| `lkm_m11` | 15.95 | uM | log (shown back-transformed) | yes |
+| `lkm_m14` | 0.093 | uM | log (shown back-transformed) | yes |
+| `lkp_adipose` | 4.32 |  | log (shown back-transformed) | yes |
+| `lkp_adrenal` | 20.8 |  | log (shown back-transformed) | yes |
+| `lkp_brain` | 1.32 |  | log (shown back-transformed) | yes |
+| `lkp_heart` | 4.6 |  | log (shown back-transformed) | yes |
+| `lkp_kidney` | 16.4 |  | log (shown back-transformed) | yes |
+| `lkp_large_intestine` | 40.8 |  | log (shown back-transformed) | yes |
+| `lkp_liver` | 303 |  | log (shown back-transformed) | yes |
+| `lkp_lung` | 87.6 |  | log (shown back-transformed) | yes |
+| `lkp_small_intestine` | 124 |  | log (shown back-transformed) | yes |
+| `lkp_spleen` | 17.8 |  | log (shown back-transformed) | yes |
+| `lkp_stomach` | 193 |  | log (shown back-transformed) | yes |
+| `lvmax_m11` | 800 | nmol/min | log (shown back-transformed) | yes |
+| `lvmax_m14` | 248 | nmol/min | log (shown back-transformed) | yes |
+| `mw` | 410.4 | g/mol | as estimated | yes |
+| `q_adipose` | 270 | mL/min | as estimated | yes |
+| `q_adrenal` | 15.6 | mL/min | as estimated | yes |
+| `q_brain` | 593 | mL/min | as estimated | yes |
+| `q_heart` | 208 | mL/min | as estimated | yes |
+| `q_kidney` | 910 | mL/min | as estimated | yes |
+| `q_large_intestine` | 208 | mL/min | as estimated | yes |
+| `q_liver` | 1326 | mL/min | as estimated | yes |
+| `q_lung` | 5200 | mL/min | as estimated | yes |
+| `q_small_intestine` | 520 | mL/min | as estimated | yes |
+| `q_spleen` | 104 | mL/min | as estimated | yes |
+| `q_stomach` | 52 | mL/min | as estimated | yes |
+| `v_adipose` | 1.5e+04 | mL | as estimated | yes |
+| `v_adrenal` | 14 | mL | as estimated | yes |
+| `v_arterial` | 1730 | mL | as estimated | yes |
+| `v_brain` | 1400 | mL | as estimated | yes |
+| `v_heart` | 329 | mL | as estimated | yes |
+| `v_kidney` | 308 | mL | as estimated | yes |
+| `v_large_intestine` | 371 | mL | as estimated | yes |
+| `v_liver` | 1800 | mL | as estimated | yes |
+| `v_lung` | 532 | mL | as estimated | yes |
+| `v_small_intestine` | 520 | mL | as estimated | yes |
+| `v_spleen` | 182 | mL | as estimated | yes |
+| `v_stomach` | 147 | mL | as estimated | yes |
+| `v_venous` | 3470 | mL | as estimated | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -46,11 +99,11 @@ _No resolved parameters._
 
 ### Reviewer guidance
 
-**The paper reports none of the model's key parameters; nlmixr2lib_structure_unsupported: states adipose, adrenal, brain, heart, kidney, stomach, spleen, small_intestine … (+1 more).**
+**No parameter of the nlmixr2lib model was mapped to a template; the nlmixr2lib model's structure fits no Modelica template.**
 
-No clearance, volume or rate constant of the model is reported in it. No model template covers this structure. No parameter values were extracted.
+The values come from the nlmixr2lib model, not from reading the paper; none of them could be placed in a Modelica template. The importer maps one- to three-compartment models; this one does not fit (it has the states adipose, adrenal, brain, heart, kidney, stomach, spleen, small_intestine …), so no Modelica model was built. Its own parameter values are listed from the library. The importer maps one- to three-compartment models; this one does not fit (no central compartment), so no Modelica model was built. Its own parameter values are listed from the library. No model template covers this structure.
 
-<sub>the checker's own wording — not yet put into words by an LLM</sub>
+<sub>reviewed by rule template (no LLM)</sub>
 
 ## Departures & gaps
 
@@ -59,7 +112,7 @@ No clearance, volume or rate constant of the model is reported in it. No model t
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | obtained |
 |---|---|---|
@@ -100,5 +153,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfexuprazan%5D%20Fexuprazan_Jeong2021_nlmixr2lib_pbpk&amp;body=Drug%3A%20fexuprazan%0ARecord%3A%20Fexuprazan_Jeong2021_nlmixr2lib_pbpk%0APaper%3A%20Jeong_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fexuprazan%2FFexuprazan_Jeong2021_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bfexuprazan%5D%20Fexuprazan_Jeong2021_nlmixr2lib_pbpk&amp;body=Drug%3A%20fexuprazan%0ARecord%3A%20Fexuprazan_Jeong2021_nlmixr2lib_pbpk%0APaper%3A%20Jeong_2021%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_fexuprazan%2FFexuprazan_Jeong2021_nlmixr2lib_pbpk%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

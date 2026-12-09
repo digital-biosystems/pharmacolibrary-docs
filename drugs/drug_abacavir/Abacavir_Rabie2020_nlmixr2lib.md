@@ -5,15 +5,15 @@
 
 # abacavir — `Abacavir_Rabie2020_nlmixr2lib`
 
-> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
+> ## <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces the nlmixr2lib model (caveats)</span>
 
-<div class="pk-model-meta" hidden drug="abacavir" model-id="Abacavir_Rabie2020_nlmixr2lib" status="accepted_with_caveats" stale="false" population="children with tuberculosis" measured-compound="abacavir" parameterization="mechanistic" topology="2C"></div>
+<div class="pk-model-meta" hidden drug="abacavir" model-id="Abacavir_Rabie2020_nlmixr2lib" status="accepted_with_caveats" stale="false" population="" measured-compound="abacavir" parameterization="mechanistic" topology="2C"></div>
 
 ## Citation
 Rabie H, Tikiso T, Lee J, Fairlie L, Strehlau R, Bobat R et al. Abacavir Exposure in Children Cotreated for Tuberculosis with Rifampin and Superboosted Lopinavir-Ritonavir. Antimicrobial agents and chemotherapy 64(5) (2020).
   ·  DOI: [10.1128/AAC.01923-19](https://doi.org/10.1128/AAC.01923-19)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Rabie_2020_abacavir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Rabie_2020_abacavir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_RIF_LPVR4 = 0, DOSETIME_EVENING = 0, OCC = 0, PAGE = 19, WT = 9.4, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Rabie_2020_abacavir`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Rabie_2020_abacavir.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at CONMED_RIF_LPVR4 = 0, DOSETIME_EVENING = 0, OCC = 0, PAGE = 19, WT = 9.4, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -25,7 +25,7 @@ Rabie H, Tikiso T, Lee J, Fairlie L, Strehlau R, Bobat R et al. Abacavir Exposur
 
 **Structure:** 2-compartment, oral mammillary model — template `PK_2C_enteral`.  
 **Parameterization:** mechanistic.  
-**Parameters:** 7 extracted.  
+**Parameters:** 7 mapped to a Modelica template; the nlmixr2lib model has 15 estimated parameters (listed under Parameters).  
 **Availability:** Model and browser simulation available in **Models** and **Simulation**.
 
 <figure class="pk-models-diagram"><img src="drugs/drug_abacavir/Abacavir_Rabie2020_nlmixr2lib/Abacavir_Rabie2020_nlmixr2lib.svg" alt="Abacavir_Rabie2020_nlmixr2lib diagram"><figcaption>Modelica diagram · Pharmacolibrary · OpenModelica.</figcaption></figure>
@@ -45,13 +45,36 @@ Rabie H, Tikiso T, Lee J, Fairlie L, Strehlau R, Bobat R et al. Abacavir Exposur
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_abacavir/Abacavir_Rabie2020_nlmixr2lib/Abacavir_Rabie2020_nlmixr2lib_provenance.json" list="off"></dbs-provenance></details>
 
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Rabie_2020_abacavir` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `addSd` | 0.00031 | mg/L | as estimated |  |
+| `e_rif_lpvr4_fdepot` | -0.36 |  | as estimated |  |
+| `e_wt_cl_q` | 0.75 |  | as estimated | yes |
+| `e_wt_vc_vp` | 1 |  | as estimated | yes |
+| `lcl` | 9.67 | L/h | log (shown back-transformed) |  |
+| `lfdepot` | 1 |  | log (shown back-transformed) | yes |
+| `lhill_cl` | 4.35 |  | log (shown back-transformed) |  |
+| `lka` | 2.22 | 1/h | log (shown back-transformed) |  |
+| `lmtt` | 0.06 | h | log (shown back-transformed) |  |
+| `lnn` | 1.03 |  | log (shown back-transformed) |  |
+| `lq` | 1.35 | L/h | log (shown back-transformed) |  |
+| `ltlag` | 2.62 | h | log (shown back-transformed) |  |
+| `ltm50_cl` | 10.7 | month | log (shown back-transformed) |  |
+| `lvc` | 8.76 | L | log (shown back-transformed) |  |
+| `lvp` | 3.32 | L | log (shown back-transformed) |  |
+
+
 ## Caveats
 
 - Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
-**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span> <span class="pk-badge pk-badge--orange" title="a second model re-read this paper; the two readings agree on 0.0 of the compared fields. Primary extraction retained.">cross-check: partial</span>
+**Status and checks:** <span class="pk-badge pk-badge--green" title="covariates_not_exercised: Reference-individual predictions reproduce the source; covariate scenarios were not evaluated.">Reproduces with caveats</span>
 
 <details class="legend">
 <summary>Status and cross-check definitions</summary>
@@ -89,17 +112,9 @@ The base model was simulated, not the covariate effects the record defines.
 **Interpretation flags:**
 - imported from nlmixr2lib model Rabie_2020_abacavir (commit 2a61de6bd); values are the typical subject's at the covariates in nlmixr2lib.typical_covariates
 
-**Extraction notes:**
-- table T2: unbound_uncertainty
-- table T2: missing_label
-- table T2: unparsed_numeric_cell
-- table Rabie_2020_table_3: unparsed_numeric_cell
-- companion parameter table 3 transcribed (9 record(s))
-- LLM selected parameter table(s) 2, 3
-
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -213,5 +228,5 @@ Licence of the model files: not set yet. The parameter values belong to the cite
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Babacavir%5D%20Abacavir_Rabie2020_nlmixr2lib&amp;body=Drug%3A%20abacavir%0ARecord%3A%20Abacavir_Rabie2020_nlmixr2lib%0APaper%3A%20Rabie_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_abacavir%2FAbacavir_Rabie2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary · extracted 2026-11-19 21:49 UTC</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Babacavir%5D%20Abacavir_Rabie2020_nlmixr2lib&amp;body=Drug%3A%20abacavir%0ARecord%3A%20Abacavir_Rabie2020_nlmixr2lib%0APaper%3A%20Rabie_2020%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_abacavir%2FAbacavir_Rabie2020_nlmixr2lib%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>

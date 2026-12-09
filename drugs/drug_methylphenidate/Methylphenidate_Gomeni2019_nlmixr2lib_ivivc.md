@@ -14,7 +14,7 @@
 ## Citation
 not matched (stem Gomeni_2019)
 
-> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gomeni_2019_methylphenidate_ivivc`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gomeni_2019_methylphenidate_ivivc.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FORM_METHYLPHENIDATE_FAST = 0, FORM_METHYLPHENIDATE_MEDIUM = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve.
+> **Source: nlmixr2lib.** Parameter values taken from the nlmixr2lib model [`Gomeni_2019_methylphenidate_ivivc`](https://github.com/nlmixr2/nlmixr2lib/blob/2a61de6bd837d7dae34f4e864dc6637d30bda7c5/inst/modeldb/specificDrugs/Gomeni_2019_methylphenidate_ivivc.R) (commit `2a61de6bd8`); that model is licensed GPL-2.0-or-later, and its code is not included here. The values are the model's typical subject, at FORM_METHYLPHENIDATE_FAST = 0, FORM_METHYLPHENIDATE_MEDIUM = 0, read from its rxode2 solve, and the published paper cited above; they were not extracted from the paper by this pipeline. The reviewer compares the Modelica model with that solve. [All nlmixr2lib models](/nlmixr2lib/)
 
 ## Population and dosing
 
@@ -26,11 +26,11 @@ not matched (stem Gomeni_2019)
 
 **Structure:** nonlinear / manual; no model was built for this record.  
 **Parameterization:** mechanistic.  
-**Parameters:** 3 extracted.  
+**Parameters:** 3 mapped to a Modelica template; the nlmixr2lib model has 23 estimated parameters (listed under Parameters).  
 **Availability:** No model was generated from this record.
 
 ## Parameters
-> ⚠️ Status "Needs review": these are the values as extracted, **not verified**. Any model or simulator on the other tabs runs on these numbers.
+> ⚠️ Status "Needs review": these are the values as imported from the nlmixr2lib model, **not verified** against a Modelica simulation. Any model or simulator on the other tabs runs on these numbers.
 
 <div class="pk-prov-rows" hidden data-keys="cl_methylphenidate v1_methylphenidate fab_methylphenidate"></div>
 
@@ -41,6 +41,37 @@ not matched (stem Gomeni_2019)
 | fdepot | Fab | 0.94 |  |
 
 <details class="pk-provenance"><summary>Parameter provenance: select a row of the table to trace its value from the paper to the model</summary><dbs-provenance srcurl="drugs/drug_methylphenidate/Methylphenidate_Gomeni2019_nlmixr2lib_ivivc/Methylphenidate_Gomeni2019_nlmixr2lib_ivivc_provenance.json" list="off"></dbs-provenance></details>
+
+### Parameters of the nlmixr2lib model
+
+Every fixed effect of `Gomeni_2019_methylphenidate_ivivc` as the library estimates it, under the library's own names. These are the model's values, not this pipeline's reading of the paper; a parameter mapped to a Modelica template is also in the table above.
+
+| parameter | value | unit | scale | fixed |
+|---|---|---|---|---|
+| `ivivc_int` | 0 |  | as estimated | yes |
+| `ivivc_slope` | 1 |  | as estimated | yes |
+| `ivivc_tshift` | 0 | h | as estimated | yes |
+| `lfdepot` | 0.94 |  | log (shown back-transformed) |  |
+| `lgam1_fast` | 1.79 |  | log (shown back-transformed) | yes |
+| `lgam1_medium` | 6.55 |  | log (shown back-transformed) | yes |
+| `lgam1_slow` | 1.7 |  | log (shown back-transformed) | yes |
+| `lgam2_fast` | 1.75 |  | log (shown back-transformed) | yes |
+| `lgam2_medium` | 2.63 |  | log (shown back-transformed) | yes |
+| `lgam2_slow` | 3.59 |  | log (shown back-transformed) | yes |
+| `livivc_tscale` | 0.19 | not stated | log (shown back-transformed) |  |
+| `livivc_tshape` | 2.24 |  | log (shown back-transformed) |  |
+| `lkel` | 0.254 | 1/h | log (shown back-transformed) | yes |
+| `logitfrel_fast` | 0.471 |  | logit (shown back-transformed) | yes |
+| `logitfrel_medium` | 0.502 |  | logit (shown back-transformed) | yes |
+| `logitfrel_slow` | 0.5 |  | logit (shown back-transformed) | yes |
+| `lra2_fast` | 0.1845 | 1/h | log (shown back-transformed) | yes |
+| `lra2_medium` | 0.1325 | 1/h | log (shown back-transformed) | yes |
+| `lra2_slow` | 0.1009 | 1/h | log (shown back-transformed) | yes |
+| `lra_fast` | 5.882 | 1/h | log (shown back-transformed) | yes |
+| `lra_medium` | 6.289 | 1/h | log (shown back-transformed) | yes |
+| `lra_slow` | 5.376 | 1/h | log (shown back-transformed) | yes |
+| `lvc` | 1200 | L | log (shown back-transformed) | yes |
+
 
 <details class="pk-evidence"><summary>Evidence &amp; review</summary>
 
@@ -80,7 +111,7 @@ The check had no reference to compare the clearance against, so the value is unv
 
 ## Validation
 
-**Scholar closed-form checks:**
+**Import checks (closed-form rules on the imported values):**
 
 | check | status | expected | obtained | source |
 |---|---|---|---|---|
@@ -126,5 +157,5 @@ _Browser simulation unavailable: no model was built for this record. The enginee
 <div class="pk-tab-end"></div>
 
 ---
-<sub>Research data extracted by software from published papers; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethylphenidate%5D%20Methylphenidate_Gomeni2019_nlmixr2lib_ivivc&amp;body=Drug%3A%20methylphenidate%0ARecord%3A%20Methylphenidate_Gomeni2019_nlmixr2lib_ivivc%0APaper%3A%20Gomeni_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_methylphenidate%2FMethylphenidate_Gomeni2019_nlmixr2lib_ivivc%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
-<sub>Pharmacolibrary</sub>
+<sub>Research data imported by software from the nlmixr2lib model library; not clinically validated and not for dosing decisions. <a href="#/issues?title=%5Bmethylphenidate%5D%20Methylphenidate_Gomeni2019_nlmixr2lib_ivivc&amp;body=Drug%3A%20methylphenidate%0ARecord%3A%20Methylphenidate_Gomeni2019_nlmixr2lib_ivivc%0APaper%3A%20Gomeni_2019%0APage%3A%20https%3A%2F%2Fpharmacolibrary.github.io%2F%23%2Fdrugs%2Fdrug_methylphenidate%2FMethylphenidate_Gomeni2019_nlmixr2lib_ivivc%0ABuild%3A%20scholarv2%0A%0AWhat%20is%20wrong%3A%0A">Report a problem with this record</a></sub>  
+<sub>Pharmacolibrary · imported from nlmixr2lib commit 2a61de6bd8</sub>
